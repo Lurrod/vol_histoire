@@ -1,2 +1,2 @@
 /* Généré par scripts/build-js.js depuis package.json — ne pas éditer */
-window.APP_VERSION = "4.33.0";
+window.APP_VERSION = "4.34.0";

@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     NULL,
     2060.0,
     NULL,
-    (SELECT id FROM manufacturer WHERE code = 'SUD'),
+    (SELECT id FROM manufacturer WHERE code = 'SNCASO'),
     (SELECT id FROM generation WHERE generation = 2),
     (SELECT id FROM type WHERE name = 'Intercepteur'),
     'Annulé',

@@ -460,6 +460,14 @@
       "role": null,
       "type_name_fr": "Reconnaissance",
       "role_sources": []
+    },
+    {
+      "id": null,
+      "name": "Orlan-10"
+    },
+    {
+      "id": null,
+      "name": "ZALA Lancet"
     }
   ]
 }

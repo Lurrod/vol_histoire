@@ -707,6 +707,21 @@
         "https://fr.wikipedia.org/wiki/EADS_Harfang"
       ],
       "note": "Engagement tardif, à partir de la fin août."
+    },
+    {
+      "name": "Lockheed CP-140 Aurora",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Deux CP-140 de Comox et de Greenwood, basés en Sicile, surveillent d'abord les côtes libyennes pour l'opération canadienne *Mobile*, puis passent au-dessus des terres le 22 septembre 2011 et coordonnent des frappes (SCAR-C) ; ils totalisent 181 sorties.",
+        "en": "Two CP-140s from Comox and Greenwood, based in Sicily, first watched the Libyan coast for Canada's Operation *Mobile*, then flew overland from 22 September 2011 and coordinated strikes (SCAR-C); they flew 181 sorties in all."
+      },
+      "sources": [
+        "https://wingsmagazine.com/taking-a-stand-inside-operation-mobile-6498",
+        "https://www.canada.ca/en/air-force/corporate/reports-publications/royal-canadian-air-force-journal/2016-vol5-iss1-06-changing-with-the-times.html",
+        "https://en.wikipedia.org/wiki/Lockheed_CP-140_Aurora"
+      ],
+      "note": "Divergences : première mission SCAR-C le 29 septembre selon Wings Magazine, le 1er octobre selon une page de bilan du ministère canadien (citée en résumé, non accessible) ; base donnée à Trapani-Birgi par Wings, à Sigonella par d'autres résumés, d'où « en Sicile »."
     }
   ],
   "sources": [

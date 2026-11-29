@@ -1,14 +1,18 @@
 """Présélection des photos Wikimedia Commons d'un appareil, pour revue à l'œil.
 
   python -I tools/lots/commons.py candidats <slug> [...]   # -> review/<slug>/
+  python -I tools/lots/commons.py candidats --largeur 800 <slug> [...]
+                                                           # appareils d'avant 1970 : photos d'archives
   python -I tools/lots/commons.py telecharger <slug> "<File:...>" <image-name>
                                                            # -> photos/<image-name>.jpg + credit
 
 `candidats` parcourt la catégorie Commons de l'appareil (P373, relevée par
 wiki.py) et ses sous-catégories, plus une recherche plein texte de repli,
 garde les fichiers sous licence libre (PD, CC0, CC BY, CC BY-SA), de 1 400 px
-de large au moins, au format paysage, les classe (bonus « in flight », malus
-musée, cockpit, détail…) et télécharge un aperçu 640 px des meilleurs.
+de large au moins (800 px avec --largeur 800, réservé aux appareils dont le
+premier vol précède 1970 : leurs photos d'archives sont rarement plus grandes),
+au format paysage, les classe (bonus « in flight », malus musée, cockpit,
+détail…) et télécharge un aperçu 640 px des meilleurs.
 
 Le score ne remplace pas le coup d'œil : le nom d'un fichier Commons ne dit
 pas ce que montre la photo. Chaque aperçu doit être ouvert avant d'être retenu.
@@ -106,13 +110,14 @@ def nettoyer(valeur):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', valeur or ''))).strip()
 
 
-def evaluer(titre, ii):
+def evaluer(titre, ii, largeur_min=None):
+    """Fiche du candidat, ou None si licence, format ou taille l'excluent (largeur_min=0 : pas de seuil)."""
     meta = ii.get('extmetadata', {})
     licence = nettoyer(meta.get('LicenseShortName', {}).get('value'))
     if ii.get('mime') not in ('image/jpeg', 'image/png') or not LICENCE_OK.match(licence):
         return None
     l, h = ii.get('width', 0), ii.get('height', 0)
-    if l < LARGEUR_MIN or l < h * 1.2:
+    if l < (LARGEUR_MIN if largeur_min is None else largeur_min) or l < h * 1.2:
         return None
     texte = titre + ' ' + nettoyer(meta.get('ImageDescription', {}).get('value'))[:300]
     score = 10 * bool(BONUS.search(texte)) - 8 * bool(MALUS.search(titre)) - 3 * bool(MALUS.search(texte))
@@ -161,7 +166,8 @@ def candidats(slug):
 def telecharger(slug, titre, nom):
     d = api(action='query', titles=titre, prop='imageinfo', iiprop='url|size|extmetadata|mime')
     ii = d['query']['pages'][0]['imageinfo'][0]
-    e = evaluer(titre, ii) or {}
+    # Seuil levé : le choix est fait, il ne reste qu'à relever licence et auteur.
+    e = evaluer(titre, ii, largeur_min=0) or {}
     sortie = RACINE / 'photos' / f'{nom}.jpg'
     sortie.parent.mkdir(exist_ok=True)
     for essai in range(5):
@@ -182,7 +188,11 @@ def telecharger(slug, titre, nom):
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     if sys.argv[1] == 'candidats':
-        for s in sys.argv[2:]:
+        slugs = sys.argv[2:]
+        if slugs[:1] == ['--largeur']:
+            LARGEUR_MIN = int(slugs[1])
+            slugs = slugs[2:]
+        for s in slugs:
             try:
                 candidats(s)
             except Exception as exc:  # noqa: BLE001 — on poursuit la file

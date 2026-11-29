@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     '1953-01-01',
     440.0,
     2500.0,
-    (SELECT id FROM manufacturer WHERE code = 'NRD'),
+    (SELECT id FROM manufacturer WHERE code = 'SNCAN'),
     (SELECT id FROM generation WHERE generation = 1),
     (SELECT id FROM type WHERE name = 'Transport'),
     'Retiré',

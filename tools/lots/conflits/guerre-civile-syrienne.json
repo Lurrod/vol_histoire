@@ -1051,6 +1051,63 @@
         "https://aviationweek.com/awindefense/israel-first-use-f-35-combat"
       ],
       "note": "Israël n'a pas nommé officiellement la Syrie ; Military Times a corrigé un article qui l'affirmait. Les F-35I n'auraient pas participé au grand raid du 10 mai 2018."
+    },
+    {
+      "name": "MiG-29K",
+      "side": "regime-allies",
+      "attested": true,
+      "role": {
+        "fr": "Quatre MiG-29KR/KUBR du 100e régiment de chasse embarquée sont à bord de l’Amiral Kouznetsov pour sa campagne de 2016 au large de la Syrie. Le 13 novembre 2016, un MiG-29KUBR tombe en Méditerranée à l’approche du porte-avions ; son pilote s’éjecte et est récupéré.",
+        "en": "Four MiG-29KR/KUBRs of the 100th Shipborne Fighter Aviation Regiment sailed aboard Admiral Kuznetsov for its 2016 campaign off Syria. On 13 November 2016 a MiG-29KUBR crashed into the Mediterranean while approaching the carrier; its pilot ejected and was recovered."
+      },
+      "sources": [
+        "https://theaviationist.com/2016/11/14/russian-mig-29k-from-adm-kuznetsov-aircraft-carrier-has-crashed-in-mediterranean-sea",
+        "https://en.wikipedia.org/wiki/Mikoyan_MiG-29K"
+      ],
+      "note": "Engagement bref : les sources disent que l’avion rentrait d’une mission au-dessus de la Syrie (Wikipédia) ou volait en patrouille de trois au large (The Aviationist), sans détailler de frappes ; le ministère russe imputa la perte à une panne technique."
+    },
+    {
+      "name": "Orlan-10",
+      "side": "regime-allies",
+      "attested": true,
+      "role": {
+        "fr": "Selon le CAST, l’Orlan-10, mis en œuvre par les compagnies de drones des brigades et divisions, assure l’essentiel de la reconnaissance russe : repérage des cibles, évaluation des frappes, réglage d’artillerie. En novembre 2015, il aide à retrouver le survivant du Su-24M2 abattu par la Turquie.",
+        "en": "According to CAST, the Orlan-10, flown by Russian brigade and division drone companies, carried most of Russia’s reconnaissance in Syria: target spotting, strike assessment and artillery adjustment. In November 2015 it helped locate the survivor of the Su-24M2 shot down by Turkey."
+      },
+      "sources": [
+        "http://cast.ru/products/articles/russian-uavs-in-syria.html",
+        "https://en.wikipedia.org/wiki/Orlan-10",
+        "https://en.wikipedia.org/wiki/2015_Russian_Sukhoi_Su-24_shootdown"
+      ],
+      "note": "Le CAST ne date pas le sauvetage ; la date vient de la destruction du Su-24M2 (24 novembre 2015)."
+    },
+    {
+      "name": "Selex ES Falco",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Drone de surveillance de l’armée jordanienne, le Falco survole le sud de la Syrie ; les 15 et 16 juin 2017, deux exemplaires sont abattus près de Deraa par des chasseurs syriens, selon Tom Cooper des MiG-23 armés de missiles R-24R.",
+        "en": "A Jordanian Army surveillance drone, the Falco flew over southern Syria; on 15 and 16 June 2017 two were shot down near Daraa by Syrian fighters, according to Tom Cooper MiG-23s armed with R-24R missiles."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Selex_ES_Falco",
+        "https://aviation-safety.net/wikibase/196166"
+      ],
+      "note": "Camp : la Jordanie figure dans la coalition contre l’EI, mais la mission précise des Falco au-dessus de Deraa n’est pas documentée. Sources fragiles : l’article de Tom Cooper (War is Boring) n’est plus en ligne, et l’Aviation Safety Network (une seule perte, le 16 juin, débris de missile R-23 trouvés près de l’épave) classe l’information comme non officielle. Divergence R-24R / R-23."
+    },
+    {
+      "name": "ZALA Lancet",
+      "side": "regime-allies",
+      "attested": true,
+      "role": {
+        "fr": "Testée au combat par l’armée russe en Syrie, la munition rôdeuse frappe en avril 2021, d’après des images diffusées par la télévision russe, des positions de Hayat Tahrir al-Cham dans la province d’Idlib, dont un pick-up repéré par un drone d’accompagnement.",
+        "en": "Combat-tested by the Russian army in Syria, the loitering munition struck Hayat Tahrir al-Sham positions in Idlib province in April 2021, according to footage aired on Russian television, including a pickup spotted by an accompanying drone."
+      },
+      "sources": [
+        "https://armyrecognition.com/archives/archives-land-defense/land-defense-2021/russian-lancet-loitering-munitions-tested-in-syria",
+        "https://en.wikipedia.org/wiki/ZALA_Lancet"
+      ],
+      "note": "Wikipédia (d’après Deagel) date les essais au combat d’au moins novembre 2020 ; la source principale est la diffusion russe d’avril 2021."
     }
   ]
 }

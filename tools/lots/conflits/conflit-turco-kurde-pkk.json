@@ -270,6 +270,22 @@
         "https://en.wikipedia.org/wiki/Operation_Claw-Lock"
       ],
       "note": "Wikipédia EN mentionne une première mission de combat le 13 février 2022 sans en préciser la cible ; la destruction revendiquée par les HPG (bras armé du PKK) le 16 mars 2025 n’est pas confirmée par Ankara."
+    },
+    {
+      "name": "TAI Aksungur",
+      "side": "turquie",
+      "attested": true,
+      "role": {
+        "fr": "Les Aksungur turcs opèrent au-dessus du nord de l’Irak : un appareil de l’aéronavale (TCB883) y tombe le 8 novembre 2023, cause non établie, et le PKK affirme en avoir abattu un, armé, au-dessus du Qandil le 27 mai 2024, revendication non vérifiée.",
+        "en": "Turkish Aksungurs operated over northern Iraq: a Naval Aviation example (TCB883) came down there on 8 November 2023, cause unknown, and the PKK claimed to have shot down an armed one over Qandil on 27 May 2024, an unverified claim."
+      },
+      "sources": [
+        "https://www.flight.com.gr/turkish-aksungur-drone-crashes-in-northern-iraq/",
+        "https://www.nemesishd.gr/news/to-pkk-anakoinose-katarripsi-tourkikou-uav-aksungur/",
+        "https://en.majalla.com/node/313946",
+        "https://en.wikipedia.org/wiki/TAI_Aksungur"
+      ],
+      "note": "Engagement attesté surtout par des pertes et des revendications du PKK ; aucune frappe d’Aksungur contre le PKK n’est documentée nommément. Majalla (mars 2024) rapporte que le PKK revendique deux Aksungur parmi 15 drones turcs abattus depuis février 2023, chiffre mis en doute par les experts interrogés. L’Aksungur abattu par l’armée irakienne près de Kirkouk le 29 août 2024 ne relève pas de ce conflit (aucune source ne le relie au PKK)."
     }
   ],
   "sources": [

@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     '2011-11-01',
     1092.0,
     2722.0,
-    (SELECT id FROM manufacturer WHERE code = 'LEO'),
+    (SELECT id FROM manufacturer WHERE code = 'MAC'),
     (SELECT id FROM generation WHERE generation = 4),
     (SELECT id FROM type WHERE name = 'Entraîneur'),
     'En service',

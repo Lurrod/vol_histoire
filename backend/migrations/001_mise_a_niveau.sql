@@ -247,6 +247,9 @@ WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'EGY');
 INSERT INTO countries (name, name_en, code)
 SELECT 'Émirats arabes unis', 'United Arab Emirates', 'ARE'
 WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'ARE');
+INSERT INTO countries (name, name_en, code)
+SELECT 'Serbie', 'Serbia', 'SRB'
+WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'SRB');
 
 -- Conflits absents du jeu initial
 INSERT INTO wars (name, name_en, date_start, date_end, country_id, description, description_en)
@@ -1974,6 +1977,85 @@ WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'NASA');
 INSERT INTO manufacturer (name, name_en, country_id, code)
 SELECT 'Rolls-Royce', 'Rolls-Royce', (SELECT id FROM countries WHERE code = 'GBR'), 'RR'
 WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'RR');
+-- Lots 54 à 63 : constructeurs déclarés avant la rédaction.
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Payen-Aviation', 'Payen-Aviation', (SELECT id FROM countries WHERE code = 'FRA'), 'PAY'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'PAY');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Sichuan Tengden', 'Sichuan Tengden', (SELECT id FROM countries WHERE code = 'CHN'), 'TDN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'TDN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Qods Aviation Industry', 'Qods Aviation Industry', (SELECT id FROM countries WHERE code = 'IRN'), 'QODS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'QODS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'GIDS (Global Industrial & Defence Solutions)', 'GIDS (Global Industrial & Defence Solutions)', (SELECT id FROM countries WHERE code = 'PAK'), 'GIDS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'GIDS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Paramount Aerospace Industries', 'Paramount Aerospace Industries', (SELECT id FROM countries WHERE code = 'ZAF'), 'PAI'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'PAI');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Denel Dynamics', 'Denel Dynamics', (SELECT id FROM countries WHERE code = 'ZAF'), 'DEN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'DEN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Aurora Flight Sciences', 'Aurora Flight Sciences', (SELECT id FROM countries WHERE code = 'USA'), 'AUR'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'AUR');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'UAV Tactical Systems (U-TacS)', 'UAV Tactical Systems (U-TacS)', (SELECT id FROM countries WHERE code = 'GBR'), 'UTACS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'UTACS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Aeronautics Defense Systems', 'Aeronautics Defense Systems', (SELECT id FROM countries WHERE code = 'ISR'), 'AERN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'AERN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Anduril Industries', 'Anduril Industries', (SELECT id FROM countries WHERE code = 'USA'), 'AND'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'AND');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Special Technology Center (STC)', 'Special Technology Center (STC)', (SELECT id FROM countries WHERE code = 'RUS'), 'STC'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'STC');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Eidgenössisches Flugzeugwerk Emmen (EFW)', 'Swiss Federal Aircraft Factory (EFW)', (SELECT id FROM countries WHERE code = 'CHE'), 'EFW'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'EFW');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Caproni', 'Caproni', (SELECT id FROM countries WHERE code = 'ITA'), 'CAP'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'CAP');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Scaled Composites', 'Scaled Composites', (SELECT id FROM countries WHERE code = 'USA'), 'SCA'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SCA');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Dynetics', 'Dynetics', (SELECT id FROM countries WHERE code = 'USA'), 'DYN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'DYN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'SNCASO (Sud-Ouest)', 'SNCASO (Sud-Ouest)', (SELECT id FROM countries WHERE code = 'FRA'), 'SNCASO'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SNCASO');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'SNCASE (Sud-Est)', 'SNCASE (Sud-Est)', (SELECT id FROM countries WHERE code = 'FRA'), 'SNCASE'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SNCASE');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'SNCAN (Nord)', 'SNCAN (Nord)', (SELECT id FROM countries WHERE code = 'FRA'), 'SNCAN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SNCAN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Aermacchi', 'Aermacchi', (SELECT id FROM countries WHERE code = 'ITA'), 'MAC'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'MAC');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Alenia Aeronautica', 'Alenia Aeronautica', (SELECT id FROM countries WHERE code = 'ITA'), 'ALN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'ALN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Galileo Avionica', 'Galileo Avionica', (SELECT id FROM countries WHERE code = 'ITA'), 'GALA'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'GALA');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Potez', 'Potez', (SELECT id FROM countries WHERE code = 'FRA'), 'POT'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'POT');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Vestel Savunma', 'Vestel Defence', (SELECT id FROM countries WHERE code = 'TUR'), 'VES'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'VES');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Rheinmetall', 'Rheinmetall', (SELECT id FROM countries WHERE code = 'DEU'), 'RHM'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'RHM');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'EMT Penzberg', 'EMT Penzberg', (SELECT id FROM countries WHERE code = 'DEU'), 'EMT'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'EMT');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'ZALA Aero', 'ZALA Aero', (SELECT id FROM countries WHERE code = 'RUS'), 'ZALA'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'ZALA');
 INSERT INTO armement (name, name_en, description, description_en)
 SELECT 'Canon M102 105 mm', NULL, 'Obusier de 105 mm tirant en dérive depuis le flanc gauche de l''appareil', 'Side-firing 105 mm howitzer mounted on the left side of the aircraft'
 WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'Canon M102 105 mm');
@@ -2074,6 +2156,30 @@ WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Vol en effet de sol');
 INSERT INTO tech (name, name_en, description, description_en)
 SELECT 'Volets soufflés par les réacteurs', 'Jet-blown flaps', 'Volets à fort braquage balayés par le jet des réacteurs, soufflé sur l''extrados (effet Coandă) ou sous l''aile, qui rabat la poussée vers le sol pour décoller et atterrir court avec un avion de transport à réaction', 'Large-deflection flaps washed by the engine exhaust, blown over the upper surface (Coandă effect) or under the wing, turning thrust downwards for short take-offs and landings by a jet transport'
 WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Volets soufflés par les réacteurs');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Statoréacteur', 'Ramjet', 'Réacteur sans pièce tournante qui comprime l''air par la seule vitesse de l''avion ; il ne pousse pas à l''arrêt et exige un autre moyen de décollage ou d''accélération', 'Engine with no moving parts that compresses air by the aircraft''s forward speed alone; it gives no thrust when stationary and needs another means of take-off or acceleration'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Statoréacteur');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Radar à synthèse d''ouverture', 'Synthetic aperture radar', 'Radar qui reconstitue une image du sol à haute résolution en exploitant le déplacement de l''appareil, de jour comme de nuit et à travers les nuages, souvent couplé à un mode de détection des cibles mobiles au sol.', 'Radar that builds a high-resolution image of the ground by exploiting the aircraft''s own motion, by day or night and through cloud, often paired with a ground moving target indication mode.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Radar à synthèse d''ouverture');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Pile à combustible', 'Fuel cell', 'Source d''énergie électrochimique qui produit l''électricité du moteur à partir d''un carburant, ici du propane, et multiplie l''endurance d''un petit drone électrique par rapport aux batteries.', 'Electrochemical power source that generates the motor''s electricity from a fuel, here propane, multiplying the endurance of a small electric drone compared with batteries.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Pile à combustible');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Hélices basculantes', 'Tilting propellers', 'Hélices montées sur des nacelles orientables vers le bas pour diriger la poussée vers le sol et réduire la distance de décollage et d''atterrissage.', 'Propellers on nacelles that can be tilted downwards to direct thrust towards the ground and shorten take-off and landing distances.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Hélices basculantes');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Récupération en vol', 'Mid-air recovery', 'Dispositif permettant à un avion porteur de récupérer un drone en plein vol pour le réutiliser', 'System allowing a carrier aircraft to recover a drone in mid-air so it can be reused'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Récupération en vol');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Pilotage en position couchée', 'Prone pilot position', 'Pilote allongé à plat ventre pour mieux supporter les fortes accélérations en tangage', 'Pilot lying prone to better withstand high g-forces in pitch'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Pilotage en position couchée');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Système de prélèvement atmosphérique', 'Atmospheric sampling system', 'Collecteurs externes à papier filtre et compresseur remplissant des sphères à haute pression, pour recueillir en vol particules et gaz radioactifs.', 'External filter-paper collectors and a compressor filling high-pressure spheres, used to gather radioactive particles and gases in flight.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Système de prélèvement atmosphérique');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Rotor à réaction en bout de pales', 'Tip-jet rotor', 'Rotor entraîné par des tuyères placées au bout des pales, où brûle un mélange d''air comprimé et de carburant ; il ne transmet aucun couple au fuselage.', 'Rotor driven by jets at the blade tips burning a mixture of compressed air and fuel; it passes no torque to the fuselage.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Rotor à réaction en bout de pales');
 INSERT INTO armement (name, name_en, description, description_en)
 SELECT 'AIM-47 Falcon', NULL, 'Missile air-air à longue portée de Hughes (GAR-9), développé pour les intercepteurs Mach 3 et emporté en soute par le YF-12A ; agrandi, il a donné l''AIM-54 Phoenix.', 'Hughes long-range air-to-air missile (GAR-9), developed for Mach 3 interceptors and carried internally by the YF-12A; enlarged, it became the AIM-54 Phoenix.'
 WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'AIM-47 Falcon');
@@ -3602,7 +3708,7 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'LOC' AND a.name = 'AC-130 Spectre'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'LEO' AND a.name = 'Aermacchi MB-339'
+ WHERE m.code = 'MAC' AND a.name = 'Aermacchi MB-339'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'AIDC' AND a.name = 'AIDC AT-3 Tzu Chung'
@@ -3617,7 +3723,7 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'EMB' AND a.name = 'AMX A-1 Brésilien'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'LEO' AND a.name = 'AMX International AMX'
+ WHERE m.code = 'AIT' AND a.name = 'AMX International AMX'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'ANT' AND a.name = 'Antonov An-12'
@@ -3731,7 +3837,7 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'CASA' AND a.name = 'CASA C-212 Aviocar'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'LEO' AND a.name = 'Alenia C-27J Spartan'
+ WHERE m.code = 'ALN' AND a.name = 'Alenia C-27J Spartan'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'GRU' AND a.name = 'C-2 Greyhound'
@@ -3839,7 +3945,7 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'LOC' AND a.name = 'F-104 Starfighter Allemand'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'LEO' AND a.name = 'F-104S Starfighter Italien'
+ WHERE m.code = 'FIAT' AND a.name = 'F-104S Starfighter Italien'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'LOC' AND a.name = 'F-104 Starfighter'
@@ -4229,7 +4335,7 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'PZL' AND a.name = 'PZL M28 Skytruck'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'LEO' AND a.name = 'M-346 Master'
+ WHERE m.code = 'MAC' AND a.name = 'M-346 Master'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'MYA' AND a.name = 'Myasishchev M-4'
@@ -4241,7 +4347,7 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'MYA' AND a.name = 'Myasishchev M-55'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'LEO' AND a.name = 'Aermacchi MB-326'
+ WHERE m.code = 'MAC' AND a.name = 'Aermacchi MB-326'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'DAS' AND a.name = 'Dassault MD 315 Flamant'
@@ -4352,7 +4458,7 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'HS' AND a.name = 'Hawker Siddeley Nimrod'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'NRD' AND a.name = 'Nord Noratlas'
+ WHERE m.code = 'SNCAN' AND a.name = 'Nord Noratlas'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'DAS' AND a.name = 'Ouragan'
@@ -4610,7 +4716,7 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'DH' AND a.name = 'de Havilland Vampire'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'SUD' AND a.name = 'Vautour II'
+ WHERE m.code = 'SNCASO' AND a.name = 'Vautour II'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'VIC' AND a.name = 'Vickers VC10'
@@ -4811,10 +4917,10 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'LED' AND a.name = 'Leduc 010'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'NRD' AND a.name = 'Nord 1500 Griffon'
+ WHERE m.code = 'SNCAN' AND a.name = 'Nord 1500 Griffon'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
- WHERE m.code = 'SUD' AND a.name = 'SNCASO Trident'
+ WHERE m.code = 'SNCASO' AND a.name = 'SNCASO Trident'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'VOU' AND a.name = 'F4U Corsair'
@@ -4895,6 +5001,12 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'BAER' AND a.name = 'British Aerospace EAP'
+   AND a.id_manufacturer IS DISTINCT FROM m.id;
+UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
+ WHERE m.code = 'FIAT' AND a.name = 'Aeritalia G.91Y'
+   AND a.id_manufacturer IS DISTINCT FROM m.id;
+UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
+ WHERE m.code = 'MAC' AND a.name = 'Aermacchi AM.3 Bosbok'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
 
 -- Le canon M39 du F-5 avait été rangé par erreur parmi les technologies ;

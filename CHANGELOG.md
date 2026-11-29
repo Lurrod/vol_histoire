@@ -7,6 +7,22 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.34.0] - 2026-11-29
+
+### Added
+
+- 97 nouveaux appareils (830 au total) et une nouvelle nation, la Serbie : prototypes français et
+  britanniques des années 1950, appareils soviétiques méconnus, aviation chinoise, industries
+  émergentes (Iran, Turquie, Pakistan, Inde, Afrique du Sud, Serbie), renseignement et haute
+  altitude, aéronavale de la guerre froide, drones récents, démonstrateurs américains.
+- Les pages de conflit présentent 25 appareils de plus, chacun avec son rôle dans le conflit.
+
+### Changed
+
+- Les avions français et italiens affichent eux aussi le constructeur de leur premier vol : le
+  Vautour II et le Trident sont de la SNCASO, le Noratlas et le Griffon de la SNCAN, les MB-326,
+  MB-339 et M-346 d'Aermacchi, le C-27J d'Alenia, le G.91Y et le F-104S de Fiat.
+
 ## [4.33.0] - 2026-11-27
 
 ### Changed
@@ -821,7 +837,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.32.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.34.0...HEAD
+[4.34.0]: https://github.com/Lurrod/vol_histoire/compare/v4.33.0...v4.34.0
 [4.33.0]: https://github.com/Lurrod/vol_histoire/compare/v4.32.0...v4.33.0
 [4.32.0]: https://github.com/Lurrod/vol_histoire/compare/v4.31.0...v4.32.0
 [4.31.0]: https://github.com/Lurrod/vol_histoire/compare/v4.30.0...v4.31.0

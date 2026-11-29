@@ -358,6 +358,20 @@
         "https://en.wikipedia.org/wiki/Breguet_Alizé"
       ],
       "note": "Engagement marginal : missions de patrouille et de renseignement, aucune mission de combat selon Wikipédia."
+    },
+    {
+      "name": "General Dynamics RB-57F Canberra",
+      "side": "pakistan",
+      "attested": true,
+      "role": {
+        "fr": "Le RB-57F 63-13286 de l'armée de l'air pakistanaise est endommagé pendant la guerre : encadré par deux SA-2 indiens en redescendant vers Peshawar le 15 septembre selon un récit de 1989, touché au sol lors d'un raid indien le 7 septembre selon un témoin américain cité en 2014.",
+        "en": "Pakistan Air Force RB-57F 63-13286 was damaged during the war: straddled by two Indian SA-2s as it descended towards Peshawar on 15 September according to a 1989 account, hit on the ground in an Indian raid on 7 September according to a US witness cited in 2014."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Martin/General_Dynamics_RB-57F_Canberra",
+        "https://idrw.org/pafs-rb-57-high-altitude-reconnaissance-mission-over-india-how-an-iaf-sa-2-missile-nearly-brought-it-down/"
+      ],
+      "note": "Sources divergentes sur l'emploi : la version SA-2 (Jackson, 1989 ; idrw, sans référence, parle d'une reconnaissance à haute altitude au-dessus de l'Inde, pilote Rashid Mir) suppose des missions de reconnaissance ; la version Grimes (2014) juge le dommage superficiel, subi au sol pendant un ravitaillement, ce qui ne prouve aucune mission de guerre. D'autres résumés datent le tir du 10 octobre 1965 près d'Ambala. Le second prototype était alors en maintenance à Fort Worth."
     }
   ],
   "sources": [

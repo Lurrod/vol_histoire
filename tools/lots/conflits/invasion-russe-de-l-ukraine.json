@@ -631,6 +631,37 @@
         "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html"
       ],
       "note": "La perte de juin 2023 est due à la rébellion de Wagner, non aux forces ukrainiennes. Oryx recense 3 Il-22 (1 détruit, 1 endommagé sans réparation possible, 1 endommagé)."
+    },
+    {
+      "name": "Orlan-10",
+      "side": "russie",
+      "attested": true,
+      "role": {
+        "fr": "Œil de l’artillerie russe, l’Orlan-10 repère les cibles et règle les tirs. Oryx compte au moins 50 Orlan-10 perdus au 24 mai 2022 et au moins 208 au 12 février 2025 ; en décembre 2022, l’armée ukrainienne en revendique plus de 580 et juge que leur pénurie gêne l’artillerie russe.",
+        "en": "The eye of Russian artillery, the Orlan-10 spotted targets and adjusted fire. Oryx counted at least 50 lost by 24 May 2022 and at least 208 by 12 February 2025; in December 2022 the Ukrainian army claimed over 580 and judged their shortage was hampering Russian artillery."
+      },
+      "sources": [
+        "https://thedefensepost.com/2022/05/24/russia-orlan-drones-ukraine/",
+        "https://www.aerotime.aero/articles/30717-russian-drone-destroyed-by-british-martlet-missile",
+        "https://en.wikipedia.org/wiki/Orlan-10",
+        "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html"
+      ],
+      "note": "Divergence : pertes visuellement documentées par Oryx (208 au 12 février 2025, chiffre lu via Wikipédia) contre plus de 580 revendiquées par le colonel ukrainien Iouri Solovei (décembre 2022). La destruction par missile Martlet (avril 2022) est contestée (Orlan ou Orion) : non reprise."
+    },
+    {
+      "name": "ZALA Lancet",
+      "side": "russie",
+      "attested": true,
+      "role": {
+        "fr": "Engagé selon Rostec dès juin 2022, le Lancet frappe surtout l’artillerie, puis blindés et défenses antiaériennes ukrainiens. Le site russe LostArmour recense 667 frappes filmées au 3 octobre 2023 et 1 163 au 28 février 2024 ; Londres le juge en 2023 l’une des nouveautés russes les plus efficaces.",
+        "en": "In use from June 2022 according to Rostec, the Lancet mainly struck Ukrainian artillery, then armour and air defences. Russian site LostArmour logged 667 filmed strikes by 3 October 2023 and 1,163 by 28 February 2024; in 2023 the UK MoD rated it one of Russia’s most effective new capabilities."
+      },
+      "sources": [
+        "https://tass.com/defense/1462311",
+        "https://www.19fortyfive.com/2023/10/the-lancet-kamikaze-drone-is-russias-most-effective-weapon-and-it-is-getting-deadlier/",
+        "https://en.wikipedia.org/wiki/ZALA_Lancet"
+      ],
+      "note": "Bilans tirés d’une source russe (LostArmour) qui ne compte que les frappes filmées ; le chiffre au 28 février 2024 est lu via Wikipédia (page LostArmour sans totaux à la consultation). Le MiG-29 de Dolgintsevo (septembre 2023) n’est attribué que par des sources russes : non repris."
     }
   ],
   "sources": [

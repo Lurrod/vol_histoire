@@ -860,6 +860,22 @@
       "role": null,
       "type_name_fr": "Multirôle",
       "role_sources": []
+    },
+    {
+      "id": null,
+      "name": "MiG-29K"
+    },
+    {
+      "id": null,
+      "name": "Orlan-10"
+    },
+    {
+      "id": null,
+      "name": "Selex ES Falco"
+    },
+    {
+      "id": null,
+      "name": "ZALA Lancet"
     }
   ]
 }

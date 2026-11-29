@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     '2007-01-01',
     602.0,
     4260.0,
-    (SELECT id FROM manufacturer WHERE code = 'LEO'),
+    (SELECT id FROM manufacturer WHERE code = 'ALN'),
     (SELECT id FROM generation WHERE generation = 4),
     (SELECT id FROM type WHERE name = 'Transport'),
     'En service',

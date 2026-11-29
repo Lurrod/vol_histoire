@@ -36,7 +36,7 @@ INSERT INTO airplanes (
     '1979-08-01',
     898.0,
     1760.0,
-    (SELECT id FROM manufacturer WHERE code = 'LEO'),
+    (SELECT id FROM manufacturer WHERE code = 'MAC'),
     (SELECT id FROM generation WHERE generation = 3),
     (SELECT id FROM type WHERE name = 'Appui aérien'),
     'En service',

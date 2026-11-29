@@ -342,6 +342,22 @@
         "https://en.royanews.tv/news/76075"
       ],
       "note": "Les destructions sont presque toutes des revendications houthies ; l'article du CH-4 compte plus de douze appareils saoudiens perdus à juillet 2022 sans en préciser la cause. Wikipédia cite aussi les Émirats comme utilisateurs de CH-4, mais aucune source consultée ne décrit d'emploi émirien au Yémen. Revendication du 15 novembre 2026 non confirmée par Riyad."
+    },
+    {
+      "name": "Vestel Karayel",
+      "side": "coalition-saoudienne",
+      "attested": true,
+      "role": {
+        "fr": "L’Arabie saoudite engage le Karayel au-dessus du Yémen. Les Houthis revendiquent le premier abattu le 30 décembre 2019 près d’al-Salif, puis d’autres à al-Jawf (2021) et Hajjah (2022) ; le 18 octobre 2026, ils disent avoir abattu le septième, le quatrième depuis la reprise des combats.",
+        "en": "Saudi Arabia flew the Karayel over Yemen. The Houthis claimed the first shot down on 30 December 2019 near al-Salif, then others over al-Jawf (2021) and Hajjah (2022); on 18 October 2026 they claimed their seventh, the fourth since fighting resumed."
+      },
+      "sources": [
+        "https://www.janes.com/defence-intelligence-insights/defence-news/karayel-uav-lost-over-yemen",
+        "https://english.iswnews.com/17785/turkish-drone-shot-down-in-yemen/",
+        "https://www.presstv.co.uk/Detail/2026/10/18/778578/Yemeni-forces-down-Saudi-Karayel-drone-over-Hajjah,-spokesman-says",
+        "https://en.wikipedia.org/wiki/Vestel_Karayel"
+      ],
+      "note": "Toutes les pertes sont des revendications houthies (Yahya Saree), sans confirmation saoudienne ; Janes note que l’appareil pourrait être mis en œuvre pour Riyad par la société saoudienne Intra Defense Technologies. Caliber.az (11 septembre 2026) rapporte une autre revendication au-dessus de Hajjah."
     }
   ],
   "sources": [

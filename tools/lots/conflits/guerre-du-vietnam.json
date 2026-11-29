@@ -1211,6 +1211,20 @@
         "https://en.wikipedia.org/wiki/Lockheed_EP-3"
       ],
       "note": "Engagement attesté mais peu détaillé (deux appareils)."
+    },
+    {
+      "name": "Grumman C-1 Trader",
+      "side": "etats-unis-allies",
+      "attested": true,
+      "role": {
+        "fr": "Surnommé « le facteur de la flotte », le C-1A apporte courrier, ravitaillement et passagers aux porte-avions américains en station au large du Vietnam dans les années 1960 et 1970, un service particulièrement apprécié des équipages.",
+        "en": "Nicknamed the \"Mailman of the Fleet\", the C-1A carried mail, supplies and passengers to US carriers on station off Vietnam in the 1960s and 1970s, a service their crews especially valued."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grumman_C-1_Trader",
+        "https://www.historyofwar.org/articles/weapons_grumman_TF_C1_trader.html"
+      ],
+      "note": "Rôle logistique, sans combat ; aucune source consultée ne nomme l'escadron qui assurait ces liaisons au large du Vietnam."
     }
   ],
   "sources": [

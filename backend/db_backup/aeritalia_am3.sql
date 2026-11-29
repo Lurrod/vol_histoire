@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     '1973-03-01',
     278,
     990,
-    (SELECT id FROM manufacturer WHERE code = 'AIT'),
+    (SELECT id FROM manufacturer WHERE code = 'MAC'),
     (SELECT id FROM generation WHERE generation = 3),
     (SELECT id FROM type WHERE name = 'Reconnaissance'),
     'Retiré',

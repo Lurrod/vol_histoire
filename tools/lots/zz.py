@@ -38,6 +38,10 @@ REFUSEES = {
     ('Iliouchine Il-20', 'successor'): 'remplacement par le Tu-214R non établi par les textes',
     ('Antonov An-32', 'successor'): "l'An-178 n'est pas encore en service",
     ('Short SC.1', 'predecessor'): "banc d'essai d'un autre constructeur : filiation de conception",
+    # Lots 54 à 63
+    ('Lockheed T2V SeaStar', 'rival'): "aucune compétition entre les deux écoles embarquées",
+    ('HESA Saeqeh', 'successor'): 'le Kowsar copie le F-5F, il ne succède pas au Saeqeh',
+    ('U-2 Dragon Lady', 'predecessor'): 'contemporains : le U-2 ne remplace pas le RB-57D',
 }
 
 BLOC = re.compile(r"UPDATE airplanes SET\n  predecessor_id = (.*?),\n  successor_id   = (.*?),\n"

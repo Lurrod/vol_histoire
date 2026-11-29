@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     '1958-01-01',
     1105.0,
     5400.0,
-    (SELECT id FROM manufacturer WHERE code = 'SUD'),
+    (SELECT id FROM manufacturer WHERE code = 'SNCASO'),
     (SELECT id FROM generation WHERE generation = 1),
     (SELECT id FROM type WHERE name = 'Bombardier'),
     'Retiré',
