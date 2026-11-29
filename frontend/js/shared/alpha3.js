@@ -19,5 +19,5 @@ window.VH.shared.ALPHA3_TO_ALPHA2 = {
   LBN: 'lb', LBY: 'ly', NLD: 'nl', PAK: 'pk', POL: 'pl',
   ROK: 'kr', ROU: 'ro', RUS: 'ru', SWE: 'se', SYR: 'sy',
   TUR: 'tr', TWN: 'tw', UKR: 'ua', USA: 'us', VNM: 'vn',
-  YUG: 'rs', ZAF: 'za',
+  SRB: 'rs', YUG: 'rs', ZAF: 'za',
 };

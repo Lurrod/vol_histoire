@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     '1970-01-01',
     1110,
     3400,
-    (SELECT id FROM manufacturer WHERE code = 'AIT'),
+    (SELECT id FROM manufacturer WHERE code = 'FIAT'),
     (SELECT id FROM generation WHERE generation = 2),
     (SELECT id FROM type WHERE name = 'Appui aérien'),
     'Retiré',

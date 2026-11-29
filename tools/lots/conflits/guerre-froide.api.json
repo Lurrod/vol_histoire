@@ -2508,6 +2508,22 @@
       "role": null,
       "type_name_fr": "Reconnaissance",
       "role_sources": []
+    },
+    {
+      "id": null,
+      "name": "Lockheed CP-140 Aurora"
+    },
+    {
+      "id": null,
+      "name": "Boeing WC-135"
+    },
+    {
+      "id": null,
+      "name": "General Dynamics RB-57F Canberra"
+    },
+    {
+      "id": null,
+      "name": "Martin RB-57D Canberra"
     }
   ]
 }

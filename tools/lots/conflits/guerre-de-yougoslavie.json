@@ -883,6 +883,20 @@
         "https://muzejvazduhoplovstva.mod.gov.rs/eng/257/mq-1-predator-257"
       ],
       "note": "Pertes : sept selon Wikipédia et le Near East Report (juillet 1999), huit selon le musée de l'aviation de Belgrade. Wikipédia attribue l'une d'elles à la mitrailleuse d'un Mi-8 yougoslave ; Aviation Week parle de tirs du sol."
+    },
+    {
+      "name": "Lockheed CP-140 Aurora",
+      "side": "otan",
+      "attested": true,
+      "role": {
+        "fr": "Pour l'opération *Sharp Guard*, deux CP-140 canadiens basés à Sigonella patrouillent l'Adriatique d'août 1993 à mai 1994, puis de mai à septembre 1995, pour identifier les navires suspects ; des radars de tir yougoslaves les accrochent parfois.",
+        "en": "For Operation *Sharp Guard*, two Canadian CP-140s based at Sigonella patrolled the Adriatic from August 1993 to May 1994 and again from May to September 1995, identifying suspect ships; at times Yugoslav fire-control radars locked onto them."
+      },
+      "sources": [
+        "https://www.canada.ca/fr/ministere-defense-nationale/services/histoire-militaire/histoire-patrimoine/operations-passees/europe/operation-sharp-guard-1993.html",
+        "https://en.wikipedia.org/wiki/Operation_Sharp_Guard"
+      ],
+      "note": "Mission d'embargo maritime, sans frappe. Une source secondaire (militaryaerospace.com) date la participation de 1992 à 1995 ; le ministère canadien donne 1993-1995."
     }
   ],
   "sources": [

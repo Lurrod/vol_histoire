@@ -429,6 +429,20 @@
         "https://militarnyi.com/en/news/mali-turkish-bayraktar-akinci-strike-drones/"
       ],
       "note": "Engagement attesté surtout par sa perte : aucune frappe précise d’Akıncı n’est documentée par les sources consultées. Livraison en novembre 2024 selon l’article Akıncı, en décembre selon l’article sur la guerre du Mali ; un premier appareil perdu à l’entraînement en janvier 2025 ; Militarnyi estime huit drones livrés à l’été 2026. Le Burkina Faso figure aussi parmi les utilisateurs, sans emploi documenté."
+    },
+    {
+      "name": "Orlan-10",
+      "side": "juntes-russie",
+      "attested": true,
+      "role": {
+        "fr": "Le groupe Wagner emploie l’Orlan-10 au Mali : le 16 juillet 2022, l’État islamique au Sahel revendique la destruction d’un exemplaire dans la région de Ménaka et en diffuse les images.",
+        "en": "The Wagner Group used the Orlan-10 in Mali: on 16 July 2022, Islamic State Sahel claimed to have shot one down in the Ménaka region and released footage of it."
+      },
+      "sources": [
+        "https://euroweeklynews.com/2022/07/19/watch-isis-militants-in-mali-shoot-down-drone-of-russias-mercenary-wagner-group/",
+        "https://en.wikipedia.org/wiki/Orlan-10"
+      ],
+      "note": "Engagement attesté par un seul fait, revendiqué par l’EI et non confirmé de façon indépendante."
     }
   ],
   "sources": [

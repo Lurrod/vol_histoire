@@ -646,6 +646,21 @@
         "https://en.wikipedia.org/wiki/IAI_Heron"
       ],
       "note": "Les trois pertes de 2006 sont dues à des pannes et à une erreur d'opérateur, pas à des tirs ennemis. Un Hermes 450 a été abattu par le Hezbollah le 26 février 2024 (confirmé par Tsahal)."
+    },
+    {
+      "name": "Elbit Skylark",
+      "side": "israel",
+      "attested": true,
+      "role": {
+        "fr": "Mini-drone du bataillon Sky Rider de l’artillerie israélienne, le Skylark 1LE appuie les brigades au sol pendant *Bordure protectrice* (2014), puis surveille la frontière de Gaza. Pendant la guerre de 2023, Hamas et Jihad islamique affirment en avoir capturé ou abattu au moins deux.",
+        "en": "A mini-drone of the Israeli Artillery Corps’ Sky Rider battalion, the Skylark 1LE supported ground brigades during *Protective Edge* (2014), then watched the Gaza border. During the 2023 war, Hamas and Islamic Jihad claimed to have captured or downed at least two."
+      },
+      "sources": [
+        "https://c4isrnet.com/unmanned/uas/2015/04/27/israel-defense-wants-brigade-level-uas",
+        "https://www.ynetnews.com/article/4862264",
+        "https://en.wikipedia.org/wiki/Elbit_Skylark"
+      ],
+      "note": "Le chiffre de 18 systèmes et plusieurs centaines d’heures au 12 août 2014 (Defense News, cité par Wikipédia) n’a pas pu être lu dans l’article d’origine : non repris. Captures de 2023 : revendications palestiniennes."
     }
   ],
   "sources": [

@@ -1,4 +1,4 @@
-"""Réconcilie les relations des fiches des lots 39 à 43 et contrôle les noms.
+"""Réconcilie les relations des fiches des lots 54 à 63 et contrôle les noms.
 
   python -I tools/lots/reconcilier.py [--ecrire]
 
@@ -16,7 +16,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[2] / '.lots'  # données de travail hors git (json, photos, wiki, specs7…)
 DEPOT = RACINE.parent
-LOTS = {str(n) for n in range(44, 54)}
+LOTS = {str(n) for n in range(54, 64)}
 
 
 def noms_existants() -> set[str]:

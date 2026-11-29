@@ -2400,6 +2400,61 @@
         "https://api.parliament.uk/historic-hansard/written-answers/1979/feb/13/hawk-aircraft"
       ],
       "note": "Avion d'école armé pour la guerre. Nombre d'appareils modifiés divergent : 88 ou 89 selon Wikipédia, « environ 70 » selon Forces News. Selon Forces News, le Hawk n'a jamais été déployé formellement comme chasseur."
+    },
+    {
+      "name": "Lockheed CP-140 Aurora",
+      "side": "occident",
+      "attested": true,
+      "role": {
+        "fr": "Achetés à 18 exemplaires au début des années 1980 pour la mission de l'OTAN dans l'Atlantique Nord-Ouest, localiser et au besoin attaquer les sous-marins soviétiques, les Aurora de Greenwood et de Comox se déploient aussi à Keflavík, Andøya, Adak et Hawaï.",
+        "en": "Eighteen were bought in the early 1980s for Canada's NATO task in the northwest Atlantic, locating and if need be attacking Soviet submarines; the Greenwood and Comox Auroras also deployed to Keflavík, Andøya, Adak and Hawaii."
+      },
+      "sources": [
+        "https://legionmagazine.com/?p=21402",
+        "https://en.wikipedia.org/wiki/Lockheed_CP-140_Aurora"
+      ],
+      "note": "Rôle de lutte anti-sous-marine documenté en termes généraux ; aucune source consultée ne détaille un pistage précis de sous-marin soviétique."
+    },
+    {
+      "name": "Boeing WC-135",
+      "side": "occident",
+      "attested": true,
+      "role": {
+        "fr": "Successeurs des WB-50 dès décembre 1965 au 55th Weather Reconnaissance Squadron, les WC-135 prélèvent dans l'atmosphère les débris des essais nucléaires pour vérifier le traité de 1963 ; en 1986, plusieurs WC-135B partent en Europe et en Alaska suivre le nuage de Tchernobyl.",
+        "en": "Replacing the WB-50 from December 1965 with the 55th Weather Reconnaissance Squadron, WC-135s sampled nuclear test debris in the atmosphere to verify the 1963 treaty; in 1986 several WC-135Bs went to Europe and Alaska to track the Chernobyl cloud."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boeing_WC-135_Constant_Phoenix",
+        "https://www.smithsonianmag.com/air-space-magazine/bomb-squad-51534355/"
+      ],
+      "note": "Rôle de renseignement nucléaire documenté en termes généraux ; les sources consultées n'attribuent pas au WC-135 le prélèvement d'un essai soviétique précis (la détection de 1949 est due à un RB-29/WB-29)."
+    },
+    {
+      "name": "General Dynamics RB-57F Canberra",
+      "side": "occident",
+      "attested": true,
+      "role": {
+        "fr": "Dès mars 1964, les deux prototypes, pilotés par l'armée de l'air pakistanaise à Peshawar, captent la télémétrie des champs de tir soviétiques ; ceux de Rhein-Main photographient l'Allemagne de l'Est. Le 14 décembre 1965, un RB-57F parti d'Incirlik disparaît au-dessus de la mer Noire.",
+        "en": "From March 1964 the two prototypes, flown by the Pakistan Air Force from Peshawar, collected telemetry from Soviet missile ranges, while Rhein-Main aircraft photographed East Germany. On 14 December 1965 an RB-57F from Incirlik vanished over the Black Sea."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Martin/General_Dynamics_RB-57F_Canberra"
+      ],
+      "note": "Perte du 14 décembre 1965 : l'USAF évoque une panne d'oxygène, d'autres un missile SA-2 soviétique (panneau d'aile retrouvé). La mission pakistanaise est décrite par d'anciens récits comme une surveillance des essais nucléaires chinois menée par des équipages américains, par un ancien commandant de Big Safari (2014) comme une écoute des champs de tir soviétiques."
+    },
+    {
+      "name": "Martin RB-57D Canberra",
+      "side": "occident",
+      "attested": true,
+      "role": {
+        "fr": "Les RB-57D du 4025th Strategic Reconnaissance Squadron écoutent le Kamtchatka depuis Eielson et survolent Vladivostok à trois en décembre 1956 ; d'autres longent la frontière est-allemande depuis Rhein-Main. Le 7 octobre 1959, celui d'un pilote taïwanais est abattu par un SA-2 chinois.",
+        "en": "RB-57Ds of the 4025th Strategic Reconnaissance Squadron eavesdropped on Kamchatka from Eielson and three overflew Vladivostok in December 1956; others flew along the East German border from Rhein-Main. On 7 October 1959 a Taiwanese pilot's RB-57D was downed by a Chinese SA-2."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Martin_RB-57D_Canberra",
+        "https://en.wikipedia.org/wiki/6021st_Reconnaissance_Squadron"
+      ],
+      "note": "Date du survol de Vladivostok divergente : 15 décembre 1956 selon l'article Wikipédia du RB-57D (et la fiche), 11 décembre selon l'article du 6021st Reconnaissance Squadron (qui écrit 1955 par erreur, le RB-57D ne volant qu'en novembre 1955) et, d'après les résumés de recherche, le musée de l'USAF (page non accessible) ; d'où « décembre 1956 »."
     }
   ],
   "sources": [

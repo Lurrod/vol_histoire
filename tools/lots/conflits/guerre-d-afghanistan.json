@@ -1172,6 +1172,65 @@
         "https://www.shephardmedia.com/news/uv-online/french-army-completes-100th-flight-of-it/"
       ],
       "note": ""
+    },
+    {
+      "name": "EMT Aladin",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Livré à partir d'août 2005, l'Aladin sert à la reconnaissance rapprochée des unités de la Bundeswehr dans le nord de l'Afghanistan ; en mai 2006, les Pays-Bas en achètent cinq systèmes (dix drones) pour leurs troupes de l'Uruzgan, formées par les Allemands.",
+        "en": "Delivered from August 2005, the Aladin gave Bundeswehr units close-range reconnaissance in northern Afghanistan; in May 2006 the Netherlands bought five systems (ten air vehicles) for its troops in Uruzgan, trained by German personnel."
+      },
+      "sources": [
+        "https://www.army-technology.com/projects/emt-aladin-uav/",
+        "https://www.flightglobal.com/aladin-uavs-to-support-netherlands-troops-in-afghanistan/67069.article",
+        "https://en.wikipedia.org/wiki/EMT_Aladin"
+      ],
+      "note": "Des essais sur place en 2003 (six drones) sont évoqués par des résumés secondaires, non vérifiés : non repris. Wikipédia parle de dix Aladin achetés par les Pays-Bas, Flightglobal et Army Technology de cinq systèmes à dix drones et cinq stations sol."
+    },
+    {
+      "name": "Lockheed Martin Desert Hawk",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "En juin 2006, la 18e batterie du 32e régiment de la Royal Artillery part avec la 16e brigade d'assaut aérien dans le Helmand (opération *Herrick*) : ses Desert Hawk lancés à la main surveillent convois, patrouilles et bases, comme à la FOB Robinson en juillet 2006.",
+        "en": "In June 2006, 18 Battery of 32nd Regiment Royal Artillery deployed with 16 Air Assault Brigade to Helmand (Operation *Herrick*): its hand-launched Desert Hawks watched over convoys, patrols and bases, as at FOB Robinson in July 2006."
+      },
+      "sources": [
+        "https://defencetalk.com/royal-artillery-to-take-uav-to-afghanistan-6328",
+        "https://film.iwmcollections.org.uk/record/17237",
+        "https://en.wikipedia.org/wiki/Lockheed_Martin_Desert_Hawk"
+      ],
+      "note": "Emploi britannique seul documenté ; aucune source consultée ne place les Desert Hawk de l'US Air Force (protection des bases, 2002-2007) en Afghanistan."
+    },
+    {
+      "name": "Lockheed Martin Stalker",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Les forces spéciales de l'US Army et des Marines lancent le Stalker deux à trois fois par jour en Afghanistan pour repérer les engins explosifs improvisés ; selon l'US Army (mai 2015), la version à pile à combustible y a effectué plus de 80 missions.",
+        "en": "US Army and Marine special forces launched the Stalker two or three times a day in Afghanistan to spot improvised explosive devices; according to the US Army (May 2015), the fuel-cell version flew more than 80 missions there."
+      },
+      "sources": [
+        "https://www.army.mil/article/148992/Fuel_cells_increase_range_in_unmanned_aerial_systems/",
+        "https://en.wikipedia.org/wiki/Lockheed_Martin_Stalker"
+      ],
+      "note": "L'utilisateur (SOCOM présumé) n'a jamais été nommé officiellement."
+    },
+    {
+      "name": "Thales Watchkeeper WK450",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Déployé à Camp Bastion en septembre 2014 par les 32e et 47e régiments de la Royal Artillery, le Watchkeeper protège les troupes britanniques jusqu'à la mi-octobre ; son radar I-Master appuie des Marines américains, et une cible qu'il repère est frappée par un Reaper de la RAF.",
+        "en": "Deployed to Camp Bastion in September 2014 by 32nd and 47th Regiments Royal Artillery, Watchkeeper protected British troops until mid-October; its I-Master radar supported US Marines, and a target it found was struck by an RAF Reaper."
+      },
+      "sources": [
+        "https://www.gov.uk/government/news/armys-eye-in-the-sky-takes-flight-in-afghanistan",
+        "https://halldale.com/defence/16796-tactical-and-capable",
+        "https://en.wikipedia.org/wiki/Watchkeeper_WK450"
+      ],
+      "note": "Engagement bref (quelques semaines avant le départ britannique). Volume divergent : environ 140 vols selon Wikipédia, environ 140 heures de vol selon Flightglobal (cité en résumé de recherche, page non accessible) ; chiffre laissé hors du rôle."
     }
   ],
   "sources": [

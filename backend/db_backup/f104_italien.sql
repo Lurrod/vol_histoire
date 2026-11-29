@@ -36,7 +36,7 @@ INSERT INTO airplanes (
     '1969-12-01',
     2330.0,
     2920.0,
-    (SELECT id FROM manufacturer WHERE code = 'LEO'),
+    (SELECT id FROM manufacturer WHERE code = 'FIAT'),
     (SELECT id FROM generation WHERE generation = 2),
     (SELECT id FROM type WHERE name = 'Intercepteur'),
     'Retiré',

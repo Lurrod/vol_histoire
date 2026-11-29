@@ -544,6 +544,20 @@
         "https://en.wikipedia.org/wiki/CASC_Rainbow"
       ],
       "note": "Le ministre irakien de la Défense annonce dès octobre 2015 une première mission de combat depuis Kout, sans frappe documentée. Aucun emploi jordanien du CH-4 contre l'EI trouvé."
+    },
+    {
+      "name": "Lockheed CP-140 Aurora",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Deux CP-140M modernisés partent en octobre 2014 au Koweït pour l'opération canadienne *Impact* et mènent au-dessus de l'Irak et de la Syrie des missions de renseignement et de surveillance contre l'État islamique ; l'un des deux rentre en mai 2017.",
+        "en": "Two upgraded CP-140Ms deployed to Kuwait in October 2014 for Canada's Operation *Impact*, flying intelligence and surveillance missions over Iraq and Syria against the Islamic State; one of the pair was withdrawn in May 2017."
+      },
+      "sources": [
+        "https://www.canada.ca/en/air-force/corporate/reports-publications/royal-canadian-air-force-journal/2016-vol5-iss1-06-changing-with-the-times.html",
+        "https://en.wikipedia.org/wiki/Lockheed_CP-140_Aurora"
+      ],
+      "note": "Bilan de 881 sorties (30 octobre 2014 - 11 décembre 2017) donné par la page Opération IMPACT du ministère canadien, vue en résumé de recherche mais non ouverte : non repris dans le rôle. Koweït et Syrie : résumés de recherche (CBC, ministère) ; l'article RCAF Journal ouvert dit « au-dessus de l'Irak »."
     }
   ],
   "sources": [

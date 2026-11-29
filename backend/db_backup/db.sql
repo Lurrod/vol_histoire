@@ -412,7 +412,8 @@ INSERT INTO countries (name, name_en, code) VALUES
 ('Roumanie', 'Romania', 'ROU'),
 ('Australie', 'Australia', 'AUS'),
 ('Égypte', 'Egypt', 'EGY'),
-('Émirats arabes unis', 'United Arab Emirates', 'ARE');
+('Émirats arabes unis', 'United Arab Emirates', 'ARE'),
+('Serbie', 'Serbia', 'SRB');
 
 INSERT INTO wars (name, name_en, date_start, date_end, country_id, description, description_en) VALUES
 ('Guerre du Vietnam', 'Vietnam War', '1955-11-01', '1975-04-30', (SELECT id FROM countries WHERE code = 'VNM'), 'Conflit prolongé entre le Nord-Vietnam communiste et le Sud-Vietnam soutenu par les États-Unis.', 'Prolonged conflict between communist North Vietnam and US-backed South Vietnam.'),
@@ -680,7 +681,35 @@ INSERT INTO manufacturer (name, name_en, country_id, code) VALUES
 ('AVIC (Aviation Industry Corporation of China)', 'AVIC (Aviation Industry Corporation of China)', (SELECT id FROM countries WHERE code = 'CHN'), 'AVIC'),
 ('Kaman Aircraft', 'Kaman Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'KAM'),
 ('NASA', 'NASA', (SELECT id FROM countries WHERE code = 'USA'), 'NASA'),
-('Rolls-Royce', 'Rolls-Royce', (SELECT id FROM countries WHERE code = 'GBR'), 'RR');
+('Rolls-Royce', 'Rolls-Royce', (SELECT id FROM countries WHERE code = 'GBR'), 'RR'),
+-- Lots 54 à 63
+('Payen-Aviation', 'Payen-Aviation', (SELECT id FROM countries WHERE code = 'FRA'), 'PAY'),
+('Sichuan Tengden', 'Sichuan Tengden', (SELECT id FROM countries WHERE code = 'CHN'), 'TDN'),
+('Qods Aviation Industry', 'Qods Aviation Industry', (SELECT id FROM countries WHERE code = 'IRN'), 'QODS'),
+('GIDS (Global Industrial & Defence Solutions)', 'GIDS (Global Industrial & Defence Solutions)', (SELECT id FROM countries WHERE code = 'PAK'), 'GIDS'),
+('Paramount Aerospace Industries', 'Paramount Aerospace Industries', (SELECT id FROM countries WHERE code = 'ZAF'), 'PAI'),
+('Denel Dynamics', 'Denel Dynamics', (SELECT id FROM countries WHERE code = 'ZAF'), 'DEN'),
+('Aurora Flight Sciences', 'Aurora Flight Sciences', (SELECT id FROM countries WHERE code = 'USA'), 'AUR'),
+('UAV Tactical Systems (U-TacS)', 'UAV Tactical Systems (U-TacS)', (SELECT id FROM countries WHERE code = 'GBR'), 'UTACS'),
+('Aeronautics Defense Systems', 'Aeronautics Defense Systems', (SELECT id FROM countries WHERE code = 'ISR'), 'AERN'),
+('Anduril Industries', 'Anduril Industries', (SELECT id FROM countries WHERE code = 'USA'), 'AND'),
+('Special Technology Center (STC)', 'Special Technology Center (STC)', (SELECT id FROM countries WHERE code = 'RUS'), 'STC'),
+('Eidgenössisches Flugzeugwerk Emmen (EFW)', 'Swiss Federal Aircraft Factory (EFW)', (SELECT id FROM countries WHERE code = 'CHE'), 'EFW'),
+('Caproni', 'Caproni', (SELECT id FROM countries WHERE code = 'ITA'), 'CAP'),
+('Scaled Composites', 'Scaled Composites', (SELECT id FROM countries WHERE code = 'USA'), 'SCA'),
+('Dynetics', 'Dynetics', (SELECT id FROM countries WHERE code = 'USA'), 'DYN'),
+-- Constructeur du premier vol : sociétés d'avant les fusions (Sud Aviation 1957, Nord Aviation 1958, Leonardo 2016)
+('SNCASO (Sud-Ouest)', 'SNCASO (Sud-Ouest)', (SELECT id FROM countries WHERE code = 'FRA'), 'SNCASO'),
+('SNCASE (Sud-Est)', 'SNCASE (Sud-Est)', (SELECT id FROM countries WHERE code = 'FRA'), 'SNCASE'),
+('SNCAN (Nord)', 'SNCAN (Nord)', (SELECT id FROM countries WHERE code = 'FRA'), 'SNCAN'),
+('Aermacchi', 'Aermacchi', (SELECT id FROM countries WHERE code = 'ITA'), 'MAC'),
+('Alenia Aeronautica', 'Alenia Aeronautica', (SELECT id FROM countries WHERE code = 'ITA'), 'ALN'),
+('Galileo Avionica', 'Galileo Avionica', (SELECT id FROM countries WHERE code = 'ITA'), 'GALA'),
+('Potez', 'Potez', (SELECT id FROM countries WHERE code = 'FRA'), 'POT'),
+('Vestel Savunma', 'Vestel Defence', (SELECT id FROM countries WHERE code = 'TUR'), 'VES'),
+('Rheinmetall', 'Rheinmetall', (SELECT id FROM countries WHERE code = 'DEU'), 'RHM'),
+('EMT Penzberg', 'EMT Penzberg', (SELECT id FROM countries WHERE code = 'DEU'), 'EMT'),
+('ZALA Aero', 'ZALA Aero', (SELECT id FROM countries WHERE code = 'RUS'), 'ZALA');
 
 INSERT INTO generation (generation, description, description_en) VALUES
 (1, 'Première génération : Avions à réaction subsoniques des années 1940-1950', 'First generation: Subsonic jet aircraft from the 1940s–1950s'),
@@ -1085,7 +1114,15 @@ INSERT INTO tech (name, name_en, description, description_en) VALUES
 ('Système d''atterrissage automatique', 'Automatic landing system', 'Pilote automatique redondant couplé à l''ILS, à l''automanette et à la sonde radioaltimétrique, capable de poser l''avion sans visibilité', 'Redundant autopilot coupled to the ILS, autothrottle and radio altimeter, able to land the aircraft in zero visibility'),
 ('Système d''écopage', 'Water scooping system', 'Écopes rétractables sous la coque d''un hydravion qui remplissent ses soutes d''eau en quelques secondes, en frôlant la surface d''un lac ou de la mer sans s''arrêter', 'Retractable scoops under a flying boat''s hull that fill its tanks with water in a few seconds while skimming the surface of a lake or the sea without stopping'),
 ('Vol en effet de sol', 'Ground-effect flight', 'Vol à très faible hauteur au-dessus de l''eau ou du sol, où le coussin d''air comprimé sous l''aile accroît la portance et réduit la traînée (ékranoplanes, VVA-14).', 'Flight very close to the water or ground, where the cushion of air compressed under the wing increases lift and reduces drag (ekranoplans, VVA-14).'),
-('Volets soufflés par les réacteurs', 'Jet-blown flaps', 'Volets à fort braquage balayés par le jet des réacteurs, soufflé sur l''extrados (effet Coandă) ou sous l''aile, qui rabat la poussée vers le sol pour décoller et atterrir court avec un avion de transport à réaction', 'Large-deflection flaps washed by the engine exhaust, blown over the upper surface (Coandă effect) or under the wing, turning thrust downwards for short take-offs and landings by a jet transport');
+('Volets soufflés par les réacteurs', 'Jet-blown flaps', 'Volets à fort braquage balayés par le jet des réacteurs, soufflé sur l''extrados (effet Coandă) ou sous l''aile, qui rabat la poussée vers le sol pour décoller et atterrir court avec un avion de transport à réaction', 'Large-deflection flaps washed by the engine exhaust, blown over the upper surface (Coandă effect) or under the wing, turning thrust downwards for short take-offs and landings by a jet transport'),
+('Statoréacteur', 'Ramjet', 'Réacteur sans pièce tournante qui comprime l''air par la seule vitesse de l''avion ; il ne pousse pas à l''arrêt et exige un autre moyen de décollage ou d''accélération', 'Engine with no moving parts that compresses air by the aircraft''s forward speed alone; it gives no thrust when stationary and needs another means of take-off or acceleration'),
+('Radar à synthèse d''ouverture', 'Synthetic aperture radar', 'Radar qui reconstitue une image du sol à haute résolution en exploitant le déplacement de l''appareil, de jour comme de nuit et à travers les nuages, souvent couplé à un mode de détection des cibles mobiles au sol.', 'Radar that builds a high-resolution image of the ground by exploiting the aircraft''s own motion, by day or night and through cloud, often paired with a ground moving target indication mode.'),
+('Pile à combustible', 'Fuel cell', 'Source d''énergie électrochimique qui produit l''électricité du moteur à partir d''un carburant, ici du propane, et multiplie l''endurance d''un petit drone électrique par rapport aux batteries.', 'Electrochemical power source that generates the motor''s electricity from a fuel, here propane, multiplying the endurance of a small electric drone compared with batteries.'),
+('Hélices basculantes', 'Tilting propellers', 'Hélices montées sur des nacelles orientables vers le bas pour diriger la poussée vers le sol et réduire la distance de décollage et d''atterrissage.', 'Propellers on nacelles that can be tilted downwards to direct thrust towards the ground and shorten take-off and landing distances.'),
+('Récupération en vol', 'Mid-air recovery', 'Dispositif permettant à un avion porteur de récupérer un drone en plein vol pour le réutiliser', 'System allowing a carrier aircraft to recover a drone in mid-air so it can be reused'),
+('Pilotage en position couchée', 'Prone pilot position', 'Pilote allongé à plat ventre pour mieux supporter les fortes accélérations en tangage', 'Pilot lying prone to better withstand high g-forces in pitch'),
+('Système de prélèvement atmosphérique', 'Atmospheric sampling system', 'Collecteurs externes à papier filtre et compresseur remplissant des sphères à haute pression, pour recueillir en vol particules et gaz radioactifs.', 'External filter-paper collectors and a compressor filling high-pressure spheres, used to gather radioactive particles and gases in flight.'),
+('Rotor à réaction en bout de pales', 'Tip-jet rotor', 'Rotor entraîné par des tuyères placées au bout des pales, où brûle un mélange d''air comprimé et de carburant ; il ne transmet aucun couple au fuselage.', 'Rotor driven by jets at the blade tips burning a mixture of compressed air and fuel; it passes no torque to the fuselage.');
 INSERT INTO armement (name, name_en, description, description_en) VALUES
 ('AIM-47 Falcon', NULL, 'Missile air-air à longue portée de Hughes (GAR-9), développé pour les intercepteurs Mach 3 et emporté en soute par le YF-12A ; agrandi, il a donné l''AIM-54 Phoenix.', 'Hughes long-range air-to-air missile (GAR-9), developed for Mach 3 interceptors and carried internally by the YF-12A; enlarged, it became the AIM-54 Phoenix.'),
 ('GBU-44/B Viper Strike', NULL, 'Munition guidée légère de Northrop Grumman, emportée par les versions armées MQ-5A/B du drone Hunter.', 'Light guided munition by Northrop Grumman, carried by the armed MQ-5A/B versions of the Hunter drone.'),

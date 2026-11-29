@@ -337,6 +337,21 @@
         "https://www.twz.com/8921/america-is-still-training-ukrainian-troops-to-fly-a-drone-they-hate"
       ],
       "note": "Chiffres divergents : 24 systèmes (72 drones) livrés en juillet 2016, pour un contrat de septembre 2015 portant sur 30 RQ-11B selon Army Recognition. En novembre 2016, une milice de la RPL a exhibé un Raven qu’elle disait avoir forcé à se poser (The War Zone)."
+    },
+    {
+      "name": "Orlan-10",
+      "side": "separatistes-russie",
+      "attested": true,
+      "role": {
+        "fr": "Drone de l’armée russe, l’Orlan-10 survole le Donbass dès 2014, avec le système de guerre électronique Leer-3, malgré l’interdiction de Minsk. Selon le DFRLab, l’Ukraine en abat ou récupère près d’une douzaine de 2014 à 2018, dont un au canon d’un Mi-24 près de Lyssytchansk en octobre 2018.",
+        "en": "A Russian army drone, the Orlan-10 flew over Donbas from 2014, alongside the Leer-3 electronic-warfare system, despite the Minsk ban. According to DFRLab, Ukraine downed or recovered nearly a dozen between 2014 and 2018, one by a Mi-24’s cannon near Lysychansk in October 2018."
+      },
+      "sources": [
+        "https://dfrlab.org/2018/11/01/minskmonitor-ukrainian-helicopter-downs-russian-drone/",
+        "https://www.osce.org/special-monitoring-mission-to-ukraine/390236",
+        "https://en.wikipedia.org/wiki/Orlan-10"
+      ],
+      "note": "La mission de l’OSCE observe des Leer-3 en zone non contrôlée par le gouvernement (juillet 2018) sans y voir d’Orlan-10 ; le lien Leer-3 / Orlan-10 vient du DFRLab."
     }
   ],
   "sources": [

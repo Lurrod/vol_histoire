@@ -1164,6 +1164,10 @@
       "role": null,
       "type_name_fr": "Reconnaissance",
       "role_sources": []
+    },
+    {
+      "id": null,
+      "name": "Grumman C-1 Trader"
     }
   ]
 }
