@@ -1911,6 +1911,9 @@ INSERT INTO manufacturer (name, name_en, country_id, code)
 SELECT 'Piaggio Aero', 'Piaggio Aero', (SELECT id FROM countries WHERE code = 'ITA'), 'PIA'
 WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'PIA');
 INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Piaggio', 'Piaggio', (SELECT id FROM countries WHERE code = 'ITA'), 'PIAG'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'PIAG');
+INSERT INTO manufacturer (name, name_en, country_id, code)
 SELECT 'Rhein-Flugzeugbau (RFB)', 'Rhein-Flugzeugbau (RFB)', (SELECT id FROM countries WHERE code = 'DEU'), 'RFB'
 WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'RFB');
 INSERT INTO manufacturer (name, name_en, country_id, code)
@@ -5008,6 +5011,15 @@ UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
 UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
  WHERE m.code = 'MAC' AND a.name = 'Aermacchi AM.3 Bosbok'
    AND a.id_manufacturer IS DISTINCT FROM m.id;
+UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
+ WHERE m.code = 'PIAG' AND a.name = 'Piaggio P.148'
+   AND a.id_manufacturer IS DISTINCT FROM m.id;
+UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
+ WHERE m.code = 'PIAG' AND a.name = 'Piaggio P.149'
+   AND a.id_manufacturer IS DISTINCT FROM m.id;
+UPDATE airplanes a SET id_manufacturer = m.id FROM manufacturer m
+ WHERE m.code = 'PIAG' AND a.name = 'Piaggio P.166'
+   AND a.id_manufacturer IS DISTINCT FROM m.id;
 
 -- Le canon M39 du F-5 avait été rangé par erreur parmi les technologies ;
 -- il est désormais déclaré comme armement. On retire la ligne obsolète.
@@ -7570,5 +7582,22 @@ UPDATE airplanes
        description_en = replace(description_en, 'Exported to 5 nations (South Africa, Czech Republic, Hungary, Thailand, Brazil).', 'Exported to South Africa, the Czech Republic, Hungary, Thailand and Brazil; Colombia ordered 17 in November 2025.')
  WHERE name = 'Saab JAS 39 Gripen'
    AND (description, description_en) IS DISTINCT FROM (replace(description, 'Exporté à 5 nations (Afrique du Sud, République tchèque, Hongrie, Thaïlande, Brésil).', 'Exporté en Afrique du Sud, en République tchèque, en Hongrie, en Thaïlande et au Brésil ; la Colombie en commande 17 en novembre 2025.'), replace(description_en, 'Exported to 5 nations (South Africa, Czech Republic, Hungary, Thailand, Brazil).', 'Exported to South Africa, the Czech Republic, Hungary, Thailand and Brazil; Colombia ordered 17 in November 2025.'));
+
+-- Constructeur du premier vol dans les récits : en 1949 et en 1955, la société
+-- s'appelle encore SNCAN (Nord Aviation date de 1958). Rejouables : garde
+-- IS DISTINCT FROM, et aucun nouveau texte ne contient l'ancien.
+UPDATE airplanes
+   SET description = replace(description, 'Nord Aviation reprend la formule', 'La SNCAN (future Nord Aviation) reprend la formule'),
+       description_en = replace(description_en, 'Nord Aviation took up the formula', 'SNCAN (the future Nord Aviation) took up the formula')
+ WHERE name = 'Nord Noratlas'
+   AND (description, description_en) IS DISTINCT FROM (replace(description, 'Nord Aviation reprend la formule', 'La SNCAN (future Nord Aviation) reprend la formule'), replace(description_en, 'Nord Aviation took up the formula', 'SNCAN (the future Nord Aviation) took up the formula'));
+UPDATE airplanes
+   SET description = replace(description, '**Nord Aviation** propose de', 'La **SNCAN** (future Nord Aviation) propose de'),
+       description_en = replace(description_en, '**Nord Aviation** proposed to', '**SNCAN** (the future Nord Aviation) proposed to')
+ WHERE name = 'Nord 1500 Griffon'
+   AND (description, description_en) IS DISTINCT FROM (replace(description, '**Nord Aviation** propose de', 'La **SNCAN** (future Nord Aviation) propose de'), replace(description_en, '**Nord Aviation** proposed to', '**SNCAN** (the future Nord Aviation) proposed to'));
+UPDATE airplanes SET complete_name = 'Nord 1500 Griffon', complete_name_en = 'Nord 1500 Griffon'
+ WHERE name = 'Nord 1500 Griffon'
+   AND (complete_name, complete_name_en) IS DISTINCT FROM ('Nord 1500 Griffon', 'Nord 1500 Griffon');
 
 COMMIT;
