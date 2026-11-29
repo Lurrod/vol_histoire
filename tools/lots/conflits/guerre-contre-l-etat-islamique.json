@@ -558,6 +558,19 @@
         "https://en.wikipedia.org/wiki/Lockheed_CP-140_Aurora"
       ],
       "note": "Bilan de 881 sorties (30 octobre 2014 - 11 décembre 2017) donné par la page Opération IMPACT du ministère canadien, vue en résumé de recherche mais non ouverte : non repris dans le rôle. Koweït et Syrie : résumés de recherche (CBC, ministère) ; l'article RCAF Journal ouvert dit « au-dessus de l'Irak »."
+    },
+    {
+      "name": "AMX International AMX",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Quatre AMX italiens succèdent aux Tornado pour l'opération *Prima Parthica* : depuis Ahmed Al Jaber (Koweït), du 14 juin 2016 au 26 mars 2019, ils volent plus de 6 000 heures de reconnaissance tactique avec la nacelle RecceLite, avant leur relève par les Eurofighter.",
+        "en": "Four Italian AMXs took over from the Tornados for Operation *Prima Parthica*: from Ahmed Al Jaber, Kuwait, between 14 June 2016 and 26 March 2019, they flew more than 6,000 hours of tactical reconnaissance with the RecceLite pod before the Eurofighters relieved them."
+      },
+      "sources": [
+        "https://theaviationist.com/2019/04/04/here-are-the-photographs-of-the-italian-amx-aircraft-returning-home-from-kuwait-deployment/",
+        "https://theaviationist.com/2019/03/28/italian-typhoons-deployed-to-kuwait-to-replace-amx-jets-and-carry-out-isr-missions-in-support-of-air-war-on-daesh"
+      ]
     }
   ],
   "sources": [

@@ -21,8 +21,8 @@
         "en": "Sri Lankan government"
       },
       "members": {
-        "fr": "Armée de l’air sri-lankaise (SLAF), armée de terre et marine sri-lankaises",
-        "en": "Sri Lanka Air Force (SLAF), Sri Lanka Army and Navy"
+        "fr": "Armée de l’air sri-lankaise (SLAF), armée de terre et marine sri-lankaises ; de 1987 à 1990, la force indienne de maintien de la paix (IPKF), appuyée par l’armée de l’air indienne",
+        "en": "Sri Lanka Air Force (SLAF), Sri Lanka Army and Navy; from 1987 to 1990, the Indian Peace Keeping Force (IPKF), supported by the Indian Air Force"
       }
     },
     {
@@ -313,6 +313,20 @@
         "https://en.wikipedia.org/wiki/Air_Tigers"
       ],
       "note": "Identification incertaine : l’article Wikipédia EN du Zlín Z 42 parle de deux Z 142, mais les articles Air Tigers et Zlín Z 43 identifient des Z 143, quadriplace de la même famille (un exemplaire détruit est exposé sous ce nom au musée de la SLAF). Nombre d’avions : deux à cinq selon les sources."
+    },
+    {
+      "name": "Jaguar IS",
+      "side": "gouvernement",
+      "attested": true,
+      "role": {
+        "fr": "De 1987 à 1990, des Jaguar indiens partis du sud de l'Inde mènent des reconnaissances au profit de la force indienne de maintien de la paix (IPKF), engagée contre les Tigres ; ils n'ont jamais eu à tirer, selon Bharat Rakshak.",
+        "en": "From 1987 to 1990, Indian Jaguars flying from southern India carried out reconnaissance for the Indian Peace Keeping Force (IPKF), then fighting the Tigers; according to Bharat Rakshak, they never had to fire their weapons."
+      },
+      "sources": [
+        "https://www.bharat-rakshak.com/iaf/aircraft/current/jaguar-25/",
+        "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+        "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force"
+      ]
     }
   ],
   "sources": [

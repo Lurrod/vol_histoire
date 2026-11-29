@@ -5,7 +5,7 @@
   "date_start": "2001-10-06T22:00:00.000Z",
   "date_end": "2021-08-29T22:00:00.000Z",
   "description": "Conflit prolongé en Afghanistan impliquant les États-Unis et leurs alliés contre les talibans et Al-Qaïda.",
-  "count": 66,
+  "count": 71,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -1084,6 +1084,26 @@
     {
       "id": null,
       "name": "Thales Watchkeeper WK450"
+    },
+    {
+      "id": 690,
+      "name": "Panavia Tornado Italien",
+      "little_description": "Chasseur-bombardier à géométrie variable de 4e génération en service dans l'Aeronautica Militare",
+      "image_url": "/assets/airplanes/tornado-italien.jpg",
+      "date_first_fly": "1974-08-14",
+      "date_operationel": "1982-08-01",
+      "country_code": "ITA",
+      "country_name": "Italie",
+      "type_name": "Multirôle",
+      "generation": 4,
+      "side_key": "coalition",
+      "role": "Partis de Ghedi fin novembre 2008, des Tornado du 6e Stormo opèrent depuis Mazar-i-Charif à partir du 28 novembre : reconnaissance avec la nacelle RecceLite au profit de la FIAS et du contingent italien d'Hérat, jusqu'à leur relève par les AMX fin 2009.",
+      "type_name_fr": "Multirôle",
+      "role_sources": [
+        "https://flightglobal.com/four-italian-tornados-head-for-afghanistan/83989.article",
+        "https://theaviationist.com/2009/02/05/italian-tornados-over-afghanistan",
+        "https://aviationnews.eu/news/2009/11/italian-amxs-head-to-afghanistan-on-november-4/"
+      ]
     }
   ]
 }

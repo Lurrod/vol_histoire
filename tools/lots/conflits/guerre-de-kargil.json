@@ -283,6 +283,20 @@
         "https://fr.wikipedia.org/wiki/Conflit_de_Kargil"
       ],
       "note": "Nombre de bombes guidées laser divergent : deux selon Lambeth, huit selon l'article Mirage 2000, huit Mirage plus un Jaguar selon l'article sur Safed Sagar. Lambeth date du 30 mai le choix du Mirage et non sa première sortie."
+    },
+    {
+      "name": "MiG-29",
+      "side": "inde",
+      "attested": true,
+      "role": {
+        "fr": "Les MiG-29 indiens tiennent des patrouilles de couverture au-dessus des frappes pour tenir la PAF à l'écart, et escortent avec leurs missiles R-77 les bombardiers et les MiG-25R de reconnaissance ; les F-16 pakistanais restent de leur côté de la ligne de contrôle.",
+        "en": "Indian MiG-29s flew combat air patrols over the strikes to keep the PAF out, and escorted the bombers and MiG-25R reconnaissance jets with their R-77 missiles; Pakistan's F-16s stayed on their side of the Line of Control."
+      },
+      "sources": [
+        "https://www.airandspaceforces.com/article/0912kargil/",
+        "https://en.wikipedia.org/wiki/Kargil_Air_War",
+        "https://usiofindia.org/pdf/RoleoftheIndianAirForceDuringtheKargilWar.pdf"
+      ]
     }
   ],
   "sources": [

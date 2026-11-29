@@ -5,7 +5,7 @@
   "date_start": "1984-08-14T22:00:00.000Z",
   "date_end": "2025-05-11T22:00:00.000Z",
   "description": "Insurrection du PKK contre l'État turc, étendue au nord de l'Irak et de la Syrie, jusqu'à l'annonce de la dissolution du mouvement. La Turquie y a développé sa doctrine de drones armés.",
-  "count": 3,
+  "count": 5,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -64,6 +64,26 @@
     {
       "id": null,
       "name": "TAI Aksungur"
+    },
+    {
+      "id": 247,
+      "name": "F-16 Fighting Falcon",
+      "little_description": "Chasseur multirôle américain de 4e génération",
+      "image_url": "/assets/airplanes/f16-fighting-falcon.jpg",
+      "date_first_fly": "1974-02-02",
+      "date_operationel": "1979-08-17",
+      "country_code": "USA",
+      "country_name": "États-Unis",
+      "type_name": "Multirôle",
+      "generation": 4,
+      "side_key": "turquie",
+      "role": "Deux F-16 turcs tuent 34 civils à Roboski le 28 décembre 2011. Le 24 juillet 2015, 20 F-16 du 181e escadron rouvrent les frappes contre le PKK au Kurdistan irakien, puis 70 autres le lendemain ; les F-16 appuient ensuite les opérations *Pençe* à partir de mai 2019.",
+      "type_name_fr": "Multirôle",
+      "role_sources": [
+        "https://en.wikipedia.org/wiki/Roboski_airstrike",
+        "https://theaviationist.com/2015/08/06/these-are-the-tuaf-jets-in-is-pkk-raids",
+        "https://en.wikipedia.org/wiki/Operation_Claw_(2019%E2%80%932020)"
+      ]
     }
   ]
 }

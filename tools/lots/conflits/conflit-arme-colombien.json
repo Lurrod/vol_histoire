@@ -286,6 +286,20 @@
         "https://idsa.in/publisher/comments/colombian-air-force-innovation-in-counter-insurgency"
       ],
       "note": "Arme employée à *Fénix* : bombe guidée laser Griffin larguée par un Super Tucano selon Wikipédia (EN) ; deux Super Tucano et quatre Black Hawk selon Wikipédia (ES) ; cinq Super Tucano armés de Griffin ou de Mk 82 selon l’IDSA ; selon le livre de la FAC (2019) citant le Washington Post, la bombe guidée n’a pu être adaptée qu’à l’A-37, les A-29 larguant des bombes ordinaires. *Sodoma* : 25 EMB-314 et environ sept tonnes de bombes selon Wikipédia (EN), 14 000 livres selon l’IDSA, une trentaine d’avions de la FAC selon la FAC. Perte du 11 juillet 2012 près de Jambaló : les FARC revendiquent un tir, la FAC le conteste."
+    },
+    {
+      "name": "Embraer EMB-312 Tucano",
+      "side": "colombie",
+      "attested": true,
+      "role": {
+        "fr": "En février 1991, six Tucano de la FAB appuient la riposte brésilienne à un raid de quarante guérilleros des FARC sur le rio Traíra. La FAC colombienne commande en 1992 quatorze AT-27, engagés contre les FARC, notamment pendant l'opération *Delta* en 2002.",
+        "en": "In February 1991 six FAB Tucanos supported Brazil's response to a raid by forty FARC guerrillas on the Traíra river. Colombia's air force ordered fourteen AT-27s in 1992 and flew them against the FARC, notably during Operation *Delta* in 2002."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Embraer_EMB_312_Tucano",
+        "https://en.wikipedia.org/wiki/Operation_Traira",
+        "https://www.fac.mil.co/sites/default/files/linktransparencia/informacioninteres/libros/libro-victorias-desde-del-aire-2019_0.pdf"
+      ]
     }
   ],
   "sources": [

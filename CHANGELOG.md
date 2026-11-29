@@ -7,6 +7,46 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.35.0] - 2026-11-29
+
+### Changed
+
+- 42 fiches encore rédigées en style de notes sont réécrites en récit complet, à partir de
+  sources vérifiées : F-16, F-4, MiG-21, MiG-23, MiG-25, MiG-29, Mirage 2000 et F1, Tornado,
+  Gripen, Viggen, B-1, B-2, Sea Harrier, Su-25, ainsi que les fiches propres à l'Inde, Israël,
+  le Japon, le Brésil et l'Italie. Toutes les fiches se terminent désormais par « Place dans
+  l'histoire ».
+- Dans 338 autres fiches, le texte est plus sobre : les phrases de morale en fin de récit, les
+  formules creuses (« incarne », « ouvre la voie », « véritable »…) et les répétitions de chiffres
+  laissent place aux faits. Les mentions qui vieillissaient (« depuis vingt ans », « à ce jour »)
+  portent maintenant une date.
+- En anglais, les grands nombres s'écrivent en chiffres (« 1,948 built »).
+- Quatre résumés de fiche sont plus exacts (Tucano, Mirage IIICJ Shahak, X-2, Rafale indien).
+
+### Added
+
+- Quatorze engagements de plus sur les pages de conflit, chacun raconté sur la fiche de l'appareil :
+  les F-16 et les Mirage 2000 ukrainiens face à l'invasion russe, les F-16 turcs contre le PKK, les
+  Mirage 2000, Su-30MKI et Jaguar indiens dans le conflit de 2025, les MiG-29 indiens à Kargil, les
+  Jaguar au-dessus du Sri Lanka, les Tornado saoudiens au Yémen, les Tornado italiens en Afghanistan,
+  les AMX italiens contre l'État islamique, le B-2 en Libye en 2017, les Tucano contre les FARC et
+  les Super Tucano burkinabè au Sahel.
+
+### Fixed
+
+- Les fiches réécrites corrigent de nombreuses erreurs : l'accord « Kennedy-Eshkol » qui n'a
+  jamais existé (F-4E Kurnass, Kfir), le Sir Galahad attribué au MB-339 (ce sont des Skyhawk), la
+  destination des Mirage IIICJ revendus (l'Argentine, pas le Chili), le montant du contrat du
+  Su-30MKI, les armes du Mirage 2000 indien à Kargil, ou encore le Sea Harrier présenté comme
+  toujours en service en Inde (retiré en 2016).
+- Le X-13 Vertijet ne parle plus d'un « pilote de ligne », et le D-21 n'est plus présenté comme
+  le drone le plus rapide jamais construit.
+- Les F-4 Phantom II, F-5 et Kfir sont indiqués en service : la Turquie, la Grèce, la Suisse, le
+  Brésil et le Sri Lanka les font encore voler.
+- Dates et chiffres vérifiés sur 21 fiches, dont le premier vol du MiG-21 (Ye-4, 16 juin 1955), du
+  F-15J, du Nesher, du Kfir, du F-104S et du Tornado italiens, la mise en service du F-16, le nombre
+  de pays utilisateurs du MiG-21 et du MiG-29, et le nombre de F-5 modernisés par le Brésil.
+
 ## [4.34.1] - 2026-11-29
 
 ### Fixed
@@ -846,7 +886,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.34.1...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.35.0...HEAD
+[4.35.0]: https://github.com/Lurrod/vol_histoire/compare/v4.34.1...v4.35.0
 [4.34.1]: https://github.com/Lurrod/vol_histoire/compare/v4.34.0...v4.34.1
 [4.34.0]: https://github.com/Lurrod/vol_histoire/compare/v4.33.0...v4.34.0
 [4.33.0]: https://github.com/Lurrod/vol_histoire/compare/v4.32.0...v4.33.0

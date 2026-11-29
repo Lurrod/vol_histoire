@@ -5,7 +5,7 @@
   "date_start": "2022-02-23T23:00:00.000Z",
   "date_end": null,
   "description": "Conflit de haute intensité opposant la Russie à l'Ukraine, marqué par une guerre aérienne contestée et un usage massif de missiles de croisière et de drones.",
-  "count": 28,
+  "count": 32,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -468,6 +468,48 @@
     {
       "id": null,
       "name": "ZALA Lancet"
+    },
+    {
+      "id": 247,
+      "name": "F-16 Fighting Falcon",
+      "little_description": "Chasseur multirôle américain de 4e génération",
+      "image_url": "/assets/airplanes/f16-fighting-falcon.jpg",
+      "date_first_fly": "1974-02-02",
+      "date_operationel": "1979-08-17",
+      "country_code": "USA",
+      "country_name": "États-Unis",
+      "type_name": "Multirôle",
+      "generation": 4,
+      "side_key": "ukraine",
+      "role": "Livrés d'abord par le Danemark et les Pays-Bas, les F-16 ukrainiens entrent en service le 4 août 2024 et chassent surtout drones et missiles de croisière russes. Oleksii Mes (26 août 2024) et Maksym Oustymenko (29 juin 2025) se tuent en repoussant des attaques massives.",
+      "type_name_fr": "Multirôle",
+      "role_sources": [
+        "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operational_history",
+        "https://www.cbsnews.com/amp/news/f16-fighter-jets-arrive-ukraine-zelenskyy-war-russia",
+        "https://www.aljazeera.com/news/2025/6/29/ukrainian-pilot-killed-repelling-massive-russian-air-attack-overnight",
+        "https://www.pravda.com.ua/eng/news/2026/04/08/8029329/"
+      ]
+    },
+    {
+      "id": 474,
+      "name": "Mirage 2000",
+      "little_description": "Chasseur multirôle français de 4e génération",
+      "image_url": "/assets/airplanes/mirage2000.jpg",
+      "date_first_fly": "1978-03-10",
+      "date_operationel": "1984-07-02",
+      "country_code": "FRA",
+      "country_name": "France",
+      "type_name": "Multirôle",
+      "generation": 4,
+      "side_key": "ukraine",
+      "role": "Les Mirage 2000-5F cédés par la France arrivent le 6 février 2025 ; le 7 mars, aux côtés des F-16, l'un d'eux abat un missile de croisière Kh-101, sa première victoire selon l'armée de l'air ukrainienne. Le premier est perdu sur panne le 22 juillet 2025, pilote éjecté.",
+      "type_name_fr": "Multirôle",
+      "role_sources": [
+        "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+        "https://euromaidanpress.com/2025/07/23/first-mirage-2000-crash-in-ukraine-pilot-ejects-and-survives/",
+        "https://www.twz.com/air/first-ukrainian-mirage-2000-fighter-crashes",
+        "https://www.twz.com/air/are-ukrainian-mirage-2000s-now-flying-air-to-ground-strike-missions"
+      ]
     }
   ]
 }

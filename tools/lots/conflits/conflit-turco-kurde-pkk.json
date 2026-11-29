@@ -286,6 +286,20 @@
         "https://en.wikipedia.org/wiki/TAI_Aksungur"
       ],
       "note": "Engagement attesté surtout par des pertes et des revendications du PKK ; aucune frappe d’Aksungur contre le PKK n’est documentée nommément. Majalla (mars 2024) rapporte que le PKK revendique deux Aksungur parmi 15 drones turcs abattus depuis février 2023, chiffre mis en doute par les experts interrogés. L’Aksungur abattu par l’armée irakienne près de Kirkouk le 29 août 2024 ne relève pas de ce conflit (aucune source ne le relie au PKK)."
+    },
+    {
+      "name": "F-16 Fighting Falcon",
+      "side": "turquie",
+      "attested": true,
+      "role": {
+        "fr": "Deux F-16 turcs tuent 34 civils à Roboski le 28 décembre 2011. Le 24 juillet 2015, 20 F-16 du 181e escadron rouvrent les frappes contre le PKK au Kurdistan irakien, puis 70 autres le lendemain ; les F-16 appuient ensuite les opérations *Pençe* à partir de mai 2019.",
+        "en": "Two Turkish F-16s killed 34 civilians at Roboski on 28 December 2011. On 24 July 2015, 20 F-16s of 181 Squadron reopened strikes on the PKK in Iraqi Kurdistan, followed by 70 more the next day; F-16s then supported the *Claw* operations from May 2019."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roboski_airstrike",
+        "https://theaviationist.com/2015/08/06/these-are-the-tuaf-jets-in-is-pkk-raids",
+        "https://en.wikipedia.org/wiki/Operation_Claw_(2019%E2%80%932020)"
+      ]
     }
   ],
   "sources": [

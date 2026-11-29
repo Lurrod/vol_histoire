@@ -358,6 +358,21 @@
         "https://en.wikipedia.org/wiki/Vestel_Karayel"
       ],
       "note": "Toutes les pertes sont des revendications houthies (Yahya Saree), sans confirmation saoudienne ; Janes note que l’appareil pourrait être mis en œuvre pour Riyad par la société saoudienne Intra Defense Technologies. Caliber.az (11 septembre 2026) rapporte une autre revendication au-dessus de Hajjah."
+    },
+    {
+      "name": "Panavia Tornado",
+      "side": "coalition-saoudienne",
+      "attested": true,
+      "role": {
+        "fr": "Les Tornado saoudiens bombardent les Houthis pour la coalition, avec des armes britanniques ; Londres confirme leur engagement au combat. Le 14 février 2020, l'un d'eux tombe en appui rapproché au-dessus d'al-Jawf, et les Houthis disent l'avoir abattu d'un missile sol-air.",
+        "en": "Saudi Tornados bombed the Houthis for the coalition with British weapons, and London confirmed their combat use. On 14 February 2020 one went down over al-Jawf during a close air support mission; the Houthis said they shot it down with a surface-to-air missile."
+      },
+      "sources": [
+        "https://www.aljazeera.com/news/2020/2/15/saudi-fighter-jet-crashes-in-northern-yemens-al-jawf-province",
+        "https://en.wikipedia.org/wiki/List_of_aviation_shootdowns_and_accidents_during_the_Saudi_Arabian-led_intervention_in_Yemen",
+        "https://caat.org.uk/campaigns/stop-arming-saudi/uk-weapons-used",
+        "https://www.defensenews.com/global/2016/10/17/uk-supplied-precision-weapons-prove-popular-in-saudi-led-yemen-campaign/"
+      ]
     }
   ],
   "sources": [

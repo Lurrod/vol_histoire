@@ -296,6 +296,19 @@
         "https://www.middleeasteye.net/news/uae-libya-war-drone-strike"
       ],
       "note": "Le panel de l’ONU conclut que les Émirats ont violé l’embargo en transférant Wing Loong II et missiles (S/2019/914, § 110) ; les Émirats démentent toute implication dans la frappe du 4 janvier 2020. Au moins neuf Wing Loong II passent d’Al-Khadim à une base égyptienne en février 2020 (S/2021/229). Six perdus en Libye à juin 2020 selon Wikipédia."
+    },
+    {
+      "name": "B-2 Spirit",
+      "side": "etats-unis",
+      "attested": true,
+      "role": {
+        "fr": "Le 18 janvier 2017, deux B-2 partis du Missouri frappent, avec un drone Reaper, deux camps de l'État islamique au sud de Syrte, que les combattants chassés de la ville en décembre 2016 avaient rejoints.",
+        "en": "On 18 January 2017 two B-2s flying from Missouri struck, together with a Reaper drone, two Islamic State camps south of Sirte, where fighters driven out of the city in December 2016 had regrouped."
+      },
+      "sources": [
+        "https://www.airandspaceforces.com/the-usaf-role-in-driving-isis-from-libya/",
+        "https://en.wikipedia.org/wiki/American_intervention_in_Libya_(2015%E2%80%932019)"
+      ]
     }
   ],
   "sources": [
