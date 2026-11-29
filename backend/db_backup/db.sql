@@ -659,6 +659,7 @@ INSERT INTO manufacturer (name, name_en, country_id, code) VALUES
 ('Gulfstream Aerospace', 'Gulfstream Aerospace', (SELECT id FROM countries WHERE code = 'USA'), 'GUL'),
 ('Zlín', 'Zlín', (SELECT id FROM countries WHERE code = 'CSK'), 'ZLIN'),
 ('Piaggio Aero', 'Piaggio Aero', (SELECT id FROM countries WHERE code = 'ITA'), 'PIA'),
+('Piaggio', 'Piaggio', (SELECT id FROM countries WHERE code = 'ITA'), 'PIAG'),
 ('Rhein-Flugzeugbau (RFB)', 'Rhein-Flugzeugbau (RFB)', (SELECT id FROM countries WHERE code = 'DEU'), 'RFB'),
 ('Grob Aircraft', 'Grob Aircraft', (SELECT id FROM countries WHERE code = 'DEU'), 'GROB'),
 ('Insitu', 'Insitu', (SELECT id FROM countries WHERE code = 'USA'), 'INS'),

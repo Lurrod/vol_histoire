@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     NULL,
     234,
     923,
-    (SELECT id FROM manufacturer WHERE code = 'PIA'),
+    (SELECT id FROM manufacturer WHERE code = 'PIAG'),
     (SELECT id FROM generation WHERE generation = 1),
     (SELECT id FROM type WHERE name = 'Entraîneur'),
     'Retiré',

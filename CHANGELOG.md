@@ -7,6 +7,15 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.34.1] - 2026-11-29
+
+### Fixed
+
+- Les récits du Noratlas et du Griffon nomment la SNCAN, qui les a fait voler en 1949 et en 1955,
+  et non Nord Aviation, nom qu'elle ne prend qu'en 1958.
+- Les Piaggio P.148, P.149 et P.166 sont attribués à Piaggio, et non à Piaggio Aero, société
+  créée en 1998.
+
 ## [4.34.0] - 2026-11-29
 
 ### Added
@@ -837,7 +846,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.34.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.34.1...HEAD
+[4.34.1]: https://github.com/Lurrod/vol_histoire/compare/v4.34.0...v4.34.1
 [4.34.0]: https://github.com/Lurrod/vol_histoire/compare/v4.33.0...v4.34.0
 [4.33.0]: https://github.com/Lurrod/vol_histoire/compare/v4.32.0...v4.33.0
 [4.32.0]: https://github.com/Lurrod/vol_histoire/compare/v4.31.0...v4.32.0

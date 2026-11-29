@@ -42,7 +42,7 @@ INSERT INTO airplanes (
     '1960-01-01',
     400,
     2084,
-    (SELECT id FROM manufacturer WHERE code = 'PIA'),
+    (SELECT id FROM manufacturer WHERE code = 'PIAG'),
     (SELECT id FROM generation WHERE generation = 2),
     (SELECT id FROM type WHERE name = 'Transport'),
     'Retiré',
