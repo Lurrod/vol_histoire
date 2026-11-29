@@ -209,6 +209,49 @@
         "https://www.rnz.co.nz/news/world/568868/how-pakistan-shot-down-india-s-cutting-edge-fighter-using-chinese-gear"
       ],
       "note": "Pertes contestées : le Pakistan revendique trois puis quatre Rafale (BS001, BS021, BS022, BS027) ; le chef de l'armée de l'air française dit avoir vu la preuve d'une perte ; l'Inde ne confirme aucun type, et le BS022 a défilé le 26 janvier 2026 selon le Times of India."
+    },
+    {
+      "name": "Mirage 2000H Vajra",
+      "side": "inde",
+      "attested": true,
+      "role": {
+        "fr": "Le 7 mai, au moins un Mirage 2000 indien tombe vraisemblablement près de Pampore : le Washington Post lui attribue un réservoir retrouvé à Wuyan, et le chef de l'armée de l'air française dit avoir vu la preuve de sa perte. L'Inde ne confirme aucun type ; ses missions restent non documentées.",
+        "en": "On 7 May at least one Indian Mirage 2000 was probably lost near Pampore: the Washington Post attributes to it a fuel tank found at Wuyan, and the French air force chief said he had seen evidence of its loss. India confirms no aircraft type, and the Mirages' missions remain undocumented."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict",
+        "https://www.dawn.com/news/1910110",
+        "https://www.stripes.com/theaters/asia_pacific/2025-05-09/indian-jets-crashed-pakistan-strikes-verified-video-17740184.html",
+        "https://www.eurasiantimes.com/iaf-lost-1-rafale-aircraft-french-air-force-boss/"
+      ]
+    },
+    {
+      "name": "Su-30MKI",
+      "side": "inde",
+      "attested": true,
+      "role": {
+        "fr": "Le 10 mai, des Su-30MKI tirent le BrahMos sur des bases de la PAF, premier emploi du missile au combat selon l'IAF. Le Pakistan dit en avoir abattu un le 7 mai ; l'Inde ne confirme aucun type, mais le chef de l'armée de l'air française dit avoir vu la preuve de la perte d'un « Sukhoi ».",
+        "en": "On 10 May Su-30MKIs fired BrahMos missiles, the weapon's combat debut, at Pakistani air bases, according to the IAF. Pakistan claims to have shot one down on 7 May; India confirms no aircraft type, but the French air force chief said he had seen evidence of the loss of a \"Sukhoi\"."
+      },
+      "sources": [
+        "https://www.tribuneindia.com/news/india/brahmos-makes-combat-debut-with-strikes-on-pak-airbases",
+        "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict",
+        "https://www.eurasiantimes.com/iaf-lost-1-rafale-aircraft-french-air-force-boss/"
+      ]
+    },
+    {
+      "name": "Jaguar IS",
+      "side": "inde",
+      "attested": true,
+      "role": {
+        "fr": "Selon le vice-chef d'état-major de l'IAF, Narmdeshwar Tiwari, des Jaguar tirent à plus de 250 km les missiles Rampage qui détruisent le hangar de drones de la base pakistanaise de Sukkur, frappée le 10 mai. Aucune source indépendante ne confirme l'avion tireur.",
+        "en": "According to IAF Vice Chief Narmdeshwar Tiwari, Jaguars fired the Rampage missiles that destroyed the drone hangar at Pakistan's Sukkur air base, struck on 10 May, from more than 250 km away. No independent source confirms which aircraft launched them."
+      },
+      "sources": [
+        "https://idrw.org/iaf-chief-reveals-how-indian-air-defenses-foiled-pakistani-tb2-attack-and-destroyed-uav-hangar-in-operation-sindoor/",
+        "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+        "https://www.tribuneindia.com/news/india/brahmos-makes-combat-debut-with-strikes-on-pak-airbases"
+      ]
     }
   ],
   "sources": [

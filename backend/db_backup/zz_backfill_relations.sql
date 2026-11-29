@@ -7868,6 +7868,8 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Invasion russe de l''Ukraine' AND a.name IN (
+  'Mirage 2000',
+  'F-16 Fighting Falcon',
   'Su-24',
   'Su-25',
   'Su-27',
@@ -7987,6 +7989,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Conflit armé colombien' AND a.name IN (
+  'Embraer EMB-312 Tucano',
   'Embraer EMB-314 Super Tucano',
   'AC-47 Spooky',
   'OV-10 Bronco'
@@ -8121,6 +8124,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre civile du Sri Lanka' AND a.name IN (
+  'Jaguar IS',
   'SF.260',
   'IAI Kfir',
   'MiG-27',
@@ -8142,6 +8146,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Conflit turco-kurde (PKK)' AND a.name IN (
+  'F-16 Fighting Falcon',
   'TAI Anka',
   'Bayraktar Akıncı',
   'Bayraktar TB2'
@@ -8200,6 +8205,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre de Kargil' AND a.name IN (
+  'MiG-29',
   'Mirage 2000H Vajra',
   'Jaguar IS',
   'MiG-27',
@@ -8230,6 +8236,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre du Sahel' AND a.name IN (
+  'Embraer EMB-314 Super Tucano',
   'Rafale',
   'Mirage 2000',
   'Breguet Atlantique',
@@ -8256,6 +8263,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre civile libyenne (2014-2020)' AND a.name IN (
+  'B-2 Spirit',
   'Wing Loong II',
   'Bayraktar TB2',
   'TAI Anka',
@@ -8266,6 +8274,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre contre l''État islamique' AND a.name IN (
+  'AMX International AMX',
   'Boeing E-7 Wedgetail',
   'EA-18G Growler',
   'EA-6B Prowler',
@@ -8291,6 +8300,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre civile yéménite' AND a.name IN (
+  'Panavia Tornado',
   'MQ-9 Reaper',
   'B-2 Spirit',
   'Eurofighter Typhoon Anglais',
@@ -8329,6 +8339,9 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Conflit indo-pakistanais de 2025' AND a.name IN (
+  'Jaguar IS',
+  'Su-30MKI',
+  'Mirage 2000H Vajra',
   'Rafale EH',
   'Chengdu J-10'
 )
@@ -8425,6 +8438,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre d''Afghanistan' AND a.name IN (
+  'Panavia Tornado Italien',
   'MQ-1 Predator',
   'F-14 Tomcat',
   'Super Étendard',

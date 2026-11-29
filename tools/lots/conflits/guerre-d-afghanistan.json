@@ -1231,6 +1231,20 @@
         "https://en.wikipedia.org/wiki/Watchkeeper_WK450"
       ],
       "note": "Engagement bref (quelques semaines avant le départ britannique). Volume divergent : environ 140 vols selon Wikipédia, environ 140 heures de vol selon Flightglobal (cité en résumé de recherche, page non accessible) ; chiffre laissé hors du rôle."
+    },
+    {
+      "name": "Panavia Tornado Italien",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Partis de Ghedi fin novembre 2008, des Tornado du 6e Stormo opèrent depuis Mazar-i-Charif à partir du 28 novembre : reconnaissance avec la nacelle RecceLite au profit de la FIAS et du contingent italien d'Hérat, jusqu'à leur relève par les AMX fin 2009.",
+        "en": "Leaving Ghedi in late November 2008, 6° Stormo Tornados flew from Mazar-i-Sharif from 28 November: reconnaissance with the RecceLite pod for ISAF and the Italian contingent in Herat, until the AMXs took over at the end of 2009."
+      },
+      "sources": [
+        "https://flightglobal.com/four-italian-tornados-head-for-afghanistan/83989.article",
+        "https://theaviationist.com/2009/02/05/italian-tornados-over-afghanistan",
+        "https://aviationnews.eu/news/2009/11/italian-amxs-head-to-afghanistan-on-november-4/"
+      ]
     }
   ],
   "sources": [

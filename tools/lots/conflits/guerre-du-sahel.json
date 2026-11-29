@@ -443,6 +443,20 @@
         "https://en.wikipedia.org/wiki/Orlan-10"
       ],
       "note": "Engagement attesté par un seul fait, revendiqué par l’EI et non confirmé de façon indépendante."
+    },
+    {
+      "name": "Embraer EMB-314 Super Tucano",
+      "side": "france-allies",
+      "attested": true,
+      "role": {
+        "fr": "Les A-29B du Burkina Faso, livrés en 2011, frappent les jihadistes : selon Jane's, ils participent en septembre 2018 aux raids sur les bases de Pama et Gayéri ; en décembre 2019, près d'Arbinda, deux Mirage 2000D français guident l'un d'eux vers un groupe de motos.",
+        "en": "Burkina Faso's A-29Bs, delivered in 2011, struck jihadists: according to Jane's, they took part in the September 2018 raids on bases around Pama and Gayéri, and in December 2019, near Arbinda, two French Mirage 2000Ds guided one of them onto a group of motorcycles."
+      },
+      "sources": [
+        "https://www.thedefensepost.com/2018/09/17/burkina-faso-airstrikes-clearing-operations-pama-gayeri/",
+        "https://thedefensepost.com/2020/01/11/burkina-faso-first-joint-air-operation-france-super-tucano-mirage-2000/amp/",
+        "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano"
+      ]
     }
   ],
   "sources": [

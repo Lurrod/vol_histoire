@@ -662,6 +662,36 @@
         "https://en.wikipedia.org/wiki/ZALA_Lancet"
       ],
       "note": "Bilans tirés d’une source russe (LostArmour) qui ne compte que les frappes filmées ; le chiffre au 28 février 2024 est lu via Wikipédia (page LostArmour sans totaux à la consultation). Le MiG-29 de Dolgintsevo (septembre 2023) n’est attribué que par des sources russes : non repris."
+    },
+    {
+      "name": "F-16 Fighting Falcon",
+      "side": "ukraine",
+      "attested": true,
+      "role": {
+        "fr": "Livrés d'abord par le Danemark et les Pays-Bas, les F-16 ukrainiens entrent en service le 4 août 2024 et chassent surtout drones et missiles de croisière russes. Oleksii Mes (26 août 2024) et Maksym Oustymenko (29 juin 2025) se tuent en repoussant des attaques massives.",
+        "en": "First supplied by Denmark and the Netherlands, Ukraine's F-16s entered service on 4 August 2024 and mostly hunt Russian drones and cruise missiles. Oleksii Mes (26 August 2024) and Maksym Ustymenko (29 June 2025) were killed fighting off massed attacks."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operational_history",
+        "https://www.cbsnews.com/amp/news/f16-fighter-jets-arrive-ukraine-zelenskyy-war-russia",
+        "https://www.aljazeera.com/news/2025/6/29/ukrainian-pilot-killed-repelling-massive-russian-air-attack-overnight",
+        "https://www.pravda.com.ua/eng/news/2026/04/08/8029329/"
+      ]
+    },
+    {
+      "name": "Mirage 2000",
+      "side": "ukraine",
+      "attested": true,
+      "role": {
+        "fr": "Les Mirage 2000-5F cédés par la France arrivent le 6 février 2025 ; le 7 mars, aux côtés des F-16, l'un d'eux abat un missile de croisière Kh-101, sa première victoire selon l'armée de l'air ukrainienne. Le premier est perdu sur panne le 22 juillet 2025, pilote éjecté.",
+        "en": "The Mirage 2000-5Fs transferred by France arrived on 6 February 2025; on 7 March, flying alongside F-16s, one downed a Kh-101 cruise missile, its first kill according to the Ukrainian Air Force. The first was lost to a technical failure on 22 July 2025; the pilot ejected."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+        "https://euromaidanpress.com/2025/07/23/first-mirage-2000-crash-in-ukraine-pilot-ejects-and-survives/",
+        "https://www.twz.com/air/first-ukrainian-mirage-2000-fighter-crashes",
+        "https://www.twz.com/air/are-ukrainian-mirage-2000s-now-flying-air-to-ground-strike-missions"
+      ]
     }
   ],
   "sources": [
