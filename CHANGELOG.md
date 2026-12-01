@@ -7,6 +7,23 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.35.1] - 2026-12-01
+
+### Changed
+
+- Connexion : le bouton « Se connecter », comme ceux de l'inscription et du mot de passe oublié, est
+  désormais doré et se repère d'un coup d'œil. Les onglets « Identification » et « Enregistrement »
+  perdent leur icône, qui faisait doublon avec celle du formulaire.
+- La chronologie et la liste des cookies de la politique de confidentialité s'affichent dans une police
+  à chasse fixe plus nette ; « Partager », sur la fiche d'un appareil, reprend la police du site.
+
+### Fixed
+
+- Fiche d'un appareil : sur grand écran, le sommaire s'aligne sur le reste de la page au lieu de coller
+  au bord de l'écran ; sur téléphone, les sections ne touchent plus les bords.
+- Chronologie, sur téléphone : « Continuer la lecture » tient sur une ligne et ne touche plus les
+  chiffres placés au-dessus.
+
 ## [4.35.0] - 2026-11-29
 
 ### Changed
@@ -886,7 +903,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.35.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.35.1...HEAD
+[4.35.1]: https://github.com/Lurrod/vol_histoire/compare/v4.35.0...v4.35.1
 [4.35.0]: https://github.com/Lurrod/vol_histoire/compare/v4.34.1...v4.35.0
 [4.34.1]: https://github.com/Lurrod/vol_histoire/compare/v4.34.0...v4.34.1
 [4.34.0]: https://github.com/Lurrod/vol_histoire/compare/v4.33.0...v4.34.0
