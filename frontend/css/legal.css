@@ -217,7 +217,7 @@ body.page-legal { background: var(--night); }
 .page-legal .credits-status.is-error { color: var(--accent-text); }
 .page-legal .credits-status[hidden] { display: none; }
 .page-legal .version-history { margin: 0; padding-left: 1.25rem; }
-.page-legal .cookies-inventory code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.82em; padding: 2px 6px; border-radius: 4px; background: var(--white-a04); color: var(--gold); white-space: nowrap; }
+.page-legal .cookies-inventory code { font-family: var(--font-mono); font-size: 0.82em; padding: 2px 6px; border-radius: 4px; background: var(--white-a04); color: var(--gold); white-space: nowrap; }
 .page-legal .cookies-marketing-note { margin: 1rem 0 1.5rem; padding: 0.85rem 1rem; border: 1px solid var(--gold-a15); background: var(--gold-a08); border-radius: 12px; font-size: 0.9rem; }
 @media (max-width: 48em) {
   .page-legal .cookies-inventory { font-size: 0.78rem; }

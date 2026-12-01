@@ -100,7 +100,7 @@ body.page-timeline.tl-has-cinematic::before {
 .page-timeline .tl-eyebrow {
   display: inline-block;
   color: var(--gold);
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.3em;
   text-transform: uppercase;
@@ -178,6 +178,9 @@ body.page-timeline.tl-has-cinematic::before {
   bottom: -1rem;
   left: 50%;
   transform: translateX(-50%);
+  /* Positionné à left: 50% sans largeur, l'indice ne disposait que de la moitié
+     du bloc et passait sur deux lignes sur téléphone. */
+  width: max-content;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -275,7 +278,7 @@ body.page-timeline.tl-has-cinematic::before {
   align-items: center;
   margin-bottom: 2rem;
   color: var(--text-muted);
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.28em;
   text-transform: uppercase;
@@ -321,7 +324,7 @@ body.page-timeline.tl-has-cinematic::before {
 .page-timeline .tl-title-label {
   display: inline-block;
   color: var(--era-color, var(--gold));
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: 0.9rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
@@ -361,7 +364,7 @@ body.page-timeline.tl-has-cinematic::before {
 .page-timeline .tl-section-label {
   display: inline-block;
   color: var(--era-color, var(--gold));
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.25em;
   text-transform: uppercase;
@@ -467,7 +470,7 @@ body.page-timeline.tl-has-cinematic::before {
   background: var(--night-a70);
   border: 1px solid var(--era-color, var(--border-cyan-md));
   color: var(--era-color, var(--gold));
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -477,7 +480,7 @@ body.page-timeline.tl-has-cinematic::before {
   color: var(--text-muted);
   font-size: var(--text-xs);
   letter-spacing: 0.05em;
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
 }
 
 .page-timeline .tl-event-body {
@@ -667,7 +670,7 @@ body.page-timeline.tl-has-cinematic::before {
   color: var(--text-primary);
   padding: 0.25rem 0.6rem;
   border-radius: var(--r-sm);
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.1em;
   border: 1px solid var(--border-subtle);

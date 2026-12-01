@@ -60,7 +60,8 @@
 }
 
 @media (max-width: 30em) {
-  .page-timeline .tl-intro-stats { gap: 0.75rem; flex-direction: column; align-items: center; }
+  /* Chiffres empilés : la marge basse laisse la place à l'indice « Continuer la lecture ». */
+  .page-timeline .tl-intro-stats { gap: 0.75rem; flex-direction: column; align-items: center; margin-bottom: 4rem; }
   .page-timeline .tl-stat-num { font-size: 2rem; }
   .page-timeline .tl-stat-lbl { font-size: var(--text-xs); }
   .page-timeline .tl-title-decade-num { font-size: clamp(4rem, 24vw, 7rem); }

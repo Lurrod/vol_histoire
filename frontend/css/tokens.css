@@ -282,6 +282,10 @@
      ============================================================ */
   --font-sans:    'DM Sans', sans-serif;
   --font-display: 'Barlow Condensed', sans-serif;
+  /* Chasse fixe du « journal de bord » (chronologie) et des noms de cookies :
+     polices système seulement, aucune fonte téléchargée. Consolas sous Windows
+     plutôt que Courier New, trop grêle à côté de DM Sans. */
+  --font-mono:    ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
 
   /* Tailles. --text-xs est le PLANCHER du texte informatif (12 px) : en
      dessous, seulement des décors (chevrons, puces, flèches). 69 tailles de

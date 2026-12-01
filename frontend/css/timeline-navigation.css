@@ -121,7 +121,7 @@
   border: 0;
   border-radius: var(--r-sm);
   color: var(--text-muted);
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.08em;
   cursor: pointer;
@@ -247,7 +247,7 @@
 }
 .page-timeline .tl-conflict-meta {
   color: var(--text-muted);
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.04em;
 }
@@ -292,7 +292,7 @@
   list-style: none;
   cursor: pointer;
   color: var(--text-muted);
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.04em;
   border-radius: var(--r-md);
@@ -331,7 +331,7 @@
 }
 .page-timeline .tl-conflict-date-list time {
   color: var(--text-muted);
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.04em;
   font-variant-numeric: tabular-nums;
@@ -370,7 +370,7 @@
 .page-timeline .tl-sub-label {
   margin: 0 0 0.75rem;
   color: var(--text-muted);
-  font-family: 'Courier New', monospace;
+  font-family: var(--font-mono);
   font-size: var(--text-xs);
   font-weight: 400;
   letter-spacing: 0.22em;
