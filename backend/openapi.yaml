@@ -35,7 +35,7 @@ info:
     - **415** : jeu de caractères ou encodage du corps non pris en charge.
     Les caractères de contrôle d'un paramètre `search` sont remplacés par une
     espace.
-  version: 4.35.1
+  version: 4.36.0
   contact:
     name: Vol d'Histoire
     url: https://vol-histoire.titouan-borde.com
@@ -57,6 +57,8 @@ tags:
     description: Gestion des favoris utilisateur
   - name: Stats
     description: Statistiques globales
+  - name: Home
+    description: Données des sections dynamiques de la page d'accueil
   - name: Monitoring
     description: Liveness, readiness, métriques Prometheus, statut applicatif
   - name: Config
@@ -486,6 +488,72 @@ components:
         wars:
           type: integer
           description: Nombre de conflits référencés
+
+    Home:
+      type: object
+      required: [manufacturers, generations, decades, compare, wall, wars]
+      properties:
+        manufacturers:
+          type: object
+          properties:
+            total: { type: integer, description: Constructeurs ayant au moins un appareil }
+            top:
+              type: array
+              items:
+                type: object
+                properties:
+                  name: { type: string }
+                  country_code: { type: string, nullable: true, description: Code alpha-3 du pays }
+                  count: { type: integer }
+        generations:
+          type: array
+          items:
+            type: object
+            properties:
+              generation: { type: integer, minimum: 1, maximum: 5 }
+              count: { type: integer }
+        decades:
+          type: array
+          items:
+            type: object
+            properties:
+              decade: { type: integer, example: 1950 }
+              count: { type: integer }
+        compare:
+          type: array
+          items:
+            type: object
+            properties:
+              id: { type: integer }
+              name: { type: string }
+              path: { type: string, example: /details/rafale-30 }
+              mach: { type: number, nullable: true }
+              combat_radius: { type: number, nullable: true, description: km }
+              thrust_total: { type: number, nullable: true, description: "kN, tous moteurs" }
+              mtow_t: { type: number, nullable: true, description: Tonnes }
+              ceiling: { type: integer, nullable: true, description: m }
+              units_built: { type: integer, nullable: true }
+        wall:
+          type: array
+          items:
+            type: object
+            properties:
+              id: { type: integer }
+              name: { type: string }
+              path: { type: string }
+              image_url: { type: string }
+              image_credit: { type: string }
+              image_licence: { type: string }
+        wars:
+          type: array
+          items:
+            type: object
+            properties:
+              slug: { type: string, example: guerre-de-coree }
+              name: { type: string }
+              start_year: { type: integer, nullable: true }
+              end_year: { type: integer, nullable: true }
+              count: { type: integer }
 
   parameters:
     AirplaneId:
@@ -2028,6 +2096,47 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/Stats'
+
+  /home:
+    get:
+      tags: [Home]
+      summary: Données de la page d'accueil
+      description: |
+        Une seule charge utile pour les sections dynamiques de l'accueil.
+        Les noms suivent la langue demandée (`?lang=en`), repli sur le français ;
+        les liens `path` se construisent toujours sur le nom français canonique.
+
+        - `manufacturers` : nombre de constructeurs ayant au moins un appareil et
+          les 8 premiers par nombre d'appareils (`country_code` alpha-3).
+        - `generations` : appareils par génération, de 1 à 5.
+        - `decades` : appareils par décennie de mise en service (à défaut, du
+          premier vol), de 1940 à 2020, les 9 décennies toujours présentes.
+        - `compare` : appareils du comparateur, triés par nom ; les noms absents de
+          la base sont ignorés. `thrust_total` est la poussée par moteur (avec
+          postcombustion, à défaut à sec) multipliée par le nombre de moteurs
+          (kN), `mtow_t` la masse maximale au décollage en tonnes ; une donnée
+          inconnue vaut `null`.
+        - `wall` : photos du mur d'images, crédit débarrassé de tout balisage HTML ;
+          seules les fiches à photo, auteur et licence documentés y figurent.
+        - `wars` : conflits ayant au moins un appareil rattaché, par année de début.
+
+        Cache en mémoire par langue (TTL 5 min), invalidé à chaque modification
+        d'avion. En-tête `X-Cache: HIT|MISS`.
+      parameters:
+        - name: lang
+          in: query
+          required: false
+          schema: { type: string, enum: [fr, en] }
+      responses:
+        '200':
+          description: Données de l'accueil
+          headers:
+            X-Cache:
+              schema: { type: string, enum: [HIT, MISS] }
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Home'
 
   # ═══════════════════════════════════════════════════════════
   # HERO

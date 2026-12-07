@@ -1,0 +1,603 @@
+/* ======================================================================
+   ACCUEIL (v4.36.0) — hero, bento du catalogue, comparateur, mur de photos,
+   carte des nations (nations-map.css), frise des conflits, appel final.
+   Couche « page » (scripts/build-css.js). Préfixe lp- : aucune classe du site
+   n'est croisée (base.css espace les lettres de tout h1 sous une classe
+   contenant « hero »). Le fond (F-4 flouté, grille, lueur) est celui des
+   autres pages : body.page-home dans shared-base.css.
+   ====================================================================== */
+
+/* ── Hero : la photo dans son cadre arrondi, le texte posé dessus ─────── */
+.lp-hero {
+  padding-top: calc(var(--header-h) + var(--sp-10));
+}
+
+.lp-hero__frame {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(30rem, calc(100svh - var(--header-h) - var(--sp-20)), 46rem);
+  padding: var(--sp-12);
+  border-radius: var(--r-2xl);
+  overflow: hidden;
+}
+
+.lp-hero__img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+}
+
+/* Voile : lisibilité du texte en bas à gauche, sans encadré. */
+.lp-hero__frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, var(--black-a60) 0%, transparent 60%),
+    linear-gradient(0deg, var(--black-a60) 0%, transparent 50%);
+}
+
+.lp-hero__inner {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-8);
+}
+
+.lp-hero__text { max-width: 36rem; }
+
+.lp-hero h1 {
+  font-size: clamp(2.25rem, 4.6vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.lp-hero__lead {
+  margin-top: var(--sp-4);
+  max-width: 30rem;
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+}
+
+.lp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  margin-top: var(--sp-8);
+}
+
+.lp-actions .btn { min-height: 48px; }
+
+.lp-hero__credit {
+  flex-shrink: 0;
+  font-size: var(--text-xs);
+  color: var(--text-ghost);
+}
+
+/* ── Commun aux sections ─────────────────────────────────────────────── */
+.page-home {
+  /* marge latérale du .container (base.css), pour le mur qui déborde */
+  --lp-pad: max(var(--container-pad), calc((100% - var(--container-max)) / 2 + var(--container-pad)));
+  --lp-line: var(--white-a08);
+  --lp-surface: var(--white-a03);
+}
+
+.lp-section { padding-block: var(--sp-24); }
+.lp-section + .lp-section { border-top: 1px solid var(--white-a06); }
+
+.lp-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-6) var(--sp-12);
+  margin-bottom: var(--sp-12);
+}
+
+.lp-head h2 {
+  font-size: clamp(1.875rem, 3.4vw, 2.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.lp-head p {
+  margin-top: var(--sp-4);
+  max-width: 38rem;
+  color: var(--text-secondary);
+  font-size: var(--text-lg);
+}
+
+.lp-head .btn { flex-shrink: 0; min-height: 44px; }
+.lp-section .btn .icon { width: 0.85rem; height: 0.85rem; }
+
+/* ── Micro-interactions, alignées sur le site ───────────────────────────
+   Bouton à flèche : il ne se soulève pas, c'est la flèche qui avance
+   (même geste que .gate-browse ou .auth-photo-link). L'appui reste celui
+   de tout le site (scale --press-scale, couche components). */
+.page-home .btn:has(.icon-arrow-right):hover { transform: none; }
+.page-home .btn .icon-arrow-right { transition: translate var(--dur-base) var(--ease-out); }
+.page-home .btn:hover .icon-arrow-right,
+.page-home .btn:focus-visible .icon-arrow-right { translate: 3px 0; }
+.lp-close__btn:hover .icon-arrow-right,
+.lp-close__btn:focus-visible .icon-arrow-right { translate: 6px 0; }
+
+/* Cartes : enfoncement léger des grandes surfaces (0,99, comme .aircraft-card) */
+.lp-tile--photo:active,
+.lp-wall__item:active { scale: 0.99; }
+.lp-frise__bar:active { scale: var(--press-scale); }
+
+/* ── 1. Bento du catalogue ───────────────────────────────────────────── */
+.lp-bento__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-areas:
+    "photo photo count makers"
+    "photo photo gens  makers"
+    "decades decades decades decades";
+  gap: var(--sp-4);
+}
+
+.lp-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--sp-8);
+  border: 1px solid var(--lp-line);
+  border-radius: var(--r-2xl);
+  background: var(--lp-surface);
+  transition:
+    border-color var(--dur-base) var(--ease-out),
+    background-color var(--dur-base) var(--ease-out),
+    scale var(--dur-instant) var(--ease-out);
+}
+.lp-tile:hover { border-color: var(--white-a15); background: var(--white-a05); }
+
+.lp-tile--photo { grid-area: photo; min-height: 26rem; padding: 0; overflow: hidden; color: inherit; text-decoration: none; }
+.lp-tile--count { grid-area: count; }
+.lp-tile--gens { grid-area: gens; }
+.lp-tile--makers { grid-area: makers; }
+.lp-tile--decades { grid-area: decades; }
+
+.lp-tile--photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+  transition: scale var(--dur-slower) var(--ease-out);
+}
+.lp-tile--photo:hover img { scale: 1.03; }
+
+.lp-tile__over {
+  position: relative;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-16) var(--sp-8) var(--sp-6);
+  background: linear-gradient(0deg, var(--black-a60), transparent);
+}
+
+.lp-tile__name { font-size: var(--text-2xl); font-weight: 600; color: var(--text-primary); }
+.lp-tile__meta { font-size: var(--text-sm); color: var(--text-secondary); }
+.lp-tile__credit { margin-top: var(--sp-2); font-size: var(--text-xs); color: var(--text-ghost); }
+
+.lp-tile__label { font-size: var(--text-sm); color: var(--text-muted); }
+.lp-tile__note { margin-top: auto; padding-top: var(--sp-4); font-size: var(--text-sm); color: var(--text-ghost); }
+
+.lp-tile__big {
+  margin-top: var(--sp-4);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  line-height: 1;
+  color: var(--text-primary);
+}
+
+/* Barres verticales (générations, décennies) : hauteur relative en --v */
+.lp-bars {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  gap: var(--sp-2);
+  min-height: 9rem;
+  margin-top: var(--sp-5);
+  list-style: none;
+}
+
+.lp-bars li {
+  flex: 1;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  justify-items: center;
+  height: 100%;
+  gap: var(--sp-1);
+}
+
+.lp-bars__bar {
+  grid-row: 2;
+  align-self: end;
+  width: 100%;
+  height: calc(var(--v, 0) * 100%);
+  min-height: 4px;
+  border-radius: var(--r-md) var(--r-md) 0 0;
+  background: linear-gradient(180deg, var(--gold), var(--gold-a35));
+  transform-origin: bottom;
+  transition: scale var(--dur-slower) var(--ease-out);
+}
+
+.lp-bars__val { grid-row: 1; align-self: end; font-size: var(--text-xs); color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.lp-bars__key { grid-row: 3; font-family: var(--font-display); font-weight: 600; font-size: var(--text-md); color: var(--text-muted); }
+
+.lp-ranks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  margin-top: var(--sp-5);
+  list-style: none;
+}
+
+.lp-ranks li {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  grid-template-areas: "flag name val" "track track track";
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+  font-size: var(--text-sm);
+}
+
+.lp-ranks img { grid-area: flag; border-radius: var(--r-full); }
+.lp-ranks__name { grid-area: name; color: var(--text-primary); }
+.lp-ranks__val { grid-area: val; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.lp-ranks__track { grid-area: track; height: 4px; border-radius: var(--r-full); background: var(--white-a06); overflow: hidden; }
+
+.lp-ranks__bar {
+  display: block;
+  height: 100%;
+  width: calc(var(--v, 0) * 100%);
+  border-radius: inherit;
+  background: var(--gold);
+  transform-origin: left;
+  transition: scale var(--dur-slower) var(--ease-out);
+}
+
+/* Avant l'entrée à l'écran (seulement si le JS observe) : barres à zéro */
+[data-reveal].is-armed:not(.is-in) .lp-bars__bar { scale: 1 0; }
+[data-reveal].is-armed:not(.is-in) .lp-ranks__bar { scale: 0 1; }
+
+/* ── 2. Comparateur ──────────────────────────────────────────────────── */
+.lp-vs {
+  padding: var(--sp-10);
+  border: 1px solid var(--lp-line);
+  border-radius: var(--r-2xl);
+  background: var(--lp-surface);
+}
+
+.lp-vs__pick {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--sp-6);
+}
+
+.lp-vs__versus {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-2xl);
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+/* Listes du comparateur : VH.customSelect du site, en pastille plus grande */
+.lp-select { min-width: 0; }
+.lp-select .cselect { display: block; width: 100%; min-width: 0; }
+.lp-select .cselect-trigger {
+  min-height: 52px;
+  padding: 0 var(--sp-6);
+  border-radius: var(--r-full);
+  color: var(--text-primary);
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+.lp-select .cselect-chevron { width: 0.75rem; height: 0.75rem; }
+.lp-select .cselect-list { width: 100%; max-width: none; }
+
+.lp-vs__rows { margin-top: var(--sp-10); }
+
+.lp-vs__row {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr) 13rem minmax(0, 1fr) 7rem;
+  align-items: center;
+  gap: var(--sp-4);
+  padding-block: var(--sp-4);
+  border-top: 1px solid var(--lp-line);
+}
+
+.lp-vs__label { text-align: center; font-size: var(--text-sm); color: var(--text-muted); }
+.lp-vs__val { font-size: var(--text-md); font-weight: 600; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.lp-vs__val--a { text-align: right; }
+
+.lp-vs__track { display: flex; height: 10px; border-radius: var(--r-full); background: var(--white-a05); overflow: hidden; }
+.lp-vs__track--a { justify-content: flex-end; }
+
+.lp-vs__bar {
+  width: 100%;
+  border-radius: inherit;
+  background: var(--white-a35);
+  scale: var(--v, 0) 1;
+  transition: scale var(--dur-slower) var(--ease-out), background-color var(--dur-base) var(--ease-out);
+}
+.lp-vs__track--a .lp-vs__bar { transform-origin: right; }
+.lp-vs__track--b .lp-vs__bar { transform-origin: left; }
+.lp-vs__bar.is-best { background: var(--gold); }
+
+.lp-vs__foot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--sp-6);
+  margin-top: var(--sp-8);
+}
+
+.lp-vs__foot .btn { min-height: 48px; }
+.lp-vs__link { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-sm); color: var(--text-secondary); text-decoration: underline; text-underline-offset: 3px; }
+.lp-vs__link:hover { color: var(--gold-pale); }
+#lp-vs-link-b { justify-self: end; text-align: right; }
+
+/* ── 3. Mur de photos ────────────────────────────────────────────────── */
+.lp-wall .lp-head { margin-bottom: var(--sp-12); }
+
+.lp-wall__rows { display: flex; flex-direction: column; gap: var(--sp-4); overflow: hidden; }
+
+.lp-wall__row {
+  display: flex;
+  gap: var(--sp-4);
+  width: max-content;
+  list-style: none;
+  /* Boucle : la rangée est doublée, elle glisse d'une moitié puis repart. */
+  animation: lp-wall-slide 70s linear infinite;
+}
+.lp-wall__row[data-dir="rev"] { animation-direction: reverse; animation-duration: 80s; }
+.lp-wall__rows:hover .lp-wall__row,
+.lp-wall__rows:focus-within .lp-wall__row { animation-play-state: paused; }
+
+@keyframes lp-wall-slide {
+  from { translate: 0 0; }
+  to { translate: calc(-50% - var(--sp-2)) 0; }
+}
+
+.lp-wall__item {
+  position: relative;
+  display: block;
+  width: clamp(13rem, 20vw, 18rem);
+  aspect-ratio: 3 / 2;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  background: var(--white-a05);
+  transition: scale var(--dur-instant) var(--ease-out);
+}
+
+.lp-wall__item img { width: 100%; height: 100%; object-fit: cover; }
+
+.lp-wall__cap {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--sp-8) var(--sp-4) var(--sp-3);
+  background: linear-gradient(0deg, var(--black-a85), transparent);
+  opacity: 0;
+  translate: 0 var(--sp-2);
+  transition: opacity var(--dur-base) var(--ease-out), translate var(--dur-base) var(--ease-out);
+}
+.lp-wall__item:hover .lp-wall__cap,
+.lp-wall__item:focus-visible .lp-wall__cap { opacity: 1; translate: 0 0; }
+
+.lp-wall__name { font-size: var(--text-md); font-weight: 600; color: var(--text-primary); }
+.lp-wall__credit { font-size: var(--text-xs); color: var(--text-secondary); }
+
+/* ── 4. Carte des nations : styles dans nations-map.css ── */
+.lp-nations .nations-map-frame { margin-top: 0; }
+
+/* ── 5. Frise des 61 conflits ────────────────────────────────────────── */
+.lp-frise__scroll { overflow-x: auto; scrollbar-width: thin; }
+
+.lp-frise__chart {
+  --lane-h: 20px;
+  --lane-gap: 8px;
+  position: relative;
+  min-width: 56rem;
+  padding-top: var(--sp-8);
+}
+
+.lp-frise__axis { position: absolute; inset: 0; list-style: none; pointer-events: none; }
+
+.lp-frise__axis li {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--x);
+  border-left: 1px solid var(--lp-line);
+  padding-left: var(--sp-2);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--text-ghost);
+}
+
+.lp-frise__lanes {
+  position: relative;
+  height: calc(var(--lanes, 1) * (var(--lane-h) + var(--lane-gap)));
+  list-style: none;
+}
+
+.lp-frise__bar {
+  position: absolute;
+  left: var(--x);
+  top: calc(var(--lane) * (var(--lane-h) + var(--lane-gap)));
+  width: var(--w);
+  min-width: 6px;
+  height: var(--lane-h);
+  display: flex;
+  align-items: center;
+  padding-inline: var(--sp-2);
+  border-radius: var(--r-md);
+  background: var(--gold-a30);
+  color: var(--text-primary);
+  text-decoration: none;
+  overflow: hidden;
+  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
+}
+.lp-frise__bar.is-open { background: linear-gradient(90deg, var(--gold-a30) 70%, var(--gold-a05)); }
+.lp-frise__bar:hover, .lp-frise__bar:focus-visible { background: var(--gold); color: var(--night); }
+
+.lp-frise__label { font-size: var(--text-xs); font-weight: 600; white-space: nowrap; }
+.lp-frise__bar.is-tight .lp-frise__label { visibility: hidden; }
+
+.lp-frise__tip {
+  position: absolute;
+  left: var(--tx);
+  top: var(--ty);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 12rem;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--white-a15);
+  border-radius: var(--r-xl);
+  background: var(--night-soft);
+  box-shadow: 0 12px 32px var(--black-a60);
+  translate: -50% calc(-100% - var(--sp-2));
+  pointer-events: none;
+  font-size: var(--text-sm);
+}
+.lp-frise__tip[hidden] { display: none; }
+.lp-frise__tip strong { color: var(--text-primary); }
+.lp-frise__tip span { color: var(--text-muted); font-size: var(--text-xs); }
+
+/* ── Appel final ──────────────────────────────────────────────────────── */
+.lp-close {
+  padding-block: var(--sp-32) var(--sp-24);
+}
+
+.lp-close h2 {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.lp-close p {
+  margin-top: var(--sp-3);
+  color: var(--text-secondary);
+  font-size: var(--text-lg);
+}
+
+.lp-close__btn {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: var(--sp-10);
+  min-height: 4.5rem;
+  padding-inline: var(--sp-10);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+}
+
+.lp-close__btn .icon { width: 1.1rem; height: 1.1rem; }
+
+@media (max-width: 64em) {
+  .lp-section { padding-block: var(--sp-20); }
+  .lp-bento__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "photo photo"
+      "count gens"
+      "makers makers"
+      "decades decades";
+  }
+  .lp-vs__row { grid-template-columns: 5.5rem minmax(0, 1fr) 13rem minmax(0, 1fr) 5.5rem; }
+  .lp-tile--photo { min-height: 0; aspect-ratio: 16 / 9; }
+}
+
+@media (max-width: 48em) {
+  .lp-section { padding-block: var(--sp-16); }
+  .lp-head { flex-direction: column; align-items: flex-start; margin-bottom: var(--sp-8); }
+  .lp-tile { padding: var(--sp-6); }
+  .lp-tile--photo { padding: 0; }
+  .lp-tile__over { padding: var(--sp-12) var(--sp-6) var(--sp-5); }
+  .lp-bars--decades { gap: var(--sp-1); }
+  .lp-bars--decades .lp-bars__key { font-size: var(--text-xs); }
+  .lp-vs { padding: var(--sp-5); }
+  .lp-vs__pick { gap: var(--sp-3); }
+  .lp-select .cselect-trigger { font-size: var(--text-md); }
+  /* Une ligne par mesure : libellé au-dessus, les deux barres dessous */
+  .lp-vs__row {
+    grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr) auto;
+    grid-template-areas: "label label label label" "va ta tb vb";
+    gap: var(--sp-2);
+  }
+  .lp-vs__label { grid-area: label; }
+  .lp-vs__val--a { grid-area: va; }
+  .lp-vs__track--a { grid-area: ta; }
+  .lp-vs__track--b { grid-area: tb; }
+  .lp-vs__val--b { grid-area: vb; }
+  .lp-vs__val { font-size: var(--text-sm); }
+  .lp-vs__foot { grid-template-columns: 1fr 1fr; }
+  .lp-vs__foot .btn { grid-column: 1 / -1; grid-row: 1; }
+}
+
+@media (max-width: 36em) {
+  .lp-bento__grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "photo" "count" "gens" "makers" "decades";
+  }
+  .lp-tile--photo { aspect-ratio: 4 / 5; }
+  .lp-vs__pick { grid-template-columns: minmax(0, 1fr); }
+  .lp-vs__versus { justify-self: center; }
+  /* Valeurs au-dessus des barres : les barres gardent toute la largeur */
+  .lp-vs__row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "label label" "va vb" "ta tb";
+    gap: var(--sp-1) var(--sp-2);
+  }
+  /* Décennies : « ’40 » au lieu de « 1940s », faute de place */
+  .lp-bars--decades .lp-bars__key { font-size: 0; }
+  .lp-bars--decades .lp-bars__key::after { content: attr(data-short); font-size: var(--text-xs); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-wall__row { animation: none; }
+  .lp-wall__rows { overflow-x: auto; }
+  .lp-wall__row li:has(> [aria-hidden="true"]) { display: none; }
+  .lp-tile--photo img, .lp-bars__bar, .lp-ranks__bar, .lp-vs__bar { transition: none; }
+}
+
+@media (max-width: 48em) {
+  .lp-hero { padding-top: calc(var(--header-h) + var(--sp-6)); }
+  .lp-hero__frame {
+    min-height: clamp(30rem, calc(100svh - var(--header-h) - var(--sp-12)), 44rem);
+    padding: var(--sp-6);
+  }
+  .lp-hero__img { object-position: 64% 50%; }
+  .lp-hero__frame::after {
+    background: linear-gradient(0deg, var(--black-a60) 0%, var(--black-a60) 40%, transparent 72%);
+  }
+  .lp-hero__inner { flex-direction: column; align-items: flex-start; }
+  .lp-actions .btn { flex: 1 1 auto; }
+  .lp-close { padding-block: var(--sp-20) var(--sp-16); }
+  .lp-close__btn { min-height: 3.75rem; padding-inline: var(--sp-6); font-size: var(--text-xl); }
+}

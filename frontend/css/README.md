@@ -40,7 +40,7 @@ de `BUNDLES` dans `scripts/build-css.js`, vérifiée par
 <!-- bundles:start -->
 ```
 core.min.css          ← tokens.css + icons.css + base.css + shared-base.css + shared-controls.css + shared-feedback.css + shared-layout.css + shared-widgets.css + shared-responsive.css + shared-underlay.css + shared-utilities.css + shared-morph.css + shared-toc.css + shared-onboarding.css + fonts.css + cookies.css
-home.min.css          ← style-hero.css + style-sections.css + style-extras.css + style-hero-split.css + nations-map.css + home-landing.css
+home.min.css          ← nations-map.css + home.css
 hangar.min.css        ← catalog.css + hangar.css + compare.css + nations-map.css
 details.min.css       ← details.css + details-profile.css + details-specs.css + details-lineage.css + compare.css
 details-print.min.css ← details-print.css

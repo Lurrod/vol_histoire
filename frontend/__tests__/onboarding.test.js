@@ -36,7 +36,7 @@ const PAGE = `
     <button class="hamburger" type="button">Menu</button>
     <button id="lang-toggle" type="button">FR</button>
   </header>
-  <form id="hero-search"><input type="search"></form>
+  <section class="lp-hero"><a class="btn btn-primary" id="hero-cta" href="/hangar">Catalogue</a></section>
   <button id="avant" type="button">Avant</button>`;
 
 const root = () => document.querySelector('.ob');
@@ -89,16 +89,16 @@ describe('affichage', () => {
 });
 
 describe('parcours', () => {
-  test('bienvenue avec prénom, recherche, bouton Menu puis langue', () => {
+  test('bienvenue avec prénom, catalogue, bouton Menu puis langue', () => {
     const { buildSteps } = load();
     const steps = buildSteps('Jean');
-    expect(steps.map((s) => s.id)).toEqual(['welcome', 'search', 'menu', 'lang']);
+    expect(steps.map((s) => s.id)).toEqual(['welcome', 'catalogue', 'menu', 'lang']);
     expect(steps[0].title).toBe('Bienvenue à bord, Jean.');
     expect(buildSteps('')[0].title).toBe('Bienvenue à bord.');
   });
 
   test('une cible absente retire son étape', () => {
-    document.getElementById('hero-search').remove();
+    document.getElementById('hero-cta').remove();
     const { buildSteps } = load();
     expect(buildSteps('').map((s) => s.id)).toEqual(['welcome', 'menu', 'lang']);
   });
@@ -137,12 +137,12 @@ describe('navigation', () => {
     expect(document.querySelector('.ob-prev').hidden).toBe(true);
     expect(next().textContent).toBe('Commencer la visite');
     next().click();
-    expect(title()).toBe('Cherchez un appareil');
+    expect(title()).toBe('Ouvrez le catalogue');
     expect(document.querySelector('.ob-prev').hidden).toBe(false);
     document.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight' }));
     expect(title()).toBe('Le menu');
     document.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft' }));
-    expect(title()).toBe('Cherchez un appareil');
+    expect(title()).toBe('Ouvrez le catalogue');
     document.querySelector('.ob-prev').click();
     document.querySelector('.ob-prev').click(); // déjà au début : sans effet
     expect(title()).toBe('Bienvenue à bord, Jean.');
@@ -183,7 +183,7 @@ describe('navigation', () => {
 
 describe('placement', () => {
   test('étape sans cible : bulle centrée ; avec cible : projecteur sur la cible et bulle dessous', () => {
-    const search = document.getElementById('hero-search');
+    const search = document.getElementById('hero-cta');
     search.getBoundingClientRect = () => ({ top: 200, bottom: 248, left: 100, right: 500, width: 400, height: 48 });
     const { createTour } = load();
     createTour();
@@ -200,7 +200,7 @@ describe('placement', () => {
   });
 
   test('cible hors de l’écran : ramenée au centre ; pas de place dessous : bulle au-dessus', () => {
-    const search = document.getElementById('hero-search');
+    const search = document.getElementById('hero-cta');
     search.getBoundingClientRect = () => ({ top: window.innerHeight - 40, bottom: window.innerHeight + 10, left: 0, right: 100, width: 100, height: 50 });
     const { createTour } = load();
     const card = () => document.querySelector('.ob-card');

@@ -2,8 +2,7 @@
  * Route /api/hero/discoveries — données dynamiques des widgets de la home.
  *
  * Charge utile (day, ephemeris, facts, aircraft) et cache par jour :
- * utils/hero-payload.js, partagé avec le rendu serveur de la photo du jour
- * de l'accueil (utils/home-ssr.js). Invalidation : router.invalidateCache()
+ * utils/hero-payload.js. Invalidation : router.invalidateCache()
  * ou clé vdh:hero:v3:<jour> (déclenchée par les routes airplanes quand une
  * fiche change).
  */

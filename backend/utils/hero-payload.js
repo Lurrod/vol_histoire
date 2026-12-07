@@ -1,8 +1,7 @@
 'use strict';
 
 /**
- * Charge utile du hero de l'accueil (GET /api/hero/discoveries et photo du
- * jour écrite par le serveur dans index.html).
+ * Charge utile du hero de l'accueil (GET /api/hero/discoveries).
  *
  *   { generated_at, day, facts: [...], aircraft: [...], ephemeris: [...] }
  *

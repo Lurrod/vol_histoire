@@ -5,8 +5,6 @@ const express = require('express');
 const logger = require('../logger');
 const timelinePayload = require('../utils/timeline-payload');
 const timelineSsr = require('../utils/timeline-ssr');
-const heroPayload = require('../utils/hero-payload');
-const homeSsr = require('../utils/home-ssr');
 
 // Pages servies depuis le cache HTML sous leur URL propre.
 const HTML_PAGES = [
@@ -48,12 +46,12 @@ function memoRenderer(render) {
 }
 
 /**
- * Routes des pages HTML : accueil et frise rendues côté serveur, pages
+ * Routes des pages HTML : frise rendue côté serveur, accueil et pages
  * statiques, anciennes pages d'authentification.
- * @param {{ getPool: Function, frontendRoot: string, assetVersion: string,
+ * @param {{ getPool: Function, frontendRoot: string,
  *           pages: ReturnType<import('../utils/html-pages').createHtmlPages> }} deps
  */
-function createPagesRouter({ getPool, frontendRoot, assetVersion, pages }) {
+function createPagesRouter({ getPool, frontendRoot, pages }) {
   const router = express.Router();
   const { htmlCache, sendCachedHtml, sendRenderedPage } = pages;
 
@@ -91,24 +89,8 @@ function createPagesRouter({ getPool, frontendRoot, assetVersion, pages }) {
     });
   });
 
-  // Accueil : la photo de l'appareil du jour (élément LCP) est écrite dans le
-  // HTML par le serveur (utils/home-ssr.js), pour que le navigateur la demande
-  // dès la lecture de la page. Échec de la base : page servie sans, le script
-  // la pose comme avant.
-  const renderHome = memoRenderer((page, payload, lang) =>
-    homeSsr.injectDayPhoto(page, payload, { lang, version: assetVersion }));
-  router.get('/', async (req, res) => {
-    const indexPath = path.join(frontendRoot, 'index.html');
-    const cached = htmlCache.get(indexPath, req.lang);
-    if (cached === null) return sendCachedHtml(res, indexPath);
-    let html = cached;
-    try {
-      const { json } = await heroPayload.loadPayloadJson(getPool());
-      html = renderHome(cached, json, req.lang === 'en' ? 'en' : 'fr');
-    } catch (err) {
-      logger.warn('accueil : photo du jour non écrite par le serveur', { error: err.message });
-    }
-    return sendRenderedPage(res, html);
+  router.get('/', (req, res) => {
+    sendCachedHtml(res, path.join(frontendRoot, 'index.html'));
   });
 
   return router;

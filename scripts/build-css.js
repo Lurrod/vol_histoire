@@ -46,16 +46,11 @@ const BUNDLES = {
     'cookies.css',
   ],
 
-  // Page-specific — style.css (2027 lignes) éclaté en 4 chunks ordonnés.
-  // L'ordre de concaténation respecte exactement l'ancien source pour préserver
-  // la cascade CSS (hero → sections → extras/responsive → hero-split v4.3.4).
+  // Page-specific.
+  // Accueil (v4.36.0) : carte des nations puis la page.
   'home.min.css': [
-    'style-hero.css',
-    'style-sections.css',
-    'style-extras.css',
-    'style-hero-split.css',
     'nations-map.css',
-    'home-landing.css',
+    'home.css',
   ],
   // catalog.css : bandeau, recherche, filtres et cartes communs au hangar, aux
   // favoris et aux conflits (73 règles autrefois copiées dans deux feuilles).

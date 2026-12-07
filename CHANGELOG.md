@@ -7,6 +7,29 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.36.0] - 2026-12-07
+
+### Changed
+
+- Nouvelle page d'accueil. Une grande photo ouvre la page, avec deux accès directs : le catalogue et la
+  chronologie. Suivent le catalogue en un coup d'œil (nombre de fiches, répartition par génération, par
+  constructeur et par décennie de mise en service), un comparateur où l'on choisit deux avions pour
+  confronter vitesse, rayon d'action, poussée, masse, plafond et nombre d'exemplaires, un mur de photos
+  avec leurs auteurs, la carte des nations et une frise des conflits depuis 1945 : chaque barre ouvre la
+  page du conflit.
+- Les chiffres de l'accueil suivent le catalogue au lieu d'être écrits une fois pour toutes.
+- Visite guidée : la deuxième étape présente désormais le bouton du catalogue.
+
+### Removed
+
+- L'appareil du jour, le quiz, la recherche placée en haut de l'accueil et les entrées par mission
+  quittent la page d'accueil. La recherche et tous les filtres restent dans le hangar.
+
+### Security
+
+- Mise à jour du composant qui nettoie les textes avant leur affichage, après la publication d'une faille
+  le concernant.
+
 ## [4.35.1] - 2026-12-01
 
 ### Changed
@@ -903,7 +926,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.35.1...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.36.0...HEAD
+[4.36.0]: https://github.com/Lurrod/vol_histoire/compare/v4.35.1...v4.36.0
 [4.35.1]: https://github.com/Lurrod/vol_histoire/compare/v4.35.0...v4.35.1
 [4.35.0]: https://github.com/Lurrod/vol_histoire/compare/v4.34.1...v4.35.0
 [4.34.1]: https://github.com/Lurrod/vol_histoire/compare/v4.34.0...v4.34.1

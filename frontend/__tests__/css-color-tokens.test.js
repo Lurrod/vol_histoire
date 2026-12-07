@@ -27,8 +27,6 @@ const BASELINE = {
   'shared-feedback.css': 1,
   'shared-layout.css': 1,
   'shared-onboarding.css': 5,
-  'style-hero-split.css': 14,
-  'style-hero.css': 2,
   'timeline-responsive.css': 9,
   'timeline.css': 1,
 };

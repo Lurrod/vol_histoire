@@ -91,6 +91,7 @@ function installHooks() {
     resetAuthState();
     mockPool.query.mockReset();
     app.invalidateStatsCache?.();
+    app.invalidateHomeCache?.();
     app.invalidateAirplanesReferentialCache?.();
     app.invalidateTimelineCache?.();
   });
