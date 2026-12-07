@@ -24,9 +24,9 @@ test.describe('Visite guidée', () => {
     await expect(dialog).toBeVisible({ timeout: 8000 });
     await expect(page.locator('.ob-title')).toContainText('Bienvenue à bord');
 
-    // Étape « recherche » : le projecteur se pose sur le formulaire.
+    // Étape « catalogue » : le projecteur se pose sur le bouton du hero.
     await page.click('.ob-next');
-    await expect(page.locator('.ob-title')).toHaveText('Cherchez un appareil');
+    await expect(page.locator('.ob-title')).toHaveText('Ouvrez le catalogue');
     await expect(dialog).not.toHaveClass(/ob-centered/);
 
     // Échap ferme et mémorise.

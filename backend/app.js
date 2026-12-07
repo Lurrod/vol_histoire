@@ -256,6 +256,7 @@ const { invalidateLlms } = require('./routes/llms');
 const airplanesRouter = createAirplanesRouter(getPool, {
   onAirplaneChange: () => {
     app.invalidateStatsCache?.();
+    app.invalidateHomeCache?.();
     app.invalidateTimelineCache?.();
     app.invalidateHeroCache?.();
     invalidateSitemap().catch(() => {}); // sitemap stale si Redis down, non-bloquant
@@ -273,6 +274,12 @@ const statsRouter = createStatsRouter(getPool);
 app.use('/api', statsRouter);
 // Exposer l'invalidation du cache stats (utilisé par les routes airplanes)
 app.invalidateStatsCache = () => statsRouter.invalidateCache?.();
+
+const createHomeRouter = require('./routes/home');
+const homeRouter = createHomeRouter(getPool);
+app.use('/api', homeRouter);
+// Exposer l'invalidation du cache de l'accueil (appelée après CRUD avions)
+app.invalidateHomeCache = () => homeRouter.invalidateCache?.();
 
 const createTimelineRouter = require('./routes/timeline');
 const timelineRouter = createTimelineRouter(getPool);

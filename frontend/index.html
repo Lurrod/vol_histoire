@@ -44,10 +44,8 @@
   <link rel="alternate" hreflang="x-default" href="https://vol-histoire.titouan-borde.com/">
   <link rel="preload" href="fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
-  <!-- Pas de preload d'image ici : l'element LCP mesure est l'illustration du
-       widget « Devine l'avion », choisie par /api/hero/discoveries — donc inconnue
-       du HTML. Precharger rafale.avif (carte « en vedette », sous la ligne de
-       flottaison) ne faisait que disputer la bande passante au vrai LCP. -->
+  <!-- Élément LCP : la photo du hero, connue du HTML. -->
+  <link rel="preload" as="image" href="/assets/airplanes/m800/fa18e-super-hornet.avif" type="image/avif" imagesrcset="/assets/airplanes/m800/fa18e-super-hornet.avif 800w, /assets/airplanes/fa18e-super-hornet.avif 1600w" imagesizes="(max-width: 1400px) 100vw, 1400px" fetchpriority="high">
   <link rel="stylesheet" href="css/core.min.css">
   <link rel="stylesheet" href="css/home.min.css">
   <!-- VH-P2 : critical CSS inliné — anti-FOUC + layout above-the-fold AVANT que les bundles ne soient parsés.
@@ -56,7 +54,6 @@
     body { background: #0D0D0D; color: #f0ede8; font-family: 'DM Sans', system-ui, -apple-system, sans-serif; margin: 0; min-height: 100vh; overflow-x: hidden; }
     .skip-link { position: absolute; left: -9999px; }
     .skip-link:focus { left: 1rem; top: 1rem; z-index: 9999; }
-    .page-home .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
   </style>
   <script type="application/ld+json">
   {
@@ -79,207 +76,129 @@
   <!-- Header -->
   <!-- @include header -->
 
-  <!-- HERO -->
   <main id="main-content">
-  <section class="hero hero-split">
-    <div class="hero-split-grid">
-      <!-- Colonne éditoriale (gauche, 40%) -->
-      <div class="hero-split-left">
-        <h1 class="hero-split-title">
-          <span data-i18n="home.hero_split_title_l1">L’aviation</span><br>
-          <span data-i18n="home.hero_split_title_l2">militaire,</span><br>
-          <span class="gradient-text" data-i18n="home.hero_split_title_l3">une fiche à la fois.</span>
-        </h1>
-        <p class="hero-split-lead" data-i18n="home.hero_lead">Du chasseur au ravitailleur, les avions militaires de 1945 à aujourd’hui : caractéristiques, histoire, conflits et filiation.</p>
-        <div class="hero-split-meta">
-          <span><strong id="hero-split-stat-airplanes">830</strong> <span data-i18n="home.hero_split_meta_aircraft">appareils</span></span>
-          <span class="hero-split-dot" aria-hidden="true">·</span>
-          <span><strong id="hero-split-stat-countries">35</strong> <span data-i18n="home.hero_split_meta_nations">nations</span></span>
-          <span class="hero-split-dot" aria-hidden="true">·</span>
-          <span><strong id="hero-split-stat-generations">5</strong> <span data-i18n="home.hero_split_meta_generations">générations</span></span>
+
+  <!-- Hero : la photo dans son cadre, le texte posé dessus -->
+  <section class="lp-hero" aria-labelledby="lp-hero-title">
+    <div class="container">
+      <div class="lp-hero__frame">
+        <picture>
+          <source type="image/avif" srcset="/assets/airplanes/m800/fa18e-super-hornet.avif 800w, /assets/airplanes/fa18e-super-hornet.avif 1600w" sizes="(max-width: 1400px) 100vw, 1400px">
+          <source type="image/webp" srcset="/assets/airplanes/fa18e-super-hornet.webp">
+          <img class="lp-hero__img" src="/assets/airplanes/fa18e-super-hornet.jpg" alt="Un F/A-18E Super Hornet en silhouette sur le pont d'un porte-avions, au coucher du soleil" data-i18n-aria="home.lp.hero_alt" width="1600" height="1073" fetchpriority="high">
+        </picture>
+        <div class="lp-hero__inner">
+          <div class="lp-hero__text">
+            <h1 id="lp-hero-title" data-i18n="home.lp.hero_title">Encyclopédie de l’aviation militaire</h1>
+            <p class="lp-hero__lead"><span data-stat="airplanes">830</span> <span data-i18n="home.lp.hero_lead_a">avions de</span> <span data-stat="countries">35</span> <span data-i18n="home.lp.hero_lead_b">pays, du premier vol au retrait : dimensions, moteurs, production et histoire. Gratuite, en français et en anglais.</span></p>
+            <div class="lp-actions">
+              <a class="btn btn-primary" href="/hangar"><span data-i18n="home.lp.open_catalogue">Ouvrir le catalogue</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              <a class="btn btn-secondary" href="/timeline" data-i18n="home.lp.open_timeline">Voir la chronologie</a>
+            </div>
+          </div>
+          <p class="lp-hero__credit" data-i18n="home.lp.hero_credit">F/A-18E Super Hornet · U.S. Navy, domaine public</p>
         </div>
-        <form class="hero-search" id="hero-search" action="/hangar" method="get" role="search">
-          <label for="hero-search-input" class="sr-only" data-i18n="home.landing.search_label">Rechercher un appareil</label>
-          <i class="fas fa-search hero-search-icon" aria-hidden="true"></i>
-          <input id="hero-search-input" class="hero-search-input" type="search" name="q" placeholder="Rafale, Tu-95, C-130…" autocomplete="off"
-                 role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hero-suggest">
-          <button type="submit" class="btn btn-primary hero-search-btn" data-i18n="home.landing.search_submit">Chercher</button>
-          <!-- Le pied (« Rechercher … dans le hangar » / aucun résultat) est hors
-               du listbox : un role="listbox" ne doit contenir que des options. -->
-          <div class="hero-suggest" id="hero-suggest-panel" hidden>
-            <!-- [html-validate-disable-next prefer-native-element -- liste de suggestions d'une combobox à saisie libre : un <select> n'accepte pas la frappe] -->
-            <ul class="hero-suggest-list" id="hero-suggest" role="listbox" aria-label="Suggestions d'appareils" data-i18n-aria="home.landing.search_listbox"></ul>
-            <div class="hero-suggest-footer" id="hero-suggest-footer"></div>
-          </div>
-          <p class="sr-only" id="hero-suggest-status" role="status" aria-live="polite"></p>
-        </form>
-        <a href="/hangar" class="hero-browse-link">
-          <span data-i18n="home.landing.search_browse">ou parcourir tout le hangar</span>
-          <i class="fas fa-arrow-right" aria-hidden="true"></i>
-        </a>
-      </div>
-
-      <!-- Colonne droite : l'appareil du jour en grande photo (éphéméride,
-           repli sur un fait éditorial) — js/home/hero-today.js -->
-      <div class="hero-split-right">
-        <figure class="hero-today hero-fact-card" id="hero-fact-card">
-          <div class="hero-today-media" id="hero-today-media">
-            <!-- Pixel transparent au départ : applySourcesTo() pose la photo
-                 de l'appareil du jour (élément LCP sur ordinateur). -->
-            <picture><source type="image/avif" srcset=""><source type="image/webp" srcset=""><img id="hero-today-image" class="hero-today-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="1600" height="1067" fetchpriority="high" decoding="async"></picture>
-          </div>
-          <figcaption class="hero-today-caption">
-            <span class="hero-today-head">
-              <span class="hero-aside-label">
-                <i class="fas fa-calendar-days" aria-hidden="true"></i>
-                <span id="hero-fact-label" data-i18n="home.hero_today_label">Ce jour-là</span>
-              </span>
-              <button type="button" class="hero-aside-reroll" id="hero-fact-reroll" aria-label="Voir l'événement suivant" data-i18n-aria="home.hero_today_next_aria">
-                <i class="fas fa-sync-alt" aria-hidden="true"></i>
-              </button>
-            </span>
-            <span class="hero-fact-body" id="hero-fact-body" data-i18n="home.hero_fact_loading">Tirage en cours…</span>
-            <a href="#" class="hero-aside-link" id="hero-fact-link">
-              <span data-i18n="home.hero_fact_link">Voir la fiche</span>
-              <i class="fas fa-arrow-right" aria-hidden="true"></i>
-            </a>
-          </figcaption>
-        </figure>
-        <p class="hero-today-credit" id="hero-today-credit" hidden></p>
       </div>
     </div>
   </section>
 
-  <!-- PAR GÉNÉRATION -->
-  <section class="home-section" aria-labelledby="gen-title">
+  <!-- 1. Le catalogue en un coup d'œil (données : /api/stats, /api/home) -->
+  <section class="lp-section lp-bento" aria-labelledby="lp-bento-title">
     <div class="container">
-      <div class="section-header">
-        <span class="section-badge"><i class="fas fa-layer-group"></i> <span data-i18n="home.landing.gen_badge">Par génération</span></span>
-        <h2 id="gen-title" data-i18n="home.landing.gen_title">Quatre-vingts ans en cinq étapes</h2>
-        <p data-i18n="home.landing.gen_desc">Du premier chasseur à réaction à la furtivité. Choisissez une époque pour ouvrir le hangar filtré.</p>
+      <div class="lp-head">
+        <div>
+          <h2 id="lp-bento-title" data-i18n="home.lp.bento_title">Le catalogue en un coup d’œil</h2>
+          <p><span data-stat="airplanes">830</span> <span data-i18n="home.lp.bento_desc_a">avions conçus dans</span> <span data-stat="countries">35</span> <span data-i18n="home.lp.bento_desc_b">pays, rangés par génération, par constructeur et par date de mise en service.</span></p>
+        </div>
+        <a class="btn btn-secondary" href="/hangar"><span data-i18n="home.lp.open_hangar">Ouvrir le hangar</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
       </div>
-      <div class="gen-grid">
-        <a class="gen-tile" href="/hangar?gen=1">
-          <picture><source type="image/avif" srcset="/assets/airplanes/m800/mig17.avif 800w, /assets/airplanes/mig17.avif 1600w" sizes="(max-width: 40em) 65vw, 260px"><source type="image/webp" srcset="/assets/airplanes/mig17.webp"><img src="/assets/airplanes/mig17.jpg" alt="MiG-17" width="400" height="500" loading="lazy"></picture>
-          <span class="gen-tile-body">
-            <span class="gen-tile-name" data-i18n="home.landing.gen_n1">1re génération</span>
-            <span class="gen-tile-period" data-i18n="home.landing.gen_p1">Années 1940-1950</span>
-            <span class="gen-tile-examples">MiG-17 · F-86 Sabre · Meteor</span>
-            <span class="gen-tile-count" data-gen-count="1">&nbsp;</span>
+      <div class="lp-bento__grid" data-reveal>
+        <a class="lp-tile lp-tile--photo" href="/hangar?q=XB-70" id="lp-feature">
+          <picture>
+            <source type="image/avif" srcset="/assets/airplanes/m800/xb70-valkyrie.avif 800w, /assets/airplanes/xb70-valkyrie.avif 1600w" sizes="(max-width: 1024px) 100vw, 700px">
+            <source type="image/webp" srcset="/assets/airplanes/xb70-valkyrie.webp">
+            <img src="/assets/airplanes/xb70-valkyrie.jpg" alt="Le bombardier expérimental XB-70 Valkyrie en vol au-dessus d'un relief montagneux" data-i18n-aria="home.lp.feature_alt" width="1600" height="1260" loading="lazy" decoding="async">
+          </picture>
+          <span class="lp-tile__over">
+            <span class="lp-tile__name">XB-70 Valkyrie</span>
+            <span class="lp-tile__meta" data-i18n="home.lp.feature_meta">Premier vol en 1964 · Mach 3,1 · 2 exemplaires</span>
+            <span class="lp-tile__credit" data-i18n="home.lp.feature_credit">NASA · domaine public</span>
           </span>
         </a>
-        <a class="gen-tile" href="/hangar?gen=2">
-          <picture><source type="image/avif" srcset="/assets/airplanes/m800/mirage-3cj-shahak.avif 800w, /assets/airplanes/mirage-3cj-shahak.avif 1600w" sizes="(max-width: 40em) 65vw, 260px"><source type="image/webp" srcset="/assets/airplanes/mirage-3cj-shahak.webp"><img src="/assets/airplanes/mirage-3cj-shahak.jpg" alt="Mirage IIICJ Shahak" width="400" height="500" loading="lazy"></picture>
-          <span class="gen-tile-body">
-            <span class="gen-tile-name" data-i18n="home.landing.gen_n2">2e génération</span>
-            <span class="gen-tile-period" data-i18n="home.landing.gen_p2">Années 1950-1960</span>
-            <span class="gen-tile-examples">Mirage IIICJ · F-104 · MiG-19</span>
-            <span class="gen-tile-count" data-gen-count="2">&nbsp;</span>
-          </span>
-        </a>
-        <a class="gen-tile" href="/hangar?gen=3">
-          <picture><source type="image/avif" srcset="/assets/airplanes/m800/f4-phantom-2.avif 800w, /assets/airplanes/f4-phantom-2.avif 1600w" sizes="(max-width: 40em) 65vw, 260px"><source type="image/webp" srcset="/assets/airplanes/f4-phantom-2.webp"><img src="/assets/airplanes/f4-phantom-2.jpg" alt="F-4 Phantom II" width="400" height="500" loading="lazy"></picture>
-          <span class="gen-tile-body">
-            <span class="gen-tile-name" data-i18n="home.landing.gen_n3">3e génération</span>
-            <span class="gen-tile-period" data-i18n="home.landing.gen_p3">Années 1960-1970</span>
-            <span class="gen-tile-examples">F-4 Phantom II · MiG-21 · MiG-25</span>
-            <span class="gen-tile-count" data-gen-count="3">&nbsp;</span>
-          </span>
-        </a>
-        <a class="gen-tile" href="/hangar?gen=4">
-          <picture><source type="image/avif" srcset="/assets/airplanes/m800/rafale.avif 800w, /assets/airplanes/rafale.avif 1600w" sizes="(max-width: 40em) 65vw, 260px"><source type="image/webp" srcset="/assets/airplanes/rafale.webp"><img src="/assets/airplanes/rafale.jpg" alt="Rafale" width="400" height="500" loading="lazy"></picture>
-          <span class="gen-tile-body">
-            <span class="gen-tile-name" data-i18n="home.landing.gen_n4">4e génération</span>
-            <span class="gen-tile-period" data-i18n="home.landing.gen_p4">Années 1970-1990</span>
-            <span class="gen-tile-examples">Rafale · F-16 · Su-27</span>
-            <span class="gen-tile-count" data-gen-count="4">&nbsp;</span>
-          </span>
-        </a>
-        <a class="gen-tile" href="/hangar?gen=5">
-          <picture><source type="image/avif" srcset="/assets/airplanes/m800/f22-raptor.avif 800w, /assets/airplanes/f22-raptor.avif 1600w" sizes="(max-width: 40em) 65vw, 260px"><source type="image/webp" srcset="/assets/airplanes/f22-raptor.webp"><img src="/assets/airplanes/f22-raptor.jpg" alt="F-22 Raptor" width="400" height="500" loading="lazy"></picture>
-          <span class="gen-tile-body">
-            <span class="gen-tile-name" data-i18n="home.landing.gen_n5">5e génération</span>
-            <span class="gen-tile-period" data-i18n="home.landing.gen_p5">Depuis les années 2000</span>
-            <span class="gen-tile-examples">F-22 · F-35 · Su-57</span>
-            <span class="gen-tile-count" data-gen-count="5">&nbsp;</span>
-          </span>
-        </a>
+        <div class="lp-tile lp-tile--count">
+          <p class="lp-tile__label" data-i18n="home.lp.count_label">Avions au catalogue</p>
+          <p class="lp-tile__big"><span class="lp-count" id="lp-count">—</span></p>
+          <p class="lp-tile__note" data-i18n="home.lp.count_note">Des premiers jets aux drones de combat.</p>
+        </div>
+        <div class="lp-tile lp-tile--gens">
+          <p class="lp-tile__label" data-i18n="home.lp.gens_label">Par génération</p>
+          <ol class="lp-bars lp-bars--gens" id="lp-gens" aria-label="Nombre d'avions par génération, de la 1re à la 5e" data-i18n-aria="home.lp.gens_aria"></ol>
+        </div>
+        <div class="lp-tile lp-tile--makers">
+          <p class="lp-tile__label" data-i18n="home.lp.makers_label">Constructeurs</p>
+          <ol class="lp-ranks" id="lp-makers" aria-label="Constructeurs ayant le plus de fiches" data-i18n-aria="home.lp.makers_aria"></ol>
+          <p class="lp-tile__note" id="lp-makers-note"></p>
+        </div>
+        <div class="lp-tile lp-tile--decades">
+          <p class="lp-tile__label" data-i18n="home.lp.decades_label">Mise en service par décennie</p>
+          <ol class="lp-bars lp-bars--decades" id="lp-decades" aria-label="Nombre d'avions par décennie de mise en service, des années 1940 aux années 2020" data-i18n-aria="home.lp.decades_aria"></ol>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- UNE FICHE, TROIS GESTES -->
-  <section class="home-section home-steps" aria-labelledby="steps-title">
+  <!-- 2. Comparateur (données : /api/home, champ compare) -->
+  <section class="lp-section lp-compare" aria-labelledby="lp-compare-title">
     <div class="container">
-      <div class="section-header">
-        <span class="section-badge"><i class="fas fa-route"></i> <span data-i18n="home.landing.steps_badge">Mode d’emploi</span></span>
-        <h2 id="steps-title" data-i18n="home.landing.steps_title">Une fiche, trois gestes</h2>
-        <p data-i18n="home.landing.steps_desc">Du nom d’un avion à sa place dans l’histoire, en quelques secondes.</p>
+      <div class="lp-head">
+        <div>
+          <h2 id="lp-compare-title" data-i18n="home.lp.compare_title">Comparez deux avions</h2>
+          <p data-i18n="home.lp.compare_desc">Choisissez deux appareils : les barres reprennent les chiffres de leurs fiches.</p>
+        </div>
       </div>
-      <ol class="home-steps-list">
-        <li class="home-step">
-          <div class="home-step-visual" aria-hidden="true">
-            <div class="step-search">
-              <span class="step-search-field"><i class="fas fa-search"></i><span>mira</span><span class="step-caret"></span></span>
-              <span class="step-search-item is-active">Mirage III</span>
-              <span class="step-search-item">Mirage 2000</span>
-              <span class="step-search-item">Mirage F1</span>
-            </div>
-          </div>
-          <h3><span class="home-step-num">1</span><span data-i18n="home.landing.step1_title">Chercher</span></h3>
-          <p data-i18n="home.landing.step1_text">Quelques lettres suffisent, ou filtrez le hangar par pays, génération, mission ou conflit.</p>
-        </li>
-        <li class="home-step">
-          <div class="home-step-visual" aria-hidden="true">
-            <div class="step-sheet">
-              <span class="step-sheet-name">Rafale</span>
-              <span class="step-sheet-row"><span data-i18n="home.landing.step_v_speed">Vitesse max</span><strong>2 450 km/h</strong></span>
-              <span class="step-sheet-row"><span data-i18n="home.landing.step_v_first_flight">Premier vol</span><strong data-i18n="home.landing.step_v_date">4 juillet 1986</strong></span>
-              <span class="step-sheet-row"><span data-i18n="home.landing.step_v_wars">Conflits</span><strong>5</strong></span>
-            </div>
-          </div>
-          <h3><span class="home-step-num">2</span><span data-i18n="home.landing.step2_title">Lire</span></h3>
-          <p data-i18n="home.landing.step2_text">Caractéristiques, dates clés, récit, conflits et filiation, sur une seule page.</p>
-        </li>
-        <li class="home-step">
-          <div class="home-step-visual" aria-hidden="true">
-            <div class="step-compare">
-              <span class="step-compare-row"><span class="step-check"><i class="fas fa-check"></i></span>Rafale</span>
-              <span class="step-compare-row"><span class="step-check"><i class="fas fa-check"></i></span>F-22 Raptor</span>
-              <span class="step-compare-foot"><span data-i18n="home.landing.step_v_selected">2 sélectionnés</span><i class="fas fa-heart"></i></span>
-            </div>
-          </div>
-          <h3><span class="home-step-num">3</span><span data-i18n="home.landing.step3_title">Comparer et garder</span></h3>
-          <p data-i18n="home.landing.step3_text">Mettez trois appareils côte à côte, ou gardez-les en favoris avec un compte gratuit.</p>
-        </li>
-      </ol>
-      <a href="/hangar" class="hero-browse-link home-steps-cta">
-        <span data-i18n="home.landing.steps_cta">Ouvrir le hangar</span>
-        <i class="fas fa-arrow-right" aria-hidden="true"></i>
-      </a>
+      <div class="lp-vs" id="lp-vs">
+        <div class="lp-vs__pick">
+          <div class="lp-select"><select id="lp-vs-a" aria-label="Premier avion" data-i18n-aria="home.lp.compare_first"></select></div>
+          <span class="lp-vs__versus" aria-hidden="true">vs</span>
+          <div class="lp-select"><select id="lp-vs-b" aria-label="Second avion" data-i18n-aria="home.lp.compare_second"></select></div>
+        </div>
+        <div class="lp-vs__rows" id="lp-vs-rows" aria-live="polite">
+          <div class="lp-vs__row" data-metric="mach"><span class="lp-vs__val lp-vs__val--a"></span><span class="lp-vs__track lp-vs__track--a"><span class="lp-vs__bar"></span></span><span class="lp-vs__label" data-i18n="home.lp.m_speed">Vitesse maximale</span><span class="lp-vs__track lp-vs__track--b"><span class="lp-vs__bar"></span></span><span class="lp-vs__val lp-vs__val--b"></span></div>
+          <div class="lp-vs__row" data-metric="combat_radius"><span class="lp-vs__val lp-vs__val--a"></span><span class="lp-vs__track lp-vs__track--a"><span class="lp-vs__bar"></span></span><span class="lp-vs__label" data-i18n="home.lp.m_radius">Rayon de combat</span><span class="lp-vs__track lp-vs__track--b"><span class="lp-vs__bar"></span></span><span class="lp-vs__val lp-vs__val--b"></span></div>
+          <div class="lp-vs__row" data-metric="thrust_total"><span class="lp-vs__val lp-vs__val--a"></span><span class="lp-vs__track lp-vs__track--a"><span class="lp-vs__bar"></span></span><span class="lp-vs__label" data-i18n="home.lp.m_thrust">Poussée totale, avec PC</span><span class="lp-vs__track lp-vs__track--b"><span class="lp-vs__bar"></span></span><span class="lp-vs__val lp-vs__val--b"></span></div>
+          <div class="lp-vs__row" data-metric="mtow_t"><span class="lp-vs__val lp-vs__val--a"></span><span class="lp-vs__track lp-vs__track--a"><span class="lp-vs__bar"></span></span><span class="lp-vs__label" data-i18n="home.lp.m_mtow">Masse maximale au décollage</span><span class="lp-vs__track lp-vs__track--b"><span class="lp-vs__bar"></span></span><span class="lp-vs__val lp-vs__val--b"></span></div>
+          <div class="lp-vs__row" data-metric="ceiling"><span class="lp-vs__val lp-vs__val--a"></span><span class="lp-vs__track lp-vs__track--a"><span class="lp-vs__bar"></span></span><span class="lp-vs__label" data-i18n="home.lp.m_ceiling">Plafond</span><span class="lp-vs__track lp-vs__track--b"><span class="lp-vs__bar"></span></span><span class="lp-vs__val lp-vs__val--b"></span></div>
+          <div class="lp-vs__row" data-metric="units_built"><span class="lp-vs__val lp-vs__val--a"></span><span class="lp-vs__track lp-vs__track--a"><span class="lp-vs__bar"></span></span><span class="lp-vs__label" data-i18n="home.lp.m_units">Exemplaires construits</span><span class="lp-vs__track lp-vs__track--b"><span class="lp-vs__bar"></span></span><span class="lp-vs__val lp-vs__val--b"></span></div>
+        </div>
+        <div class="lp-vs__foot">
+          <a class="lp-vs__link" id="lp-vs-link-a" href="/hangar">Fiche du premier avion</a>
+          <a class="btn btn-primary" id="lp-vs-hangar" href="/hangar"><span data-i18n="home.lp.compare_cta">Comparer dans le hangar</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="lp-vs__link" id="lp-vs-link-b" href="/hangar">Fiche du second avion</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- PAR TYPE DE MISSION -->
-  <section class="home-section home-section-missions" aria-labelledby="missions-title">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge"><i class="fas fa-tags"></i> <span data-i18n="home.landing.types_badge">Par mission</span></span>
-        <h2 id="missions-title" data-i18n="home.landing.types_title">Pas seulement des chasseurs</h2>
-        <p data-i18n="home.landing.types_desc">Transport, ravitaillement, patrouille maritime, écoles de pilotage, drones et prototypes : tout ce qui a volé sous un uniforme.</p>
+  <!-- 3. Mur de photos (données : /api/home, champ wall) -->
+  <section class="lp-section lp-wall" aria-labelledby="lp-wall-title">
+    <div class="container lp-head">
+      <div>
+        <h2 id="lp-wall-title" data-i18n="home.lp.wall_title">Une photo par fiche, avec son auteur</h2>
+        <p data-i18n="home.lp.wall_desc">Les photos viennent pour la plupart de Wikimedia Commons. L’auteur et la licence de chacune figurent sous l’image, sur sa fiche.</p>
       </div>
-      <div class="mission-families" id="mission-families"></div>
-      <p class="missions-status" id="missions-status" role="status"></p>
+      <a class="btn btn-secondary" href="/credits" data-i18n="home.lp.wall_credits">Crédits photo</a>
     </div>
+    <div class="lp-wall__rows" id="lp-wall"></div>
   </section>
 
-  <!-- CARTE DES NATIONS DE CONCEPTION -->
-  <section class="nations-map-section" id="nations-map-section" aria-labelledby="nations-map-title">
+  <!-- 4. Carte des nations (js/nations-map.js, inchangé) -->
+  <section class="lp-section lp-nations" id="nations-map-section" aria-labelledby="nations-map-title">
     <div class="container">
-      <div class="section-header light">
-        <span class="section-badge"><i class="fas fa-globe"></i> <span data-i18n="home.nations_map_badge">Géographie</span></span>
-        <h2 id="nations-map-title" data-i18n="home.nations_map_title">Qui construit quoi</h2>
-        <p data-i18n="home.nations_map_desc">Chaque nation qui a conçu un appareil du catalogue depuis 1945. Cliquez sur un pays pour ouvrir le hangar filtré.</p>
+      <div class="lp-head">
+        <div>
+          <h2 id="nations-map-title" data-i18n="home.nations_map_title">Qui construit quoi</h2>
+          <p data-i18n="home.nations_map_desc">Chaque nation qui a conçu un appareil du catalogue depuis 1945. Cliquez sur un pays pour ouvrir le hangar filtré.</p>
+        </div>
       </div>
       <div class="nations-map-frame">
         <div class="nations-map-canvas" id="nations-map-canvas"></div>
@@ -298,56 +217,32 @@
     </div>
   </section>
 
-  <!-- DEVINE L'AVION — js/home/hero-quiz.js -->
-  <section class="home-section home-quiz" aria-labelledby="quiz-title">
+  <!-- 5. Frise des conflits (données : /api/home, champ wars) -->
+  <section class="lp-section lp-frise" aria-labelledby="lp-frise-title">
     <div class="container">
-      <div class="section-header">
-        <span class="section-badge"><i class="fas fa-question-circle"></i> <span data-i18n="home.landing.quiz_badge">Jeu du jour</span></span>
-        <h2 id="quiz-title" data-i18n="home.landing.quiz_title">Devine l’avion</h2>
-        <p data-i18n="home.landing.quiz_desc">Une photo floutée, trois noms. Le même appareil pour tout le monde aujourd’hui.</p>
+      <div class="lp-head">
+        <div>
+          <h2 id="lp-frise-title"><span data-i18n="home.lp.frise_title_a">Les</span> <span data-stat="wars">61</span> <span data-i18n="home.lp.frise_title_b">conflits, de 1945 à aujourd’hui</span></h2>
+          <p data-i18n="home.lp.frise_desc">Chaque barre couvre la durée d’un conflit. Survolez-la pour le détail, cliquez pour ouvrir sa page.</p>
+        </div>
+        <a class="btn btn-secondary" href="/conflits" data-i18n="home.lp.frise_all">Tous les conflits</a>
       </div>
-      <article class="hero-aside-card hero-quiz-card" id="hero-quiz-card">
-        <header class="hero-aside-header">
-          <span class="hero-aside-label">
-            <i class="fas fa-question-circle" aria-hidden="true"></i>
-            <span data-i18n="home.hero_quiz_label">Devine l’avion</span>
-          </span>
-          <span class="hero-aside-tag" id="hero-quiz-daily-tag" data-i18n="home.hero_quiz_daily_tag" hidden>Du jour</span>
-          <button type="button" class="hero-aside-reroll" id="hero-quiz-reroll" aria-label="Changer d'avion" data-i18n-aria="home.hero_quiz_reroll_aria">
-            <i class="fas fa-sync-alt" aria-hidden="true"></i>
-          </button>
-        </header>
-        <div class="hero-quiz-stage">
-          <!-- <picture> : applySourcesTo() y pose les srcset AVIF / WebP de
-               l'appareil du jour. Pas de photo initiale (pixel transparent) :
-               elle était téléchargée pour rien avant d'être remplacée. -->
-          <picture class="hero-quiz-picture"><source type="image/avif" srcset=""><source type="image/webp" srcset=""><img class="hero-quiz-image" id="hero-quiz-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Silhouette à deviner" data-i18n-alt="home.hero_quiz_image_alt" width="640" height="280" loading="lazy" decoding="async"></picture>
-          <span class="hero-quiz-badge" id="hero-quiz-badge" aria-hidden="true">?</span>
+      <div class="lp-frise__scroll">
+        <div class="lp-frise__chart" id="lp-frise">
+          <ol class="lp-frise__axis" aria-hidden="true"></ol>
+          <ol class="lp-frise__lanes" aria-label="Conflits par date" data-i18n-aria="home.lp.frise_aria"></ol>
+          <div class="lp-frise__tip" role="tooltip" hidden></div>
         </div>
-        <div class="hero-quiz-options" id="hero-quiz-options" role="group" aria-label="Trois propositions de réponse" data-i18n-aria="home.hero_quiz_options_aria">
-          <button type="button" class="hero-quiz-option">—</button>
-          <button type="button" class="hero-quiz-option">—</button>
-          <button type="button" class="hero-quiz-option">—</button>
-        </div>
-        <a href="#" class="hero-aside-link hero-quiz-link" id="hero-quiz-link" hidden>
-          <span id="hero-quiz-link-label" data-i18n="home.hero_quiz_link_default">Voir la fiche</span>
-          <i class="fas fa-arrow-right" aria-hidden="true"></i>
-        </a>
-      </article>
+      </div>
     </div>
   </section>
 
-  <!-- FIN -->
-  <section class="home-end" aria-labelledby="home-end-title">
-    <div class="container home-end-inner">
-      <span class="section-badge"><i class="fas fa-heart" aria-hidden="true"></i> <span data-i18n="home.landing.end_badge">Votre collection</span></span>
-      <h2 id="home-end-title" data-i18n-html="home.landing.end_title">Gardez vos appareils<br>sous la main</h2>
-      <p id="home-end-text" data-i18n="home.landing.end_text">Un compte gratuit suffit pour mettre des fiches en favoris et les retrouver sur tous vos écrans.</p>
-      <div class="home-end-favs" id="home-end-favs" hidden></div>
-      <div class="home-end-actions" id="home-end-actions">
-        <a href="/login" class="btn btn-primary btn-large"><i class="fas fa-user-plus" aria-hidden="true"></i><span data-i18n="home.landing.end_create">Créer un compte</span></a>
-        <a href="/hangar" class="btn btn-ghost btn-large"><i class="fas fa-plane-departure" aria-hidden="true"></i><span data-i18n="home.landing.end_hangar">Explorer le hangar</span></a>
-      </div>
+  <!-- Appel final -->
+  <section class="lp-close" aria-labelledby="lp-close-title">
+    <div class="container">
+      <h2 id="lp-close-title"><span data-stat="airplanes">830</span> <span data-i18n="home.lp.close_title">fiches, ouvertes à tous</span></h2>
+      <p data-i18n="home.lp.close_text">Sans compte pour lire, en français et en anglais.</p>
+      <a class="btn btn-primary lp-close__btn" href="/hangar"><span data-i18n="home.lp.open_catalogue">Ouvrir le catalogue</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </section>
   </main>

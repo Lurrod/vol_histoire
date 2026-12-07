@@ -48,13 +48,13 @@
         : t('onboarding.welcome_title', 'Bienvenue à bord.'),
       text: t('onboarding.welcome_text', 'Une visite de trente secondes pour prendre vos repères. Vous pouvez la passer à tout moment.'),
     };
-    var search = {
-      id: 'search',
-      target: '#hero-search',
-      title: t('onboarding.search_title', 'Cherchez un appareil'),
-      text: t('onboarding.search_text', 'Un nom, un pays, un constructeur : les suggestions arrivent dès les premières lettres.'),
+    var catalogue = {
+      id: 'catalogue',
+      target: '.lp-hero .btn-primary',
+      title: t('onboarding.catalogue_title', 'Ouvrez le catalogue'),
+      text: t('onboarding.catalogue_text', 'Toutes les fiches, avec la recherche et les filtres par pays, génération, type ou conflit.'),
     };
-    var steps = [welcome, search, {
+    var steps = [welcome, catalogue, {
       id: 'menu',
       target: '.hamburger',
       title: t('onboarding.menu_title', 'Le menu'),

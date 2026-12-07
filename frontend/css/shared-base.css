@@ -123,7 +123,8 @@ main[tabindex="-1"]:focus { outline: none; }
   body.page-legal,
   body.page-settings,
   body.page-hangar,
-  body.page-login {
+  body.page-login,
+  body.page-home {
     background: var(--night);
   }
 
@@ -138,7 +139,9 @@ main[tabindex="-1"]:focus { outline: none; }
   body.page-hangar::before,
   body.page-hangar::after,
   body.page-login::before,
-  body.page-login::after {
+  body.page-login::after,
+  body.page-home::before,
+  body.page-home::after {
     content: "";
     position: fixed;
     inset: 0;
@@ -151,7 +154,8 @@ main[tabindex="-1"]:focus { outline: none; }
   body.page-legal::before,
   body.page-settings::before,
   body.page-hangar::before,
-  body.page-login::before {
+  body.page-login::before,
+  body.page-home::before {
     background-image: url('/assets/airplanes/f4-phantom-2.jpg');
     background-image: image-set(
       url('/assets/airplanes/f4-phantom-2.avif') type('image/avif'),
@@ -172,7 +176,8 @@ main[tabindex="-1"]:focus { outline: none; }
   body.page-legal::after,
   body.page-settings::after,
   body.page-hangar::after,
-  body.page-login::after {
+  body.page-login::after,
+  body.page-home::after {
     background-image:
       linear-gradient(var(--white-a015) 1px, transparent 1px),
       linear-gradient(90deg, var(--white-a015) 1px, transparent 1px),

@@ -1,94 +1,87 @@
 // e2e/tests/home-landing.spec.js
 //
-// Accueil v4.10.0 : la page montre le catalogue au lieu de décrire le site.
-// On vérifie ce que le visiteur fait réellement — chercher un appareil par
-// les premières lettres de son nom, entrer par une génération ou une mission —
-// sans dépendre du nombre de fiches (la CI n'en sème que cinq, la prod 383).
+// Accueil v4.36.0 : hero, catalogue en un coup d'œil, comparateur, mur de
+// photos, carte des nations, frise des conflits, appel final. Les données
+// viennent de /api/home et /api/stats. La CI ne sème que cinq fiches (Rafale,
+// F-22, Su-27, Mirage 2000, F-35) et deux conflits (Golfe, Libye) : aucune
+// assertion ne dépend du catalogue de production.
 const { test, expect } = require('../helpers/fixtures');
 
-test.describe('Accueil — recherche du hero', () => {
-  test('les premières lettres suffisent, la flèche puis Entrée ouvrent la fiche', async ({ page }) => {
+test.describe('Accueil — hero et chiffres', () => {
+  test('le hero mène au catalogue et à la chronologie', async ({ page }) => {
     await page.goto('/');
-    const input = page.locator('#hero-search-input');
-    await input.fill('raf');
-
-    const option = page.locator('#hero-suggest [role="option"]').first();
-    await expect(option).toContainText('Rafale', { timeout: 10000 });
-    await expect(input).toHaveAttribute('aria-expanded', 'true');
-
-    await input.press('ArrowDown');
-    await expect(input).toHaveAttribute('aria-activedescendant', 'hero-suggest-opt-0');
-    await input.press('Enter');
-    await page.waitForURL(/\/details\/rafale-\d+/, { timeout: 10000 });
+    const hero = page.locator('.lp-hero');
+    await expect(hero.locator('h1')).toHaveText('Encyclopédie de l’aviation militaire');
+    await expect(hero.locator('a[href="/hangar"]')).toBeVisible();
+    await expect(hero.locator('a[href="/timeline"]')).toBeVisible();
   });
 
-  test('Entrée sans suggestion choisie ouvre le hangar filtré', async ({ page }) => {
+  test('les chiffres du texte viennent de l\'API, pas du HTML', async ({ page }) => {
     await page.goto('/');
-    const input = page.locator('#hero-search-input');
-    await input.fill('Rafale');
-    await input.press('Enter');
-    await page.waitForURL(/\/hangar\?q=Rafale/, { timeout: 10000 });
+    const stats = await (await page.request.get('/api/stats')).json();
+    const first = page.locator('.lp-hero [data-stat="airplanes"]');
+    await expect(first).toHaveText(String(stats.airplanes), { timeout: 10000 });
+    // Le compteur odomètre ne tourne qu'une fois sa tuile à l'écran ; le
+    // nombre lisible est dans son .sr-only (les colonnes sont aria-hidden).
+    const count = page.locator('#lp-count');
+    await count.scrollIntoViewIfNeeded();
+    await expect(count.locator('.sr-only')).toHaveText(String(stats.airplanes), { timeout: 10000 });
   });
 
-  test('Échap ferme la liste de suggestions', async ({ page }) => {
+  test('le bento range les fiches par génération et par constructeur', async ({ page }) => {
     await page.goto('/');
-    const input = page.locator('#hero-search-input');
-    const panel = page.locator('#hero-suggest-panel');
-    // « mir » : Mirage 2000 est semé en CI. Une saisie sans correspondance
-    // masquerait le listbox (seul le message du panneau resterait visible).
-    await input.fill('mir');
-    await expect(panel).toBeVisible({ timeout: 10000 });
-    await expect(page.locator('#hero-suggest [role="option"]').first()).toContainText('Mirage');
-    await input.press('Escape');
-    await expect(panel).toBeHidden();
-  });
-
-  test('sans correspondance, le panneau annonce qu\'aucun appareil ne correspond', async ({ page }) => {
-    await page.goto('/');
-    await page.locator('#hero-search-input').fill('zzzz');
-    await expect(page.locator('#hero-suggest-panel .hero-suggest-empty')).toBeVisible({ timeout: 10000 });
-    await expect(page.locator('#hero-suggest')).toBeHidden();
+    const home = await (await page.request.get('/api/home')).json();
+    expect(home.generations.length).toBeGreaterThan(0);
+    await expect(page.locator('#lp-gens li')).toHaveCount(home.generations.length, { timeout: 10000 });
+    await expect(page.locator('#lp-makers li').first()).toBeVisible({ timeout: 10000 });
   });
 });
 
-test.describe('Accueil — entrées par génération et par mission', () => {
-  test('cinq tuiles de génération, chacune vers le hangar filtré', async ({ page }) => {
+test.describe('Accueil — comparateur', () => {
+  test('deux appareils choisis, barres et lien vers le hangar', async ({ page }) => {
     await page.goto('/');
-    const tiles = page.locator('.gen-tile');
-    await expect(tiles).toHaveCount(5);
-    for (let n = 1; n <= 5; n++) {
-      await expect(tiles.nth(n - 1)).toHaveAttribute('href', `/hangar?gen=${n}`);
-    }
-    // La 4e génération est semée en CI (Rafale, Su-27, Mirage 2000) : son
-    // compteur vient de l'API, pas du HTML.
-    await expect(page.locator('[data-gen-count="4"]')).toHaveText(/^\d+ fiches?$/, { timeout: 10000 });
+    const selA = page.locator('#lp-vs-a');
+    const selB = page.locator('#lp-vs-b');
+    await expect.poll(() => selA.locator('option').count(), { timeout: 10000 }).toBeGreaterThan(1);
+
+    const a = await selA.inputValue();
+    const b = await selB.inputValue();
+    expect(a).not.toBe(b);
+    await expect(page.locator('#lp-vs-hangar')).toHaveAttribute('href', `/hangar?compare=${a},${b}`);
+    await expect(page.locator('#lp-vs-link-a')).toHaveAttribute('href', /^\/details\//);
   });
 
-  test('les types de mission sont rangés en familles et mènent au hangar', async ({ page }) => {
+  test('changer d\'appareil met à jour le lien de comparaison', async ({ page }) => {
     await page.goto('/');
-    const family = page.locator('.mission-family').first();
-    await expect(family).toBeVisible({ timeout: 10000 });
-    const link = family.locator('.mission-type').first();
-    await expect(link).toHaveAttribute('href', /^\/hangar\?type=/);
-    await link.click();
-    await page.waitForURL(/\/hangar\?type=/, { timeout: 10000 });
+    const selA = page.locator('#lp-vs-a');
+    await expect.poll(() => selA.locator('option').count(), { timeout: 10000 }).toBeGreaterThan(2);
+    const b = await page.locator('#lp-vs-b').inputValue();
+    const values = await selA.locator('option').evaluateAll((opts) => opts.map((o) => o.value));
+    const other = values.find((v) => v !== b && v !== values[0]) || values[0];
+    // Le <select> est amélioré par VH.customSelect : on passe par le natif.
+    await selA.selectOption(other, { force: true });
+    await expect(page.locator('#lp-vs-hangar')).toHaveAttribute('href', `/hangar?compare=${other},${b}`);
   });
 });
 
-test.describe('Accueil — fin de page et langue', () => {
-  test('un visiteur anonyme est invité à créer un compte', async ({ page }) => {
+test.describe('Accueil — frise des conflits', () => {
+  test('chaque barre ouvre la page de son conflit', async ({ page }) => {
     await page.goto('/');
-    const actions = page.locator('#home-end-actions');
-    await expect(actions.locator('a[href="/login"]')).toBeVisible();
-    await expect(page.locator('#home-end-favs')).toBeHidden();
+    const bar = page.locator('#lp-frise .lp-frise__bar').first();
+    await expect(bar).toHaveAttribute('href', /^\/conflits\/[a-z0-9-]+$/, { timeout: 10000 });
+  });
+});
+
+test.describe('Accueil — langue et appel final', () => {
+  test('l\'appel final mène au catalogue', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.locator('.lp-close a[href="/hangar"]')).toBeVisible();
   });
 
   test('la page est traduite en anglais, sections dynamiques comprises', async ({ page }) => {
-    await page.addInitScript(() => window.localStorage.setItem('vol-histoire-lang', 'en'));
-    await page.goto('/');
-    await expect(page.locator('#gen-title')).toHaveText('Eighty years in five steps');
-    await expect(page.locator('#missions-title')).toHaveText('Not just fighters');
-    await expect(page.locator('[data-gen-count="4"]')).toHaveText(/^\d+ aircraft$/, { timeout: 10000 });
-    await expect(page.locator('.mission-family-title').first()).toContainText('Combat');
+    await page.goto('/?lang=en');
+    await expect(page.locator('#lp-hero-title')).toHaveText('Encyclopedia of military aviation');
+    await expect(page.locator('#lp-compare-title')).toHaveText('Compare two aircraft');
+    await expect(page.locator('#lp-vs-link-a')).not.toHaveText(/Fiche/, { timeout: 10000 });
   });
 });

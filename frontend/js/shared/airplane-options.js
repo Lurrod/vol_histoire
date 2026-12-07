@@ -6,7 +6,7 @@
  * 100 premiers identifiants. Sur la fiche, un successeur absent de la liste
  * retombait sur « — » et l'enregistrement effaçait la filiation en silence
  * (JS-001). On lit donc `total` sur la première page et on charge les
- * suivantes en parallèle, comme home/search-suggest.js. */
+ * suivantes en parallèle. */
 (function () {
   window.VH = window.VH || {};
   window.VH.shared = window.VH.shared || {};

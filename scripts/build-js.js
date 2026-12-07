@@ -63,17 +63,11 @@ const BUNDLES = {
 
   // Pages principales
   'home.min.js': [
-    'home/hero-daily.js',
-    'home/text.js',
-    'home/search-suggest.js',
-    'home/landing.js',
-    'home/hero-helpers.js',
-    'home/hero-data.js',
-    'home/hero-today.js',
-    'home/hero-quiz.js',
-    'home/hero-stats.js',
-    'home/page-effects.js',
-    'shared/photo-credit.js',
+    'home/home-data.js',
+    'home/bento.js',
+    'home/versus.js',
+    'home/wall.js',
+    'home/frise.js',
     'script.js',
     'onboarding.js',
     'nations-map.js',
