@@ -25,6 +25,11 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 - L'appareil du jour, le quiz, la recherche placée en haut de l'accueil et les entrées par mission
   quittent la page d'accueil. La recherche et tous les filtres restent dans le hangar.
 
+### Security
+
+- Mise à jour du composant qui nettoie les textes avant leur affichage, après la publication d'une faille
+  le concernant.
+
 ## [4.35.1] - 2026-12-01
 
 ### Changed
