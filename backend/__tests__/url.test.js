@@ -76,6 +76,20 @@ describe('idFromSlug', () => {
   test('prend uniquement les chiffres finaux', () => {
     // "f-22-raptor-30" → 30 (pas 22 et pas 2230)
     expect(idFromSlug('f-22-raptor-30')).toBe(30);
+    // Chiffres finaux sans tiret : même lecture qu'avant
+    expect(idFromSlug('x29')).toBe(29);
+    expect(idFromSlug('airbus-a400m')).toBe(null);
+  });
+
+  // Audit run-2 : /-?(\d+)$/ était quadratique sur une longue suite de
+  // chiffres suivie d'un autre caractère (80-100 ms pour 8 000 chiffres sur
+  // une route anonyme sans limiteur). La lecture doit rester linéaire.
+  test('temps linéaire sur une longue suite de chiffres', () => {
+    const hostile = '1'.repeat(16000) + 'x';
+    const t0 = process.hrtime.bigint();
+    expect(idFromSlug(hostile)).toBe(null);
+    const ms = Number(process.hrtime.bigint() - t0) / 1e6;
+    expect(ms).toBeLessThan(20);
   });
 });
 

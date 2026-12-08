@@ -179,41 +179,38 @@ module.exports = function createAuthRouter(getPool, { registerLimiter, loginLimi
 
     const userData = await usersRepo.findForLogin(getPool(), email);
 
+    // Verrou par compte : l'essai est compté AVANT bcrypt, en une requête
+    // atomique qui refuse si le compte est verrouillé à cet instant (voir
+    // usersRepo.reserveLoginAttempt). Compter après coup laissait une rafale
+    // de tentatives concurrentes être évaluée bien au-delà du plafond.
+    const reserved = userData
+      ? await usersRepo.reserveLoginAttempt(getPool(), userData.id, {
+        maxAttempts: LOCKOUT_MAX_ATTEMPTS, lockMinutes: LOCKOUT_DURATION_MIN,
+      })
+      : false;
+
     // Anti timing-attack : bcrypt.compare est toujours exécuté, même si
-    // l'utilisateur n'existe pas, pour garantir un temps de réponse constant.
+    // l'utilisateur n'existe pas ou que le compte est verrouillé, pour
+    // garantir un temps de réponse constant. Le résultat d'un essai non
+    // réservé est ignoré.
     const DUMMY_HASH = '$2a$12$mPEeg.GN9eKdtN4Hd23tve9R3aTnsNjlXIz9.tO5hM2ZU1EPP3BvC';
     const storedHash = userData ? userData.password : DUMMY_HASH;
     const validPassword = await bcrypt.compare(password, storedHash);
 
-    // Compte verrouillé : message générique pour ne pas leaker l'existence
-    // d'un compte (user enumeration). Même status/message qu'un mdp incorrect
-    // côté client, mais on log le blocage côté serveur.
-    if (userData && userData.locked_until && new Date(userData.locked_until) > new Date()) {
+    // Compte inconnu, verrouillé, mot de passe faux ou compte NON ACTIVÉ :
+    // même 400 générique (pas d'énumération des comptes). Un 403
+    // EMAIL_NOT_VERIFIED, même réservé au bon mot de passe, était un oracle
+    // combiné à l'inscription : s'inscrire sur une adresse avec P puis se
+    // connecter avec P répondait 403 si l'adresse était libre (le compte venait
+    // d'être créé avec P), 400 si elle existait déjà. Le mot de passe actif se
+    // choisit de toute façon à l'activation (/auth/verify-email). L'échec est
+    // déjà compté par la réserve.
+    if (!reserved || !validPassword || !userData.email_verified) {
       return res.status(400).json({ message: 'Email ou mot de passe incorrect' });
     }
 
-    // Compte inconnu, mot de passe faux ou compte NON ACTIVÉ : même 400
-    // générique. Un 403 EMAIL_NOT_VERIFIED, même réservé au bon mot de passe,
-    // était un oracle combiné à l'inscription : s'inscrire sur une adresse avec
-    // P puis se connecter avec P répondait 403 si l'adresse était libre (le
-    // compte venait d'être créé avec P), 400 si elle existait déjà. Le mot de
-    // passe actif se choisit de toute façon à l'activation (/auth/verify-email).
-    if (!userData || !validPassword || !userData.email_verified) {
-      // Incrément du compteur d'échecs si le compte existe et que le mot de
-      // passe est faux (atomique en SQL, voir usersRepo.recordFailedLogin).
-      // Au seuil : verrouillage du compte pour LOCKOUT_DURATION_MIN minutes.
-      if (userData && !validPassword) {
-        await usersRepo.recordFailedLogin(getPool(), userData.id, {
-          maxAttempts: LOCKOUT_MAX_ATTEMPTS, lockMinutes: LOCKOUT_DURATION_MIN,
-        });
-      }
-      return res.status(400).json({ message: 'Email ou mot de passe incorrect' });
-    }
-
-    // Login réussi : reset compteur + lockout
-    if (userData.failed_login_count > 0 || userData.locked_until) {
-      await usersRepo.resetFailedLogins(getPool(), userData.id);
-    }
+    // Login réussi : l'essai réservé n'était pas un échec, compteur remis à zéro.
+    await usersRepo.resetFailedLogins(getPool(), userData.id);
 
     const accessToken = generateAccessToken(userData);
     // « Se souvenir de moi » (CONT-002) : absent = persistant (clients de l'API).
@@ -276,8 +273,14 @@ module.exports = function createAuthRouter(getPool, { registerLimiter, loginLimi
       const { token: newRefreshToken, jti: newJti } = generateRefreshToken(user, { persistent });
 
       try {
-        await rotateRefreshToken(decoded.jti, newJti, user.id);
+        await rotateRefreshToken(decoded.jti, newJti, user.id, user.token_version);
       } catch (rotationError) {
+        // Sessions révoquées pendant la rotation (changement de mot de passe,
+        // déconnexion partout…) : refus simple, l'ancien jeton est déjà révoqué.
+        if (rotationError.code === 'REFRESH_STALE') {
+          clearRefreshCookie(res);
+          return res.status(401).json({ message: 'Refresh token révoqué ou invalide', code: 'REFRESH_REVOKED' });
+        }
         // Replay détecté : un attaquant tente de réutiliser un ancien token.
         // Défense en profondeur : on révoque TOUTES les sessions de l'user.
         if (rotationError.code === 'REFRESH_REPLAY') {
@@ -405,6 +408,9 @@ module.exports = function createAuthRouter(getPool, { registerLimiter, loginLimi
         if (!result.ok || !result.new_email) return null;
         await usersRepo.applyEmailChange(client, userId, result.new_email);
         await refreshTokensRepo.revokeAllForUser(client, userId);
+        // Un code de réinitialisation envoyé à l'ancienne adresse ne doit plus
+        // ouvrir le compte.
+        await emailTokensRepo.closeAllOpen(client, userId);
         return result.new_email;
       });
       if (!newEmail) return res.status(400).json(INVALID_CODE);

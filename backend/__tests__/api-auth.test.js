@@ -105,6 +105,8 @@ describe('POST /api/login', () => {
       const hashedPwd = await bcrypt.hash('password123', 4);
       mockPool.query
         .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', password: hashedPwd, role_id: 1, email_verified: true }] })
+        .mockResolvedValueOnce({ rows: [{ id: 1 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
+        .mockResolvedValueOnce({ rows: [] }) // resetFailedLogins (réussite)
         .mockResolvedValueOnce({ rows: [] });
       return request(app).post('/api/login').send({ email: 'admin@test.com', password: 'password123', ...body });
     };
@@ -134,6 +136,7 @@ describe('POST /api/login', () => {
       mockPool.query
         .mockResolvedValueOnce({ rows: [{ user_id: 1, revoked: false, rotated_at: null, live: true }] })
         .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', role_id: 1, token_version: 0 }] })
+        .mockResolvedValueOnce({ rows: [{ token_version: 0 }] }) // rotateRefreshToken : verrou users (FOR SHARE)
         .mockResolvedValueOnce({ rows: [], rowCount: 1 })
         .mockResolvedValueOnce({ rows: [] });
       const res = await request(app).post('/api/refresh').set('Cookie', `refreshToken=${token}`);
@@ -150,6 +153,8 @@ describe('POST /api/login', () => {
       .mockResolvedValueOnce({
         rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', password: hashedPwd, role_id: 1, email_verified: true }],
       })
+      .mockResolvedValueOnce({ rows: [{ id: 1 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
+      .mockResolvedValueOnce({ rows: [] }) // resetFailedLogins (réussite)
       .mockResolvedValueOnce({ rows: [] }); // INSERT INTO refresh_tokens (storeRefreshToken)
 
     const res = await request(app).post('/api/login').send({
@@ -193,7 +198,7 @@ describe('POST /api/login', () => {
     const hashedPwd = await bcrypt.hash('correctpassword', 10);
     mockPool.query.mockResolvedValueOnce({
       rows: [{ id: 1, name: 'Test', email: 'test@test.com', password: hashedPwd, role_id: 3 }],
-    });
+    }).mockResolvedValueOnce({ rows: [{ id: 1 }], rowCount: 1 }); // reserveLoginAttempt
 
     const res = await request(app).post('/api/login').send({
       email: 'test@test.com',
@@ -226,7 +231,7 @@ describe('POST /api/login', () => {
     const hashedPwd = await bcrypt.hash('Password123', 10);
     mockPool.query.mockResolvedValueOnce({
       rows: [{ id: 5, name: 'Jean', email: 'jean@test.com', password: hashedPwd, role_id: 3, email_verified: false, failed_login_count: 0 }],
-    });
+    }).mockResolvedValueOnce({ rows: [{ id: 5 }], rowCount: 1 }); // reserveLoginAttempt
     const unverified = await request(app).post('/api/login').send({ email: 'jean@test.com', password: 'Password123' });
 
     mockPool.query.mockResolvedValueOnce({ rows: [] });
@@ -236,8 +241,11 @@ describe('POST /api/login', () => {
     expect(unverified.body).toEqual(unknown.body);
     expect(unverified.body.code).toBeUndefined();
     expect(unverified.headers['set-cookie']).toBeUndefined();
-    // Bon mot de passe : ce n'est pas un échec à compter vers le verrou
-    expect(mockPool.query).toHaveBeenCalledTimes(2);
+    // L'essai est compté avant bcrypt, comme tout essai sur un compte existant
+    // (le mot de passe d'un compte non activé n'est connu de personne) ; aucune
+    // remise à zéro, aucune session.
+    expect(mockPool.query).toHaveBeenCalledTimes(3);
+    expect(mockPool.query.mock.calls.some(c => /failed_login_count = 0/.test(c[0]))).toBe(false);
   });
 
   test('400 générique — compte non activé et mauvais mot de passe : échec compté', async () => {
@@ -372,6 +380,7 @@ describe('POST /api/refresh', () => {
       .mockResolvedValueOnce({                                 // SELECT user
         rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', role_id: 1 }],
       })
+      .mockResolvedValueOnce({ rows: [{ token_version: 0 }] }) // rotateRefreshToken : verrou users (FOR SHARE)
       .mockResolvedValueOnce({ rows: [], rowCount: 1 })         // rotateRefreshToken: UPDATE (revoke)
       .mockResolvedValueOnce({ rows: [] });                    // rotateRefreshToken: INSERT (store)
 
@@ -462,6 +471,7 @@ describe('POST /api/refresh', () => {
       .mockResolvedValueOnce({                                 // SELECT user (données modifiées)
         rows: [{ id: 1, name: 'Admin Renamed', email: 'new@test.com', role_id: 2 }],
       })
+      .mockResolvedValueOnce({ rows: [{ token_version: 0 }] }) // rotateRefreshToken : verrou users (FOR SHARE)
       .mockResolvedValueOnce({ rows: [], rowCount: 1 })         // rotateRefreshToken: UPDATE
       .mockResolvedValueOnce({ rows: [] });                    // rotateRefreshToken: INSERT
 
@@ -479,6 +489,7 @@ describe('POST /api/refresh', () => {
   test('401 REFRESH_REPLAY — jeton déjà rotaté rejoué → toutes les sessions révoquées', async () => {
     mockPool.query
       .mockResolvedValueOnce({ rows: [{ user_id: 1, revoked: true, rotated_at: new Date(), live: true }] }) // état : rotaté
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [], rowCount: 2 })        // revokeAllForUser
       .mockResolvedValueOnce({ rows: [{ token_version: 1 }] }); // bumpTokenVersion (SEC-002)
 
@@ -517,7 +528,9 @@ describe('POST /api/refresh', () => {
     mockPool.query
       .mockResolvedValueOnce(TOKEN_ROW_VALID)                  // état : valide (l'autre requête n'a pas encore commité)
       .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', role_id: 1, token_version: 0 }] })
+      .mockResolvedValueOnce({ rows: [{ token_version: 0 }] }) // rotateRefreshToken : verrou users (FOR SHARE)
       .mockResolvedValueOnce({ rows: [], rowCount: 0 })         // rotateRefreshToken: UPDATE ne révoque rien
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })                     // revokeAllForUser
       .mockResolvedValueOnce({ rows: [{ token_version: 1 }] }); // bumpTokenVersion (SEC-002)
 
@@ -543,6 +556,7 @@ describe('POST /api/refresh', () => {
     test('jeton rotaté rejoué, base indisponible → 401 REFRESH_REPLAY et logger.error', async () => {
       mockPool.query
         .mockResolvedValueOnce({ rows: [{ user_id: 1, revoked: true, rotated_at: new Date(), live: true }] })
+        .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
         .mockRejectedValueOnce(new Error('connexion perdue'))   // revokeAllForUser
         .mockRejectedValueOnce(new Error('connexion perdue'));  // nouvelle tentative
 
@@ -562,7 +576,9 @@ describe('POST /api/refresh', () => {
       mockPool.query
         .mockResolvedValueOnce(TOKEN_ROW_VALID)
         .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', role_id: 1, token_version: 0 }] })
+        .mockResolvedValueOnce({ rows: [{ token_version: 0 }] }) // rotateRefreshToken : verrou users (FOR SHARE)
         .mockResolvedValueOnce({ rows: [], rowCount: 0 })        // rotation : UPDATE ne révoque rien
+        .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
         .mockRejectedValueOnce(new Error('timeout'))             // revokeAllForUser
         .mockRejectedValueOnce(new Error('timeout'));            // nouvelle tentative
 
@@ -581,7 +597,9 @@ describe('POST /api/refresh', () => {
     test('échec passager : la seconde tentative révoque, rien n\'est journalisé en erreur', async () => {
       mockPool.query
         .mockResolvedValueOnce({ rows: [{ user_id: 1, revoked: true, rotated_at: new Date(), live: true }] })
-        .mockRejectedValueOnce(new Error('connexion perdue'))
+        .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
+        .mockRejectedValueOnce(new Error('connexion perdue'))     // revokeAllForUser : UPDATE en échec
+        .mockResolvedValueOnce({ rows: [] }) // seconde tentative : verrou users
         .mockResolvedValueOnce({ rows: [], rowCount: 3 })
         .mockResolvedValueOnce({ rows: [{ token_version: 1 }] });
 
@@ -601,6 +619,7 @@ describe('POST /api/refresh', () => {
     mockPool.query
       .mockResolvedValueOnce(TOKEN_ROW_VALID)
       .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', role_id: 1, token_version: 4 }] })
+      .mockResolvedValueOnce({ rows: [{ token_version: 4 }] }) // rotateRefreshToken : verrou users (FOR SHARE)
       .mockResolvedValueOnce({ rows: [], rowCount: 1 })
       .mockResolvedValueOnce({ rows: [] });
 
@@ -614,12 +633,33 @@ describe('POST /api/refresh', () => {
     expect(jwt.decode(res.body.token).tv).toBe(4);
   });
 
+  test('401 REFRESH_REVOKED — sessions révoquées entre la lecture du compte et la rotation', async () => {
+    mockPool.query
+      .mockResolvedValueOnce(TOKEN_ROW_VALID)
+      .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', role_id: 1, token_version: 2 }] })
+      .mockResolvedValueOnce({ rows: [{ token_version: 3 }] }); // verrou users : version déjà incrémentée
+
+    const res = await request(app)
+      .post('/api/refresh')
+      .set('Cookie', `refreshToken=${refreshTokenValid}`);
+
+    expect(res.status).toBe(401);
+    expect(res.body.code).toBe('REFRESH_REVOKED');
+    expect(findSql(/FOR SHARE/)[1]).toEqual([1]);
+    // Ni rotation ni nouveau jeton, ni révocation en cascade
+    expect(hasSql(/INSERT INTO refresh_tokens/)).toBe(false);
+    expect(hasSql(/rotated_at = NOW\(\)/)).toBe(false);
+    expect(hasSql(/WHERE user_id = \$1 AND revoked = FALSE/)).toBe(false);
+    expect(res.headers['set-cookie'].find(c => c.startsWith('refreshToken=;'))).toBeDefined();
+  });
+
   test('rotation : UPDATE et INSERT dans la même transaction (atomicité)', async () => {
     mockPool.query
       .mockResolvedValueOnce(TOKEN_ROW_VALID)
       .mockResolvedValueOnce({
         rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', role_id: 1 }],
       })
+      .mockResolvedValueOnce({ rows: [{ token_version: 0 }] }) // rotateRefreshToken : verrou users (FOR SHARE)
       .mockResolvedValueOnce({ rows: [], rowCount: 1 })         // UPDATE revoke
       .mockResolvedValueOnce({ rows: [] });                    // INSERT new
 
@@ -682,6 +722,7 @@ describe('POST /api/logout', () => {
 describe('POST /api/auth/logout-all', () => {
   test('200 — révoque tous les refresh tokens, incrémente token_version, efface le cookie', async () => {
     mockPool.query
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rowCount: 3 }) // revokeAllForUser
       .mockResolvedValueOnce({ rows: [{ token_version: 1 }] }); // bumpTokenVersion
 
@@ -832,6 +873,7 @@ describe('POST /api/auth/verify-email', () => {
       .mockResolvedValueOnce(codeRow(7, 'verify'))    // SELECT … FOR UPDATE
       .mockResolvedValueOnce({ rows: [] })            // consommation du code
       .mockResolvedValueOnce({ rows: [] })            // UPDATE users (mot de passe + vérifié + token_version)
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] });           // révocation des refresh tokens
 
     const res = await request(app).post('/api/auth/verify-email').send({ email: 'jean@test.com', code: GOOD_CODE, password: 'OwnerPass1' });
@@ -940,6 +982,7 @@ describe('POST /api/auth/confirm-email-change', () => {
       .mockResolvedValueOnce(codeRow(3, 'email', GOOD_CODE, { new_email: 'nouvelle@test.com' }))
       .mockResolvedValueOnce({ rows: [] })  // consommation du code
       .mockResolvedValueOnce({ rows: [] })  // UPDATE users SET email
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] }); // révocation des refresh tokens
 
     const res = await send({ code: GOOD_CODE });
@@ -951,6 +994,8 @@ describe('POST /api/auth/confirm-email-change', () => {
     expect(upd[1]).toEqual(['nouvelle@test.com', 3]);
     expect(upd[0]).toMatch(/token_version = token_version \+ 1/);
     expect(hasSql(/UPDATE refresh_tokens SET revoked = TRUE/)).toBe(true);
+    // Un code de réinitialisation envoyé à l'ancienne adresse ne vaut plus rien
+    expect(findSql(/UPDATE email_tokens SET used_at = NOW\(\) WHERE user_id = \$1 AND used_at IS NULL/)[1]).toEqual([3]);
   });
 
   test('400 — code faux : un essai compté, adresse inchangée', async () => {
@@ -1128,6 +1173,7 @@ describe('POST /api/auth/reset-password', () => {
       .mockResolvedValueOnce(codeRow(7, 'reset'))   // SELECT … FOR UPDATE
       .mockResolvedValueOnce({ rows: [] })          // consommation du code
       .mockResolvedValueOnce({ rows: [] })          // UPDATE users SET password
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] });         // révocation des refresh tokens
 
     const res = await send({ email: 'jean@test.com', code: GOOD_CODE, password: validPassword });
@@ -1662,7 +1708,7 @@ describe('POST /api/login — compte verrouillé (ligne 128)', () => {
         locked_until: futureDate.toISOString(),
         failed_login_count: 5,
       }],
-    });
+    }).mockResolvedValueOnce({ rows: [], rowCount: 0 }); // reserveLoginAttempt : verrouillé, essai refusé
 
     const res = await request(app).post('/api/login').send({
       email: 'locked@test.com',
@@ -1694,7 +1740,8 @@ describe('POST /api/login — reset failed_login_count (ligne 165)', () => {
           failed_login_count: 2, // > 0 → déclenche le reset
         }],
       })
-      .mockResolvedValueOnce({ rows: [] }) // UPDATE failed_login_count = 0
+      .mockResolvedValueOnce({ rows: [{ id: 20 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
+      .mockResolvedValueOnce({ rows: [] }) // UPDATE failed_login_count = 0 (resetFailedLogins)
       .mockResolvedValueOnce({ rows: [] }); // INSERT refresh_tokens
 
     const res = await request(app).post('/api/login').send({
@@ -1905,17 +1952,37 @@ describe('Audit sécurité — verrouillage du login', () => {
     expect(res.status).toBe(400);
     const upd = mockPool.query.mock.calls[1];
     expect(upd[0]).toMatch(/ELSE failed_login_count \+ 1/);
-    expect(upd[0]).toMatch(/WHEN failed_login_count \+ 1 >= \$1/);
+    expect(upd[0]).toMatch(/ELSE failed_login_count \+ 1 END\) >= \$1/);
+    // La réserve n'est accordée qu'à un compte libre à cet instant
+    expect(upd[0]).toMatch(/WHERE id = \$3 AND \(locked_until IS NULL OR locked_until <= NOW\(\)\)/);
     // SEC-006 : un verrou expiré fait repartir le décompte de 1.
     expect(upd[0]).toMatch(/WHEN locked_until <= NOW\(\) THEN 1/);
     // Aucune valeur de compteur calculée en JS n'est envoyée
     expect(upd[1]).toEqual([10, '15', 9]);
   });
 
+  test('rafale concurrente : essai refusé avant bcrypt dès que le compte est verrouillé, même avec le bon mot de passe', async () => {
+    const bcryptjs = require('bcryptjs');
+    mockPool.query
+      // Lecture : compte encore libre (des essais concurrents sont en vol)
+      .mockResolvedValueOnce({ rows: [{ id: 9, name: 'U', email: 'u@test.com', password: bcryptjs.hashSync('Right1pass', 4), role_id: 3, token_version: 0, email_verified: true, failed_login_count: 9, locked_until: null }] })
+      // Réserve refusée : les autres essais ont atteint le plafond entre-temps
+      .mockResolvedValueOnce({ rows: [], rowCount: 0 });
+    const res = await request(app).post('/api/login').set('X-Forwarded-For', '10.9.0.3').send({ email: 'u@test.com', password: 'Right1pass' });
+    expect(res.status).toBe(400);
+    expect(res.body.message).toBe('Email ou mot de passe incorrect');
+    expect(res.body.token).toBeUndefined();
+    expect(mockPool.query.mock.calls[1][1]).toEqual([10, '15', 9]);
+    expect(mockPool.query.mock.calls.some(c => /INSERT INTO refresh_tokens/.test(c[0]))).toBe(false);
+    expect(mockPool.query.mock.calls.some(c => /failed_login_count = 0/.test(c[0]))).toBe(false);
+  });
+
   test('connexion réussie : le jeton porte la version courante du compte', async () => {
     const bcryptjs = require('bcryptjs');
     mockPool.query
       .mockResolvedValueOnce({ rows: [{ id: 9, name: 'U', email: 'u@test.com', password: bcryptjs.hashSync('Right1pass', 4), role_id: 3, token_version: 7, email_verified: true, failed_login_count: 0, locked_until: null }] })
+      .mockResolvedValueOnce({ rows: [{ id: 9 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
+      .mockResolvedValueOnce({ rows: [] }) // resetFailedLogins (réussite)
       .mockResolvedValueOnce({ rows: [] });
     const res = await request(app).post('/api/login').set('X-Forwarded-For', '10.9.0.2').send({ email: 'u@test.com', password: 'Right1pass' });
     expect(res.status).toBe(200);

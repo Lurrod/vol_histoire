@@ -40,11 +40,22 @@ function buildDetailsPath(id, name) {
 /**
  * Extrait l'id numérique depuis un slug "f-22-raptor-12" → 12
  * Retourne null si aucun nombre en fin de slug (URL invalide).
+ *
+ * Lecture à rebours des chiffres finaux, en temps linéaire. L'ancienne regex
+ * /-?(\d+)$/ était quadratique sur une longue suite de chiffres suivie d'un
+ * autre caractère : ~100 ms de boucle d'événements bloquée pour 8 000
+ * chiffres, sur une route anonyme sans limiteur (audit run-2).
  */
 function idFromSlug(slug) {
   if (!slug) return null;
-  const m = String(slug).match(/-?(\d+)$/);
-  return m ? Number(m[1]) : null;
+  const s = String(slug);
+  let start = s.length;
+  while (start > 0) {
+    const c = s.charCodeAt(start - 1);
+    if (c < 48 || c > 57) break; // '0'..'9'
+    start -= 1;
+  }
+  return start < s.length ? Number(s.slice(start)) : null;
 }
 
 module.exports = { slugify, buildDetailsPath, idFromSlug };

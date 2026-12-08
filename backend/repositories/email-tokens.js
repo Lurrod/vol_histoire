@@ -54,6 +54,18 @@ async function closeOpen(db, userId, type) {
 }
 
 /**
+ * Clôt tous les codes encore ouverts d'un compte, quel que soit leur type.
+ * À appeler quand l'adresse du compte change : un code envoyé à l'ancienne
+ * adresse ne doit plus permettre de réinitialiser ni d'activer le compte.
+ */
+async function closeAllOpen(db, userId) {
+  await db.query(
+    'UPDATE email_tokens SET used_at = NOW() WHERE user_id = $1 AND used_at IS NULL',
+    [userId]
+  );
+}
+
+/**
  * Remplace les codes d'un type par un nouveau. Les anciennes lignes du même
  * compte et du même type sont supprimées, pas seulement closes : un code peut
  * revenir un jour à l'identique, et son empreinte heurterait la contrainte
@@ -132,5 +144,5 @@ async function deleteSpent(db) {
 
 module.exports = {
   CODE_LENGTH, MAX_ATTEMPTS,
-  generateCode, isCodeFormat, hashCode, closeOpen, replaceOpen, checkCode, deleteSpent,
+  generateCode, isCodeFormat, hashCode, closeOpen, closeAllOpen, replaceOpen, checkCode, deleteSpent,
 };

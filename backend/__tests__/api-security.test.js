@@ -72,6 +72,21 @@ describe('input-guards — isValidDbId', () => {
   });
 });
 
+describe('input-guards — parsePage (audit run-2)', () => {
+  test('absent, vide, invalide ou < 1 → page 1', () => {
+    for (const v of [undefined, '', 'abc', '0', '-5']) expect(guards.parsePage(v)).toBe(1);
+  });
+  test('valeur raisonnable conservée', () => {
+    expect(guards.parsePage('3')).toBe(3);
+    expect(guards.parsePage(String(guards.MAX_PAGE))).toBe(guards.MAX_PAGE);
+  });
+  test('au-delà du plafond → null (400 côté route), avant tout SQL', () => {
+    for (const v of [String(guards.MAX_PAGE + 1), '99999999999999999', '999999999999999999999']) {
+      expect(guards.parsePage(v)).toBeNull();
+    }
+  });
+});
+
 describe('input-guards — cleanSearch', () => {
   test('caractères de contrôle remplacés par une espace, bords retirés', () => {
     expect(guards.cleanSearch('  mi\u0000ra\tge\n ')).toBe('mi ra ge');

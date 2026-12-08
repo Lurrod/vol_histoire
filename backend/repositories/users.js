@@ -158,34 +158,42 @@ async function renameUnverified(db, id, name) {
 }
 
 /**
- * Échec de connexion compté en SQL (`failed_login_count + 1`) : la valeur lue
- * avant bcrypt est périmée dès que des tentatives arrivent en parallèle, un
- * `SET failed_login_count = $1` calculé en JS perdrait des échecs. Au seuil,
- * le compte est verrouillé `lockMinutes` minutes.
+ * Réserve un essai de mot de passe AVANT la comparaison bcrypt, en une seule
+ * requête atomique : le compteur d'essais est incrémenté en SQL et la réserve
+ * n'est accordée que si le compte n'est pas verrouillé à cet instant. Au
+ * seuil, le compte se verrouille `lockMinutes` minutes. Une réussite remet
+ * ensuite le compteur à zéro (resetFailedLogins).
  *
- * Un verrou expiré remet le décompte à zéro (SEC-006) : ce premier échec
- * compte pour 1. Sans cela, le compteur restait au seuil et un seul échec
+ * Compter avant bcrypt, et non après, borne le nombre de mots de passe
+ * évalués même sous concurrence : avec un comptage après coup, des tentatives
+ * lancées en rafale lisaient toutes un compte libre et étaient toutes
+ * évaluées (bcrypt dure ~300 ms), bien au-delà du plafond.
+ *
+ * Un verrou expiré remet le décompte à zéro (SEC-006) : cet essai compte
+ * pour 1. Sans cela, le compteur restait au seuil et un seul échec
  * reverrouillait le compte 15 minutes ; un tiers connaissant l'adresse
  * pouvait le maintenir bloqué avec une tentative par quart d'heure.
+ * @returns {Promise<boolean>} false si le compte est verrouillé (ou absent) : ne pas comparer
  */
-async function recordFailedLogin(db, id, { maxAttempts, lockMinutes }) {
-  await db.query(
+async function reserveLoginAttempt(db, id, { maxAttempts, lockMinutes }) {
+  const result = await db.query(
     `UPDATE users
            SET failed_login_count = CASE
                  WHEN locked_until <= NOW() THEN 1
                  ELSE failed_login_count + 1
                END,
                locked_until = CASE
-                 WHEN locked_until <= NOW() THEN
-                   CASE WHEN 1 >= $1 THEN NOW() + ($2 || ' minutes')::interval END
-                 WHEN failed_login_count + 1 >= $1 THEN NOW() + ($2 || ' minutes')::interval
-                 ELSE locked_until
+                 WHEN (CASE WHEN locked_until <= NOW() THEN 1 ELSE failed_login_count + 1 END) >= $1
+                   THEN NOW() + ($2 || ' minutes')::interval
                END
-           WHERE id = $3`,
+           WHERE id = $3 AND (locked_until IS NULL OR locked_until <= NOW())
+           RETURNING id`,
     [maxAttempts, String(lockMinutes), id]
   );
+  return result.rowCount === 1;
 }
 
+/** Mot de passe vérifié : l'essai réservé n'est pas un échec, compteur remis à zéro. */
 async function resetFailedLogins(db, id) {
   await db.query(
     'UPDATE users SET failed_login_count = 0, locked_until = NULL WHERE id = $1',
@@ -275,6 +283,16 @@ async function bumpTokenVersion(db, id) {
   return result.rows[0] ? Number(result.rows[0].token_version) : null;
 }
 
+/**
+ * Lit token_version en verrou partagé (FOR SHARE), dans une transaction : une
+ * révocation globale concurrente attend la fin de la transaction, ou l'inverse.
+ * @returns {Promise<number|null>} version courante, null si l'id n'existe pas
+ */
+async function lockTokenVersion(db, id) {
+  const result = await db.query('SELECT token_version FROM users WHERE id = $1 FOR SHARE', [id]);
+  return result.rows[0] ? Number(result.rows[0].token_version) : null;
+}
+
 /** @returns {Promise<boolean>} true si le compte existait */
 async function deleteById(db, id) {
   const result = await db.query('DELETE FROM users WHERE id = $1 RETURNING id', [id]);
@@ -307,7 +325,7 @@ module.exports = {
   findPage,
   insert,
   renameUnverified,
-  recordFailedLogin,
+  reserveLoginAttempt,
   resetFailedLogins,
   activateWithPassword,
   applyEmailChange,
@@ -315,6 +333,7 @@ module.exports = {
   updateProfile,
   adminUpdate,
   bumpTokenVersion,
+  lockTokenVersion,
   deleteById,
   deleteStaleUnverified,
 };

@@ -16,6 +16,15 @@ h.installHooks();
 // =============================================================================
 // UTILISATEURS — GET /api/users?role= (filtre et compteurs par rôle)
 // =============================================================================
+describe('GET /api/users — page démesurée', () => {
+  test('400 avant tout SQL (OFFSET hors bigint, audit run-2)', async () => {
+    const res = await request(app).get('/api/users?page=99999999999999999').set('Authorization', `Bearer ${tokenAdmin}`);
+    expect(res.status).toBe(400);
+    expect(res.body.message).toBe('Paramètre page invalide');
+    expect(mockPool.query).not.toHaveBeenCalled();
+  });
+});
+
 describe('GET /api/users — filtre de rôle et meta.roles', () => {
   const ROLE_COUNTS = { rows: [
     { role_id: 1, count: '2' },
@@ -254,15 +263,17 @@ describe('PUT /api/users/:id', () => {
   });
 
   test('403 CURRENT_PASSWORD_INVALID — mot de passe actuel incorrect', async () => {
-    mockPool.query.mockResolvedValueOnce(memberRow());
+    mockPool.query
+      .mockResolvedValueOnce(memberRow())
+      .mockResolvedValueOnce({ rows: [{ id: 3 }], rowCount: 1 }); // reserveLoginAttempt
     const res = await request(app)
       .put('/api/users/3')
       .set('Authorization', `Bearer ${tokenMember}`)
       .send({ password: 'NewPassword1', currentPassword: 'WrongPass1' });
     expect(res.status).toBe(403);
     expect(res.body.code).toBe('CURRENT_PASSWORD_INVALID');
-    // Lecture du compte, puis l'échec compté comme un échec de connexion
-    // (SEC-005) ; aucune écriture du profil.
+    // Lecture du compte, puis l'essai compté comme un essai de connexion
+    // (SEC-005), avant bcrypt ; aucune écriture du profil.
     expect(mockPool.query).toHaveBeenCalledTimes(2);
     expect(mockPool.query.mock.calls[1][0]).toMatch(/ELSE failed_login_count \+ 1/);
   });
@@ -270,7 +281,10 @@ describe('PUT /api/users/:id', () => {
   test('200 — changement de mot de passe : sessions révoquées, token_version incrémenté, nouvelle session émise', async () => {
     mockPool.query
       .mockResolvedValueOnce(memberRow())
+      .mockResolvedValueOnce({ rows: [{ id: 3 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
+      .mockResolvedValueOnce({ rows: [] }) // resetFailedLogins (réussite)
       .mockResolvedValueOnce({ rows: [{ id: 3, name: 'Member', email: 'member@test.com', role_id: 3, token_version: 0 }] }) // UPDATE users
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })                          // révocation des refresh tokens
       .mockResolvedValueOnce({ rows: [{ token_version: 1 }] })      // bumpTokenVersion
       .mockResolvedValueOnce({ rows: [] });                         // storeRefreshToken (nouvelle session)
@@ -294,6 +308,8 @@ describe('PUT /api/users/:id', () => {
     mailer.sendEmailChangeNotice.mockClear();
     mockPool.query
       .mockResolvedValueOnce(memberRow())
+      .mockResolvedValueOnce({ rows: [{ id: 3 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
+      .mockResolvedValueOnce({ rows: [] }) // resetFailedLogins (réussite)
       .mockResolvedValueOnce({ rows: [{ id: 3, name: 'Member', email: 'member@test.com', role_id: 3, token_version: 0 }] }) // UPDATE name
       .mockResolvedValueOnce({ rows: [] })   // DELETE des anciens codes 'email'
       .mockResolvedValueOnce({ rows: [] });  // INSERT code 'email'
@@ -344,6 +360,7 @@ describe('PUT /api/users/:id', () => {
     mockPool.query
       .mockResolvedValueOnce(memberRow())
       .mockResolvedValueOnce({ rows: [{ id: 3, name: 'Member', email: 'autre@test.com', role_id: 3, token_version: 0 }] })
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })
       .mockResolvedValueOnce({ rows: [{ token_version: 1 }] });
 
@@ -356,6 +373,23 @@ describe('PUT /api/users/:id', () => {
     expect(res.body.emailChangePending).toBe(false);
     expect(res.body.token).toBeUndefined(); // pas de session pour l'admin à la place de l'utilisateur
     expect(mockPool.query.mock.calls.some(c => /SET token_version = token_version \+ 1/.test(c[0]))).toBe(true);
+    // Les codes envoyés à l'ancienne adresse sont clos (sinon reprise du compte)
+    const close = mockPool.query.mock.calls.find(c => /UPDATE email_tokens SET used_at = NOW\(\) WHERE user_id = \$1 AND used_at IS NULL/.test(c[0]));
+    expect(close[1]).toEqual(['3']);
+  });
+
+  test('admin qui renomme seulement : aucun code email n\'est clos', async () => {
+    mockPool.query
+      .mockResolvedValueOnce(memberRow())
+      .mockResolvedValueOnce({ rows: [{ id: 3, name: 'Nouveau', email: 'member@test.com', role_id: 3 }] });
+
+    const res = await request(app)
+      .put('/api/users/3')
+      .set('Authorization', `Bearer ${tokenAdmin}`)
+      .send({ name: 'Nouveau' });
+
+    expect(res.status).toBe(200);
+    expect(mockPool.query.mock.calls.some(c => /UPDATE email_tokens/.test(c[0]))).toBe(false);
   });
 });
 
@@ -371,12 +405,26 @@ describe('DELETE /api/users/:id', () => {
   test('200 — suppression de son propre compte, mot de passe actuel confirmé', async () => {
     mockPool.query
       .mockResolvedValueOnce(owner())               // findWithPassword
+      .mockResolvedValueOnce({ rows: [{ id: 3 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
+      .mockResolvedValueOnce({ rows: [] }) // resetFailedLogins (réussite)
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })          // revokeAllForUser
       .mockResolvedValueOnce({ rows: [{ id: 3 }] }); // DELETE FROM users
 
     const res = await del(3, tokenMember, { currentPassword: 'OwnerPass1' });
     expect(res.status).toBe(200);
     expect(res.body.message).toBe('Compte supprimé avec succès');
+  });
+
+  test('403 — compte libre à la lecture mais verrouillé par des essais concurrents : rien n’est supprimé', async () => {
+    mockPool.query
+      .mockResolvedValueOnce(owner())                  // findWithPassword : compte libre à la lecture
+      .mockResolvedValueOnce({ rows: [], rowCount: 0 }); // reserveLoginAttempt : verrouillé entre-temps
+
+    const res = await del(3, tokenMember, { currentPassword: 'OwnerPass1' });
+    expect(res.status).toBe(403);
+    expect(res.body.code).toBe('CURRENT_PASSWORD_INVALID');
+    expect(mockPool.query.mock.calls.some(c => /DELETE FROM users/.test(c[0]))).toBe(false);
   });
 
   // SEC-005 — un access token volé ne suffit plus à effacer un compte.
@@ -401,7 +449,9 @@ describe('DELETE /api/users/:id', () => {
   });
 
   test('403 — compte verrouillé : refusé même avec le bon mot de passe', async () => {
-    mockPool.query.mockResolvedValueOnce(owner({ locked_until: new Date(Date.now() + 60_000) }));
+    mockPool.query
+      .mockResolvedValueOnce(owner({ locked_until: new Date(Date.now() + 60_000) }))
+      .mockResolvedValueOnce({ rows: [], rowCount: 0 }); // reserveLoginAttempt : verrouillé
     const res = await del(3, tokenMember, { currentPassword: 'OwnerPass1' });
     expect(res.status).toBe(403);
     expect(res.body.code).toBe('CURRENT_PASSWORD_INVALID');
@@ -410,6 +460,7 @@ describe('DELETE /api/users/:id', () => {
 
   test('200 — admin peut supprimer le compte d’un autre sans son mot de passe', async () => {
     mockPool.query
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })        // revokeAllForUser
       .mockResolvedValueOnce({ rows: [{ id: 5 }] }); // DELETE FROM users
 
@@ -424,6 +475,7 @@ describe('DELETE /api/users/:id', () => {
 
   test('404 — utilisateur inexistant', async () => {
     mockPool.query
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })  // revokeAllForUser
       .mockResolvedValueOnce({ rows: [] }); // DELETE FROM users → aucune ligne
 
@@ -440,6 +492,7 @@ describe('PUT /api/admin/users/:id', () => {
   test('200 — admin peut changer le rôle d\'un utilisateur (sessions et access tokens invalidés)', async () => {
     mockPool.query
       .mockResolvedValueOnce({ rows: [{ id: 3, name: 'Jean', email: 'jean@test.com', role_id: 2 }] })
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })                       // révocation des refresh tokens
       .mockResolvedValueOnce({ rows: [{ token_version: 1 }] });  // bumpTokenVersion
 
@@ -452,6 +505,26 @@ describe('PUT /api/admin/users/:id', () => {
     expect(res.body.role_id).toBe(2);
     const bump = mockPool.query.mock.calls.find(c => /SET token_version = token_version \+ 1/.test(c[0]));
     expect(bump[1]).toEqual(['3']);
+    // Rôle seul : l'adresse ne change pas, les codes email restent
+    expect(mockPool.query.mock.calls.some(c => /UPDATE email_tokens/.test(c[0]))).toBe(false);
+  });
+
+  test('200 — changement d\'email par l\'admin : codes envoyés à l\'ancienne adresse clos', async () => {
+    mockPool.query
+      .mockResolvedValueOnce({ rows: [{ id: 3, name: 'Jean', email: 'nouveau@test.com', role_id: 3 }] })
+      .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
+      .mockResolvedValueOnce({ rows: [] })                      // révocation des refresh tokens
+      .mockResolvedValueOnce({ rows: [{ token_version: 1 }] })  // bumpTokenVersion
+      .mockResolvedValueOnce({ rows: [] });                     // clôture des codes
+
+    const res = await request(app)
+      .put('/api/admin/users/3')
+      .set('Authorization', `Bearer ${tokenAdmin}`)
+      .send({ name: 'Jean', email: 'nouveau@test.com', role_id: 3 });
+
+    expect(res.status).toBe(200);
+    const close = mockPool.query.mock.calls.find(c => /UPDATE email_tokens SET used_at = NOW\(\) WHERE user_id = \$1 AND used_at IS NULL/.test(c[0]));
+    expect(close[1]).toEqual(['3']);
   });
 
   test('403 — éditeur ne peut pas accéder à la route admin', async () => {

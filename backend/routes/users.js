@@ -20,7 +20,7 @@ const usersRepo = require('../repositories/users');
 const emailTokensRepo = require('../repositories/email-tokens');
 const refreshTokensRepo = require('../repositories/refresh-tokens');
 const favoritesRepo = require('../repositories/favorites');
-const { idParam, cleanSearch } = require('../middleware/input-guards');
+const { idParam, cleanSearch, parsePage } = require('../middleware/input-guards');
 const { LOCKOUT_MAX_ATTEMPTS, LOCKOUT_DURATION_MIN } = require('../utils/lockout');
 
 // Durée de validité du code de confirmation d'un changement d'adresse
@@ -29,7 +29,7 @@ const EMAIL_CHANGE_TTL_MS = 30 * 60 * 1000;
 const passThrough = (req, res, next) => next();
 
 module.exports = function createUsersRouter(getPool, {
-  mailer, dataExportLimiter = passThrough, currentPasswordLimiter = passThrough,
+  mailer, dataExportLimiter = passThrough, currentPasswordLimiter = passThrough, emailChangeLimiter = passThrough,
 } = {}) {
   const router = express.Router();
 
@@ -44,11 +44,16 @@ module.exports = function createUsersRouter(getPool, {
       return { status: 400, body: { message: 'Mot de passe actuel requis', code: 'CURRENT_PASSWORD_REQUIRED' } };
     }
     const invalid = { status: 403, body: { message: 'Mot de passe actuel incorrect', code: 'CURRENT_PASSWORD_INVALID' } };
-    if (user.locked_until && new Date(user.locked_until) > new Date()) return invalid;
-    if (await bcrypt.compare(currentPassword, user.password)) return null;
-    await usersRepo.recordFailedLogin(getPool(), user.id, {
+    // Essai compté avant bcrypt, refusé si le compte est verrouillé (même
+    // verrou que la connexion, voir usersRepo.reserveLoginAttempt).
+    const reserved = await usersRepo.reserveLoginAttempt(getPool(), user.id, {
       maxAttempts: LOCKOUT_MAX_ATTEMPTS, lockMinutes: LOCKOUT_DURATION_MIN,
     });
+    if (!reserved) return invalid;
+    if (await bcrypt.compare(currentPassword, user.password)) {
+      await usersRepo.resetFailedLogins(getPool(), user.id);
+      return null;
+    }
     return invalid;
   }
 
@@ -59,7 +64,10 @@ module.exports = function createUsersRouter(getPool, {
   // Utilisateurs
   // -----------------------------------------------------------------------------
   router.get('/users', authorize([1]), asyncHandler(async (req, res) => {
-    const page = Math.max(1, parseInt(req.query.page, 10) || 1);
+    const page = parsePage(req.query.page);
+    if (page === null) {
+      return res.status(400).json({ message: 'Paramètre page invalide' });
+    }
     const limit = Math.min(100, Math.max(1, parseInt(req.query.limit, 10) || 20));
     const offset = (page - 1) * limit;
     const search = cleanSearch(req.query.search);
@@ -119,7 +127,7 @@ module.exports = function createUsersRouter(getPool, {
   // Le nouvel email n'est appliqué qu'après clic sur un lien envoyé à cette
   // adresse (POST /auth/confirm-email-change) ; la réponse est identique que
   // l'adresse soit libre ou déjà prise, pour ne pas révéler les comptes existants.
-  router.put('/users/:id', authorize([1, 2, 3]), isOwnerOrAdmin('id'), currentPasswordLimiter, asyncHandler(async (req, res) => {
+  router.put('/users/:id', authorize([1, 2, 3]), isOwnerOrAdmin('id'), currentPasswordLimiter, emailChangeLimiter, asyncHandler(async (req, res) => {
     const { id } = req.params;
     const { name, email, password, currentPassword } = req.body;
 
@@ -167,6 +175,11 @@ module.exports = function createUsersRouter(getPool, {
         if (revokesSessions) {
           await refreshTokensRepo.revokeAllForUser(client, id);
           row = { ...row, token_version: await bumpTokenVersion(client, id) };
+        }
+        // Adresse changée par un admin : les codes envoyés à l'ancienne
+        // adresse ne doivent plus ouvrir le compte.
+        if (directEmail) {
+          await emailTokensRepo.closeAllOpen(client, id);
         }
         return row;
       });
@@ -268,6 +281,10 @@ module.exports = function createUsersRouter(getPool, {
           if (row) {
             await refreshTokensRepo.revokeAllForUser(client, id);
             await bumpTokenVersion(client, id);
+            // Nouvelle adresse : les codes envoyés à l'ancienne sont clos.
+            if (email !== undefined) {
+              await emailTokensRepo.closeAllOpen(client, id);
+            }
           }
           return row;
         });

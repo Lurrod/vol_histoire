@@ -41,8 +41,21 @@ async function markRotated(db, jti) {
   return result.rowCount;
 }
 
-/** Révoque toutes les sessions actives d'un utilisateur. */
+/**
+ * Révoque toutes les sessions actives d'un utilisateur. À appeler dans une
+ * transaction (`db` = client).
+ *
+ * La ligne users est verrouillée d'abord, dans une requête à part : une
+ * rotation concurrente (qui prend FOR SHARE sur cette même ligne, voir
+ * rotateRefreshToken) soit se termine avant, et son nouveau jeton est alors
+ * visible de l'UPDATE qui suit (instantané pris après l'attente), soit attend
+ * la fin de cette transaction puis échoue sur la nouvelle token_version. Sans
+ * ce verrou, un jeton inséré par une rotation en cours échappait à la
+ * révocation (READ COMMITTED : l'UPDATE ne voit pas une ligne validée après
+ * son début).
+ */
 async function revokeAllForUser(db, userId) {
+  await db.query('SELECT 1 FROM users WHERE id = $1 FOR UPDATE', [userId]);
   await db.query(
     'UPDATE refresh_tokens SET revoked = TRUE WHERE user_id = $1 AND revoked = FALSE',
     [userId]

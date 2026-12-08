@@ -445,6 +445,8 @@ describe('Protection CSRF', () => {
     const hashed = await bcrypt.hash('Password1', 10);
     mockPool.query
       .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Test', email: 'test@test.com', password: hashed, role_id: 3, email_verified: true }] })
+      .mockResolvedValueOnce({ rows: [{ id: 1 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
+      .mockResolvedValueOnce({ rows: [] }) // resetFailedLogins (réussite)
       .mockResolvedValueOnce({ rows: [] });
 
     const res = await request(app).post('/api/login').send({ email: 'test@test.com', password: 'Password1' });

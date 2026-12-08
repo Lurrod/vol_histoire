@@ -7,6 +7,25 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.36.1] - 2026-12-08
+
+### Security
+
+- Après un changement d'adresse email, un code de réinitialisation envoyé à l'ancienne adresse ne permet
+  plus d'accéder au compte.
+- « Se déconnecter de tous les appareils », le changement et la réinitialisation du mot de passe coupent
+  désormais toutes les sessions sans exception, même une session qui se renouvelait au même instant.
+- Le blocage du compte après dix mots de passe erronés tient aussi face à des essais envoyés en même
+  temps. La même règle s'applique quand les réglages demandent le mot de passe actuel.
+- Les demandes de changement d'adresse email sont limitées à trois par quart d'heure et par compte : le
+  site ne peut plus servir à envoyer des messages en série à des adresses inconnues.
+
+### Fixed
+
+- Une adresse de fiche anormalement longue ne ralentit plus le site.
+- Un numéro de page démesuré dans le catalogue affiche un message d'erreur clair au lieu d'une erreur du
+  serveur.
+
 ## [4.36.0] - 2026-12-07
 
 ### Changed
@@ -927,6 +946,7 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
 [unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.36.0...HEAD
+[4.36.1]: https://github.com/Lurrod/vol_histoire/compare/v4.36.0...v4.36.1
 [4.36.0]: https://github.com/Lurrod/vol_histoire/compare/v4.35.1...v4.36.0
 [4.35.1]: https://github.com/Lurrod/vol_histoire/compare/v4.35.0...v4.35.1
 [4.35.0]: https://github.com/Lurrod/vol_histoire/compare/v4.34.1...v4.35.0
