@@ -30,9 +30,21 @@ const LIMITER_DEFS = [
   // passe, suppression du compte, SEC-005) : seuls les échecs comptent, par
   // compte connecté (le limiteur est monté après authorize).
   { key: 'currentPassword', max: 10, msg: 'Trop de tentatives, réessayez dans 15 minutes.', perUser: true, failuresOnly: true },
+  // Demande de changement d'adresse par le titulaire : chaque demande envoie
+  // un mail à une adresse choisie par le compte (avec son nom dedans). Sans
+  // plafond par compte, un compte pouvait faire envoyer ~200 mails par IP et
+  // par quart d'heure à des inconnus. Réussites comprises, par compte.
+  { key: 'emailChange', max: 3, msg: "Trop de demandes de changement d'adresse, réessayez dans 15 minutes.", perUser: true, appliesTo: isSelfEmailChange },
 ];
 
-function buildLimiter({ max, msg, perUser = false, failuresOnly = false }, store) {
+/** Demande du titulaire portant une nouvelle adresse (PUT /users/:id). */
+function isSelfEmailChange(req) {
+  const email = req.body && req.body.email;
+  return typeof email === 'string' && email.trim() !== ''
+    && req.user != null && String(req.user.id) === String(req.params.id);
+}
+
+function buildLimiter({ max, msg, perUser = false, failuresOnly = false, appliesTo = null }, store) {
   return rateLimit({
     windowMs: 15 * 60 * 1000,
     // v8 a renommé `max` → `limit` ; on garde un alias pour la lisibilité.
@@ -48,7 +60,8 @@ function buildLimiter({ max, msg, perUser = false, failuresOnly = false }, store
     // erreur de validation (400), un conflit (409) ou un 404 ne doivent pas
     // bloquer les modifications de profil.
     ...(failuresOnly ? { skipSuccessfulRequests: true, requestWasSuccessful: (req, res) => res.statusCode !== 403 } : {}),
-    skip: () => process.env.NODE_ENV === 'test',
+    // appliesTo : le limiteur ne compte que les requêtes concernées.
+    skip: (req) => process.env.NODE_ENV === 'test' || (appliesTo !== null && !appliesTo(req)),
     ...(store ? { store } : {}),
   });
 }

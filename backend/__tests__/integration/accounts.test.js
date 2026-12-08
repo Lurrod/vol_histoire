@@ -180,6 +180,66 @@ describeIt('Intégration SQL — comptes et sessions', () => {
       expect(afterReplay.status).toBe(401);
     });
 
+    // Course rotation / révocation globale : les deux se sérialisent sur la
+    // ligne users (FOR SHARE dans rotateRefreshToken, FOR UPDATE dans
+    // revokeAllForUser). Une transaction tenue ouverte à la main reproduit
+    // l'entrelacement sans dépendre du hasard.
+    const waitForLockWait = () => waitFor(async () => {
+      const { rows } = await ctx.pool.query("SELECT COUNT(*)::int AS n FROM pg_stat_activity WHERE wait_event_type = 'Lock'");
+      return rows[0].n > 0;
+    });
+    const newSessionUser = async (email) => {
+      const hash = (await userByEmail('member@it.local')).password;
+      await ctx.pool.query("INSERT INTO users (name, email, password, email_verified) VALUES ('Course', $1, $2, TRUE)", [email, hash]);
+      const login = await api().post('/api/login').send({ email, password: IT_PASSWORD });
+      return { user: await userByEmail(email), token: login.body.token, cookie: refreshCookie(login) };
+    };
+
+    test('rotation en cours pendant une déconnexion partout : le jeton qu\'elle insère est quand même révoqué', async () => {
+      const { user, token } = await newSessionUser('course-rotation@it.local');
+      const refreshTokensRepo = require('../../repositories/refresh-tokens');
+      const client = await ctx.pool.connect();
+      try {
+        // Rotation tenue ouverte : verrou partagé sur users, nouveau jeton inséré
+        await client.query('BEGIN');
+        await client.query('SELECT token_version FROM users WHERE id = $1 FOR SHARE', [user.id]);
+        await refreshTokensRepo.insert(client, 'course-jti-rotation', user.id, new Date(Date.now() + 86400000));
+        const pending = api().post('/api/auth/logout-all').set('Authorization', `Bearer ${token}`).then((r) => r);
+        await waitForLockWait();
+        await client.query('COMMIT');
+        expect((await pending).status).toBe(200);
+      } finally {
+        client.release();
+      }
+      const { rows } = await ctx.pool.query('SELECT revoked FROM refresh_tokens WHERE jti = $1', ['course-jti-rotation']);
+      expect(rows[0].revoked).toBe(true);
+    });
+
+    test('révocation en cours pendant un refresh : la rotation est refusée, aucune session ne survit', async () => {
+      const { user, cookie } = await newSessionUser('course-revocation@it.local');
+      const refreshTokensRepo = require('../../repositories/refresh-tokens');
+      const usersRepo = require('../../repositories/users');
+      const client = await ctx.pool.connect();
+      let res;
+      try {
+        await client.query('BEGIN');
+        await refreshTokensRepo.revokeAllForUser(client, user.id);
+        await usersRepo.bumpTokenVersion(client, user.id);
+        const pending = api().post('/api/refresh').set('Cookie', cookie).then((r) => r);
+        await waitForLockWait();
+        await client.query('COMMIT');
+        res = await pending;
+      } finally {
+        client.release();
+      }
+      expect(res.status).toBe(401);
+      expect(res.body.code).toBe('REFRESH_REVOKED');
+      const { rows } = await ctx.pool.query(
+        'SELECT COUNT(*)::int AS n FROM refresh_tokens WHERE user_id = $1 AND revoked = FALSE', [user.id]
+      );
+      expect(rows[0].n).toBe(0);
+    });
+
     test('logout révoque le refresh token en base', async () => {
       const login = await api().post('/api/login').send({ email: 'editor@it.local', password: IT_PASSWORD });
       const cookie = refreshCookie(login);
@@ -256,6 +316,26 @@ describeIt('Intégration SQL — comptes et sessions', () => {
       await Promise.all(Array.from({ length: 10 }, () =>
         api().post('/api/login').send({ email, password: 'Mauvais123' })
       ));
+      const user = await userByEmail(email);
+      expect(user.failed_login_count).toBe(10);
+      expect(new Date(user.locked_until).getTime()).toBeGreaterThan(Date.now());
+      const blocked = await api().post('/api/login').send({ email, password: IT_PASSWORD });
+      expect(blocked.status).toBe(400);
+    });
+
+    test('rafale concurrente : jamais plus de 10 mots de passe évalués', async () => {
+      const email = 'rafale@it.local';
+      const hash = (await userByEmail('member@it.local')).password;
+      await ctx.pool.query(
+        "INSERT INTO users (name, email, password, email_verified) VALUES ('Rafale', $1, $2, TRUE)", [email, hash]
+      );
+      // 24 essais simultanés : avant le correctif, tous lisaient un compte
+      // libre et tous étaient évalués (compteur à 24).
+      const results = await Promise.all(Array.from({ length: 24 }, (_, i) =>
+        api().post('/api/login').send({ email, password: `Mauvais${i}x` })
+      ));
+      expect(results.every((r) => r.status === 400)).toBe(true);
+      // Essais réservés avant bcrypt : le compteur s'arrête au plafond
       const user = await userByEmail(email);
       expect(user.failed_login_count).toBe(10);
       expect(new Date(user.locked_until).getTime()).toBeGreaterThan(Date.now());
@@ -481,6 +561,37 @@ describeIt('Intégration SQL — comptes et sessions', () => {
       const res = await api().post('/api/auth/confirm-email-change').set('Authorization', `Bearer ${token}`).send({ code: '123456' });
       expect(res.status).toBe(409);
       expect(res.body.code).toBe('EMAIL_TAKEN');
+    });
+
+    test('changement d\'adresse : un code de réinitialisation envoyé à l\'ancienne adresse ne vaut plus rien', async () => {
+      const hash = (await userByEmail('member@it.local')).password;
+      const insert = (email) => ctx.pool.query(
+        "INSERT INTO users (name, email, password, email_verified) VALUES ('Ancienne', $1, $2, TRUE) RETURNING id", [email, hash]
+      );
+      // Chemin 1 : l'admin déplace le compte vers une autre adresse
+      const a = (await insert('vieille-a@it.local')).rows[0];
+      await api().post('/api/auth/forgot-password').send({ email: 'vieille-a@it.local' });
+      const codeA = (await waitFor(() => openCode(a.id, 'reset'))).code;
+      const moved = await api().put(`/api/admin/users/${a.id}`).set('Authorization', `Bearer ${adminToken}`)
+        .send({ name: 'Ancienne', email: 'neuve-a@it.local', role_id: 3 });
+      expect(moved.status).toBe(200);
+      const lateA = await api().post('/api/auth/reset-password').send({ email: 'neuve-a@it.local', code: codeA, password: 'Pirate123' });
+      expect(lateA.status).toBe(400);
+      expect((await api().post('/api/login').send({ email: 'neuve-a@it.local', password: 'Pirate123' })).status).toBe(400);
+
+      // Chemin 2 : le titulaire confirme lui-même sa nouvelle adresse
+      const b = (await insert('vieille-b@it.local')).rows[0];
+      await api().post('/api/auth/forgot-password').send({ email: 'vieille-b@it.local' });
+      const codeB = (await waitFor(() => openCode(b.id, 'reset'))).code;
+      const token = await ctx.login('vieille-b@it.local');
+      await api().put(`/api/users/${b.id}`).set('Authorization', `Bearer ${token}`)
+        .send({ email: 'neuve-b@it.local', currentPassword: IT_PASSWORD });
+      const pending = await waitFor(() => openCode(b.id, 'email'));
+      const confirm = await api().post('/api/auth/confirm-email-change').set('Authorization', `Bearer ${token}`).send({ code: pending.code });
+      expect(confirm.status).toBe(200);
+      const lateB = await api().post('/api/auth/reset-password').send({ email: 'neuve-b@it.local', code: codeB, password: 'Pirate123' });
+      expect(lateB.status).toBe(400);
+      expect(await openCode(b.id, 'reset')).toBeUndefined();
     });
 
     test('PUT /api/admin/users/:id — rôle changé, sessions révoquées, email en double → 409', async () => {

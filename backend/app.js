@@ -236,6 +236,7 @@ app.use('/api', createAuthRouter(getPool, {
 const createUsersRouter = require('./routes/users');
 app.use('/api', createUsersRouter(getPool, {
   mailer, dataExportLimiter: limiters.dataExport, currentPasswordLimiter: limiters.currentPassword,
+  emailChangeLimiter: limiters.emailChange,
 }));
 
 // IMPORTANT : le routeur facets doit être monté AVANT airplanes, sinon

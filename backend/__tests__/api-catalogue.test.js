@@ -34,6 +34,17 @@ describe('GET /api/airplanes', () => {
     expect(res.body.total).toBe(2);
   });
 
+  // Audit run-2 : ?page=99999999999999999 donnait un OFFSET hors bigint
+  // → 500 « Erreur non gérée » (et un événement Sentry) pour un anonyme.
+  test('400 — page démesurée refusée avant tout SQL', async () => {
+    for (const page of ['99999999999999999', '999999999999999999999', '100001']) {
+      const res = await request(app).get(`/api/airplanes?page=${page}`);
+      expect(res.status).toBe(400);
+      expect(res.body.message).toBe('Paramètre page invalide');
+    }
+    expect(mockPool.query).not.toHaveBeenCalled();
+  });
+
   test('200 — filtre par pays', async () => {
     mockPool.query
       .mockResolvedValueOnce({ rows: [{ count: '1' }] })

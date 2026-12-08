@@ -105,11 +105,24 @@ async function revokeRefreshToken(jti) {
  * on assume un replay attack et on throw `REFRESH_REPLAY`. Le caller doit
  * alors révoquer toutes les sessions de l'utilisateur (défense en profondeur).
  *
+ * La ligne users est d'abord lue en FOR SHARE : une révocation globale
+ * (revokeAllForUser, qui la verrouille en FOR UPDATE) ne peut pas se glisser
+ * entre la révocation de l'ancien jeton et l'insertion du nouveau. Si une
+ * révocation est passée entre la lecture du compte et cette transaction,
+ * token_version a changé : la rotation est refusée (`REFRESH_STALE`).
+ *
  * @throws {Error & { code: 'REFRESH_REPLAY' }} si l'ancien jti était déjà révoqué
+ * @throws {Error & { code: 'REFRESH_STALE' }} si les sessions du compte ont été révoquées entre-temps
  */
-async function rotateRefreshToken(oldJti, newJti, userId) {
+async function rotateRefreshToken(oldJti, newJti, userId, expectedTokenVersion) {
   const expiresAt = new Date(Date.now() + REFRESH_COOKIE_MAX_AGE);
   return withTransaction(pool, async (client) => {
+    const current = await usersRepo.lockTokenVersion(client, userId);
+    if (current === null || current !== Number(expectedTokenVersion ?? 0)) {
+      const err = new Error('Sessions révoquées pendant la rotation');
+      err.code = 'REFRESH_STALE';
+      throw err;
+    }
     const rotated = await refreshTokensRepo.markRotated(client, oldJti);
     if (rotated === 0) {
       const err = new Error('Refresh token déjà rotaté (replay détecté)');

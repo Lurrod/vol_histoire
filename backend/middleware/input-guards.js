@@ -98,7 +98,27 @@ function isValidDecade(value) {
   return /^(19[4-9]0|20[0-2]0)$/.test(String(value));
 }
 
+/**
+ * Plafond du numéro de page des listes paginées : au-delà, l'OFFSET calculé
+ * en JS sortait de l'intervalle bigint (ou s'écrivait « 1e+23 ») et PostgreSQL
+ * levait une erreur → 500 pour un visiteur anonyme (audit run-2, SEC-003).
+ * Aucune liste du site n'approche ce nombre de pages.
+ */
+const MAX_PAGE = 100000;
+
+/**
+ * Numéro de page d'une liste : absent, invalide ou < 1 → 1 ; au-delà de
+ * MAX_PAGE → null, à refuser en 400 avant tout SQL.
+ * @returns {number|null}
+ */
+function parsePage(raw) {
+  const page = Math.max(1, parseInt(raw, 10) || 1);
+  return page > MAX_PAGE ? null : page;
+}
+
 module.exports = {
+  MAX_PAGE,
+  parsePage,
   isValidDecade,
   INT4_MAX,
   isValidDbId,

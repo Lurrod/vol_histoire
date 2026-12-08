@@ -7,7 +7,7 @@ const { slugify } = require('../utils/url');
 const airplanesRepo = require('../repositories/airplanes');
 const referentialsRepo = require('../repositories/referentials');
 const favoritesRepo = require('../repositories/favorites');
-const { idParam, cleanSearch, isValidDecade } = require('../middleware/input-guards');
+const { idParam, cleanSearch, isValidDecade, parsePage } = require('../middleware/input-guards');
 
 // Vérifie l'existence des clés étrangères d'un avion en une seule requête.
 // Retourne un tableau de messages d'erreur (vide si tout est valide).
@@ -94,7 +94,10 @@ module.exports = function createAirplanesRouter(getPool, { onAirplaneChange } = 
     }
 
     // Pagination
-    const page = Math.max(1, parseInt(req.query.page, 10) || 1);
+    const page = parsePage(req.query.page);
+    if (page === null) {
+      return res.status(400).json({ message: 'Paramètre page invalide' });
+    }
     const limit = Math.min(100, Math.max(1, parseInt(req.query.limit, 10) || 100));
     const offset = (page - 1) * limit;
 
