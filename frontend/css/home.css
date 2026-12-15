@@ -163,6 +163,30 @@
 }
 .lp-tile:hover { border-color: var(--white-a15); background: var(--white-a05); }
 
+/* Cases reliées (js/home/bento-links.js) : la photo reste seule ; col entre
+   le compteur et les générations, épaulement entre constructeurs et
+   décennies. Un SVG décoratif derrière les cases dessine le contour de chaque
+   paire ; ces cases lui laissent leur fond et leur filet (.is-fused). */
+.lp-bento__grid { position: relative; isolation: isolate; }
+.lp-links {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.lp-links__shape { fill: var(--lp-surface); stroke: var(--lp-line); stroke-width: 1; }
+.lp-bento__grid .lp-tile.is-fused { border-color: transparent; background: transparent; }
+.lp-bento__grid .lp-tile.is-fused:hover { background: var(--white-a02); }
+
+/* Contraste élevé : décor retiré, chaque case reprend sa bordure système */
+@media (forced-colors: active) {
+  .lp-links { display: none; }
+  .lp-bento__grid .lp-tile.is-fused { border-color: CanvasText; }
+}
+
 .lp-tile--photo { grid-area: photo; min-height: 26rem; padding: 0; overflow: hidden; color: inherit; text-decoration: none; }
 .lp-tile--count { grid-area: count; }
 .lp-tile--gens { grid-area: gens; }

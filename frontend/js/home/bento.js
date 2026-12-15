@@ -120,6 +120,8 @@
     })));
     renderMakers(doc.getElementById('lp-makers'), home.manufacturers);
     linkFeature(home.wall);
+    // Silhouette qui relie les cases (js/home/bento-links.js), une fois remplies.
+    if (root.VH.home.links) root.VH.home.links.mount(doc.querySelector('.lp-bento__grid'));
     reveal(() => rollCount(stats && stats.airplanes));
   }
 

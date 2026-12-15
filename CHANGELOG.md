@@ -7,6 +7,14 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.37.0] - 2026-12-15
+
+### Changed
+
+- Sur la page d'accueil, dans « Le catalogue en un coup d'œil », certaines cases se rejoignent désormais :
+  le nombre d'avions au catalogue est relié par un pont à leur répartition par génération, et les
+  constructeurs ne forment plus qu'une seule pièce avec la mise en service par décennie. La photo reste à part.
+
 ## [4.36.1] - 2026-12-08
 
 ### Security
@@ -945,7 +953,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.36.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.37.0...HEAD
+[4.37.0]: https://github.com/Lurrod/vol_histoire/compare/v4.36.1...v4.37.0
 [4.36.1]: https://github.com/Lurrod/vol_histoire/compare/v4.36.0...v4.36.1
 [4.36.0]: https://github.com/Lurrod/vol_histoire/compare/v4.35.1...v4.36.0
 [4.35.1]: https://github.com/Lurrod/vol_histoire/compare/v4.35.0...v4.35.1
