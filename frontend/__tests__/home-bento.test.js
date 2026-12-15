@@ -190,6 +190,14 @@ describe('bento — render', () => {
     expect(document.querySelectorAll('#lp-gens li')).toHaveLength(0);
   });
 
+  test('relie les cases par VH.home.links quand le module est chargé', () => {
+    boot();
+    const mount = jest.fn();
+    window.VH.home.links = { mount };
+    bento.render(HOME, STATS);
+    expect(mount).toHaveBeenCalledWith(document.querySelector('.lp-bento__grid'));
+  });
+
   test('sans lien de vedette dans la page : ne plante pas', () => {
     boot();
     document.getElementById('lp-feature').remove();

@@ -64,6 +64,7 @@ const BUNDLES = {
   // Pages principales
   'home.min.js': [
     'home/home-data.js',
+    'home/bento-links.js',
     'home/bento.js',
     'home/versus.js',
     'home/wall.js',
