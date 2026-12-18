@@ -1,8 +1,9 @@
 /* ======================================================================
    ACCUEIL — CARTE DES NATIONS
    Planisphère injecté par js/nations-map.js. Les paliers de teinte suivent
-   le nombre de fiches par nation ; la palette reste celle du site (champagne
-   sur charcoal), du plus discret au plus affirmé.
+   le nombre de fiches par nation (cinq paliers fixes, js/nations-map.js) ;
+   rampe champagne opaque --map-t1…t5 (tokens.css), du bronze sombre à l'or
+   pâle, sur le charbon du fond.
    ====================================================================== */
 
 .nations-map-section {
@@ -48,22 +49,25 @@
 }
 
 .wm-nation-active {
-  stroke: var(--gold-a55);
+  /* Frontière couleur du fond : deux voisins de même palier restent séparés. */
+  stroke: var(--night);
   stroke-width: 0.5;
   stroke-linejoin: round;
   cursor: pointer;
   transition: fill var(--dur-fast) var(--ease-out), stroke var(--dur-fast) var(--ease-out);
 }
 
-.wm-tier-1 { fill: var(--gold-a16); }
-.wm-tier-2 { fill: var(--gold-a32); }
-.wm-tier-3 { fill: var(--gold-a52); }
-.wm-tier-4 { fill: var(--gold-a78); }
+.wm-tier-1 { fill: var(--map-t1); }
+.wm-tier-2 { fill: var(--map-t2); }
+.wm-tier-3 { fill: var(--map-t3); }
+.wm-tier-4 { fill: var(--map-t4); }
+.wm-tier-5 { fill: var(--map-t5); }
 
+/* Survol : blanc pur, au-dessus du palier le plus clair. */
 .wm-nation-active:hover,
 .wm-nation-active:focus {
-  fill: var(--gold);
-  stroke: var(--white);
+  fill: var(--white);
+  stroke: var(--gold);
   stroke-width: 1;
   outline: none;
 }
@@ -93,7 +97,7 @@
 .nations-map-tooltip strong { color: var(--text-primary); font-size: 0.85rem; }
 .nations-map-tooltip span { color: var(--gold); font-size: var(--text-xs); }
 
-/* Pied : synthèse à gauche, échelle à droite. */
+/* Pied : total à gauche, échelle à droite. */
 .nations-map-footer {
   display: flex;
   flex-wrap: wrap;
@@ -122,45 +126,45 @@
   color: var(--text-muted);
 }
 
-.nm-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.25rem 0.6rem;
-  border: 1px solid var(--border-cyan);
-  border-radius: var(--r-full);
-  color: var(--text-light);
-  text-decoration: none;
-  font-size: 0.8rem;
-  transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
-}
-
-.nm-chip:hover { border-color: var(--border-cyan-md); background: var(--gold-a06); }
-.nm-chip-count { color: var(--gold); font-variant-numeric: tabular-nums; font-weight: 600; }
-
+/* Échelle : une case par palier, sa tranche de fiches écrite dessous
+   (rendue par le JS depuis les mêmes bornes que les teintes). */
 .nations-map-legend {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.75rem;
   margin: 0;
   font-size: var(--text-xs);
   color: var(--text-ghost);
   font-variant-numeric: tabular-nums;
 }
 
-.nm-scale { display: inline-flex; gap: 3px; }
-
-.nm-swatch {
-  width: 22px;
-  height: 8px;
-  border-radius: 2px;
-  border: 1px solid var(--gold-a35);
+.nm-scale {
+  display: flex;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.nm-swatch.nm-tier-1 { background: var(--gold-a16); }
-.nm-swatch.nm-tier-2 { background: var(--gold-a32); }
-.nm-swatch.nm-tier-3 { background: var(--gold-a52); }
-.nm-swatch.nm-tier-4 { background: var(--gold-a78); }
+.nm-scale li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 2.5rem;
+  line-height: 1;
+}
+
+.nm-swatch {
+  display: block;
+  height: 8px;
+  border-radius: 2px;
+}
+
+.nm-swatch.nm-tier-1 { background: var(--map-t1); }
+.nm-swatch.nm-tier-2 { background: var(--map-t2); }
+.nm-swatch.nm-tier-3 { background: var(--map-t3); }
+.nm-swatch.nm-tier-4 { background: var(--map-t4); }
+.nm-swatch.nm-tier-5 { background: var(--map-t5); }
 
 /* ── Panneau du hangar ───────────────────────────────────────────────
    Même carte, montée en mode filtre sous la barre d'outils. */
@@ -207,10 +211,10 @@
   .nations-map-panel { display: none !important; }
 }
 
-/* Pays actuellement filtré : il reste plein, même après repli du panneau. */
+/* Pays actuellement filtré : il reste marqué, même après repli du panneau. */
 .wm-nation-active.is-selected {
-  fill: var(--gold);
-  stroke: var(--white);
+  fill: var(--white);
+  stroke: var(--gold);
   stroke-width: 1;
 }
 

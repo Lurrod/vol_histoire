@@ -18,14 +18,27 @@
   // Le filtre `country` de /api/airplanes compare sur le nom FR canonique,
   // jamais sur le code ni sur la traduction.
   const HANGAR_URL = (nameFr) => `/hangar?country=${encodeURIComponent(nameFr)}`;
-  const TIERS = 4;
+  /* Bornes basses des cinq paliers : 1–2, 3–9, 10–29, 30–99, 100 et plus.
+   * Des bornes fixes, à peu près logarithmiques : la répartition est très
+   * étirée (une fiche pour l'Égypte, plus de deux cents pour les États-Unis)
+   * et l'ancienne échelle racine rangeait vingt-cinq nations sur trente-quatre
+   * dans le même palier. Fixes aussi pour que la légende se lise en chiffres
+   * ronds, sans dépendre du maximum du moment. */
+  const TIER_FLOORS = [1, 3, 10, 30, 100];
 
-  function tierOf(count, max) {
-    if (!count || max <= 0) return 0;
-    // Échelle racine : sans elle, les États-Unis et la Russie écrasent tout et
-    // les trente autres nations se ressemblent toutes.
-    const ratio = Math.sqrt(count) / Math.sqrt(max);
-    return Math.min(TIERS, Math.max(1, Math.ceil(ratio * TIERS)));
+  function tierOf(count) {
+    const n = Number(count) || 0;
+    let tier = 0;
+    TIER_FLOORS.forEach((floor, i) => { if (n >= floor) tier = i + 1; });
+    return tier;
+  }
+
+  /* Tranche du palier i (0-indexé) : « 1–2 », …, « 100+ ». */
+  function tierRange(i) {
+    const floor = TIER_FLOORS[i];
+    const next = TIER_FLOORS[i + 1];
+    if (next === undefined) return `${floor}+`;
+    return next - 1 === floor ? String(floor) : `${floor}–${next - 1}`;
   }
 
   function plural(n, key) {
@@ -79,7 +92,6 @@
     }
 
     const byCode = new Map(nations.map(n => [n.code, n]));
-    const max = nations.reduce((m, n) => Math.max(m, Number(n.count) || 0), 0);
 
     holder.innerHTML = svgText;
     const svg = holder.querySelector('svg');
@@ -103,7 +115,7 @@
         return;
       }
       const count = Number(data.count) || 0;
-      path.classList.add('wm-nation-active', 'wm-tier-' + tierOf(count, max));
+      path.classList.add('wm-nation-active', 'wm-tier-' + tierOf(count));
       path.setAttribute('tabindex', '0');
       path.setAttribute('role', options.onSelect ? 'button' : 'link');
       path.setAttribute('aria-label', `${data.name} — ${plural(count, 'home.nations_map_count')}`);
@@ -113,7 +125,8 @@
     });
 
     setupInteractions(root, svg, options.onSelect);
-    renderSummary(root, nations, max);
+    renderLegend(root);
+    renderSummary(root, nations);
     return true;
   }
 
@@ -199,23 +212,28 @@
     });
   }
 
-  /* Ligne de synthèse sous la carte : le chiffre global et les trois premières
-   * nations, lisibles sans survoler quoi que ce soit. Absente du panneau du
-   * hangar, où la liste déroulante donne déjà tous les comptages. */
-  function renderSummary(root, nations, max) {
-    const legend = root.querySelector('.nations-map-legend-max');
-    if (legend) legend.textContent = String(max);
+  /* Légende : une case par palier, sa tranche écrite dessous. Construite ici
+   * depuis TIER_FLOORS pour que teintes et chiffres ne divergent jamais. */
+  function renderLegend(root) {
+    const scale = root.querySelector('.nm-scale');
+    if (!scale) return;
+    scale.replaceChildren(...TIER_FLOORS.map((_, i) => {
+      const item = document.createElement('li');
+      const swatch = document.createElement('i');
+      swatch.className = `nm-swatch nm-tier-${i + 1}`;
+      swatch.setAttribute('aria-hidden', 'true');
+      item.append(swatch, tierRange(i));
+      return item;
+    }));
+  }
 
-    const chip = (n, extra) =>
-      `<a class="nm-chip${extra || ''}" href="${escapeHtml(HANGAR_URL(n.name_fr || n.name))}">` +
-        `${escapeHtml(n.name)}<span class="nm-chip-count">${escapeHtml(String(n.count))}</span>` +
-      '</a>';
-
+  /* Ligne de synthèse sous la carte (accueil seulement) : le nombre de nations
+   * de conception. */
+  function renderSummary(root, nations) {
     const el = root.querySelector('.nations-map-summary');
     if (!el) return;
     el.innerHTML =
-      `<span class="nm-total">${escapeHtml(plural(nations.length, 'home.nations_map_total'))}</span>` +
-      nations.slice(0, 3).map(n => chip(n)).join('');
+      `<span class="nm-total">${escapeHtml(plural(nations.length, 'home.nations_map_total'))}</span>`;
   }
 
   /* Accueil : montage différé à l'approche de la section. */
@@ -234,7 +252,7 @@
     observer.observe(section);
   }
 
-  VH.nationsMap = { init, mount, tierOf };
+  VH.nationsMap = { init, mount, tierOf, tierRange, TIER_FLOORS };
 
   document.addEventListener('DOMContentLoaded', init);
 

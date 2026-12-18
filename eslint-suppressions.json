@@ -104,26 +104,6 @@
       "count": 4
     }
   },
-  "frontend/js/home/hero-quiz.js": {
-    "no-unsanitized/method": {
-      "count": 1
-    }
-  },
-  "frontend/js/home/hero-today.js": {
-    "no-unsanitized/property": {
-      "count": 1
-    }
-  },
-  "frontend/js/home/landing.js": {
-    "no-unsanitized/property": {
-      "count": 4
-    }
-  },
-  "frontend/js/home/search-suggest.js": {
-    "no-unsanitized/property": {
-      "count": 2
-    }
-  },
   "frontend/js/i18n.js": {
     "no-unsanitized/property": {
       "count": 1
@@ -146,7 +126,7 @@
   },
   "frontend/js/nations-map.js": {
     "no-unsanitized/property": {
-      "count": 2
+      "count": 1
     }
   },
   "frontend/js/onboarding.js": {

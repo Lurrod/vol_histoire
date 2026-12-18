@@ -1,4 +1,4 @@
-/* VH.home.bento — « Le catalogue en un coup d'œil ».
+/* VH.home.bento — « 80 ans d’aviation en chiffres ».
  *
  * Remplit les chiffres en direct ([data-stat] : avions, pays, conflits), le
  * compteur odomètre (VH.rollingNumber), les barres par génération et par

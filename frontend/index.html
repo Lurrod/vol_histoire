@@ -102,12 +102,12 @@
     </div>
   </section>
 
-  <!-- 1. Le catalogue en un coup d'œil (données : /api/stats, /api/home) -->
+  <!-- 1. 80 ans d'aviation en chiffres (données : /api/stats, /api/home) -->
   <section class="lp-section lp-bento" aria-labelledby="lp-bento-title">
     <div class="container">
       <div class="lp-head">
         <div>
-          <h2 id="lp-bento-title" data-i18n="home.lp.bento_title">Le catalogue en un coup d’œil</h2>
+          <h2 id="lp-bento-title" data-i18n="home.lp.bento_title">80 ans d’aviation en chiffres.</h2>
           <p><span data-stat="airplanes">830</span> <span data-i18n="home.lp.bento_desc_a">avions conçus dans</span> <span data-stat="countries">35</span> <span data-i18n="home.lp.bento_desc_b">pays, rangés par génération, par constructeur et par date de mise en service.</span></p>
         </div>
         <a class="btn btn-secondary" href="/hangar"><span data-i18n="home.lp.open_hangar">Ouvrir le hangar</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
@@ -140,7 +140,7 @@
           <p class="lp-tile__note" id="lp-makers-note"></p>
         </div>
         <div class="lp-tile lp-tile--decades" data-link="decades">
-          <p class="lp-tile__label" data-i18n="home.lp.decades_label">Mise en service par décennie</p>
+          <p class="lp-tile__label" data-i18n="home.lp.decades_label">L’évolution au fil des décennies.</p>
           <ol class="lp-bars lp-bars--decades" id="lp-decades" aria-label="Nombre d'avions par décennie de mise en service, des années 1940 aux années 2020" data-i18n-aria="home.lp.decades_aria"></ol>
         </div>
       </div>
@@ -183,7 +183,7 @@
   <section class="lp-section lp-wall" aria-labelledby="lp-wall-title">
     <div class="container lp-head">
       <div>
-        <h2 id="lp-wall-title" data-i18n="home.lp.wall_title">Une photo par fiche, avec son auteur</h2>
+        <h2 id="lp-wall-title" data-i18n="home.lp.wall_title">Des archives photographiques documentées.</h2>
         <p data-i18n="home.lp.wall_desc">Les photos viennent pour la plupart de Wikimedia Commons. L’auteur et la licence de chacune figurent sous l’image, sur sa fiche.</p>
       </div>
       <a class="btn btn-secondary" href="/credits" data-i18n="home.lp.wall_credits">Crédits photo</a>
@@ -196,7 +196,7 @@
     <div class="container">
       <div class="lp-head">
         <div>
-          <h2 id="nations-map-title" data-i18n="home.nations_map_title">Qui construit quoi</h2>
+          <h2 id="nations-map-title" data-i18n="home.nations_map_title">Une histoire mondiale.</h2>
           <p data-i18n="home.nations_map_desc">Chaque nation qui a conçu un appareil du catalogue depuis 1945. Cliquez sur un pays pour ouvrir le hangar filtré.</p>
         </div>
       </div>
@@ -206,11 +206,10 @@
       </div>
       <div class="nations-map-footer">
         <p class="nations-map-summary" id="nations-map-summary"></p>
-        <p class="nations-map-legend">
-          <span data-i18n="home.nations_map_legend_low">1 fiche</span>
-          <span class="nm-scale" aria-hidden="true"><i class="nm-swatch nm-tier-1"></i><i class="nm-swatch nm-tier-2"></i><i class="nm-swatch nm-tier-3"></i><i class="nm-swatch nm-tier-4"></i></span>
-          <span class="nations-map-legend-max" id="nations-map-legend-max">—</span>
-        </p>
+        <div class="nations-map-legend">
+          <span data-i18n="home.nations_map_legend">Fiches par nation</span>
+          <ol class="nm-scale"></ol>
+        </div>
       </div>
       <p class="nations-map-note" data-i18n="home.nations_map_note">Les entités disparues sont figurées par leurs frontières actuelles : la Tchécoslovaquie par la Tchéquie et la Slovaquie, la Yougoslavie par ses six républiques, l’URSS par la Russie.</p>
       <p class="nations-map-status" id="nations-map-status" role="status"></p>
@@ -222,7 +221,7 @@
     <div class="container">
       <div class="lp-head">
         <div>
-          <h2 id="lp-frise-title"><span data-i18n="home.lp.frise_title_a">Les</span> <span data-stat="wars">61</span> <span data-i18n="home.lp.frise_title_b">conflits, de 1945 à aujourd’hui</span></h2>
+          <h2 id="lp-frise-title" data-i18n="home.lp.frise_title">L’aviation au fil des conflits.</h2>
           <p data-i18n="home.lp.frise_desc">Chaque barre couvre la durée d’un conflit. Survolez-la pour le détail, cliquez pour ouvrir sa page.</p>
         </div>
         <a class="btn btn-secondary" href="/conflits" data-i18n="home.lp.frise_all">Tous les conflits</a>
@@ -240,7 +239,7 @@
   <!-- Appel final -->
   <section class="lp-close" aria-labelledby="lp-close-title">
     <div class="container">
-      <h2 id="lp-close-title"><span data-stat="airplanes">830</span> <span data-i18n="home.lp.close_title">fiches, ouvertes à tous</span></h2>
+      <h2 id="lp-close-title" data-i18n="home.lp.close_title">L’histoire appartient à tous.</h2>
       <p data-i18n="home.lp.close_text">Sans compte pour lire, en français et en anglais.</p>
       <a class="btn btn-primary lp-close__btn" href="/hangar"><span data-i18n="home.lp.open_catalogue">Ouvrir le catalogue</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </div>
