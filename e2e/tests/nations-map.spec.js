@@ -26,11 +26,17 @@ test.describe('Carte des nations', () => {
     expect(await first.getAttribute('aria-label')).toBeTruthy();
   });
 
-  test('la synthèse annonce le nombre de nations', async ({ page, request }) => {
+  test('la synthèse annonce le nombre de nations, sans palmarès', async ({ page, request }) => {
     await revealMap(page);
     const nations = await (await request.get('/api/nations')).json();
     await expect(page.locator('#nations-map-summary')).toContainText(String(nations.length));
-    await expect(page.locator('#nations-map-summary .nm-chip')).toHaveCount(3);
+    await expect(page.locator('#nations-map-summary a')).toHaveCount(0);
+  });
+
+  test('la légende donne la tranche de chacun des cinq paliers', async ({ page }) => {
+    await revealMap(page);
+    await expect(page.locator('#nations-map-section .nm-scale li'))
+      .toHaveText(['1–2', '3–9', '10–29', '30–99', '100+']);
   });
 
   test('cliquer sur une nation ouvre le hangar filtré sur elle', async ({ page }) => {
