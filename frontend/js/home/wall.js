@@ -1,4 +1,4 @@
-/* VH.home.wall — « Une photo par fiche, avec son auteur ».
+/* VH.home.wall — « Des archives photographiques documentées ».
  *
  * Trois rangées de photos (licence documentée seulement, filtrées par
  * /api/home) qui glissent en boucle dans des sens opposés (CSS). Chaque

@@ -7,6 +7,21 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.38.0] - 2026-12-18
+
+### Changed
+
+- Les titres des sections de la page d'accueil changent : « 80 ans d'aviation en chiffres. »,
+  « Une histoire mondiale. », « L'aviation au fil des conflits. », « Des archives photographiques
+  documentées. » et « L'histoire appartient à tous. ». Le graphique par décennie s'intitule
+  « L'évolution au fil des décennies. ».
+- La carte des nations se lit mieux : les pays se répartissent en cinq teintes, du bronze sombre à l'or
+  pâle, de 1–2 fiches à plus de 100, et la légende indique la tranche de chaque teinte. Un pays qui ne
+  compte que quelques appareils ne se confond plus avec un pays qui en compte une quinzaine. La même
+  carte, dans le hangar, en profite aussi.
+- Sous la carte de l'accueil, seul le nombre de nations reste affiché : les trois pays mis en avant
+  disparaissent.
+
 ## [4.37.0] - 2026-12-15
 
 ### Changed
@@ -953,7 +968,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.37.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.38.0...HEAD
+[4.38.0]: https://github.com/Lurrod/vol_histoire/compare/v4.37.0...v4.38.0
 [4.37.0]: https://github.com/Lurrod/vol_histoire/compare/v4.36.1...v4.37.0
 [4.36.1]: https://github.com/Lurrod/vol_histoire/compare/v4.36.0...v4.36.1
 [4.36.0]: https://github.com/Lurrod/vol_histoire/compare/v4.35.1...v4.36.0

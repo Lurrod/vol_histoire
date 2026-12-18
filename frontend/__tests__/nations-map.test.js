@@ -14,37 +14,38 @@ const map = require('../js/nations-map');
 
 describe('nations-map — paliers de teinte', () => {
   test('une nation sans fiche n\'est pas colorée', () => {
-    expect(map.tierOf(0, 120)).toBe(0);
-    expect(map.tierOf(null, 120)).toBe(0);
+    expect(map.tierOf(0)).toBe(0);
+    expect(map.tierOf(null)).toBe(0);
+    expect(map.tierOf('abc')).toBe(0);
   });
 
-  test('la nation la plus fournie occupe le palier le plus élevé', () => {
-    expect(map.tierOf(120, 120)).toBe(4);
-  });
-
-  test('une seule fiche reste visible au palier le plus bas', () => {
-    expect(map.tierOf(1, 120)).toBe(1);
+  test('bornes des cinq paliers : 1–2, 3–9, 10–29, 30–99, 100+', () => {
+    expect([1, 2, 3, 9, 10, 29, 30, 99, 100, 268].map(n => map.tierOf(n)))
+      .toEqual([1, 1, 2, 2, 3, 3, 4, 4, 5, 5]);
+    // Les comptes peuvent arriver de l'API en chaîne (COUNT de PostgreSQL)
+    expect(map.tierOf('40')).toBe(4);
   });
 
   test('les paliers ne décroissent jamais quand le nombre de fiches monte', () => {
-    const max = 120;
     let previous = 0;
-    for (let n = 1; n <= max; n++) {
-      const tier = map.tierOf(n, max);
+    for (let n = 1; n <= 300; n++) {
+      const tier = map.tierOf(n);
       expect(tier).toBeGreaterThanOrEqual(previous);
-      expect(tier).toBeLessThanOrEqual(4);
+      expect(tier).toBeLessThanOrEqual(map.TIER_FLOORS.length);
       previous = tier;
     }
   });
 
-  test('l\'échelle en racine évite que deux nations écrasent les autres', () => {
-    // Avec une échelle linéaire, 30 fiches sur 120 tomberaient au palier 1 ;
-    // la racine les remonte, ce qui est tout l'objet du choix.
-    expect(map.tierOf(30, 120)).toBeGreaterThan(1);
+  test('les nations moyennes ne se confondent plus avec les petites', () => {
+    // Sous l'ancienne échelle racine (max 268), 1, 9 et 16 fiches partageaient
+    // le palier 1 : vingt-cinq nations sur trente-quatre de la même teinte.
+    const tiers = new Set([1, 9, 16].map(n => map.tierOf(n)));
+    expect(tiers.size).toBe(3);
   });
 
-  test('un maximum nul ne casse pas le calcul', () => {
-    expect(map.tierOf(5, 0)).toBe(0);
+  test('tranche écrite de chaque palier', () => {
+    expect(map.TIER_FLOORS.map((_, i) => map.tierRange(i)))
+      .toEqual(['1–2', '3–9', '10–29', '30–99', '100+']);
   });
 });
 

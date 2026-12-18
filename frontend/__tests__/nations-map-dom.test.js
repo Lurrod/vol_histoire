@@ -26,7 +26,7 @@ let map;
 function frame(id = 'm', { summary = false } = {}) {
   return `<section id="${id}"><div class="nations-map-frame">`
     + '<div class="nations-map-canvas"></div><div class="nations-map-tooltip"></div></div>'
-    + '<span class="nations-map-legend-max">—</span><p class="nations-map-status"></p>'
+    + '<ol class="nm-scale"></ol><p class="nations-map-status"></p>'
     + (summary ? '<p class="nations-map-summary"></p>' : '')
     + '</section>';
 }
@@ -58,7 +58,8 @@ describe('montage', () => {
 
     const usa = nation('USA');
     expect(usa.classList.contains('wm-nation-active')).toBe(true);
-    expect(usa.classList.contains('wm-tier-4')).toBe(true);
+    expect(usa.classList.contains('wm-tier-5')).toBe(true);
+    expect(nation('FRA').classList.contains('wm-tier-4')).toBe(true);
     expect(nation('TWN').classList.contains('wm-tier-1')).toBe(true);
     expect(usa.getAttribute('aria-label')).toBe('United States — home.nations_map_count_many|120');
     expect(nation('TWN').getAttribute('aria-label')).toBe('<b>Taïwan</b> — home.nations_map_count_one|1');
@@ -68,8 +69,10 @@ describe('montage', () => {
     // Pays du référentiel sans fiche : décor
     expect(nation('LBY').classList.contains('wm-nation-empty')).toBe(true);
     expect(nation('LBY').hasAttribute('role')).toBe(false);
-    // Légende : le maximum
-    expect(document.querySelector('.nations-map-legend-max').textContent).toBe('120');
+    // Légende : une case par palier, sa tranche écrite dessous
+    const steps = Array.from(document.querySelectorAll('.nm-scale li'));
+    expect(steps.map(li => li.textContent)).toEqual(['1–2', '3–9', '10–29', '30–99', '100+']);
+    expect(steps[4].querySelector('.nm-swatch.nm-tier-5').getAttribute('aria-hidden')).toBe('true');
   });
 
   test('deux montages : une seule requête API et un seul téléchargement du SVG', async () => {
@@ -131,7 +134,6 @@ describe('montage', () => {
     document.body.innerHTML = frame();
     await map.mount(document.getElementById('m'));
     expect(nation('FRA').classList.contains('wm-tier-0')).toBe(true);
-    expect(document.querySelector('.nations-map-legend-max').textContent).toBe('0');
   });
 });
 
@@ -259,18 +261,14 @@ describe('interactions', () => {
 });
 
 describe('ligne de synthèse (accueil)', () => {
-  test('total au pluriel et trois premières nations, noms échappés, liens vers le hangar en nom FR encodé', async () => {
+  test('total au pluriel seul, sans palmarès des nations', async () => {
     load();
     document.body.innerHTML = frame('m', { summary: true });
     await map.mount(document.getElementById('m'));
     const summary = document.querySelector('.nations-map-summary');
     expect(summary.querySelector('.nm-total').textContent).toBe('home.nations_map_total_many|3');
-    const chips = Array.from(summary.querySelectorAll('a.nm-chip'));
-    expect(chips).toHaveLength(3);
-    expect(chips[0].getAttribute('href')).toBe('/hangar?country=%C3%89tats-Unis');
-    expect(chips[0].querySelector('.nm-chip-count').textContent).toBe('120');
-    expect(summary.querySelector('b')).toBeNull();
-    expect(chips[2].textContent).toBe('<b>Taïwan</b>1');
+    expect(summary.children).toHaveLength(1);
+    expect(summary.querySelector('a')).toBeNull();
   });
 
   test('une seule nation : total au singulier', async () => {

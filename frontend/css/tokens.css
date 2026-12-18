@@ -201,6 +201,15 @@
   --gold-a70: rgba(200, 169, 110, 0.7);
   --gold-a75: rgba(200, 169, 110, 0.75);
   --gold-a78: rgba(200, 169, 110, 0.78);
+  /* carte des nations : rampe champagne opaque, du bronze sombre à l'or pâle.
+     Écarts de luminosité nets (OKLab L 0,40 → 0,90) : deux paliers voisins se
+     distinguent sans légende, et le premier se détache du fond de carte même
+     sur le halo ambré de la section. Le --gold est le palier 4. */
+  --map-t1: #52452E;
+  --map-t2: #735F3E;
+  --map-t3: #9B8257;
+  --map-t4: var(--gold);
+  --map-t5: #EADCB6;
   /* fond principal (--night) */
   --night-a10: rgba(13, 13, 13, 0.1);
   --night-a15: rgba(13, 13, 13, 0.15);
