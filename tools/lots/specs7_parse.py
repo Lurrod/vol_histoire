@@ -23,6 +23,7 @@ D = RACINE / 'specs7'
 EXCLUES = {
     'Rafale A', 'CASC CH-5 Rainbow', 'Beechcraft MC-12W Liberty', 'Embraer EMB 111 Bandeirulha',
     'KAI FA-50', 'F-35B Lightning II Anglais', 'Ilyushin Il-20 Coot', 'MiG-21 Bison',
+    'Atlas Kudu',  # article de l'Aermacchi AL-60 (fiche technique de l'AL-60B2)
 }
 
 PARAMS = ('max speed mach', 'max speed kmh', 'max speed note', 'max speed', 'ferry range km',

@@ -7,6 +7,14 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.40.1] - 2026-12-20
+
+### Added
+
+- La fiche technique détaillée (vitesse maximale en Mach, carburant interne, points d'emport, soute à
+  armement, radar, distance de convoyage) est désormais renseignée pour 107 appareils de plus, parmi
+  lesquels le F-111B, le MiG-29K, le CP-140 Aurora, le Su-47 et le Xian JH-7.
+
 ## [4.40.0] - 2026-12-20
 
 ### Added
@@ -1004,7 +1012,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.38.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.1...HEAD
+[4.40.1]: https://github.com/Lurrod/vol_histoire/compare/v4.40.0...v4.40.1
 [4.40.0]: https://github.com/Lurrod/vol_histoire/compare/v4.39.0...v4.40.0
 [4.39.0]: https://github.com/Lurrod/vol_histoire/compare/v4.38.0...v4.39.0
 [4.38.0]: https://github.com/Lurrod/vol_histoire/compare/v4.37.0...v4.38.0
