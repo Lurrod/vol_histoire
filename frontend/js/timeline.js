@@ -3,7 +3,7 @@
    son récit, puis une colonne par année (événements au-dessus de l'axe,
    repère de l'année, appareils marquants dessous), les conflits en bandes
    sous l'axe. Un clic sur une année ouvre son tiroir (tous ses appareils).
-   Sous 48em, la frise passe à la verticale.
+   Sur téléphone, tablette en portrait ou écran très bas, la frise passe à la verticale.
    Données : GET /api/timeline (cache Redis 30 min). Le serveur rend déjà la
    piste (SEO, sans JavaScript) ; ce script la remplace par la version
    interactive.

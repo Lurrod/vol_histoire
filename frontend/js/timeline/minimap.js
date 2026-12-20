@@ -7,7 +7,7 @@
  *  - la fenêtre de ce qui est à l'écran ;
  *  - un bouton par décennie (le chemin au clavier).
  * Un clic ou un glisser sur la carte amène l'endroit visé au centre de la vue.
- * Sous 48em (frise verticale), il ne reste que les boutons de décennie, collés
+ * En frise verticale (timeline-responsive.css), il ne reste que les boutons de décennie, collés
  * sous l'en-tête. */
 (function () {
   window.VH = window.VH || {};

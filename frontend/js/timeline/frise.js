@@ -6,7 +6,8 @@
  *  - à la souris, on la saisit et on la fait glisser ;
  *  - l'année et la décennie sous le repère (40 % de la largeur) sont
  *    reportées sur la mini-carte.
- * Sous 48em, la feuille de style remet la frise à la verticale : la page
+ * En frise verticale (téléphone, tablette en portrait, écran très bas :
+ * timeline-responsive.css), la feuille de style la remet debout : la page
  * défile normalement et seul le suivi de l'année reste actif. */
 (function () {
   window.VH = window.VH || {};
