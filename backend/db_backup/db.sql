@@ -413,7 +413,12 @@ INSERT INTO countries (name, name_en, code) VALUES
 ('Australie', 'Australia', 'AUS'),
 ('Égypte', 'Egypt', 'EGY'),
 ('Émirats arabes unis', 'United Arab Emirates', 'ARE'),
-('Serbie', 'Serbia', 'SRB');
+('Serbie', 'Serbia', 'SRB'),
+('Nouvelle-Zélande', 'New Zealand', 'NZL'),
+('Bulgarie', 'Bulgaria', 'BGR'),
+('Danemark', 'Denmark', 'DNK'),
+('Thaïlande', 'Thailand', 'THA'),
+('Belgique', 'Belgium', 'BEL');
 
 INSERT INTO wars (name, name_en, date_start, date_end, country_id, description, description_en) VALUES
 ('Guerre du Vietnam', 'Vietnam War', '1955-11-01', '1975-04-30', (SELECT id FROM countries WHERE code = 'VNM'), 'Conflit prolongé entre le Nord-Vietnam communiste et le Sud-Vietnam soutenu par les États-Unis.', 'Prolonged conflict between communist North Vietnam and US-backed South Vietnam.'),
@@ -710,7 +715,60 @@ INSERT INTO manufacturer (name, name_en, country_id, code) VALUES
 ('Vestel Savunma', 'Vestel Defence', (SELECT id FROM countries WHERE code = 'TUR'), 'VES'),
 ('Rheinmetall', 'Rheinmetall', (SELECT id FROM countries WHERE code = 'DEU'), 'RHM'),
 ('EMT Penzberg', 'EMT Penzberg', (SELECT id FROM countries WHERE code = 'DEU'), 'EMT'),
-('ZALA Aero', 'ZALA Aero', (SELECT id FROM countries WHERE code = 'RUS'), 'ZALA');
+('ZALA Aero', 'ZALA Aero', (SELECT id FROM countries WHERE code = 'RUS'), 'ZALA'),
+('AISA (Aeronáutica Industrial S.A.)', 'AISA (Aeronáutica Industrial S.A.)', (SELECT id FROM countries WHERE code = 'ESP'), 'AISA'),
+('LWD (Lotnicze Warsztaty Doświadczalne)', 'LWD (Lotnicze Warsztaty Doświadczalne)', (SELECT id FROM countries WHERE code = 'POL'), 'LWD'),
+('AESL (Aero Engine Services Ltd)', 'AESL (Aero Engine Services Ltd)', (SELECT id FROM countries WHERE code = 'NZL'), 'AESL'),
+('Arcturus UAV', 'Arcturus UAV', (SELECT id FROM countries WHERE code = 'USA'), 'ARCT'),
+('DSF (Darzhavna Samoletna Fabrika)', 'DSF (Bulgarian State Aircraft Factory)', (SELECT id FROM countries WHERE code = 'BGR'), 'DSF'),
+('SCAN (Société de constructions aéronavales)', 'SCAN (Société de constructions aéronavales)', (SELECT id FROM countries WHERE code = 'FRA'), 'SCAN'),
+('Breda', 'Breda', (SELECT id FROM countries WHERE code = 'ITA'), 'BRED'),
+('Malmö Flygindustri', 'Malmö Flygindustri', (SELECT id FROM countries WHERE code = 'SWE'), 'MFI'),
+('SAI (Skandinavisk Aero Industri)', 'SAI (Skandinavisk Aero Industri)', (SELECT id FROM countries WHERE code = 'DNK'), 'SAI'),
+('Kaiser-Fleetwings', 'Kaiser-Fleetwings', (SELECT id FROM countries WHERE code = 'USA'), 'KFW'),
+('Edo Aircraft Corporation', 'Edo Aircraft Corporation', (SELECT id FROM countries WHERE code = 'USA'), 'EDO'),
+('Columbia Aircraft Corporation', 'Columbia Aircraft Corporation', (SELECT id FROM countries WHERE code = 'USA'), 'COLA'),
+('Hughes Aircraft', 'Hughes Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'HUG'),
+('Temco Aircraft', 'Temco Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'TEM'),
+('Fletcher Aviation', 'Fletcher Aviation', (SELECT id FROM countries WHERE code = 'USA'), 'FLET'),
+('Goodyear Aircraft', 'Goodyear Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'GOOD'),
+('Cavalier Aircraft', 'Cavalier Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'CAV'),
+('Aerojet General', 'Aerojet General', (SELECT id FROM countries WHERE code = 'USA'), 'AERJ'),
+('Dzyne Technologies', 'Dzyne Technologies', (SELECT id FROM countries WHERE code = 'USA'), 'DZYN'),
+('Microjet', 'Microjet', (SELECT id FROM countries WHERE code = 'FRA'), 'MJET'),
+('Ukrspecsystems', 'Ukrspecsystems', (SELECT id FROM countries WHERE code = 'UKR'), 'UKRS'),
+('OKB-1 (Podberezye)', 'OKB-1 (Podberezye)', (SELECT id FROM countries WHERE code = 'RUS'), 'OKB1'),
+('KB SAT', 'KB SAT', (SELECT id FROM countries WHERE code = 'RUS'), 'SAT'),
+('Arsenal de l''aéronautique', 'Arsenal de l''aéronautique', (SELECT id FROM countries WHERE code = 'FRA'), 'ARS'),
+('SNCAC (Centre)', 'SNCAC (Centre)', (SELECT id FROM countries WHERE code = 'FRA'), 'SNCAC'),
+('Valtion lentokonetehdas (VL)', 'Valtion lentokonetehdas (VL)', (SELECT id FROM countries WHERE code = 'FIN'), 'VL'),
+('VZLÚ', 'VZLÚ', (SELECT id FROM countries WHERE code = 'CSK'), 'VZLU'),
+('XMobots', 'XMobots', (SELECT id FROM countries WHERE code = 'BRA'), 'XMOB'),
+('LIPNUR', 'LIPNUR', (SELECT id FROM countries WHERE code = 'IDN'), 'LIPN'),
+('Chase Aircraft', 'Chase Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'CHAS'),
+('Mississippi State University', 'Mississippi State University', (SELECT id FROM countries WHERE code = 'USA'), 'MSU'),
+('American Electric', 'American Electric', (SELECT id FROM countries WHERE code = 'USA'), 'AMEL'),
+('Pazmany Aircraft', 'Pazmany Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'PAZ'),
+('DRS Technologies', 'DRS Technologies', (SELECT id FROM countries WHERE code = 'USA'), 'DRS'),
+('Armée de l''air royale thaïlandaise (RTAF)', 'Royal Thai Air Force (RTAF)', (SELECT id FROM countries WHERE code = 'THA'), 'RTAF'),
+('FAdeA (Fábrica Argentina de Aviones)', 'FAdeA (Fábrica Argentina de Aviones)', (SELECT id FROM countries WHERE code = 'ARG'), 'FADA'),
+('CBT (Companhia Brasileira de Tratores)', 'CBT (Companhia Brasileira de Tratores)', (SELECT id FROM countries WHERE code = 'BRA'), 'CBT'),
+('Promavia', 'Promavia', (SELECT id FROM countries WHERE code = 'BEL'), 'PROM'),
+('Miles Aircraft', 'Miles Aircraft', (SELECT id FROM countries WHERE code = 'GBR'), 'MILS'),
+('Praga', 'Praga', (SELECT id FROM countries WHERE code = 'CSK'), 'PRAG'),
+('MBLE (Manufacture belge de lampes et de matériel électronique)', 'MBLE', (SELECT id FROM countries WHERE code = 'BEL'), 'MBLE'),
+('WB Electronics', 'WB Electronics', (SELECT id FROM countries WHERE code = 'POL'), 'WBE'),
+('VTÚLaPVO (Institut technique militaire de l''aviation et de la défense aérienne)', 'VTÚLaPVO (Military Technical Institute of Aviation and Air Defence)', (SELECT id FROM countries WHERE code = 'CSK'), 'VTUL'),
+('Armée de terre argentine (Ejército Argentino)', 'Argentine Army (Ejército Argentino)', (SELECT id FROM countries WHERE code = 'ARG'), 'EJAR'),
+('FT Sistemas', 'FT Sistemas', (SELECT id FROM countries WHERE code = 'BRA'), 'FTS'),
+('UA Dynamics', 'UA Dynamics', (SELECT id FROM countries WHERE code = 'UKR'), 'UADY'),
+('Fire Point', 'Fire Point', (SELECT id FROM countries WHERE code = 'UKR'), 'FIRE'),
+('NCSIST (Institut national Chung-Shan de science et de technologie)', 'NCSIST (National Chung-Shan Institute of Science and Technology)', (SELECT id FROM countries WHERE code = 'TWN'), 'NCSI'),
+('SpektreWorks', 'SpektreWorks', (SELECT id FROM countries WHERE code = 'USA'), 'SPKW'),
+('Shield AI', 'Shield AI', (SELECT id FROM countries WHERE code = 'USA'), 'SHA'),
+('Alliant Techsystems', 'Alliant Techsystems', (SELECT id FROM countries WHERE code = 'USA'), 'ATK'),
+('Navmar Applied Sciences Corporation', 'Navmar Applied Sciences Corporation', (SELECT id FROM countries WHERE code = 'USA'), 'NASC'),
+('RUAG', 'RUAG', (SELECT id FROM countries WHERE code = 'CHE'), 'RUAG');
 
 INSERT INTO generation (generation, description, description_en) VALUES
 (1, 'Première génération : Avions à réaction subsoniques des années 1940-1950', 'First generation: Subsonic jet aircraft from the 1940s–1950s'),
@@ -1123,12 +1181,20 @@ INSERT INTO tech (name, name_en, description, description_en) VALUES
 ('Récupération en vol', 'Mid-air recovery', 'Dispositif permettant à un avion porteur de récupérer un drone en plein vol pour le réutiliser', 'System allowing a carrier aircraft to recover a drone in mid-air so it can be reused'),
 ('Pilotage en position couchée', 'Prone pilot position', 'Pilote allongé à plat ventre pour mieux supporter les fortes accélérations en tangage', 'Pilot lying prone to better withstand high g-forces in pitch'),
 ('Système de prélèvement atmosphérique', 'Atmospheric sampling system', 'Collecteurs externes à papier filtre et compresseur remplissant des sphères à haute pression, pour recueillir en vol particules et gaz radioactifs.', 'External filter-paper collectors and a compressor filling high-pressure spheres, used to gather radioactive particles and gases in flight.'),
-('Rotor à réaction en bout de pales', 'Tip-jet rotor', 'Rotor entraîné par des tuyères placées au bout des pales, où brûle un mélange d''air comprimé et de carburant ; il ne transmet aucun couple au fuselage.', 'Rotor driven by jets at the blade tips burning a mixture of compressed air and fuel; it passes no torque to the fuselage.');
+('Rotor à réaction en bout de pales', 'Tip-jet rotor', 'Rotor entraîné par des tuyères placées au bout des pales, où brûle un mélange d''air comprimé et de carburant ; il ne transmet aucun couple au fuselage.', 'Rotor driven by jets at the blade tips burning a mixture of compressed air and fuel; it passes no torque to the fuselage.'),
+('Motoréacteur (VRDK)', 'Motorjet (VRDK)', 'Compresseur entraîné par un moteur à pistons, dont l''air passe par une chambre de combustion avant d''être éjecté : une solution de transition avant les turboréacteurs.', 'Compressor driven by a piston engine, whose air passes through a combustion chamber before being exhausted: a transitional solution before the turbojet.'),
+('Volets soufflés', 'Blown flaps', 'Air prélevé sur le compresseur du réacteur et soufflé le long du bord de fuite des volets pour augmenter la portance à basse vitesse.', 'Air bled from the engine compressor and blown along the trailing edge of the flaps to raise lift at low speed.'),
+('Commande de vol fluidique', 'Fluidic flight control', 'Pilotage par soufflage d''air et de gaz d''échappement sur les bords de l''aile, sans gouverne mobile.', 'Flight control by air and exhaust gas blown over the wing edges, with no moving control surfaces.'),
+('Hélices contrarotatives', 'Contra-rotating propellers', 'Deux hélices coaxiales tournant en sens inverse, qui absorbent la puissance d''un gros moteur sans couple de lacet marqué.', 'Two coaxial propellers turning in opposite directions, absorbing the power of a large engine without strong torque effects.'),
+('Train d''atterrissage à skis rétractables', 'Retractable ski landing gear', 'Skis rétractables montés autour des roues, pour se poser sur la neige et la glace tout en gardant l''usage des pistes classiques.', 'Retractable skis fitted around the wheels, allowing landings on snow and ice while keeping the use of conventional runways.');
 INSERT INTO armement (name, name_en, description, description_en) VALUES
 ('AIM-47 Falcon', NULL, 'Missile air-air à longue portée de Hughes (GAR-9), développé pour les intercepteurs Mach 3 et emporté en soute par le YF-12A ; agrandi, il a donné l''AIM-54 Phoenix.', 'Hughes long-range air-to-air missile (GAR-9), developed for Mach 3 interceptors and carried internally by the YF-12A; enlarged, it became the AIM-54 Phoenix.'),
 ('GBU-44/B Viper Strike', NULL, 'Munition guidée légère de Northrop Grumman, emportée par les versions armées MQ-5A/B du drone Hunter.', 'Light guided munition by Northrop Grumman, carried by the armed MQ-5A/B versions of the Hunter drone.'),
 ('Laser chimique oxygène-iode (COIL)', 'Chemical oxygen iodine laser (COIL)', 'Laser de haute énergie, de la classe du mégawatt, alimenté par une réaction chimique entre oxygène et iode ; tiré quelques secondes, il chauffe l''enveloppe d''un missile jusqu''à la rupture', 'Megawatt-class high-energy laser powered by a chemical reaction between oxygen and iodine; fired for a few seconds, it heats a missile''s skin until it fails'),
-('MG 151/20', NULL, 'Canon automatique allemand de 20 mm de la Seconde Guerre mondiale, monté sur les chasseurs dérivés du Bf 109 et les chasseurs yougoslaves d''après-guerre', 'German 20 mm Second World War automatic cannon, fitted to post-war Bf 109 derivatives and Yugoslav fighters');
+('MG 151/20', NULL, 'Canon automatique allemand de 20 mm de la Seconde Guerre mondiale, monté sur les chasseurs dérivés du Bf 109 et les chasseurs yougoslaves d''après-guerre', 'German 20 mm Second World War automatic cannon, fitted to post-war Bf 109 derivatives and Yugoslav fighters'),
+('Berezin B-20', NULL, 'Canon automatique soviétique de 20 mm de la Seconde Guerre mondiale, monté sur les chasseurs de la fin de la guerre.', 'Soviet 20 mm automatic cannon of the Second World War, fitted to late-war fighters.'),
+('FT-8D', NULL, 'Roquette guidée par laser emportée par le drone serbe Pegaz.', 'Laser-guided rocket carried by the Serbian Pegaz drone.'),
+('vz. 30 7,92 mm', 'vz. 30 7.92 mm', 'Mitrailleuse tchécoslovaque de 7,92 mm, montée dans les ailes des avions d''entraînement et d''attaque légère d''Europe de l''Est après guerre.', 'Czechoslovak 7.92 mm machine gun, fitted in the wings of post-war Eastern European trainers and light attack aircraft.');
 -- <<< Lots 29 à 53
 
 -- =============================================================================

@@ -692,6 +692,108 @@
         "https://www.twz.com/air/first-ukrainian-mirage-2000-fighter-crashes",
         "https://www.twz.com/air/are-ukrainian-mirage-2000s-now-flying-air-to-ground-strike-missions"
       ]
+    },
+    {
+      "name": "Ukrspecsystems Shark",
+      "side": "ukraine",
+      "attested": true,
+      "role": {
+        "fr": "Drone de reconnaissance acquis par des fondations (Come Back Alive, Prytula) pour l'armée ukrainienne. En juillet 2023, un Shark de la 36e brigade d'infanterie de marine repère un système Buk, détruit ensuite par l'artillerie.",
+        "en": "A reconnaissance drone bought by foundations (Come Back Alive, Prytula) for the Ukrainian army. In July 2023 a Shark of the 36th Marine Infantry Brigade spots a Buk system, which artillery then destroys."
+      },
+      "sources": [
+        "https://geekweek.interia.pl/militaria/news-ukrainski-rekin-pomogl-zniszczyc-rosyjski-system-obrony-buk,nId,6900204",
+        "https://en.wikipedia.org/wiki/Shark_(drone)",
+        "https://euromaidanpress.com/2022/10/27/ukraines-new-uav-shark-will-direct-himars-fire-under-strong-electronic-warfare/"
+      ],
+      "note": "Date juillet 2023 déduite de la légende d'une capture citée par geekweek (relayant mil.in.ua) ; destruction non vérifiée indépendamment. Le chiffre de 80 % des frappes HIMARS guidées est une estimation de l'entreprise, non retenue."
+    },
+    {
+      "name": "ZALA Kub-BLA",
+      "side": "russie",
+      "attested": true,
+      "role": {
+        "fr": "Employé par l'armée russe : premier emploi signalé à Kiev le 12 mars 2022, vidéo du ministère russe de la Défense en mai 2022 montrant une attaque contre un obusier M777. Lostarmour recense au moins 44 emplois documentés fin 2023.",
+        "en": "Used by the Russian army: first use reported in Kyiv on 12 March 2022; in May 2022 the Russian Defence Ministry released footage of an attack on an M777 howitzer. Lostarmour counts at least 44 documented uses by end of 2023."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/ZALA_Kub-BLA",
+        "https://www.19fortyfive.com/2022/04/kub-bla-russia-has-its-own-switchblade-suicide-drone-of-its-own/"
+      ],
+      "note": "Le chiffre de 44 emplois vient de Lostarmour via Wikipédia (non ouvert directement). Un article de 19FortyFive de 2022 dit à l'inverse que le Kub n'était pas déployé en Ukraine : divergence."
+    },
+    {
+      "name": "Antonov An-196 Liutyi",
+      "side": "ukraine",
+      "attested": true,
+      "role": {
+        "fr": "Drone d'attaque à sens unique ukrainien, le Liutyi frappe des cibles en Russie : raffinerie de Saratov (plus de 600 km, ogive de 75 kg, novembre 2024), usine Kupol d'Ijevsk (1er juillet 2025), raffinerie d'Oukhta (environ 1 700 km, 2026).",
+        "en": "Ukrainian one-way attack drone, the Liutyi hits targets in Russia: the Saratov refinery (over 600 km, 75 kg warhead, November 2024), the Kupol plant in Izhevsk (1 July 2025), the Ukhta refinery (about 1,700 km, 2026)."
+      },
+      "sources": [
+        "https://drone-warfare.com/research/an-196-liutyi/",
+        "https://militarnyi.com/en/news/ukraine-an-196-rs-fp-6-long-range-drones/"
+      ],
+      "note": "Attribution souvent fondée sur des images, pas des débris ; salves mixtes avec d'autres types. Oukhta : 12 février 2026 selon drone-warfare.com, 9 octobre selon Militarnyi (probablement une nouvelle frappe). Le raid d'Omsk de juillet 2026 est attribué par Fire Point au FP-1, pas au Liutyi."
+    },
+    {
+      "name": "Punisher",
+      "side": "ukraine",
+      "attested": true,
+      "role": {
+        "fr": "Petit drone de frappe ukrainien, le Punisher équipe les forces armées et les forces spéciales : approuvé pour le combat par les SOF en avril 2022, il sert le 2 novembre 2022 contre un équipage de mortier russe. Plus de 230 appareils employés en 2022 selon la presse.",
+        "en": "Small Ukrainian strike drone, the Punisher serves the armed forces and special forces: approved for combat by the SOF in April 2022, used on 2 November 2022 against a Russian mortar crew. Over 230 drones employed in 2022, according to press reports."
+      },
+      "sources": [
+        "https://militarnyi.com/en/news/the-sof-operators-use-punisher-drone-against-mortars-of-the-russian-federation/",
+        "https://en.wikipedia.org/wiki/Punisher_(drone)",
+        "https://mezha.ua/en/2022/04/16/ukrainian-combat-drone-punisher-has-been-tested-and-sent-to-the-army"
+      ],
+      "note": "Chiffres (60 missions, plus de 230 drones) issus du constructeur et de la presse 2022, non vérifiés. Livraisons à l'armée depuis 2019, contrat officiel 18 août 2023."
+    },
+    {
+      "name": "Fire Point FP-1",
+      "side": "ukraine",
+      "attested": true,
+      "role": {
+        "fr": "Drone d'attaque à sens unique, le FP-1 de Fire Point frappe en profondeur : le 6 juillet 2026, des drones rapportés comme des FP-1 touchent la raffinerie d'Omsk, à plus de 2 500 km. Fire Point annonce une seconde frappe le 8 octobre 2026.",
+        "en": "One-way attack drone, Fire Point's FP-1 strikes deep: on 6 July 2026 drones reported as FP-1 hit the Omsk refinery, over 2,500 km away. Fire Point reports a second strike on 8 October 2026."
+      },
+      "sources": [
+        "https://militarnyi.com/en/news/fp-1-drones-strike-largest-ru-refinery-omsk/",
+        "https://english.nv.ua/amp/ukrainian-fp-1-drones-hit-russia-s-largest-omsk-oil-refinery-fire-point-50648342.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/08/8057090/",
+        "https://en.wikipedia.org/wiki/Fire_Point_FP-1"
+      ],
+      "note": "Portée annoncée 1 600 km ; les 2 500 km d'Omsk sont une variante à portée étendue selon Fire Point. Dommages non confirmés de façon indépendante. Frappe en Crimée du 12 mai 2026 : source unique (chaîne Telegram russe via Militarnyi)."
+    },
+    {
+      "name": "Shield AI V-BAT",
+      "side": "ukraine",
+      "attested": true,
+      "role": {
+        "fr": "Livré à des forces spéciales ukrainiennes près de Dnipro, le V-BAT vole malgré le brouillage russe : en août 2024, il repère à environ 100 km derrière le front 11 batteries SA-11, détruites ensuite par des tirs de HIMARS ; plus de 130 sorties en avril 2025.",
+        "en": "Flown by Ukrainian special operators near Dnipro, the V-BAT keeps flying despite Russian jamming: in August 2024 it located 11 SA-11 batteries about 100 km behind the front, later destroyed by HIMARS fire; over 130 sorties by April 2025."
+      },
+      "sources": [
+        "https://www.defenseone.com/technology/2024/10/us-made-jam-resistant-drones-are-helping-ukrainians-cut-through-russia-ew/400735/",
+        "https://www.janes.com/osint-insights/defence-news/air/shield-ais-v-bat-uas-operational-in-ukraine-since-august-2024"
+      ],
+      "note": "Récit de l'opération d'août 2024 et chiffre de 130 sorties issus de Shield AI ; pas de confirmation indépendante. Page Janes consultée seulement via résultat de recherche (extrait)."
+    },
+    {
+      "name": "WB Electronics Warmate",
+      "side": "ukraine",
+      "attested": true,
+      "role": {
+        "fr": "Livré à l'Ukraine par la Pologne dès 2022 (dont 20 exemplaires financés par collecte, septembre 2022), le Warmate est employé par les unités du front : WB Group annonce plus de 150 emplois au combat à cette date.",
+        "en": "Supplied to Ukraine by Poland from 2022 (including 20 crowdfunded units, September 2022), the Warmate is used by frontline units: WB Group reported over 150 combat uses by that date."
+      },
+      "sources": [
+        "https://www.shephardmedia.com/news/uv-online/mspo-2022-first-batch-of-crowdfunded-warmate-loitering-munitions-arrives-in-ukraine",
+        "https://armyrecognition.com/focus-analysis-conflicts/army/conflicts-in-the-world/russia-ukraine-war-2022/the-warmate-loitering-munition-from-poland-is-used-by-ukrainian-soldiers"
+      ],
+      "note": "Chiffres du constructeur (WB Group). Janes cite plusieurs milliers livrés depuis 2014 (déclaration du constructeur, non vérifiée)."
     }
   ],
   "sources": [

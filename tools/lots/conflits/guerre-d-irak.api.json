@@ -5,7 +5,7 @@
   "date_start": "2003-03-19T23:00:00.000Z",
   "date_end": "2011-12-17T23:00:00.000Z",
   "description": "Conflit en Irak mené par une coalition dirigée par les États-Unis pour renverser le régime de Saddam Hussein.",
-  "count": 47,
+  "count": 49,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -764,6 +764,14 @@
       "role": null,
       "type_name_fr": "Drone de combat",
       "role_sources": []
+    },
+    {
+      "id": null,
+      "name": "MC-130 Combat Talon"
+    },
+    {
+      "id": null,
+      "name": "BAE Systems Phoenix"
     }
   ]
 }

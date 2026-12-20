@@ -5,7 +5,7 @@
   "date_start": "1955-10-31T23:00:00.000Z",
   "date_end": "1975-04-29T23:00:00.000Z",
   "description": "Conflit prolongé entre le Nord-Vietnam communiste et le Sud-Vietnam soutenu par les États-Unis.",
-  "count": 72,
+  "count": 76,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -1168,6 +1168,18 @@
     {
       "id": null,
       "name": "Grumman C-1 Trader"
+    },
+    {
+      "id": null,
+      "name": "MC-130 Combat Talon"
+    },
+    {
+      "id": null,
+      "name": "Beechcraft QU-22 Pave Eagle"
+    },
+    {
+      "id": null,
+      "name": "Lockheed WC-130"
     }
   ]
 }

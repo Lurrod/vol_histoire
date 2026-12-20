@@ -292,6 +292,19 @@
         "https://acig.org/artman/publish/article_159.shtml"
       ],
       "note": "ACIG compte trois AC-130H au-dessus de Point Salines à l’aube ; les autres sources ne donnent pas de nombre. Le 16th SOS est nommé par son historique (GlobalSecurity, reprenant la fiche officielle) et par ACIG."
+    },
+    {
+      "name": "MC-130 Combat Talon",
+      "side": "etats-unis",
+      "attested": true,
+      "role": {
+        "fr": "Cinq Combat Talon du 8th SOS larguent les Rangers sur Point Salines le 25 octobre 1983, sous le feu antiaérien. Le Talon du lieutenant-colonel Hobson reçoit le trophée Mackay 1984 ; le radar du premier avion tombe en panne dans les nuages.",
+        "en": "Five 8th SOS Combat Talons drop Rangers on Point Salines on 25 October 1983 under anti-aircraft fire. Lt Col Hobson's aircraft wins the 1984 Mackay Trophy; the lead aircraft's radar failed in cloud."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lockheed_MC-130"
+      ],
+      "note": ""
     }
   ],
   "sources": [

@@ -571,6 +571,20 @@
         "https://theaviationist.com/2019/04/04/here-are-the-photographs-of-the-italian-amx-aircraft-returning-home-from-kuwait-deployment/",
         "https://theaviationist.com/2019/03/28/italian-typhoons-deployed-to-kuwait-to-replace-amx-jets-and-carry-out-isr-missions-in-support-of-air-war-on-daesh"
       ]
+    },
+    {
+      "name": "HESA Ababil",
+      "side": null,
+      "attested": true,
+      "role": {
+        "fr": "À partir de l'été 2014, l'Iran fait voler des Ababil-3 de surveillance au-dessus de l'Irak depuis la base de Rasheed, à Bagdad, contre l'EI ; un exemplaire tombé près de Samarra est exhibé par l'EI en février 2015.",
+        "en": "From summer 2014 Iran flew Ababil-3 surveillance drones over Iraq from Rasheed air base in Baghdad against ISIS; ISIS displayed a crashed example near Samarra in February 2015."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/HESA_Ababil",
+        "https://www.military.com/defensetech/2015/03/10/report-iran-drone-crashes-west-of-tikrit"
+      ],
+      "note": "side null : l'Iran n'est pas dans le camp 'coalition' du JSON. Identification du type (Ababil-3 'probable') et propriétaire (Iran ou Irak) fondés sur des officiels américains anonymes via le New York Times ; la crash de février 2015 près de Samarra vient d'une recherche (non ouverte directement). Attesté mais fragile."
     }
   ],
   "sources": [

@@ -2455,6 +2455,20 @@
         "https://en.wikipedia.org/wiki/6021st_Reconnaissance_Squadron"
       ],
       "note": "Date du survol de Vladivostok divergente : 15 décembre 1956 selon l'article Wikipédia du RB-57D (et la fiche), 11 décembre selon l'article du 6021st Reconnaissance Squadron (qui écrit 1955 par erreur, le RB-57D ne volant qu'en novembre 1955) et, d'après les résumés de recherche, le musée de l'USAF (page non accessible) ; d'où « décembre 1956 »."
+    },
+    {
+      "name": "Lockheed WC-130",
+      "side": "occident",
+      "attested": true,
+      "role": {
+        "fr": "En 1962, l'Air Weather Service reçoit cinq C-130B construits pour le prélèvement atmosphérique, après la reprise des essais nucléaires soviétiques de 1961 : ils servent au 55e escadron de reconnaissance météo (McClellan).",
+        "en": "In 1962 the Air Weather Service received five C-130Bs built for air sampling, after the Soviet Union resumed nuclear testing in 1961; they served with the 55th Weather Reconnaissance Squadron at McClellan AFB."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lockheed_WC-130",
+        "https://www.190arw.ang.af.mil/News/Article-Display/Article/437869"
+      ],
+      "note": "Source principale : Wikipédia EN (plan approuvé le 31 août 1961 ; cinq C-130B livrés en avril 1962 ; 55e WRS). Je n'ai pas trouvé de source spécialisée détaillant les résultats des prélèvements du C-130B ; le rôle décrit est la mission pour laquelle ils ont été acquis. Autre source consultée : contexte de la reprise des essais soviétiques (190th ARW)."
     }
   ],
   "sources": [

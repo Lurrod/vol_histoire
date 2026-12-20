@@ -968,6 +968,19 @@
         "https://en.wikipedia.org/wiki/Gulf_War_air_campaign"
       ],
       "note": ""
+    },
+    {
+      "name": "MC-130 Combat Talon",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Déployés en Arabie saoudite dès août 1990, les Combat Talon assurent environ un tiers des largages de la campagne, lâchent des tracts et jettent onze bombes BLU-82B de nuit sur les positions irakiennes avant l'offensive terrestre.",
+        "en": "Deployed to Saudi Arabia from August 1990, Combat Talons fly about a third of the campaign's airdrops, drop leaflets and release eleven BLU-82B bombs at night on Iraqi positions before the ground offensive."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lockheed_MC-130"
+      ],
+      "note": "Déploiement à King Fahd International Airport (Arabie saoudite) selon la source ; Proven Force depuis Incirlik pour la recherche d'un équipage de F-15E."
     }
   ],
   "sources": [

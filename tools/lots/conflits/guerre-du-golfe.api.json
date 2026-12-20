@@ -5,7 +5,7 @@
   "date_start": "1990-08-01T22:00:00.000Z",
   "date_end": "1991-02-27T23:00:00.000Z",
   "description": "Conflit entre une coalition internationale dirigée par les États-Unis et l'Irak après l'invasion du Koweït.",
-  "count": 52,
+  "count": 53,
   "airplanes": [
     {
       "id": 26,
@@ -682,6 +682,10 @@
       "type_name": "Reconnaissance",
       "generation": 4,
       "type_name_fr": "Reconnaissance"
+    },
+    {
+      "id": null,
+      "name": "MC-130 Combat Talon"
     }
   ]
 }

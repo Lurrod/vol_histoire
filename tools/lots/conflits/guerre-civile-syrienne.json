@@ -1108,6 +1108,33 @@
         "https://en.wikipedia.org/wiki/ZALA_Lancet"
       ],
       "note": "Wikipédia (d’après Deagel) date les essais au combat d’au moins novembre 2020 ; la source principale est la diffusion russe d’avril 2021."
+    },
+    {
+      "name": "ZALA Kub-BLA",
+      "side": "regime-allies",
+      "attested": true,
+      "role": {
+        "fr": "La munition rôdeuse russe Kub-BLA est signalée contre des cibles du gouvernorat d'Idlib, avant son emploi en Ukraine ; l'information, sans date ni détail de frappe, repose sur la presse spécialisée.",
+        "en": "The Russian Kub-BLA loitering munition is reported to have been used against targets in Idlib Governorate, before its use in Ukraine; the claim, with no date or strike details, rests on specialist press."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/ZALA_Kub-BLA",
+        "https://www.19fortyfive.com/2022/04/kub-bla-russia-has-its-own-switchblade-suicide-drone-of-its-own/"
+      ],
+      "note": "Engagement très marginal et faiblement sourcé : une seule affirmation (19FortyFive, avril 2022), reprise par Wikipédia et The National ('reportedly'), sans vérification indépendante. Retrait défendable si le propriétaire exige une source primaire."
+    },
+    {
+      "name": "HESA Ababil",
+      "side": "regime-allies",
+      "attested": true,
+      "role": {
+        "fr": "Depuis 2012, l'armée syrienne emploie des Ababil-3 parmi les drones les plus utilisés du conflit : renseignement, désignation pour l'artillerie guidée Krasnopol et missions de combat, surtout au-dessus de Damas ; fabrication sous licence par le SSRC.",
+        "en": "From 2012 the Syrian Army flew Ababil-3s among the war's most used UAVs: reconnaissance, targeting for Krasnopol guided artillery, and combat roles, especially over Damascus; built under licence by the SSRC."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/HESA_Ababil"
+      ],
+      "note": "Source unique ouverte (Wikipédia). Emploi par le Hezbollah ou l'Iran en Syrie non documenté ici."
     }
   ]
 }

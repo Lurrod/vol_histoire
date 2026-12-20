@@ -5,7 +5,7 @@
   "date_start": "2022-02-23T23:00:00.000Z",
   "date_end": null,
   "description": "Conflit de haute intensité opposant la Russie à l'Ukraine, marqué par une guerre aérienne contestée et un usage massif de missiles de croisière et de drones.",
-  "count": 32,
+  "count": 39,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -510,6 +510,34 @@
         "https://www.twz.com/air/first-ukrainian-mirage-2000-fighter-crashes",
         "https://www.twz.com/air/are-ukrainian-mirage-2000s-now-flying-air-to-ground-strike-missions"
       ]
+    },
+    {
+      "id": null,
+      "name": "Ukrspecsystems Shark"
+    },
+    {
+      "id": null,
+      "name": "ZALA Kub-BLA"
+    },
+    {
+      "id": null,
+      "name": "Antonov An-196 Liutyi"
+    },
+    {
+      "id": null,
+      "name": "Punisher"
+    },
+    {
+      "id": null,
+      "name": "Fire Point FP-1"
+    },
+    {
+      "id": null,
+      "name": "Shield AI V-BAT"
+    },
+    {
+      "id": null,
+      "name": "WB Electronics Warmate"
     }
   ]
 }

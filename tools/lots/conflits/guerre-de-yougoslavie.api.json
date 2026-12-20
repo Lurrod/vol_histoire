@@ -5,7 +5,7 @@
   "date_start": "1991-03-30T23:00:00.000Z",
   "date_end": "2001-06-20T22:00:00.000Z",
   "description": "Série de conflits ethniques et politiques dans les Balkans, impliquant plusieurs pays et factions.",
-  "count": 44,
+  "count": 46,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -720,6 +720,10 @@
     {
       "id": null,
       "name": "Lockheed CP-140 Aurora"
+    },
+    {
+      "id": null,
+      "name": "Sagem Crécerelle"
     }
   ]
 }

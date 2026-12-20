@@ -346,6 +346,19 @@
         "https://www.jcs.mil/Portals/36/Documents/History/Monographs/Just_Cause.pdf"
       ],
       "note": "Engagement attesté en termes généraux (fiche de l’US Air Force, Wikipédia) ; aucune source consultée ne précise les versions, les unités ni le nombre de sorties. Le Joint History Office ne cite pas les RC-135 nommément."
+    },
+    {
+      "name": "MC-130 Combat Talon",
+      "side": "etats-unis",
+      "attested": true,
+      "role": {
+        "fr": "Trois MC-130E du 1st SOW posent le 18 décembre 1989 les Rangers du 2e bataillon à Rio Hato, de nuit et sans éclairage. Un Talon ramène Noriega vers la Floride le 3 janvier 1990.",
+        "en": "Three 1st SOW MC-130Es land 2nd Battalion Rangers at Rio Hato on 18 December 1989, at night and blacked out. A Talon flies Noriega to Florida on 3 January 1990."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lockheed_MC-130"
+      ],
+      "note": ""
     }
   ],
   "sources": [

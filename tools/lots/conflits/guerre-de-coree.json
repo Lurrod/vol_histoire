@@ -664,6 +664,20 @@
         "https://www.history.navy.mil/browse-by-topic/communities/naval-aviation/1950-1953.html"
       ],
       "note": "Le NHHC identifie le Sabre de Bolt comme le F-86E-6 52-2852 ; F-86E-6 est la désignation des Sabre Canadair. Selon l'ARC, environ 20 % des missions de ses pilotes, dont certaines victoires, ont été volées sur Sabre canadien."
+    },
+    {
+      "name": "KB-29 Superfortress",
+      "side": "onu",
+      "attested": true,
+      "role": {
+        "fr": "Le 6 juillet 1951, un KB-29M du Strategic Air Command réalise le premier ravitaillement en vol en conditions de combat au-dessus du territoire ennemi, au profit de RF-80 de reconnaissance (trois ou quatre selon les récits).",
+        "en": "On 6 July 1951 a Strategic Air Command KB-29M carries out the first aerial refuelling over enemy territory under combat conditions, for RF-80 reconnaissance jets (three or four, depending on the account)."
+      },
+      "sources": [
+        "https://www.airandspaceforces.com/this-day-in-airpower/july-06-1951",
+        "https://en.wikipedia.org/wiki/Boeing_KB-29_Superfortress"
+      ],
+      "note": "Sources divergentes sur le nombre de RF-80 (3 selon AMC, 4 selon Air & Space Forces Magazine) et sur l'unité (43rd ARS selon Romney). La page Air & Space Forces confirme date, avion et SAC, sans les receveurs ; ces détails viennent de la recherche (AMC, Pope AFB) non ouverte directement (403)."
     }
   ],
   "sources": [
