@@ -1,13 +1,15 @@
-/* Frise — clavier : navigation chapitre par chapitre
- * (↓ / PageDown / Espace, ↑ / PageUp, Début, Fin). */
+/* Frise — clavier : ← / → d'année en année, ↓ / PageDown / Espace et
+ * ↑ / PageUp de décennie en décennie, Début / Fin aux deux bouts.
+ * Au bout de la frise, la touche rend la main à la page (pied de page). */
 (function () {
   window.VH = window.VH || {};
   window.VH.timeline = window.VH.timeline || {};
 
   const KEY_ACTIONS = {
-    ArrowDown: 'next', PageDown: 'next', ' ': 'next',
-    ArrowUp: 'prev', PageUp: 'prev',
-    Home: 'home', End: 'end',
+    ArrowRight: ['year', 1], ArrowLeft: ['year', -1],
+    ArrowDown: ['decade', 1], PageDown: ['decade', 1], ' ': ['decade', 1],
+    ArrowUp: ['decade', -1], PageUp: ['decade', -1],
+    Home: ['edge', -1], End: ['edge', 1],
   };
 
   function keyAction(key) {
@@ -15,45 +17,45 @@
   }
 
   /* Une touche reçue par un contrôle lui appartient : flèches d'une liste
-   * déroulante, Espace d'un bouton ou d'un lien, saisie d'un champ. */
-  function isInteractive(target) {
-    return Boolean(target && target.closest &&
-      target.closest('a, button, input, select, textarea, [contenteditable], [role="combobox"], [role="listbox"], [role="option"]'));
+   * déroulante, saisie d'un champ, tiroir ouvert, Espace d'un bouton ou d'un
+   * lien. Les flèches sur un bouton ou un lien de la frise (repère d'année,
+   * carte cliquée) n'ont pas d'effet natif : elles font avancer la frise. */
+  function isInteractive(target, key) {
+    if (!target || !target.closest) return false;
+    if (target.closest('input, select, textarea, dialog, [contenteditable], [role="combobox"], [role="listbox"], [role="option"]')) return true;
+    return key === ' ' && Boolean(target.closest('a, button'));
   }
 
-  /* Index du dernier chapitre dont le haut est passé sous scrollY. */
-  function chapterIndexAt(ids, scrollY) {
-    for (let i = ids.length - 1; i >= 0; i--) {
-      const el = document.getElementById('ch-' + ids[i]);
-      if (el && el.offsetTop <= scrollY) return i;
+  function edge(dir) {
+    const f = VH.timeline.frise;
+    if (!f.isHorizontal()) {
+      if (dir < 0) window.scrollTo({ top: 0, behavior: VH.timeline.util.scrollBehavior() });
+      return dir < 0;
     }
-    return 0;
+    if (f.atEdge(dir)) return false;
+    f.scrollToX(dir < 0 ? 0 : Number.MAX_SAFE_INTEGER);
+    return true;
   }
 
-  function jumpTo(ids, idx) {
-    const i = Math.max(0, Math.min(ids.length - 1, idx));
-    const el = document.getElementById('ch-' + ids[i]);
-    if (!el) return;
-    VH.timeline.util.scrollToElement(el);
+  /* Exécute l'action ; renvoie faux quand il n'y a plus rien dans ce sens
+   * (la touche garde alors son effet natif). */
+  function run(action) {
+    const [unit, dir] = action;
+    if (unit === 'edge') return edge(dir);
+    return VH.timeline.frise.step(dir, unit);
   }
 
-  function initKeyboard(decades) {
-    const ids = decades.map(c => c.decade);
-    const currentIdx = () => chapterIndexAt(ids, window.pageYOffset + window.innerHeight / 2);
+  function initKeyboard() {
     window.addEventListener('keydown', e => {
-      if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
-      if (isInteractive(e.target)) return;
+      if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (isInteractive(e.target, e.key)) return;
       const action = keyAction(e.key);
       if (!action) return;
-      e.preventDefault();
-      if (action === 'next') jumpTo(ids, currentIdx() + 1);
-      else if (action === 'prev') jumpTo(ids, currentIdx() - 1);
-      else if (action === 'home') window.scrollTo({ top: 0, behavior: VH.timeline.util.scrollBehavior() });
-      else jumpTo(ids, ids.length - 1);
+      if (run(action)) e.preventDefault();
     });
   }
 
-  const api = { keyAction, isInteractive, chapterIndexAt, jumpTo, initKeyboard };
+  const api = { keyAction, isInteractive, run, initKeyboard };
   window.VH.timeline.keyboard = api;
 
   // Export conditionnel pour les tests unitaires (Node.js / jsdom)

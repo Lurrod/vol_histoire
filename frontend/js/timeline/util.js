@@ -18,9 +18,10 @@
     return prefersReducedMotion() ? 'auto' : 'smooth';
   }
 
-  /* Hauteur occupée en haut d'écran : en-tête + règle des années collée. */
+  /* Hauteur occupée en haut d'écran (frise verticale) : en-tête + barre des
+   * décennies collée. */
   function scrollOffset() {
-    const bar = document.getElementById('tl-bar');
+    const bar = document.getElementById('tl-ruler');
     const top = bar && window.getComputedStyle ? parseFloat(window.getComputedStyle(bar).top) : NaN;
     const height = bar ? bar.getBoundingClientRect().height : 0;
     return Number.isFinite(top) && height > 0 ? Math.round(top + height + 12) : SCROLL_OFFSET;
@@ -99,6 +100,38 @@
     return new Date().getFullYear();
   }
 
+  /* Élément avec classe et texte (jamais de HTML interpolé). */
+  function el(tag, cls, text) {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined && text !== null && text !== '') node.textContent = String(text);
+    return node;
+  }
+
+  /* Vignette décorative <picture> (AVIF, WebP, repli) d'une photo d'appareil. */
+  function thumb(url, width, height) {
+    const pic = document.createElement('picture');
+    const helper = window.VH.shared && window.VH.shared.picture;
+    const sources = helper && helper.getThumbSources ? helper.getThumbSources(url) : null;
+    if (sources) {
+      [['image/avif', sources.avif], ['image/webp', sources.webp]].forEach(([type, srcset]) => {
+        const source = document.createElement('source');
+        source.type = type;
+        source.srcset = srcset;
+        pic.append(source);
+      });
+    }
+    const img = document.createElement('img');
+    img.src = sources ? sources.fallback : url;
+    img.alt = '';
+    img.width = width;
+    img.height = height;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    pic.append(img);
+    return pic;
+  }
+
   function escapeAttr(s) {
     return String(s || '').replace(/['"<>&]/g, c => ({
       "'": '&#39;', '"': '&quot;', '<': '&lt;', '>': '&gt;', '&': '&amp;'
@@ -121,6 +154,8 @@
     fmtDate,
     yearOf,
     currentYear,
+    el,
+    thumb,
     escapeAttr,
   };
   window.VH.timeline.util = api;

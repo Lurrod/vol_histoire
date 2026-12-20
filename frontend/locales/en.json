@@ -753,7 +753,22 @@
     "conflict_dates_one": "{n} key date",
     "conflict_dates_other": "{n} key dates",
     "conflict_read": "Read the conflict page",
-    "conflict_aircraft_other": "{n} aircraft committed"
+    "conflict_aircraft_other": "{n} aircraft committed",
+    "stat_events_lbl": "events",
+    "frise_aria": "Timeline from 1945 to today",
+    "frise_hint": "Scroll, drag or ← →",
+    "sheet_prev": "Previous year",
+    "sheet_next": "Next year",
+    "sheet_close": "Close",
+    "sheet_events": "Events",
+    "sheet_wars": "Ongoing conflicts",
+    "sheet_empty": "No aircraft this year.",
+    "sheet_hangar": "The {decade}s in the hangar",
+    "year_aircraft_one": "{n} aircraft",
+    "year_aircraft_other": "{n} aircraft",
+    "year_events_one": "{n} event",
+    "year_events_other": "{n} events",
+    "wars_aria": "Conflicts"
   },
   "login": {
     "title": "Login | Vol d'Histoire",

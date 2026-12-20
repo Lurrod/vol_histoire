@@ -3,12 +3,13 @@
 /**
  * Rendu serveur des chapitres de la frise (/timeline).
  *
- * Sans lui, la page ne contenait que sa couverture pour un robot qui
- * n'exécute pas de script : récits, événements, conflits et appareils
- * étaient rendus en JavaScript seulement. Le serveur écrit désormais le
- * texte de chaque chapitre, dans la langue de la requête, avec les mêmes
- * classes que le rendu client (js/timeline/render.js), qui le remplace par la
- * version interactive (photos, barres de durée, filtres).
+ * Sans lui, la page ne contenait que son titre pour un robot qui n'exécute
+ * pas de script. Le serveur écrit la piste de la frise, dans la langue de la
+ * requête, avec les mêmes classes que le rendu client (js/timeline/render.js) :
+ * pour chaque décennie, son panneau de récit (et ses conflits), puis une
+ * colonne par année avec ses événements et tous ses appareils (liens vers les
+ * fiches). Le navigateur la remplace par la version interactive (photos des
+ * appareils marquants, bandes de conflits, tiroir de l'année, filtres).
  */
 const fs = require('fs');
 const path = require('path');
@@ -53,111 +54,107 @@ function tagFor(a, dict) {
   return tr(dict, 'tag_first_flight', '1er vol');
 }
 
+// « 25 juin 1950 » / « June 25, 1950 », lu en UTC (date de calendrier).
+// Même règle que js/timeline/util.js (fmtDate) côté navigateur.
+function fmtDate(value, lang) {
+  const [y, m, d] = String(value || '').slice(0, 10).split('-').map(Number);
+  if (!y || !m || !d) return '';
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString(lang === 'en' ? 'en-US' : 'fr-FR',
+    { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+}
+
+function plural(dict, base, n, one, other) {
+  return tr(dict, `${base}_${n === 1 ? 'one' : 'other'}`, `${n} ${n === 1 ? one : other}`, { n });
+}
+
+function warYears(w) {
+  if (!Number.isFinite(w.end_year)) return `${w.start_year}–`;
+  return w.end_year === w.start_year ? String(w.start_year) : `${w.start_year}–${w.end_year}`;
+}
+
 function renderEvent(ev, dict, lang) {
-  const kind = tr(dict, `kind_${ev.kind || 'milestone'}`, '');
+  const kind = ev.kind || 'milestone';
   const author = pick(ev, 'quote_author', lang);
   const plane = ev.airplane
-    ? `<a class="tl-event-plane" href="${escapeHtml(buildDetailsPath(ev.airplane.id, ev.airplane.name))}"><span class="tl-event-plane-name">${escapeHtml(pick(ev.airplane, 'name', lang))}</span></a>`
+    ? `<a class="tl-event-plane" href="${escapeHtml(buildDetailsPath(ev.airplane.id, ev.airplane.name))}">${escapeHtml(pick(ev.airplane, 'name', lang))}</a>`
     : '';
-  return `<article class="tl-event" data-year="${yearOf(ev.event_date)}">` +
-    `<div class="tl-event-rail"><span class="tl-event-year">${yearOf(ev.event_date)}</span>` +
-    `<span class="tl-event-kind">${escapeHtml(kind)}</span></div>` +
-    `<div class="tl-event-body"><h3 class="tl-event-title">${escapeHtml(pick(ev, 'title', lang))}</h3>` +
+  return `<article class="tl-event" data-kind="${escapeHtml(kind)}">` +
+    `<p class="tl-event-meta"><span class="tl-event-kind">${escapeHtml(tr(dict, `kind_${kind}`, ''))}</span> ` +
+    `<time datetime="${escapeHtml(String(ev.event_date || '').slice(0, 10))}">${escapeHtml(fmtDate(ev.event_date, lang))}</time></p>` +
+    `<h3 class="tl-event-title">${escapeHtml(pick(ev, 'title', lang))}</h3>` +
     `<p class="tl-event-text">${escapeHtml(pick(ev, 'body', lang))}</p>` +
     (author ? `<cite class="tl-event-author">— ${escapeHtml(author)}</cite>` : '') +
-    `${plane}</div></article>`;
+    `${plane}</article>`;
 }
 
-function renderWar(w, dict, lang) {
-  const n = (w.aircraft_ids || []).length;
-  const count = tr(dict, n === 1 ? 'conflict_aircraft_one' : 'conflict_aircraft_other', `${n}`, { n });
-  let years = `${w.start_year}–`;
-  if (Number.isFinite(w.end_year)) years = w.end_year === w.start_year ? String(w.start_year) : `${w.start_year}–${w.end_year}`;
-  return `<li class="tl-conflict"><a class="tl-conflict-link" href="/conflits/${encodeURIComponent(w.slug)}">` +
-    `<span class="tl-conflict-name">${escapeHtml(pick(w, 'name', lang))}</span>` +
-    `<span class="tl-conflict-meta">${escapeHtml(years)} · ${escapeHtml(count)}</span></a>` +
-    renderWarDates(w, dict, lang) + '</li>';
-}
-
-// Date clé selon sa précision : « 5 juin 1967 », « juin 1967 » ou « 1967 ».
-// Même règle que js/timeline/render.js (keyDate) côté navigateur.
-function keyDate(e, lang) {
-  const [y, m, d] = String(e.date || '').split('-').map(Number);
-  if (!y) return { iso: '', text: '' };
-  if (e.precision === 'year') return { iso: String(y), text: String(y) };
-  const date = new Date(Date.UTC(y, (m || 1) - 1, d || 1));
-  const locale = lang === 'en' ? 'en-GB' : 'fr-FR';
-  if (e.precision === 'month') {
-    return { iso: e.date.slice(0, 7), text: date.toLocaleDateString(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }) };
-  }
-  return { iso: e.date, text: date.toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) };
-}
-
-// Titres des dates clés : seuls les italiques Markdown des noms d'opération
-// (*Moked*) sont rendus, sur du texte déjà échappé.
-function italics(html) {
-  return html.replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
-}
-
-// Dépliant des dates clés de la page du conflit (fermé par défaut).
-function renderWarDates(w, dict, lang) {
-  const events = Array.isArray(w.events) ? w.events : [];
-  if (events.length === 0) return '';
-  const n = events.length;
-  const label = tr(dict, n === 1 ? 'conflict_dates_one' : 'conflict_dates_other', `${n}`, { n });
-  const items = events.map((e) => {
-    const { iso, text } = keyDate(e, lang);
-    return `<li><time datetime="${escapeHtml(iso)}">${escapeHtml(text)}</time>` +
-      `<span class="tl-conflict-date-title">${italics(escapeHtml(pick(e, 'title', lang)))}</span></li>`;
-  }).join('');
-  return '<details class="tl-conflict-dates">' +
-    `<summary>${escapeHtml(label)}</summary><ol class="tl-conflict-date-list">${items}</ol>` +
-    `<a class="tl-conflict-dates-more" href="/conflits/${encodeURIComponent(w.slug)}">${escapeHtml(tr(dict, 'conflict_read', ''))}</a>` +
-    '</details>';
-}
-
-function renderChip(a, dict, lang) {
+function renderPlane(a, dict, lang) {
   const tag = tagFor(a, dict);
   const country = lang === 'en' && a.country_name_en ? a.country_name_en : (a.country_name || '');
-  return `<li><a class="tl-chip${tag ? ' is-proto' : ''}" href="${escapeHtml(buildDetailsPath(a.id, a.name))}">` +
-    `<span class="tl-chip-text"><span class="tl-chip-name">${escapeHtml(pick(a, 'name', lang))}</span>` +
-    `<span class="tl-chip-meta">${escapeHtml(country)}${tag ? ` · <span class="tl-chip-tag">${escapeHtml(tag)}</span>` : ''}</span>` +
-    '</span></a></li>';
+  return `<li><a class="tl-plane${tag ? ' is-proto' : ''}" href="${escapeHtml(buildDetailsPath(a.id, a.name))}">` +
+    `<span class="tl-plane-name">${escapeHtml(pick(a, 'name', lang))}</span>` +
+    `<span class="tl-plane-meta">${escapeHtml(country)}${tag ? ` · <span class="tl-plane-tag">${escapeHtml(tag)}</span>` : ''}</span>` +
+    '</a></li>';
 }
 
-function renderAircraft(bucket, dict, lang) {
-  const aircraft = bucket.aircraft || [];
-  if (aircraft.length === 0) return '';
-  const years = new Map();
-  aircraft.forEach(a => {
-    if (!years.has(a.year)) years.set(a.year, []);
-    years.get(a.year).push(a);
-  });
-  const rows = Array.from(years.entries()).sort((x, y) => x[0] - y[0]).map(([year, list]) =>
-    `<li class="tl-runway-row" data-year="${year}"><span class="tl-runway-year">${year}</span>` +
-    `<ul class="tl-chips">${list.map(a => renderChip(a, dict, lang)).join('')}</ul></li>`).join('');
-  const more = tr(dict, 'hangar_link', `${aircraft.length}`, { n: aircraft.length, decade: bucket.decade });
-  return '<div class="tl-aircraft-section">' +
-    `<span class="tl-section-label">${escapeHtml(tr(dict, 'chapter_aircraft_label', 'Appareils'))} · <strong>${aircraft.length}</strong></span>` +
-    `<div class="tl-runway"><ol class="tl-runway-list">${rows}</ol></div>` +
-    `<a class="tl-hangar-link" href="/hangar?decade=${bucket.decade}">${escapeHtml(more)}</a></div>`;
-}
-
-function renderChapter(bucket, idx, wars, dict, lang) {
-  const dec = bucket.decade;
+/* Années d'une décennie : toutes celles de max(décennie, 1945) à
+ * min(décennie + 9, endYear), plus les années antérieures qui portent un
+ * appareil ou un événement. Même règle que js/timeline/data.js (decadeYears). */
+function decadeYears(bucket, endYear) {
   const events = bucket.events || [];
-  const decadeWars = wars.filter(w => w.era_decade === dec);
+  const aircraft = bucket.aircraft || [];
+  const years = new Set();
+  for (let y = Math.max(bucket.decade, START_YEAR); y <= Math.min(bucket.decade + 9, endYear); y++) years.add(y);
+  aircraft.forEach(a => { if (Number.isFinite(a.year)) years.add(a.year); });
+  events.forEach(ev => { const y = yearOf(ev.event_date); if (y !== '') years.add(y); });
+  return Array.from(years).sort((x, y) => x - y).map(year => ({
+    year,
+    events: events.filter(ev => yearOf(ev.event_date) === year),
+    aircraft: aircraft.filter(a => a.year === year),
+  }));
+}
+
+function renderYear(y, dict, lang) {
+  const empty = y.aircraft.length === 0 && y.events.length === 0;
+  return `<li class="tl-year${empty ? ' is-empty' : ''}" id="y-${y.year}" data-year="${y.year}" data-count="${y.aircraft.length}">` +
+    `<div class="tl-year-events">${y.events.map(e => renderEvent(e, dict, lang)).join('')}</div>` +
+    `<span class="tl-tick"><span class="tl-tick-year">${y.year}</span>` +
+    `<span class="tl-tick-count">${escapeHtml(y.aircraft.length ? plural(dict, 'year_aircraft', y.aircraft.length, 'appareil', 'appareils') : '')}</span></span>` +
+    `<ul class="tl-year-planes">${y.aircraft.map(a => renderPlane(a, dict, lang)).join('')}</ul></li>`;
+}
+
+function renderPanel(bucket, idx, wars, dict, lang) {
+  const dec = bucket.decade;
+  // Première année affichée : 1945 pour la décennie « 1940 » (début de la frise).
+  const first = Math.max(dec, START_YEAR);
+  const n = (bucket.aircraft || []).length;
+  const decadeWars = wars
+    .filter(w => w.era_decade === dec)
+    .sort((x, y) => x.start_year - y.start_year);
+  const warList = decadeWars.length
+    ? `<div class="tl-panel-wars"><h3 class="tl-panel-sub">${escapeHtml(tr(dict, 'chapter_conflicts_label', ''))}</h3><ul>` +
+      decadeWars.map(w => `<li><a href="/conflits/${encodeURIComponent(w.slug)}"><span>${escapeHtml(pick(w, 'name', lang))}</span> ` +
+        `<span class="tl-panel-wars-years">${escapeHtml(warYears(w))}</span></a></li>`).join('') + '</ul></div>'
+    : '';
+  const hangar = n
+    ? `<a class="tl-hangar-link" href="/hangar?decade=${dec}"><span>${escapeHtml(tr(dict, 'hangar_link', `${n}`, { n, decade: dec }))}</span></a>`
+    : '';
+  return '<header class="tl-panel">' +
+    `<p class="tl-panel-meta"><span>${escapeHtml(tr(dict, 'chapter_label', 'Chapitre'))} · ${String(idx + 1).padStart(2, '0')}</span>` +
+    `<span>${first}–${dec + 9}</span></p>` +
+    `<p class="tl-panel-decade" aria-hidden="true">${first}</p>` +
+    `<p class="tl-panel-label">${escapeHtml(tr(dict, `era_${dec}_label2`, ''))}</p>` +
+    `<h2 class="tl-panel-title" id="ch-${dec}-title">${escapeHtml(tr(dict, `era_${dec}_title2`, String(dec)))}</h2>` +
+    `<p class="tl-panel-text">${escapeHtml(tr(dict, `era_${dec}_narrative`, ''))}</p>` +
+    `<p class="tl-panel-counts">${escapeHtml(plural(dict, 'year_events', (bucket.events || []).length, 'événement', 'événements'))} · ` +
+    `${escapeHtml(plural(dict, 'year_aircraft', n, 'appareil', 'appareils'))}</p>` +
+    warList + hangar + '</header>';
+}
+
+function renderChapter(bucket, idx, wars, dict, lang, endYear) {
+  const dec = bucket.decade;
   return `<section class="tl-chapter tl-chapter--ssr" id="ch-${dec}" data-decade="${dec}" aria-labelledby="ch-${dec}-title">` +
-    '<header class="tl-title-card"><div class="tl-title-card-inner">' +
-    `<div class="tl-title-meta"><span class="tl-title-chapter">${escapeHtml(tr(dict, 'chapter_label', 'Chapitre'))} · ${String(idx + 1).padStart(2, '0')}</span>` +
-    `<span class="tl-title-span">${Math.max(dec, START_YEAR)}–${dec + 9}</span></div>` +
-    `<span class="tl-title-label">${escapeHtml(tr(dict, `era_${dec}_label2`, ''))}</span>` +
-    `<h2 class="tl-title-era" id="ch-${dec}-title">${escapeHtml(tr(dict, `era_${dec}_title2`, String(dec)))}</h2>` +
-    '</div></header>' +
-    `<div class="tl-narrative"><p class="tl-narrative-text">${escapeHtml(tr(dict, `era_${dec}_narrative`, ''))}</p></div>` +
-    (events.length ? `<div class="tl-events"><span class="tl-section-label">${escapeHtml(tr(dict, 'chapter_events_label', ''))} · <strong>${events.length}</strong></span><div class="tl-events-list">${events.map(e => renderEvent(e, dict, lang)).join('')}</div></div>` : '') +
-    (decadeWars.length ? `<div class="tl-conflicts"><span class="tl-section-label">${escapeHtml(tr(dict, 'chapter_conflicts_label', ''))} · <strong>${decadeWars.length}</strong></span><ul class="tl-conflict-list">${decadeWars.map(w => renderWar(w, dict, lang)).join('')}</ul></div>` : '') +
-    renderAircraft(bucket, dict, lang) +
+    renderPanel(bucket, idx, wars, dict, lang) +
+    `<ol class="tl-years">${decadeYears(bucket, endYear).map(y => renderYear(y, dict, lang)).join('')}</ol>` +
     '</section>';
 }
 
@@ -166,12 +163,12 @@ function renderChapter(bucket, idx, wars, dict, lang) {
  * @param {{ decades: object[], wars?: object[] }} payload
  * @param {'fr'|'en'} lang
  */
-function renderChaptersHtml(payload, lang) {
+function renderChaptersHtml(payload, lang, endYear = new Date().getUTCFullYear()) {
   const dict = dictionary(lang);
   const wars = payload.wars || [];
   return (payload.decades || [])
     .filter(d => (d.events && d.events.length) || (d.aircraft && d.aircraft.length))
-    .map((d, i) => renderChapter(d, i, wars, dict, lang))
+    .map((d, i) => renderChapter(d, i, wars, dict, lang, endYear))
     .join('');
 }
 
@@ -182,4 +179,4 @@ function injectChapters(html, payload, lang) {
   return html.replace(MARKER, () => chapters);
 }
 
-module.exports = { MARKER, renderChaptersHtml, injectChapters, _tr: tr };
+module.exports = { MARKER, renderChaptersHtml, injectChapters, decadeYears, _tr: tr };

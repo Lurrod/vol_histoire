@@ -174,11 +174,6 @@
       "count": 1
     }
   },
-  "frontend/js/timeline/ruler.js": {
-    "no-unsanitized/property": {
-      "count": 1
-    }
-  },
   "frontend/js/utils.js": {
     "no-unsanitized/property": {
       "count": 3

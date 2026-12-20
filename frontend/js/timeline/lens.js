@@ -51,13 +51,13 @@
   function syncReset(lens) {
     const reset = document.getElementById('tl-lens-reset');
     if (reset) reset.hidden = !VH.timeline.data.isLensActive(lens);
-    const bar = document.getElementById('tl-bar');
+    const bar = document.getElementById('tl-head');
     if (bar) bar.classList.toggle('is-filtered', VH.timeline.data.isLensActive(lens));
   }
 
   function bindToggle() {
     const toggle = document.getElementById('tl-lens-toggle');
-    const bar = document.getElementById('tl-bar');
+    const bar = document.getElementById('tl-head');
     if (!toggle || !bar || toggle.dataset.bound) return;
     toggle.dataset.bound = '1';
     toggle.addEventListener('click', () => {

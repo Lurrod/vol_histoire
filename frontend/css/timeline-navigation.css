@@ -1,164 +1,58 @@
 /* ======================================================================
-   TIMELINE — RÈGLE DES ANNÉES, CONFLITS, APPAREILS
-   (découpé de timeline.css — ARCH-004 ; l'ordre des fichiers dans
-   scripts/build-css.js reproduit l'ordre d'origine)
+   FRISE — tête compacte (titre, compteurs, filtres), mini-carte sous la
+   piste et tiroir d'une année.
    ====================================================================== */
 
 /* ============================================================
-   RÈGLE DES ANNÉES — barre fixe sous l'en-tête
-   ------------------------------------------------------------
-   Remplace le repère de décennie, la mini-carte et la barre de
-   progression. --tl-bar-top = hauteur réelle de l'en-tête (posée par
-   ruler.js : il se resserre au défilement). --era-color suit le
-   chapitre actif (era.js).
+   TÊTE : titre et compteurs à gauche, filtres à droite
    ============================================================ */
-.page-timeline .tl-bar {
-  position: sticky;
-  top: var(--tl-bar-top, var(--header-h));
-  z-index: var(--z-raised);
-  background: var(--night-a94);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-block: 1px solid var(--border-subtle);
-}
-.page-timeline .tl-bar-inner {
-  max-width: 75em;
-  margin: 0 auto;
-  padding: 0.55rem 2rem 0.35rem;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  grid-template-areas: "now ruler lens";
-  align-items: center;
-  column-gap: 2rem;
-}
-.page-timeline .tl-bar-now {
-  grid-area: now;
+.page-timeline .tl-head {
   display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  min-width: 7.5rem;
-}
-.page-timeline .tl-bar-year {
-  font-family: var(--font-display);
-  font-size: 1.7rem;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: 0.04em;
-  color: var(--era-color, var(--gold));
-  transition: color var(--dur-slow) var(--ease-out);
-  --roll-h: 1em;
-}
-.page-timeline .tl-bar-era {
-  color: var(--text-muted);
-  font-size: var(--text-xs);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 13rem;
-  min-height: 1.2em;
-}
-
-.page-timeline .tl-ruler {
-  grid-area: ruler;
-  /* Une règle globale met les <nav> en flex : piste et graduations
-     s'y réduisaient à une largeur nulle. */
-  display: block;
-  position: relative;
-  min-width: 0;
-  padding-inline: 1rem;
-}
-.page-timeline .tl-ruler-track {
-  position: relative;
-  height: 14px;
-  border-bottom: 1px solid var(--text-faint);
-}
-.page-timeline .tl-ruler-war {
-  position: absolute;
-  left: var(--x, 0%);
-  width: var(--w, 1%);
-  height: 2px;
-  border-radius: 1px;
-  background: var(--gold-a45);
-}
-.page-timeline .tl-ruler-war[data-lane="0"] { top: 2px; }
-.page-timeline .tl-ruler-war[data-lane="1"] { top: 6px; }
-.page-timeline .tl-ruler-war[data-lane="2"] { top: 10px; }
-.page-timeline .tl-ruler-cursor {
-  position: absolute;
-  left: var(--x, 0%);
-  top: -6px;
-  bottom: -7px;
-  width: 2px;
-  translate: -50% 0;
-  background: var(--era-color, var(--gold));
-  box-shadow: 0 0 8px var(--era-color, var(--gold));
-  transition: left var(--dur-fast) var(--ease-out), background-color var(--dur-slow) var(--ease-out);
-}
-.page-timeline .tl-ruler-ticks {
-  position: relative;
-  height: 1.9rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.page-timeline .tl-tick-item {
-  position: absolute;
-  left: var(--x, 0%);
-  top: 0;
-  translate: -50% 0;
-}
-.page-timeline .tl-tick {
-  position: relative;
-  display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
-  min-width: 2.75rem;
-  min-height: 1.75rem;
-  padding: 0.3rem 0.2rem 0.1rem;
-  background: none;
-  border: 0;
-  border-radius: var(--r-sm);
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.08em;
-  cursor: pointer;
-  transition: color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
+  justify-content: space-between;
+  gap: var(--sp-3) var(--sp-6);
+  padding: var(--sp-4) var(--container-pad);
+  border-bottom: 1px solid var(--white-a06);
 }
-.page-timeline .tl-tick::before {
-  content: "";
-  position: absolute;
-  top: -1px;
-  left: 50%;
-  width: 1px;
-  height: 5px;
-  background: var(--text-faint);
-  translate: -50% 0;
+.page-timeline .tl-head-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-1) var(--sp-6);
+  min-width: 0;
 }
-.page-timeline .tl-tick:hover,
-.page-timeline .tl-tick:focus-visible { color: var(--text-primary); }
-.page-timeline .tl-tick:focus-visible {
-  outline: 2px solid var(--gold);
-  outline-offset: 1px;
-}
-.page-timeline .tl-tick.active {
-  color: var(--era-color, var(--gold));
+.page-timeline .tl-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 2.1rem);
   font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+  text-transform: uppercase;
 }
-.page-timeline .tl-tick.active::before {
-  height: 7px;
-  background: var(--era-color, var(--gold));
+.page-timeline .tl-title-line-1 { color: var(--gold); font-weight: 400; }
+.page-timeline .tl-title-line-2 { color: var(--text-primary); }
+.page-timeline .tl-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1) var(--sp-4);
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
 }
-.page-timeline .tl-tick-short { display: none; }
+.page-timeline .tl-stat-num {
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  font-weight: 600;
+}
 
 /* Filtres « par nation » / « par type » */
 .page-timeline .tl-lens {
-  grid-area: lens;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--sp-2);
 }
 .page-timeline .tl-lens .cselect,
 .page-timeline .tl-lens-select { width: 11.5rem; min-width: 0; }
@@ -166,9 +60,9 @@
 .page-timeline .tl-lens-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  min-height: 2.5rem;
-  padding: 0.4rem 0.75rem;
+  gap: var(--sp-2);
+  min-height: 2.75rem;
+  padding: var(--sp-2) var(--sp-3);
   background: transparent;
   border: 1px solid var(--border-subtle);
   border-radius: var(--r-md);
@@ -183,312 +77,373 @@
 .page-timeline .tl-lens-reset:hover,
 .page-timeline .tl-lens-reset:focus-visible,
 .page-timeline .tl-lens-toggle:hover,
-.page-timeline .tl-lens-toggle:focus-visible {
-  border-color: var(--era-color, var(--gold));
+.page-timeline .tl-lens-toggle:focus-visible,
+.page-timeline .tl-head.is-filtered .tl-lens-toggle {
+  border-color: var(--gold);
   color: var(--text-primary);
 }
 .page-timeline .tl-lens-reset[hidden] { display: none; }
-.page-timeline .tl-lens-toggle { display: none; grid-area: toggle; }
-.page-timeline .tl-bar.is-filtered .tl-lens-toggle {
-  border-color: var(--era-color, var(--gold));
-  color: var(--text-primary);
-}
+.page-timeline .tl-lens-toggle { display: none; }
 
 /* ============================================================
-   CONFLITS — ceux qui éclatent dans la décennie, avec leur durée
+   MINI-CARTE : année courante, frise en réduction, décennies
    ============================================================ */
-.page-timeline .tl-conflicts {
-  max-width: 62em;
-  margin: 0 auto 5rem;
-  padding: 0 2rem;
+.page-timeline .tl-minimap {
+  display: grid;
+  grid-template-columns: minmax(8rem, 13rem) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-6);
+  padding: var(--sp-2) var(--container-pad) var(--sp-3);
+  border-top: 1px solid var(--white-a06);
 }
-.page-timeline .tl-conflict-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+.page-timeline .tl-map-now {
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
+  min-width: 0;
 }
-.page-timeline .tl-conflict {
-  display: grid;
-  grid-template-columns: minmax(13rem, 21rem) minmax(0, 1fr);
-  align-items: center;
-  /* Écart vertical serré : la ligne des dates clés suit sa carte. */
-  gap: 0.1rem 1.5rem;
-}
-.page-timeline .tl-conflict-link {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-  min-height: 44px;
-  justify-content: center;
-  padding: 0.55rem 0.85rem;
-  background: var(--night-mid-a60);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--r-md);
-  text-decoration: none;
-  transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
-}
-.page-timeline .tl-conflict-link:hover,
-.page-timeline .tl-conflict-link:focus-visible {
-  border-color: var(--era-color, var(--gold));
-  background: var(--night-mid-a85);
-}
-.page-timeline .tl-conflict-link:focus-visible {
-  outline: 2px solid var(--era-color, var(--gold));
-  outline-offset: 2px;
-}
-.page-timeline .tl-conflict-name {
-  color: var(--text-primary);
-  font-weight: 600;
-  font-size: 0.95rem;
-  line-height: 1.3;
-}
-.page-timeline .tl-conflict-meta {
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.04em;
-}
-/* Piste de la décennie : un trait par année, la barre couvre la durée. */
-.page-timeline .tl-conflict-track {
-  position: relative;
-  height: 8px;
-  border-radius: 4px;
-  background:
-    repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), var(--white-a06) calc(10% - 1px) 10%),
-    var(--white-a03);
-}
-.page-timeline .tl-conflict-bar {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: var(--x, 0%);
-  width: var(--w, 10%);
-  border-radius: 4px;
-  background: var(--era-color, var(--gold));
-  opacity: 0.75;
-}
-.page-timeline .tl-conflict.continues .tl-conflict-bar {
-  border-radius: 4px 0 0 4px;
-  -webkit-mask-image: linear-gradient(90deg, var(--black) 70%, transparent);
-  mask-image: linear-gradient(90deg, var(--black) 70%, transparent);
-}
-
-/* Dates clés de la page du conflit : dépliant natif (<details>), fermé par
- * défaut, sur toute la largeur de la ligne. Pas de filet ni de points : une
- * liste date / titre, dans la police des années de la frise. */
-.page-timeline .tl-conflict-dates {
-  grid-column: 1 / -1;
-  margin-top: -0.2rem;
-}
-.page-timeline .tl-conflict-dates > summary {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 44px;
-  padding: 0 0.85rem;
-  list-style: none;
-  cursor: pointer;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.04em;
-  border-radius: var(--r-md);
-  transition: color var(--dur-fast) var(--ease-out);
-}
-.page-timeline .tl-conflict-dates > summary::-webkit-details-marker { display: none; }
-.page-timeline .tl-conflict-dates > summary::before {
-  content: '';
-  width: 0.4rem;
-  height: 0.4rem;
-  border-right: 1.5px solid currentColor;
-  border-bottom: 1.5px solid currentColor;
-  rotate: -45deg;
-  transition: rotate var(--dur-fast) var(--ease-out);
-}
-.page-timeline .tl-conflict-dates[open] > summary::before { rotate: 45deg; }
-.page-timeline .tl-conflict-dates > summary:hover,
-.page-timeline .tl-conflict-dates[open] > summary { color: var(--era-color, var(--gold)); }
-.page-timeline .tl-conflict-dates > summary:focus-visible {
-  outline: 2px solid var(--era-color, var(--gold));
-  outline-offset: 2px;
-}
-.page-timeline .tl-conflict-date-list {
-  list-style: none;
-  margin: 0.2rem 0 0.4rem;
-  padding: 0 0.85rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-.page-timeline .tl-conflict-date-list li {
-  display: grid;
-  grid-template-columns: 10rem minmax(0, 1fr);
-  gap: 1rem;
-  align-items: baseline;
-}
-.page-timeline .tl-conflict-date-list time {
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.04em;
-  font-variant-numeric: tabular-nums;
-}
-.page-timeline .tl-conflict-date-title {
-  color: var(--text-secondary);
-  font-size: 0.9rem;
-  line-height: 1.45;
-}
-.page-timeline .tl-conflict-dates-more {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 0.85rem;
-  color: var(--era-color, var(--gold));
-  font-size: 0.8rem;
-  font-weight: 600;
-  text-decoration: none;
-}
-.page-timeline .tl-conflict-dates-more:hover { text-decoration: underline; }
-.page-timeline .tl-conflict-dates-more:focus-visible {
-  outline: 2px solid var(--era-color, var(--gold));
-  outline-offset: 2px;
-}
-
-/* ============================================================
-   APPAREILS — marquants (cartes) puis piste année par année
-   ============================================================ */
-.page-timeline .tl-plane-card.is-proto .tl-plane-img img { filter: grayscale(0.35); }
-.page-timeline .tl-plane-tag,
-.page-timeline .tl-chip-tag {
-  color: var(--era-color, var(--gold));
-}
-
-.page-timeline .tl-runway { margin-top: 3rem; }
-.page-timeline .tl-sub-label {
-  margin: 0 0 0.75rem;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  font-weight: 400;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-}
-.page-timeline .tl-runway-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.page-timeline .tl-runway-row {
-  display: grid;
-  grid-template-columns: 4.5rem minmax(0, 1fr);
-  gap: 1rem;
-  padding: 0.75rem 0;
-  border-top: 1px solid var(--border-subtle);
-}
-.page-timeline .tl-runway-year {
-  padding-top: 0.6rem;
+.page-timeline .tl-map-year {
+  color: var(--gold);
   font-family: var(--font-display);
-  font-size: 1.3rem;
+  font-size: var(--text-2xl);
   font-weight: 700;
   line-height: 1;
-  letter-spacing: 0.02em;
-  color: var(--era-color, var(--gold));
 }
-.page-timeline .tl-chips {
-  list-style: none;
+.page-timeline .tl-map-era {
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.page-timeline .tl-map {
+  --decades-h: 1.25rem;
+  position: relative;
+  height: 3.25rem;
+  cursor: pointer;
+  touch-action: none;
+}
+.page-timeline .tl-map-bars {
+  position: absolute;
+  inset: 0 0 var(--decades-h);
+  border-bottom: 1px solid var(--gold-a30);
+}
+.page-timeline .tl-map-bar {
+  position: absolute;
+  left: var(--x, 0);
+  bottom: 0;
+  width: 2px;
+  height: max(2px, calc(var(--h, 0) * 100%));
+  translate: -50% 0;
+  background: var(--white-a30);
+}
+.page-timeline .tl-map-bar.is-empty { background: var(--white-a10); }
+.page-timeline .tl-map-window {
+  position: absolute;
+  top: 0;
+  bottom: var(--decades-h);
+  left: var(--x, 0);
+  width: var(--w, 0);
+  background: var(--gold-a10);
+  border: 1px solid var(--gold-a50);
+  border-radius: var(--r-sm);
+  pointer-events: none;
+}
+.page-timeline .tl-map.is-scrubbing { cursor: grabbing; }
+.page-timeline .tl-map-decades {
+  position: absolute;
+  inset: auto 0 0;
+  height: var(--decades-h);
   margin: 0;
   padding: 0;
+  list-style: none;
+}
+.page-timeline .tl-map-decades li {
+  position: absolute;
+  left: var(--x, 0);
+  bottom: 0;
+}
+/* Bouton bas mais cible de 44 px : la zone cliquable déborde vers le haut. */
+.page-timeline .tl-map-decade {
+  position: relative;
+  padding: 0 var(--sp-1);
+  background: none;
+  border: 0;
+  border-radius: var(--r-sm);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--decades-h);
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
+}
+.page-timeline .tl-map-decade::before {
+  content: "";
+  position: absolute;
+  inset: calc(var(--decades-h) - 2.75rem) 0 0;
+}
+.page-timeline .tl-map-decade:hover,
+.page-timeline .tl-map-decade:focus-visible,
+.page-timeline .tl-map-decade.active { color: var(--gold); }
+.page-timeline .tl-map-decade:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.page-timeline .tl-map-hint {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+}
+.page-timeline .tl-map-hint .icon { color: var(--gold); }
+
+/* ============================================================
+   TIROIR D'UNE ANNÉE — panneau à droite (en bas sur mobile)
+   ============================================================ */
+.page-timeline .tl-sheet {
+  width: min(34rem, 100vw);
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0 0 0 auto;
+  padding: 0;
+  overflow: hidden;
+  background: var(--night-mid);
+  border: 0;
+  border-left: 1px solid var(--white-a08);
+  color: var(--text-primary);
+}
+.page-timeline .tl-sheet[open] {
+  animation: tl-sheet-in var(--panel-open-dur) var(--panel-ease);
+}
+.page-timeline .tl-sheet::backdrop {
+  background: var(--black-a60);
+  animation: vh-fade-in var(--panel-open-dur) var(--panel-ease);
+}
+.page-timeline .tl-sheet.is-closing {
+  animation: tl-sheet-out var(--panel-close-dur) var(--ease-in) forwards;
+}
+.page-timeline .tl-sheet.is-closing::backdrop {
+  opacity: 0;
+  transition: opacity var(--panel-close-dur) var(--ease-in);
+}
+@keyframes tl-sheet-in { from { translate: 100% 0; } }
+@keyframes tl-sheet-out { to { translate: 100% 0; } }
+
+.page-timeline .tl-sheet-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.page-timeline .tl-sheet-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-4) var(--sp-5);
+  border-bottom: 1px solid var(--white-a08);
+}
+.page-timeline .tl-sheet-heading { text-align: center; }
+.page-timeline .tl-sheet-title {
+  margin: 0;
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  line-height: 1;
+}
+.page-timeline .tl-sheet-meta {
+  margin: var(--sp-1) 0 0;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+}
+.page-timeline .tl-sheet-nav,
+.page-timeline .tl-sheet-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-1);
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 var(--sp-2);
+  background: transparent;
+  border: 1px solid var(--white-a08);
+  border-radius: var(--r-md);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
+}
+.page-timeline .tl-sheet-nav:hover:not(:disabled),
+.page-timeline .tl-sheet-close:hover,
+.page-timeline .tl-sheet-nav:focus-visible,
+.page-timeline .tl-sheet-close:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.page-timeline .tl-sheet-nav:disabled { opacity: 0.35; cursor: default; }
+
+.page-timeline .tl-sheet-body {
+  flex: 1;
+  min-height: 0;
+  padding: var(--sp-5) var(--sp-5) var(--sp-10);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.page-timeline .tl-sheet-section + .tl-sheet-section { margin-top: var(--sp-8); }
+.page-timeline .tl-sheet-sub {
+  margin: 0 0 var(--sp-3);
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.page-timeline .tl-sheet-event + .tl-sheet-event {
+  margin-top: var(--sp-5);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--white-a06);
+}
+.page-timeline .tl-sheet-event-title {
+  margin: var(--sp-2) 0;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+}
+.page-timeline .tl-sheet-event-text {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+.page-timeline .tl-sheet-event-author {
+  display: block;
+  margin-top: var(--sp-2);
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+}
+.page-timeline .tl-sheet-plane {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+  padding: var(--sp-2);
+  background: var(--night-soft);
+  border: 1px solid var(--white-a08);
+  border-radius: var(--r-md);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
+}
+.page-timeline .tl-sheet-plane-img {
+  flex: 0 0 auto;
+  width: 4rem;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: var(--r-sm);
+}
+.page-timeline .tl-sheet-plane-img img { width: 100%; height: 100%; object-fit: cover; }
+.page-timeline .tl-sheet-plane .icon { margin-left: auto; color: var(--gold); }
+.page-timeline .tl-sheet-plane:hover { border-color: var(--gold-a50); }
+
+/* Appareils de l'année */
+.page-timeline .tl-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: var(--sp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 .page-timeline .tl-chip {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
-  min-height: 44px;
-  padding: 0.3rem 0.8rem 0.3rem 0.3rem;
-  background: var(--night-mid-a65);
-  border: 1px solid var(--border-subtle);
+  gap: var(--sp-3);
+  min-height: 2.75rem;
+  padding: var(--sp-2);
+  border: 1px solid var(--white-a06);
   border-radius: var(--r-md);
+  color: var(--text-primary);
   text-decoration: none;
   transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
 }
 .page-timeline .tl-chip:hover,
 .page-timeline .tl-chip:focus-visible {
-  border-color: var(--era-color, var(--gold));
-  background: var(--night-mid-a90);
-}
-.page-timeline .tl-chip:focus-visible {
-  outline: 2px solid var(--era-color, var(--gold));
-  outline-offset: 2px;
+  background: var(--night-soft);
+  border-color: var(--gold-a40);
 }
 .page-timeline .tl-chip-img {
-  flex-shrink: 0;
-  width: 48px;
-  height: 32px;
-  border-radius: var(--r-sm);
+  flex: 0 0 auto;
+  width: 3.5rem;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
   background: var(--night-soft);
+  border-radius: var(--r-sm);
 }
-.page-timeline .tl-chip-img img,
-.page-timeline .tl-chip-img picture {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.page-timeline .tl-chip-text {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  line-height: 1.25;
-}
+.page-timeline .tl-chip-img img { width: 100%; height: 100%; object-fit: cover; }
+.page-timeline .tl-chip-text { display: flex; flex-direction: column; min-width: 0; }
 .page-timeline .tl-chip-name {
-  color: var(--text-primary);
-  font-size: 0.9rem;
-  font-weight: 500;
+  overflow: hidden;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .page-timeline .tl-chip-meta {
+  overflow: hidden;
   color: var(--text-muted);
   font-size: var(--text-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
-/* Appareil placé à son premier vol (prototype, projet annulé) : un chemin
-   abandonné ou pas encore ouvert, en trait tireté. */
-.page-timeline .tl-chip.is-proto { border-style: dashed; background: var(--night-mid-a40); }
-.page-timeline .tl-chip.is-proto .tl-chip-img { opacity: 0.75; filter: grayscale(0.4); }
+.page-timeline .tl-chip-tag { color: var(--gold); }
+.page-timeline .tl-sheet-empty { color: var(--text-muted); font-size: var(--text-sm); }
 
-.page-timeline .tl-hangar-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin-top: 2rem;
-  min-height: 44px;
-  padding: 0.6rem 1.1rem;
-  border: 1px solid var(--era-color, var(--gold));
-  border-radius: 2px;
-  color: var(--era-color, var(--gold));
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  text-decoration: none;
-  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
-}
-.page-timeline .tl-hangar-link:hover,
-.page-timeline .tl-hangar-link:focus-visible {
-  background: var(--era-color, var(--gold));
-  color: var(--night);
-}
-.page-timeline .tl-hangar-link:focus-visible {
-  outline: 2px solid var(--era-color, var(--gold));
-  outline-offset: 3px;
-}
-.page-timeline .tl-lens-empty {
-  color: var(--text-secondary);
-  font-size: 0.95rem;
+/* Conflits en cours */
+.page-timeline .tl-sheet-wars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
   margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.page-timeline .tl-sheet-war {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  min-height: 2.75rem;
+  align-items: center;
+  padding: 0 var(--sp-3);
+  border: 1px solid var(--white-a06);
+  border-radius: var(--r-md);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  text-decoration: none;
+  transition: background-color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
+}
+.page-timeline .tl-sheet-war:hover,
+.page-timeline .tl-sheet-war:focus-visible {
+  background: var(--gold-a08);
+  border-color: var(--gold-a40);
+}
+.page-timeline .tl-sheet-war-years {
+  flex: 0 0 auto;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+.page-timeline .tl-sheet-body > .tl-hangar-link { margin-top: var(--sp-8); }
+
+@media (prefers-reduced-motion: reduce) {
+  .page-timeline .tl-sheet[open],
+  .page-timeline .tl-sheet.is-closing,
+  .page-timeline .tl-sheet::backdrop { animation: none; }
 }

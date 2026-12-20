@@ -387,14 +387,16 @@
          .prev-page-btn, .next-page-btn, .pagination button, .clear-all-filters,
          .hero-quiz-option, .cmp-remove, .tl-tick, .form-tab,
          .favorite-remove, .ev-resend-btn, .btn-submit, .logout-modal-btn,
-         .hero-search-btn, .tl-cta, .sidebar-link, .toast-undo-btn,
+         .hero-search-btn, .sidebar-link, .toast-undo-btn,
          .hero-suggest-all, .remove-filter-btn, .tl-lens-toggle, .tl-lens-reset,
-         .tl-chip, .tl-hangar-link):active:not(:disabled, [aria-disabled="true"]) {
+         .tl-chip, .tl-hangar-link, .tl-map-decade, .tl-sheet-nav,
+         .tl-sheet-close):active:not(:disabled, [aria-disabled="true"]) {
     scale: var(--press-scale);
   }
   /* Les cartes sont grandes : un enfoncement plus léger suffit. */
   :where(.aircraft-card, .conflict-card, .related-card, .war-card,
-         .stat-card, .gen-tile, .tl-plane-card, .tl-conflict-link):active {
+         .stat-card, .gen-tile, .tl-plane, .tl-event, .tl-war-link,
+         .tl-sheet-plane, .tl-sheet-war):active {
     scale: 0.99;
   }
 
