@@ -46,9 +46,19 @@ EMPORT = {
     'English Electric Lightning': 4, 'Boeing X-45': 8, 'Cessna O-2 Skymaster': 4,
     'F-15E Strike Eagle': None, "F-15I Ra'am": None, 'AIDC T-5 Brave Eagle': None,
     'Blackburn Buccaneer': 4,      # la soute rotative n'est pas un point d'emport
+    'Anduril YFQ-44A Fury': 2, 'MiG-29K': 9, 'Nanchang J-12': 3,
+    'Lockheed CP-140 Aurora': 10,  # sous voilure ; les 8 postes de soute n'en sont pas
 }
 CARBURANT = {
     'EC-130H Compass Call': None,  # « around 100000 liters » : invraisemblable
+    # réservoirs internes additionnés (le premier nombre seul était lu)
+    'Avro Athena': 458,            # 110 + 30 gal imp. (essence)
+    'CAC CA-15': 818,              # 220 + 30 gal imp. (essence)
+    'Douglas XTB2D Skypirate': 2110,  # 501 + 273 gal US de fuselage et de voilure (essence)
+}
+CONVOYAGE = {  # None = distance de convoyage écartée
+    'DRDO Rustom-1': None,         # valeur du Rustom-H
+    'North American FJ-1 Fury': None,  # 2 414 km : la distance franchissable déjà en base
 }
 RADAR = {
     'A-3 Skywarrior': 'AN/ASB-1A', 'A-4 Skyhawk': 'AN/APG-53A / AN/APQ-145',
@@ -114,6 +124,10 @@ RADAR = {
     'Su-57': 'N036 Byelka (AESA)', 'Super Étendard': 'Agave / Anémone', 'Tu-128': 'Smerch',
     'Tu-142': 'Berkut / Korshun', 'Tu-160': 'Obzor-K', 'Tu-95': 'Obzor-MS',
     'Vought XF8U-3 Crusader III': 'AN/APQ-50', 'Yak-25': 'RP-6 Sokol',
+    'Antonov An-71': 'Vega-M Kvant', 'BAE Systems Nimrod MRA4': 'Thales Searchwater 2000',
+    'F-111B': 'AN/AWG-9', 'Fairey Gannet AEW.3': 'AN/APS-20', 'Lockheed CP-140 Aurora': 'AN/APS-116',
+    'MiG-29K': 'Phazotron Zhuk-ME', 'Su-37': 'N011M Bars (PESA)', 'Tu-14': 'PSBN-M',
+    'Xian JH-7': 'JL-10A',
 }
 SUPERCROISIERE = {n: True for n in (
     'Eurofighter Typhoon Allemand', 'Eurofighter Typhoon Anglais', 'Eurofighter Typhoon Italien',
@@ -139,12 +153,16 @@ SOUTE_OUI = {
     'Sukhoi S-70 Okhotnik', 'TAI Kaan', 'Textron AirLand Scorpion', 'Tu-16', 'Tu-160', 'Tu-22',
     'Tu-22M', 'Tu-95', 'Vautour II', 'Vickers Valiant', 'X-47B', 'XB-70 Valkyrie', 'Xian H-6',
     'XQ-58 Valkyrie', 'Yak-28', 'YF-22', 'YF-23 Black Widow II', 'Su-57',
+    'BAE Systems Nimrod MRA4', 'Curtiss XBT2C', 'Curtiss XBTC', 'F-111B', 'Lockheed CP-140 Aurora',
+    'North American XA2J Super Savage', 'Northrop YB-35', 'OKB-1 150', 'Short Sturgeon', 'Su-47',
+    'Tu-14',
 }
 SOUTE_NON = {'B-58 Hustler', 'Tu-128', 'OV-10 Bronco', 'A-1 Skyraider', 'KAI KF-21 Boramae'}
 SOUTE_DOUTE = {  # ni oui ni non affichés
     'F-104 Starfighter', 'F-104 Starfighter Allemand', 'Mitsubishi F-104J', 'F-104S Starfighter Italien',
     'English Electric Lightning', 'F-86D Sabre', 'Avro Canada CF-100 Canuck', 'Yak-25',
     'North American F-107', 'HAL AMCA', 'Lockheed Martin X-35', 'MiG 1.44',
+    'Breguet 960 Vultur', 'EFW N-20 Aiguillon', 'I.Ae. 30 Ñancú',  # soute projetée ou d'une variante
 }
 TYPES_SANS_SOUTE = {'Chasseur', 'Intercepteur', 'Multirôle', 'Appui aérien'}
 
@@ -174,7 +192,7 @@ def main():
         if not exclue:
             src = x['valeurs']
             v['mach_max'] = MACH.get(n, src.get('mach_max')) if n in MACH else src.get('mach_max')
-            v['ferry_range'] = src.get('ferry_range')
+            v['ferry_range'] = CONVOYAGE[n] if n in CONVOYAGE else src.get('ferry_range')
             if v['ferry_range'] and a['max_range'] and v['ferry_range'] <= a['max_range']:
                 v['ferry_range'] = None
             v['internal_fuel'] = CARBURANT[n] if n in CARBURANT else src.get('internal_fuel')
@@ -189,7 +207,7 @@ def main():
                 v['internal_weapons_bay'] = False
         final[n] = v
     inconnus = (set(RADAR) | set(SOUTE_OUI) | set(SOUTE_NON) | set(SOUTE_DOUTE) | set(SUPERCROISIERE)
-                | set(EMPORT) | set(MACH) | set(CARBURANT)) - set(final)
+                | set(EMPORT) | set(MACH) | set(CARBURANT) | set(CONVOYAGE)) - set(final)
     if inconnus:
         raise SystemExit(f'noms inconnus : {sorted(inconnus)}')
     (D / 'final.json').write_text(json.dumps(final, ensure_ascii=False, indent=1), encoding='utf-8')
