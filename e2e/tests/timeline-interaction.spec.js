@@ -55,7 +55,9 @@ test.describe('Timeline — piste horizontale', () => {
   test('le panneau d\'un chapitre : décennie, libellé, titre, récit, compteurs', async ({ page }) => {
     const panel = page.locator('#ch-1940 .tl-panel');
     await expect(panel).toBeVisible();
-    await expect(panel.locator('.tl-panel-decade')).toHaveText('1940');
+    // La frise commence en 1945 : le chapitre « 1940 » affiche sa première année réelle.
+    await expect(panel.locator('.tl-panel-decade')).toHaveText('1945');
+    await expect(panel.locator('.tl-panel-meta')).toContainText('1945–1949');
     await expect(panel.locator('.tl-panel-meta')).toContainText(/Chapitre · 01/);
     await expect(panel.locator('.tl-panel-label')).not.toBeEmpty();
     const title = panel.locator('h2.tl-panel-title');
