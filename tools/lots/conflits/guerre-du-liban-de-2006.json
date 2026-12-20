@@ -240,6 +240,19 @@
         "https://en.wikipedia.org/wiki/2006_Lebanon_War"
       ],
       "note": ""
+    },
+    {
+      "name": "HESA Ababil",
+      "side": "hezbollah",
+      "attested": true,
+      "role": {
+        "fr": "Le Hezbollah emploie des Ababil-2 sous le nom de Mirsad-1 : trois sont lancés pendant la guerre ; des F-16 israéliens en abattent deux, dont le premier le 7 août, et le troisième s'écrase au Liban le 13 août.",
+        "en": "Hezbollah flew Ababil-2s under the name Mirsad-1: three were launched during the war; Israeli F-16s shot down two, the first on 7 August, and the third crashed in Lebanon on 13 August."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/HESA_Ababil"
+      ],
+      "note": "Divergence : Wikipédia dit que deux sont abattus par des F-16 et le troisième s'écrase au Liban ; la fiche du catalogue dit que le deuxième s'écrase le 13 août et que le troisième est abattu. Rôle rédigé en restant sur ce qui est commun (trois lancés, deux abattus par F-16). Israël dit que le Hezbollah en possédait au moins 12."
     }
   ],
   "sources": [

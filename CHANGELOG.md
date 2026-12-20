@@ -7,6 +7,20 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.40.0] - 2026-12-20
+
+### Added
+
+- 153 nouveaux appareils (983 au total) et cinq nouvelles nations : la Belgique, la Bulgarie, le
+  Danemark, la Nouvelle-Zélande et la Thaïlande. On y trouve des avions d'entraînement du monde
+  entier, des prototypes européens de l'après-guerre (Leduc 021, Avro Ashton, Supermarine Type 525),
+  des avions de recherche et de transport américains, de l'hydravion géant Hughes H-4 Hercules au
+  MC-130 Combat Talon des forces spéciales, et de nombreux drones de reconnaissance et de combat,
+  des engins d'essai sans pilote des années 1950 (Lockheed X-7, North American X-10) aux drones
+  d'aujourd'hui.
+- Les pages de conflit comptent 26 engagements d'appareils de plus, chacun avec son rôle dans le conflit.
+- La carte des nations de l'accueil et du hangar couvre désormais 40 pays.
+
 ## [4.39.0] - 2026-12-20
 
 ### Added
@@ -991,6 +1005,7 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
 [unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.38.0...HEAD
+[4.40.0]: https://github.com/Lurrod/vol_histoire/compare/v4.39.0...v4.40.0
 [4.39.0]: https://github.com/Lurrod/vol_histoire/compare/v4.38.0...v4.39.0
 [4.38.0]: https://github.com/Lurrod/vol_histoire/compare/v4.37.0...v4.38.0
 [4.37.0]: https://github.com/Lurrod/vol_histoire/compare/v4.36.1...v4.37.0

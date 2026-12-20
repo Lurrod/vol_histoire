@@ -5,7 +5,7 @@
   "date_start": "2001-10-06T22:00:00.000Z",
   "date_end": "2021-08-29T22:00:00.000Z",
   "description": "Conflit prolongé en Afghanistan impliquant les États-Unis et leurs alliés contre les talibans et Al-Qaïda.",
-  "count": 71,
+  "count": 73,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -1104,6 +1104,14 @@
         "https://theaviationist.com/2009/02/05/italian-tornados-over-afghanistan",
         "https://aviationnews.eu/news/2009/11/italian-amxs-head-to-afghanistan-on-november-4/"
       ]
+    },
+    {
+      "id": null,
+      "name": "MC-130 Combat Talon"
+    },
+    {
+      "id": null,
+      "name": "EMT Luna X-2000"
     }
   ]
 }

@@ -373,6 +373,20 @@
         "https://caat.org.uk/campaigns/stop-arming-saudi/uk-weapons-used",
         "https://www.defensenews.com/global/2016/10/17/uk-supplied-precision-weapons-prove-popular-in-saudi-led-yemen-campaign/"
       ]
+    },
+    {
+      "name": "HESA Ababil",
+      "side": null,
+      "attested": true,
+      "role": {
+        "fr": "Les Houthis exploitent l'Ababil-T sous le nom de Qasef-1, munition rôdeuse en service depuis fin 2016, employée surtout contre les radars des batteries Patriot saoudiennes et émiriennes ; des exemplaires sont interceptés en route vers le Yémen.",
+        "en": "The Houthis operate the Ababil-T as the Qasef-1, a loitering munition in use since late 2016, mainly against the radars of Saudi and Emirati Patriot batteries; some were intercepted en route to Yemen."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/HESA_Ababil",
+        "https://nationalinterest.org/blog/reboot/caught-smartphone-watch-saudi-f-15-destroy-houthi-drone-yemen-184777"
+      ],
+      "note": "side null : les Houthis n'ont pas de clé de camp dans le JSON du conflit (seulement coalition-saoudienne et etats-unis-royaume-uni). Les Houthis disent le fabriquer eux-mêmes, contesté (origine iranienne soupçonnée). Le Qasef-1 est basé sur la cellule Ababil-2 ; un F-15 saoudien en détruit un sur vidéo (National Interest, date non établie ; le 7 mars 2021 les F-15 abattent des Samad-3 et un Qasef-2K, pas établi pour le Qasef-1)."
     }
   ],
   "sources": [

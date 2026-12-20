@@ -250,6 +250,21 @@ WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'ARE');
 INSERT INTO countries (name, name_en, code)
 SELECT 'Serbie', 'Serbia', 'SRB'
 WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'SRB');
+INSERT INTO countries (name, name_en, code)
+SELECT 'Nouvelle-Zélande', 'New Zealand', 'NZL'
+WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'NZL');
+INSERT INTO countries (name, name_en, code)
+SELECT 'Bulgarie', 'Bulgaria', 'BGR'
+WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'BGR');
+INSERT INTO countries (name, name_en, code)
+SELECT 'Danemark', 'Denmark', 'DNK'
+WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'DNK');
+INSERT INTO countries (name, name_en, code)
+SELECT 'Thaïlande', 'Thailand', 'THA'
+WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'THA');
+INSERT INTO countries (name, name_en, code)
+SELECT 'Belgique', 'Belgium', 'BEL'
+WHERE NOT EXISTS (SELECT 1 FROM countries WHERE code = 'BEL');
 
 -- Conflits absents du jeu initial
 INSERT INTO wars (name, name_en, date_start, date_end, country_id, description, description_en)
@@ -2059,6 +2074,165 @@ WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'EMT');
 INSERT INTO manufacturer (name, name_en, country_id, code)
 SELECT 'ZALA Aero', 'ZALA Aero', (SELECT id FROM countries WHERE code = 'RUS'), 'ZALA'
 WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'ZALA');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'AISA (Aeronáutica Industrial S.A.)', 'AISA (Aeronáutica Industrial S.A.)', (SELECT id FROM countries WHERE code = 'ESP'), 'AISA'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'AISA');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'LWD (Lotnicze Warsztaty Doświadczalne)', 'LWD (Lotnicze Warsztaty Doświadczalne)', (SELECT id FROM countries WHERE code = 'POL'), 'LWD'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'LWD');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'AESL (Aero Engine Services Ltd)', 'AESL (Aero Engine Services Ltd)', (SELECT id FROM countries WHERE code = 'NZL'), 'AESL'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'AESL');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Arcturus UAV', 'Arcturus UAV', (SELECT id FROM countries WHERE code = 'USA'), 'ARCT'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'ARCT');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'DSF (Darzhavna Samoletna Fabrika)', 'DSF (Bulgarian State Aircraft Factory)', (SELECT id FROM countries WHERE code = 'BGR'), 'DSF'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'DSF');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'SCAN (Société de constructions aéronavales)', 'SCAN (Société de constructions aéronavales)', (SELECT id FROM countries WHERE code = 'FRA'), 'SCAN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SCAN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Breda', 'Breda', (SELECT id FROM countries WHERE code = 'ITA'), 'BRED'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'BRED');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Malmö Flygindustri', 'Malmö Flygindustri', (SELECT id FROM countries WHERE code = 'SWE'), 'MFI'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'MFI');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'SAI (Skandinavisk Aero Industri)', 'SAI (Skandinavisk Aero Industri)', (SELECT id FROM countries WHERE code = 'DNK'), 'SAI'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SAI');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Kaiser-Fleetwings', 'Kaiser-Fleetwings', (SELECT id FROM countries WHERE code = 'USA'), 'KFW'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'KFW');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Edo Aircraft Corporation', 'Edo Aircraft Corporation', (SELECT id FROM countries WHERE code = 'USA'), 'EDO'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'EDO');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Columbia Aircraft Corporation', 'Columbia Aircraft Corporation', (SELECT id FROM countries WHERE code = 'USA'), 'COLA'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'COLA');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Hughes Aircraft', 'Hughes Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'HUG'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'HUG');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Temco Aircraft', 'Temco Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'TEM'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'TEM');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Fletcher Aviation', 'Fletcher Aviation', (SELECT id FROM countries WHERE code = 'USA'), 'FLET'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'FLET');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Goodyear Aircraft', 'Goodyear Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'GOOD'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'GOOD');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Cavalier Aircraft', 'Cavalier Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'CAV'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'CAV');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Aerojet General', 'Aerojet General', (SELECT id FROM countries WHERE code = 'USA'), 'AERJ'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'AERJ');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Dzyne Technologies', 'Dzyne Technologies', (SELECT id FROM countries WHERE code = 'USA'), 'DZYN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'DZYN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Microjet', 'Microjet', (SELECT id FROM countries WHERE code = 'FRA'), 'MJET'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'MJET');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Ukrspecsystems', 'Ukrspecsystems', (SELECT id FROM countries WHERE code = 'UKR'), 'UKRS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'UKRS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'OKB-1 (Podberezye)', 'OKB-1 (Podberezye)', (SELECT id FROM countries WHERE code = 'RUS'), 'OKB1'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'OKB1');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'KB SAT', 'KB SAT', (SELECT id FROM countries WHERE code = 'RUS'), 'SAT'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SAT');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Arsenal de l''aéronautique', 'Arsenal de l''aéronautique', (SELECT id FROM countries WHERE code = 'FRA'), 'ARS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'ARS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'SNCAC (Centre)', 'SNCAC (Centre)', (SELECT id FROM countries WHERE code = 'FRA'), 'SNCAC'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SNCAC');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Valtion lentokonetehdas (VL)', 'Valtion lentokonetehdas (VL)', (SELECT id FROM countries WHERE code = 'FIN'), 'VL'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'VL');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'VZLÚ', 'VZLÚ', (SELECT id FROM countries WHERE code = 'CSK'), 'VZLU'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'VZLU');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'XMobots', 'XMobots', (SELECT id FROM countries WHERE code = 'BRA'), 'XMOB'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'XMOB');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'LIPNUR', 'LIPNUR', (SELECT id FROM countries WHERE code = 'IDN'), 'LIPN'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'LIPN');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Chase Aircraft', 'Chase Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'CHAS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'CHAS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Mississippi State University', 'Mississippi State University', (SELECT id FROM countries WHERE code = 'USA'), 'MSU'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'MSU');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'American Electric', 'American Electric', (SELECT id FROM countries WHERE code = 'USA'), 'AMEL'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'AMEL');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Pazmany Aircraft', 'Pazmany Aircraft', (SELECT id FROM countries WHERE code = 'USA'), 'PAZ'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'PAZ');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'DRS Technologies', 'DRS Technologies', (SELECT id FROM countries WHERE code = 'USA'), 'DRS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'DRS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Armée de l''air royale thaïlandaise (RTAF)', 'Royal Thai Air Force (RTAF)', (SELECT id FROM countries WHERE code = 'THA'), 'RTAF'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'RTAF');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'FAdeA (Fábrica Argentina de Aviones)', 'FAdeA (Fábrica Argentina de Aviones)', (SELECT id FROM countries WHERE code = 'ARG'), 'FADA'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'FADA');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'CBT (Companhia Brasileira de Tratores)', 'CBT (Companhia Brasileira de Tratores)', (SELECT id FROM countries WHERE code = 'BRA'), 'CBT'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'CBT');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Promavia', 'Promavia', (SELECT id FROM countries WHERE code = 'BEL'), 'PROM'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'PROM');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Miles Aircraft', 'Miles Aircraft', (SELECT id FROM countries WHERE code = 'GBR'), 'MILS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'MILS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Praga', 'Praga', (SELECT id FROM countries WHERE code = 'CSK'), 'PRAG'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'PRAG');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'MBLE (Manufacture belge de lampes et de matériel électronique)', 'MBLE', (SELECT id FROM countries WHERE code = 'BEL'), 'MBLE'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'MBLE');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'WB Electronics', 'WB Electronics', (SELECT id FROM countries WHERE code = 'POL'), 'WBE'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'WBE');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'VTÚLaPVO (Institut technique militaire de l''aviation et de la défense aérienne)', 'VTÚLaPVO (Military Technical Institute of Aviation and Air Defence)', (SELECT id FROM countries WHERE code = 'CSK'), 'VTUL'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'VTUL');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Armée de terre argentine (Ejército Argentino)', 'Argentine Army (Ejército Argentino)', (SELECT id FROM countries WHERE code = 'ARG'), 'EJAR'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'EJAR');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'FT Sistemas', 'FT Sistemas', (SELECT id FROM countries WHERE code = 'BRA'), 'FTS'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'FTS');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'UA Dynamics', 'UA Dynamics', (SELECT id FROM countries WHERE code = 'UKR'), 'UADY'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'UADY');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Fire Point', 'Fire Point', (SELECT id FROM countries WHERE code = 'UKR'), 'FIRE'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'FIRE');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'NCSIST (Institut national Chung-Shan de science et de technologie)', 'NCSIST (National Chung-Shan Institute of Science and Technology)', (SELECT id FROM countries WHERE code = 'TWN'), 'NCSI'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'NCSI');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'SpektreWorks', 'SpektreWorks', (SELECT id FROM countries WHERE code = 'USA'), 'SPKW'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SPKW');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Shield AI', 'Shield AI', (SELECT id FROM countries WHERE code = 'USA'), 'SHA'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'SHA');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Alliant Techsystems', 'Alliant Techsystems', (SELECT id FROM countries WHERE code = 'USA'), 'ATK'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'ATK');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'Navmar Applied Sciences Corporation', 'Navmar Applied Sciences Corporation', (SELECT id FROM countries WHERE code = 'USA'), 'NASC'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'NASC');
+INSERT INTO manufacturer (name, name_en, country_id, code)
+SELECT 'RUAG', 'RUAG', (SELECT id FROM countries WHERE code = 'CHE'), 'RUAG'
+WHERE NOT EXISTS (SELECT 1 FROM manufacturer WHERE code = 'RUAG');
 INSERT INTO armement (name, name_en, description, description_en)
 SELECT 'Canon M102 105 mm', NULL, 'Obusier de 105 mm tirant en dérive depuis le flanc gauche de l''appareil', 'Side-firing 105 mm howitzer mounted on the left side of the aircraft'
 WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'Canon M102 105 mm');
@@ -2195,6 +2369,30 @@ WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'Laser chimique oxygène-i
 INSERT INTO armement (name, name_en, description, description_en)
 SELECT 'MG 151/20', NULL, 'Canon automatique allemand de 20 mm de la Seconde Guerre mondiale, monté sur les chasseurs dérivés du Bf 109 et les chasseurs yougoslaves d''après-guerre', 'German 20 mm Second World War automatic cannon, fitted to post-war Bf 109 derivatives and Yugoslav fighters'
 WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'MG 151/20');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Motoréacteur (VRDK)', 'Motorjet (VRDK)', 'Compresseur entraîné par un moteur à pistons, dont l''air passe par une chambre de combustion avant d''être éjecté : une solution de transition avant les turboréacteurs.', 'Compressor driven by a piston engine, whose air passes through a combustion chamber before being exhausted: a transitional solution before the turbojet.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Motoréacteur (VRDK)');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Volets soufflés', 'Blown flaps', 'Air prélevé sur le compresseur du réacteur et soufflé le long du bord de fuite des volets pour augmenter la portance à basse vitesse.', 'Air bled from the engine compressor and blown along the trailing edge of the flaps to raise lift at low speed.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Volets soufflés');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Commande de vol fluidique', 'Fluidic flight control', 'Pilotage par soufflage d''air et de gaz d''échappement sur les bords de l''aile, sans gouverne mobile.', 'Flight control by air and exhaust gas blown over the wing edges, with no moving control surfaces.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Commande de vol fluidique');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Hélices contrarotatives', 'Contra-rotating propellers', 'Deux hélices coaxiales tournant en sens inverse, qui absorbent la puissance d''un gros moteur sans couple de lacet marqué.', 'Two coaxial propellers turning in opposite directions, absorbing the power of a large engine without strong torque effects.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Hélices contrarotatives');
+INSERT INTO tech (name, name_en, description, description_en)
+SELECT 'Train d''atterrissage à skis rétractables', 'Retractable ski landing gear', 'Skis rétractables montés autour des roues, pour se poser sur la neige et la glace tout en gardant l''usage des pistes classiques.', 'Retractable skis fitted around the wheels, allowing landings on snow and ice while keeping the use of conventional runways.'
+WHERE NOT EXISTS (SELECT 1 FROM tech WHERE name = 'Train d''atterrissage à skis rétractables');
+INSERT INTO armement (name, name_en, description, description_en)
+SELECT 'Berezin B-20', NULL, 'Canon automatique soviétique de 20 mm de la Seconde Guerre mondiale, monté sur les chasseurs de la fin de la guerre.', 'Soviet 20 mm automatic cannon of the Second World War, fitted to late-war fighters.'
+WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'Berezin B-20');
+INSERT INTO armement (name, name_en, description, description_en)
+SELECT 'FT-8D', NULL, 'Roquette guidée par laser emportée par le drone serbe Pegaz.', 'Laser-guided rocket carried by the Serbian Pegaz drone.'
+WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'FT-8D');
+INSERT INTO armement (name, name_en, description, description_en)
+SELECT 'vz. 30 7,92 mm', 'vz. 30 7.92 mm', 'Mitrailleuse tchécoslovaque de 7,92 mm, montée dans les ailes des avions d''entraînement et d''attaque légère d''Europe de l''Est après guerre.', 'Czechoslovak 7.92 mm machine gun, fitted in the wings of post-war Eastern European trainers and light attack aircraft.'
+WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'vz. 30 7,92 mm');
 -- <<< Lots 29 à 53
 
 -- ═══ 3. Niveau de furtivité ══════════════════════════════════════════════

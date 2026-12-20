@@ -897,6 +897,21 @@
         "https://en.wikipedia.org/wiki/Operation_Sharp_Guard"
       ],
       "note": "Mission d'embargo maritime, sans frappe. Une source secondaire (militaryaerospace.com) date la participation de 1992 à 1995 ; le ministère canadien donne 1993-1995."
+    },
+    {
+      "name": "Sagem Crécerelle",
+      "side": "otan",
+      "attested": true,
+      "role": {
+        "fr": "Drone de reconnaissance de l'armée de terre française, le Crécerelle est engagé pendant la campagne du Kosovo en 1999 pour observer les colonnes de réfugiés et les positions ennemies.",
+        "en": "French Army reconnaissance drone, the Crécerelle was used during the 1999 Kosovo campaign to observe refugee columns and enemy positions."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/SAGEM_Crecerelle",
+        "https://fr.wikipedia.org/wiki/Sagem_Cr%C3%A9cerelle",
+        "https://man.fas.org/dod-101/sys/ac/row/crecerelle.htm"
+      ],
+      "note": "Engagement attesté par une seule phrase de Wikipédia EN (sans citation en ligne ; références : Jane's UAV, Goebel). Une chronologie des drones de l'armée de terre (archives défense, vue seulement par extrait de recherche) le place au Kosovo d'avril à juillet 1999 : à vérifier. Unité (61e RA ?) non confirmée ; le rôle (réfugiés, positions) vient de la fiche Wikipédia FR. Effectif français : 2 sections de 6 drones."
     }
   ],
   "sources": [

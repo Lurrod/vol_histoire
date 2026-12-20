@@ -1245,6 +1245,33 @@
         "https://theaviationist.com/2009/02/05/italian-tornados-over-afghanistan",
         "https://aviationnews.eu/news/2009/11/italian-amxs-head-to-afghanistan-on-november-4/"
       ]
+    },
+    {
+      "name": "MC-130 Combat Talon",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Les 19-20 octobre 2001, quatre Combat Talon II déposent 199 Rangers du 3rd Battalion sur l'« Objective Rhino », terrain isolé de la province de Kandahar ; fin novembre, ils préparent la piste de Camp Rhino.",
+        "en": "On 19-20 October 2001 four Combat Talon IIs insert 199 3rd Battalion Rangers onto Objective Rhino, an unused airfield in Kandahar province; in late November they help prepare the landing zone for Camp Rhino."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lockheed_MC-130"
+      ],
+      "note": ""
+    },
+    {
+      "name": "EMT Luna X-2000",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Drone de reconnaissance de l'armée de terre allemande, le Luna vole en Afghanistan au profit de la Bundeswehr dans le cadre de l'ISAF depuis 2003.",
+        "en": "German Army reconnaissance drone, the Luna has flown in Afghanistan for the Bundeswehr in support of ISAF since 2003."
+      },
+      "sources": [
+        "https://www.shephardmedia.com/news/uv-online/luna-tuas-makes-50th-flight-afghanistan",
+        "https://en.wikipedia.org/wiki/EMT_Luna_X-2000"
+      ],
+      "note": "Shephard (23 novembre 2012) : Luna en Afghanistan depuis 2003 avec l'armée allemande. Le chiffre de 6 000 vols (juin 2010) et la perte du 28 juillet 2010 de la fiche n'ont pas été revérifiés ici. La page Wikipédia EN du Luna n'a pas pu être ouverte (404)."
     }
   ],
   "sources": [

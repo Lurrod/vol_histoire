@@ -913,6 +913,33 @@
         "https://en.wikipedia.org/wiki/IAI_RQ-5_Hunter"
       ],
       "note": "Les 110 000 heures sont un cumul de toute la carrière du type, pas de l'Irak seul. L'article ne date ni ne situe l'emploi de la munition Viper Strike."
+    },
+    {
+      "name": "MC-130 Combat Talon",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Le 22 mars 2003, six Combat Talon II infiltrent des détachements des forces spéciales dans le nord de l'Irak en une mission de quinze heures, la plus longue des opérations spéciales américaines selon la source ; trois sont touchés.",
+        "en": "On 22 March 2003 six Combat Talon IIs infiltrate special forces detachments into northern Iraq on a 15-hour mission, the longest in US special operations according to the source; three are damaged."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lockheed_MC-130"
+      ],
+      "note": "Turquie refuse le survol ; 7th SOS basé à Constanța (Roumanie)."
+    },
+    {
+      "name": "BAE Systems Phoenix",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Le Phoenix britannique sert en 2003 pendant l'opération Telic : la Royal Artillery l'emploie pour l'observation et le réglage des tirs d'artillerie. Les pertes sont élevées, certaines selon l'armée britannique volontaires (drone gardé sur zone).",
+        "en": "Britain's Phoenix flew in 2003 during Operation Telic: the Royal Artillery used it for observation and adjusting artillery fire. Losses were high, some deliberate according to British Army officials (UAV kept on station past recovery)."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/BAE_Systems_Phoenix",
+        "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=111"
+      ],
+      "note": "Wikipédia : 'attrition élevée', pertes volontaires non sourcées (citation needed). Forecast International (vu seulement via résumé de recherche) chiffre 23 perdus et 13 endommagés ; non repris. Unité première : 22 Bty selon FI, 57th Bty selon Bard College : divergence."
     }
   ],
   "sources": [

@@ -5,7 +5,7 @@
   "date_start": "1950-06-24T23:00:00.000Z",
   "date_end": "1953-07-26T23:00:00.000Z",
   "description": "Conflit entre la Corée du Nord (soutenue par la Chine et l'URSS) et la Corée du Sud (soutenue par les États-Unis et l'ONU).",
-  "count": 30,
+  "count": 31,
   "airplanes": [
     {
       "id": 450,
@@ -396,6 +396,10 @@
       "type_name": "Chasseur",
       "generation": 1,
       "type_name_fr": "Chasseur"
+    },
+    {
+      "id": null,
+      "name": "KB-29 Superfortress"
     }
   ]
 }

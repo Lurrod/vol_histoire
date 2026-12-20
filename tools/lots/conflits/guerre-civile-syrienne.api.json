@@ -5,7 +5,7 @@
   "date_start": "2011-03-14T23:00:00.000Z",
   "date_end": null,
   "description": "Conflit complexe en Syrie impliquant le gouvernement syrien, des rebelles, et des forces internationales.",
-  "count": 53,
+  "count": 59,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -876,6 +876,14 @@
     {
       "id": null,
       "name": "ZALA Lancet"
+    },
+    {
+      "id": null,
+      "name": "ZALA Kub-BLA"
+    },
+    {
+      "id": null,
+      "name": "HESA Ababil"
     }
   ]
 }

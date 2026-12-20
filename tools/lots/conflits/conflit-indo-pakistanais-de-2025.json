@@ -252,6 +252,19 @@
         "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
         "https://www.tribuneindia.com/news/india/brahmos-makes-combat-debut-with-strikes-on-pak-airbases"
       ]
+    },
+    {
+      "name": "WB Electronics Warmate",
+      "side": "inde",
+      "attested": true,
+      "role": {
+        "fr": "Selon Reuters, qui cite une source indienne et deux pakistanaises, l'Inde a envoyé des Warmate polonais dans l'espace aérien pakistanais en mai 2025, avec des Harop israéliens ; l'emploi précis n'est pas documenté.",
+        "en": "According to Reuters, citing one Indian and two Pakistani sources, India sent Polish Warmate drones into Pakistani airspace in May 2025, alongside Israeli Harops; the exact use is not documented."
+      },
+      "sources": [
+        "https://www.khaleejtimes.com/world/asia/india-pakistan-kashmir-drone-battle-arms-race"
+      ],
+      "note": "Engagement marginal, rapporté et non confirmé officiellement ; ni Delhi ni Islamabad ne publient de bilan par type. Autres articles (Greater Kashmir, IDRW) vus seulement en résultats de recherche : Warmate R/3 parmi les drones de la 'vague' du 7 au 10 mai, Warmate intercepté près de Lahore selon le Pakistan. Source en ligne trouvée de qualité moyenne : à garder en marginal."
     }
   ],
   "sources": [

@@ -1225,6 +1225,46 @@
         "https://www.historyofwar.org/articles/weapons_grumman_TF_C1_trader.html"
       ],
       "note": "Rôle logistique, sans combat ; aucune source consultée ne nomme l'escadron qui assurait ces liaisons au large du Vietnam."
+    },
+    {
+      "name": "MC-130 Combat Talon",
+      "side": "etats-unis-allies",
+      "attested": true,
+      "role": {
+        "fr": "Dès le 1er septembre 1966, les Combat Talon opèrent depuis Nha Trang (futur 15th SOS) : tracts, infiltration et ravitaillement de forces spéciales. Deux appareils guident le raid de Son Tay le 21 novembre 1970.",
+        "en": "From 1 September 1966 Combat Talons operate from Nha Trang (later the 15th SOS): leaflet drops, insertion and resupply of special forces. Two aircraft lead the Son Tay raid on 21 November 1970."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lockheed_MC-130"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Beechcraft QU-22 Pave Eagle",
+      "side": "etats-unis-allies",
+      "attested": true,
+      "role": {
+        "fr": "Évalué à Nakhon Phanom (Thaïlande) par le 553rd Reconnaissance Wing, le QU-22B remplace l'EC-121R comme relais des capteurs d'Igloo White vers le centre de Nakhon Phanom ; il vole en 1970-1972 pour le 554th RS, toujours avec un pilote.",
+        "en": "Evaluated at Nakhon Phanom, Thailand, by the 553rd Reconnaissance Wing, the QU-22B takes over from the EC-121R as the relay for Igloo White sensors to the Nakhon Phanom centre; it flies in 1970-1972 with the 554th RS, always with a pilot aboard."
+      },
+      "sources": [
+        "https://www.westin553.net/batcatTXT01/cathst.txt"
+      ],
+      "note": "Pertes divergentes : la fiche donne six QU-22B perdus et deux pilotes tués ; une recherche cite neuf appareils perdus pendant la guerre (YQU-22A compris ?). Source principale (westin553.net) ne chiffre pas les pertes. Les 1970-1972 viennent d'un listing Wikipédia vu par recherche, non ouvert."
+    },
+    {
+      "name": "Lockheed WC-130",
+      "side": "etats-unis-allies",
+      "attested": true,
+      "role": {
+        "fr": "Trois C-130A équipés de sondes en 1967 volent depuis Udorn (Thaïlande), équipages du 54e escadron de reconnaissance météo, pour l'opération *Popeye* : ensemencement des nuages au-dessus de la piste Hô Chi Minh, du 20 mars 1967 à 1972.",
+        "en": "Three C-130As fitted with dropsondes in 1967 flew from Udorn, Thailand, with 54th Weather Reconnaissance Squadron crews, for Operation *Popeye*: seeding clouds over the Ho Chi Minh Trail from 20 March 1967 until 1972."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Operation_Popeye",
+        "https://en.wikipedia.org/wiki/Lockheed_WC-130"
+      ],
+      "note": "Divergences : base citée comme Udon Thani (article Popeye) ou Udorn (article WC-130) - même base royale thaïlandaise ; un troisième appareil basé à Andersen (Guam) pour la maintenance. Les appareils étaient des C-130A modifiés (WC-130A), redevenus C-130A en 1971 selon Wikipédia EN, alors que l'opération dure jusqu'en 1972. Deux F-4C larguaient aussi l'iodure d'argent."
     }
   ],
   "sources": [

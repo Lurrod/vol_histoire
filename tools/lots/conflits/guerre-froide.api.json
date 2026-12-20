@@ -5,7 +5,7 @@
   "date_start": "1947-03-11T23:00:00.000Z",
   "date_end": "1991-12-25T23:00:00.000Z",
   "description": "Confrontation indirecte entre les États-Unis et l'Union soviétique, marquée par des tensions géopolitiques et des conflits par procuration à travers le monde.",
-  "count": 156,
+  "count": 161,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -2524,6 +2524,10 @@
     {
       "id": null,
       "name": "Martin RB-57D Canberra"
+    },
+    {
+      "id": null,
+      "name": "Lockheed WC-130"
     }
   ]
 }
