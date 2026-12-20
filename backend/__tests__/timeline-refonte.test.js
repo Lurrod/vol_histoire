@@ -118,32 +118,96 @@ describe('GET /api/timeline — conflits et premier vol', () => {
 describe('utils/timeline-ssr', () => {
   const data = payload.buildPayload({ events: [EVENT], aircraft: AIRCRAFT, wars: WARS });
 
-  test('chapitres non vides, textes du chapitre, événements, conflits et appareils (fr)', () => {
-    const html = ssr.renderChaptersHtml(data, 'fr');
+  test('chapitres non vides, panneau de récit, événements, conflits et appareils (fr)', () => {
+    const html = ssr.renderChaptersHtml(data, 'fr', 2026);
     expect(html.match(/class="tl-chapter tl-chapter--ssr"/g)).toHaveLength(3); // 1940, 1950, 2020
     expect(html).toContain('id="ch-1950"');
+    expect(html).toContain('id="ch-1950-title"');
+    expect(html).toContain('class="tl-panel-decade" aria-hidden="true">1950</p>');
+    // La frise commence en 1945 : le premier chapitre l'affiche, pas « 1940 ».
+    expect(html).toContain('class="tl-panel-decade" aria-hidden="true">1945</p>');
+    expect(html).not.toContain('aria-hidden="true">1940</p>');
     expect(html).toContain('Corée &lt;duel&gt;');
     expect(html).toContain('— Un pilote');
+    expect(html).toContain('class="tl-event-plane" href="/details/mig-15-7"');
     expect(html).toContain('href="/details/mig-15-7"');
     expect(html).toContain('href="/conflits/guerre-de-coree"');
     expect(html).toContain('1950–1953');
-    expect(html).toContain('>1956 · '); // conflit d'une seule année
+    expect(html).toContain('1956</span>'); // conflit d'une seule année
     expect(html).toContain('2022–'); // conflit en cours
-    expect(html).toContain('class="tl-chip is-proto"');
+    expect(html).toContain('tl-plane is-proto');
     expect(html).toContain('Annulé');
     expect(html).toContain('En développement');
     expect(html).toContain('1er vol');
     expect(html).toContain('href="/hangar?decade=1950"');
-    expect(html).toContain('<span class="tl-title-span">1945–1949</span>');
+    expect(html).toContain('<time datetime="1950-06-25">25 juin 1950</time>');
+    // La décennie 1940 commence en 1945, la suivante en 1950.
+    expect(html).toContain('<span>1945–1949</span>');
+    expect(html).toContain('<span>1950–1959</span>');
   });
 
-  test('anglais : textes et noms traduits', () => {
-    const html = ssr.renderChaptersHtml(data, 'en');
+  test('années : vides marquées, plafond endYear, pluriels, un seul appareil', () => {
+    const html = ssr.renderChaptersHtml(data, 'fr', 2026);
+    expect(html).toContain('id="y-1945" data-year="1945" data-count="0"');
+    expect(html).toContain('tl-year is-empty" id="y-1946"');
+    expect(html).toContain('id="y-1949" data-year="1949" data-count="1"');
+    expect(html).not.toContain('id="y-2030"');
+    expect(html).toContain('1 appareil');
+    expect(html).toContain('2 appareils'); // compteur de la décennie 1950
+    expect(html).toContain('1 événement');
+    // Plafond : une décennie en cours s'arrête à endYear.
+    const court = ssr.renderChaptersHtml(data, 'fr', 2022);
+    expect(court).toContain('id="y-2022"');
+    expect(court).not.toContain('id="y-2023"');
+    expect(court).toContain('id="y-2024"'); // mais l'année d'un appareil reste
+  });
+
+  test('decadeYears : années antérieures à 1945 avec appareil ou événement, tri, regroupement', () => {
+    const years = ssr.decadeYears({
+      decade: 1940,
+      events: [{ event_date: '1939-09-01' }, { event_date: 'n/a' }],
+      aircraft: [{ id: 1, year: 1944 }, { id: 2, year: 1944 }, { id: 3, year: null }],
+    }, 1949);
+    expect(years.map(y => y.year)).toEqual([1939, 1944, 1945, 1946, 1947, 1948, 1949]);
+    expect(years[0].events).toHaveLength(1);
+    expect(years[1].aircraft.map(a => a.id)).toEqual([1, 2]);
+    expect(ssr.decadeYears({ decade: 1990 }, 1992).map(y => y.year)).toEqual([1990, 1991, 1992]);
+  });
+
+  test('appareil antérieur à 1945 et événement sans avion ni auteur', () => {
+    const bucket = {
+      decade: 1940,
+      events: [{ event_date: '1944-07-28', kind: 'tech', title_fr: 'Me 262', body_fr: 'Premier jet.' }],
+      aircraft: [{ id: 3, name: 'Gloster Meteor', year: 1944, year_source: 'first_flight', status: 'Retiré', country_name: 'Royaume-Uni' }],
+    };
+    const html = ssr.renderChaptersHtml({ decades: [bucket] }, 'fr', 1946);
+    expect(html).toContain('id="y-1944"');
+    expect(html).toContain('href="/details/gloster-meteor-3"');
+    expect(html).not.toContain('tl-event-author');
+    expect(html).not.toContain('tl-event-plane');
+    expect(html).not.toContain('tl-panel-wars');
+  });
+
+  test('anglais : textes, auteur, noms et pastilles traduits', () => {
+    const html = ssr.renderChaptersHtml(data, 'en', 2026);
     expect(html).toContain('Korea');
+    expect(html).toContain('— A pilot');
+    expect(html).toContain('June 25, 1950');
     expect(html).toContain('Korean War');
+    expect(html).toContain('Guerre en cours'); // pas de nom anglais : repli français
     expect(html).toContain('Russia');
     expect(html).toContain('Cancelled');
     expect(html).toContain('First flight');
+    expect(html).toContain('aircraft');
+  });
+
+  test('événement sans date : compté dans le panneau, placé dans aucune année', () => {
+    const html = ssr.renderChaptersHtml({ decades: [{
+      decade: 1950, events: [{ event_date: null, title_fr: 'Sans date', body_fr: '' }], aircraft: [],
+    }] }, 'fr', 1950);
+    expect(html).toContain('1 événement · 0 appareils');
+    expect(html).not.toContain('Sans date');
+    expect(html).not.toContain('tl-event"');
   });
 
   test('injectChapters : remplace le marqueur, page inchangée sans marqueur', () => {
@@ -151,6 +215,7 @@ describe('utils/timeline-ssr', () => {
     expect(ssr.injectChapters(page, data, 'fr')).toContain('tl-chapter--ssr');
     expect(ssr.injectChapters('<p>rien</p>', data, 'fr')).toBe('<p>rien</p>');
     expect(ssr.renderChaptersHtml({}, 'fr')).toBe('');
+    expect(ssr.renderChaptersHtml({ decades: [{ decade: 1960, events: [], aircraft: [] }] }, 'fr')).toBe('');
   });
 
   test('traduction : paramètres remplacés, repli sans clé', () => {
@@ -159,7 +224,7 @@ describe('utils/timeline-ssr', () => {
   });
 });
 
-describe('dates clés des conflits (dépliant de la frise)', () => {
+describe('dates clés des conflits (charge utile)', () => {
   // Daté des années 1950 : buildPayload écarte un conflit dont la décennie n'a
   // aucun appareil (le jeu d'essai n'en a qu'en 1940, 1950 et 2020).
   const SIX_JOURS = {
@@ -183,26 +248,11 @@ describe('dates clés des conflits (dépliant de la frise)', () => {
     expect(data.wars.find((w) => w.slug === 'crise-de-suez').events).toEqual([]);
   });
 
-  test('rendu serveur (fr) : dépliant, nombre de dates, dates selon leur précision, titres échappés', () => {
-    const html = ssr.renderChaptersHtml(data, 'fr');
-    expect(html).toContain('<details class="tl-conflict-dates">');
-    expect(html).toContain('3 dates clés');
-    expect(html).toContain('<time datetime="1967-06-05">5 juin 1967</time>');
-    expect(html).toContain('<time datetime="1967-06">juin 1967</time>');
-    expect(html).toContain('<time datetime="1967">1967</time>');
-    expect(html).toContain('Opération &lt;Moked&gt; <em>Focus</em>');
+  test('rendu serveur : les dates clés ne figurent plus dans la frise', () => {
+    const html = ssr.renderChaptersHtml(data, 'fr', 2026);
+    expect(html).not.toContain('tl-conflict-dates');
     expect(html).toContain('href="/conflits/guerre-des-six-jours"');
-    // Un conflit sans date clé n'a pas de dépliant.
-    expect(html.match(/<details class="tl-conflict-dates">/g)).toHaveLength(1);
-  });
-
-  test('rendu serveur (en) : dates et titres anglais, repli sur le titre français', () => {
-    const html = ssr.renderChaptersHtml(data, 'en');
-    expect(html).toContain('3 key dates');
-    expect(html).toContain('5 June 1967');
-    expect(html).toContain('June 1967');
-    expect(html).toContain('Operation Moked');
-    expect(html).toContain('Mobilisation');
+    expect(html).not.toContain('Moked');
   });
 });
 

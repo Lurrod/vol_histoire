@@ -1,14 +1,16 @@
 /* Vol d'Histoire — Frise « Le Journal de Bord »
-   Récit par décennie : couverture → règle des années (fixe) → chapitres
-   (title card, récit, événements, conflits ouverts, appareils marquants puis
-   piste année par année) → générique.
-   Données : GET /api/timeline (backend — cache Redis 30 min). Le serveur rend
-   déjà récits, événements, conflits et appareils (SEO) ; ce script les
-   remplace par la version interactive.
+   Une piste horizontale de 1945 à aujourd'hui : chaque décennie s'ouvre sur
+   son récit, puis une colonne par année (événements au-dessus de l'axe,
+   repère de l'année, appareils marquants dessous), les conflits en bandes
+   sous l'axe. Un clic sur une année ouvre son tiroir (tous ses appareils).
+   Sous 48em, la frise passe à la verticale.
+   Données : GET /api/timeline (cache Redis 30 min). Le serveur rend déjà la
+   piste (SEO, sans JavaScript) ; ce script la remplace par la version
+   interactive.
 
-   Orchestrateur : les modules VH.timeline.* (util, era, data, ruler, render,
-   lens, observers, keyboard) sont concaténés avant ce fichier dans
-   timeline.min.js (scripts/build-js.js).
+   Orchestrateur : les modules VH.timeline.* (util, era, data, frise,
+   minimap, render, lens, conflicts, sheet, keyboard) sont concaténés avant ce
+   fichier dans timeline.min.js (scripts/build-js.js).
 */
 document.addEventListener('DOMContentLoaded', async () => {
   await auth.init();
@@ -22,8 +24,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     else if (el) el.textContent = String(value);
   }
 
-  document.body.classList.add('tl-has-cinematic');
-  T.ruler.syncBarTop();
+  /* Mesure la piste et reporte les positions (mini-carte, conflits). */
+  function layout() {
+    T.conflicts.place();
+    T.minimap.place(T.frise.measure());
+    T.frise.update();
+  }
+
+  T.minimap.syncBarTop();
 
   try {
     // La frise ne se rend pas avant la langue : sinon i18n.t renvoie les
@@ -42,8 +50,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     const draw = () => {
       const view = T.data.applyLens(decades, wars, lens);
       T.render.renderChapters(view.decades, view.wars, lens);
-      T.ruler.render(decades, view.wars);
-      T.observers.observeChapters();
+      T.minimap.render(decades);
+      T.conflicts.render(view.wars);
+      T.sheet.update(view.decades, view.wars, lens);
+      layout();
       T.lens.announce(lens, T.data.countTotals(view.decades).aircraft);
     };
 
@@ -54,6 +64,11 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (VH.viewMorph) VH.viewMorph.swap({ root: document.getElementById('tl-chapters'), update: draw });
       else draw();
     });
+
+    T.frise.init(({ here, start, size }) => {
+      T.minimap.setWindow(start, size);
+      if (here) T.minimap.setYear(here.year, here.decade);
+    });
     draw();
 
     const totals = T.data.countTotals(decades, wars);
@@ -61,20 +76,36 @@ document.addEventListener('DOMContentLoaded', async () => {
     setCounter('tl-stat-aircraft', totals.aircraft);
     setCounter('tl-stat-wars', totals.wars);
 
-    T.keyboard.initKeyboard(decades);
+    T.keyboard.initKeyboard();
 
     // Re-rendu sur changement de langue — textes d'ère et d'événements
     // proviennent d'i18n.
     window.addEventListener('langChanged', draw);
 
+    // Lien direct suivi depuis la page même (/timeline#1962) : le navigateur
+    // ne recharge pas, la piste se déplace.
+    window.addEventListener('hashchange', () => T.minimap.jumpToHash(window.location.hash));
+
+    // Piste qui change de taille (polices chargées, fenêtre redimensionnée,
+    // passage vertical / horizontal) : positions relues une fois par image.
+    let frame = 0;
+    const relayout = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(layout);
+    };
+    window.addEventListener('resize', relayout);
+    const track = document.getElementById('tl-chapters');
+    if (track && typeof ResizeObserver === 'function') new ResizeObserver(relayout).observe(track);
+
     requestAnimationFrame(() => {
-      T.ruler.jumpToHash(window.location.hash);
+      layout();
+      T.minimap.jumpToHash(window.location.hash);
       hideLoading();
     });
 
   } catch {
     hideLoading();
-    // Le serveur a déjà écrit les chapitres : on les garde, le toast suffit.
+    // Le serveur a déjà écrit la piste : on la garde, le toast suffit.
     if (!document.querySelector('#tl-chapters .tl-chapter--ssr')) {
       T.render.renderMessage(T.util.t('common.loading_error', 'Erreur de chargement.'));
     }

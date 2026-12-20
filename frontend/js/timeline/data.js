@@ -79,6 +79,55 @@
   }
 
   /* ------------------------------------------------------------------ */
+  /* Années de la frise horizontale                                      */
+  /* ------------------------------------------------------------------ */
+
+  const START_YEAR = 1945;
+
+  /* Années d'une décennie, une colonne chacune : toutes celles de
+   * max(décennie, 1945) à min(décennie + 9, endYear), pour que l'axe reste
+   * continu, plus les années antérieures à 1945 qui portent un appareil ou
+   * un événement (premiers vols de 1942-1944). Chaque année porte ses
+   * événements, tous ses appareils et ceux d'entre eux mis en avant. */
+  function decadeYears(bucket, endYear) {
+    const events = bucket.events || [];
+    const aircraft = bucket.aircraft || [];
+    const yearOfEvent = ev => parseInt(String(ev.event_date || '').slice(0, 4), 10);
+    const years = new Set();
+    const last = Math.min(bucket.decade + 9, endYear);
+    for (let y = Math.max(bucket.decade, START_YEAR); y <= last; y++) years.add(y);
+    aircraft.forEach(a => { if (Number.isFinite(a.year)) years.add(a.year); });
+    events.forEach(ev => { if (Number.isFinite(yearOfEvent(ev))) years.add(yearOfEvent(ev)); });
+    const featured = new Set(splitAircraft(bucket).featured);
+    return Array.from(years).sort((x, y) => x - y).map(year => {
+      const list = aircraft.filter(a => a.year === year);
+      return {
+        year,
+        events: events.filter(ev => yearOfEvent(ev) === year),
+        aircraft: list,
+        featured: list.filter(a => featured.has(a)),
+      };
+    });
+  }
+
+  /* Conflits en cours pendant une année (début ≤ année ≤ fin ; sans fin :
+   * toujours en cours). Triés par date de début. */
+  function warsActiveIn(wars, year, endYear) {
+    return wars
+      .filter(w => Number.isFinite(w.start_year) && w.start_year <= year &&
+        (Number.isFinite(w.end_year) ? w.end_year : endYear) >= year)
+      .sort((x, y) => x.start_year - y.start_year || String(x.name).localeCompare(String(y.name)));
+  }
+
+  /* Nombre d'appareils de l'année la plus fournie (échelle des traits de
+   * densité de l'axe et de la mini-carte). */
+  function maxPerYear(decades) {
+    let max = 0;
+    decades.forEach(d => groupByYear(d.aircraft || []).forEach(g => { max = Math.max(max, g.aircraft.length); }));
+    return max;
+  }
+
+  /* ------------------------------------------------------------------ */
   /* Filtres                                                             */
   /* ------------------------------------------------------------------ */
 
@@ -165,6 +214,9 @@
     splitAircraft,
     groupByYear,
     warsOfDecade,
+    decadeYears,
+    warsActiveIn,
+    maxPerYear,
     isLensActive,
     matchesLens,
     applyLens,

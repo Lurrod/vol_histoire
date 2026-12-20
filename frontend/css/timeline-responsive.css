@@ -1,197 +1,234 @@
 /* ======================================================================
-   TIMELINE — RESPONSIVE, MOUVEMENT RÉDUIT, COULEURS D'ÈRE
-   (découpé de timeline.css — ARCH-004 ; l'ordre des fichiers dans
-   scripts/build-css.js reproduit l'ordre d'origine)
+   FRISE — adaptations : écrans peu hauts, puis frise verticale sous 48em
+   (la piste horizontale n'y a pas la place : la page défile normalement,
+   une année par ligne, l'axe à gauche ; les décennies restent collées sous
+   l'en-tête).
    ====================================================================== */
 
-/* ============================================================
-   RESPONSIVE
-   ============================================================ */
-@media (max-width: 64em) {
-  .page-timeline .tl-chapter { padding-bottom: 5rem; }
-  .page-timeline .tl-title-card { min-height: 70vh; padding: 3rem 1.25rem; }
-  .page-timeline .tl-narrative { margin-bottom: 3.5rem; padding: 0 1.25rem; }
-  .page-timeline .tl-events { margin-bottom: 3.5rem; padding: 0 1.25rem; }
-  .page-timeline .tl-events-list::before { left: 5.5rem; }
-  .page-timeline .tl-event { grid-template-columns: 5rem 1fr; gap: 1.5rem; }
-  .page-timeline .tl-event::before { left: 5.5rem; }
-  .page-timeline .tl-event-year { font-size: 1.3rem; }
-  .page-timeline .tl-aircraft-section { padding: 0 1.25rem; }
-  .page-timeline .tl-aircraft-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .page-timeline .tl-intro-stats { gap: 2rem; margin-bottom: 3rem; }
-  .page-timeline .tl-intro { padding: calc(var(--header-h) + 1rem) 1.25rem 3rem; }
-  /* L'étiquette d'époque passe sous l'année : en ligne avec elle, elle
-     en recouvrait le pied dès que la largeur se resserrait. */
-  .page-timeline .tl-title-label { display: table; margin-inline: auto; }
+/* Écrans peu hauts : cartes plus serrées. */
+@media (min-width: 48em) and (max-height: 50em) {
+  .page-timeline .tl-track {
+    --tick-h: 3.75rem;
+    --event-w: 15rem;
+    --plane-w: 9.5rem;
+  }
+  .page-timeline .tl-event { padding: var(--sp-3); }
+  .page-timeline .tl-event-title { font-size: var(--text-md); }
+  .page-timeline .tl-panel { gap: var(--sp-2); padding-block: var(--sp-4); }
+  .page-timeline .tl-panel-text { font-size: var(--text-xs); }
+  .page-timeline .tl-head { padding-block: var(--sp-3); }
 }
 
-@media (max-width: 48em) {
-  .page-timeline .tl-intro-stats { gap: 1.25rem; }
-  .page-timeline .tl-stat-lbl { font-size: var(--text-xs); }
-  .page-timeline .tl-title-decade-suffix { font-size: 0.85rem; }
-  .page-timeline .tl-title-decade-num { font-size: clamp(5rem, 28vw, 9rem); }
-  .page-timeline .tl-title-card { min-height: 60vh; }
-  .page-timeline .tl-chapter { padding-bottom: 4rem; }
-  .page-timeline .tl-narrative { padding: 0 1rem; margin-bottom: 3rem; }
-  .page-timeline .tl-narrative-text { font-size: 1rem; }
-  .page-timeline .tl-events { padding: 0 1rem; margin-bottom: 3rem; }
-  .page-timeline .tl-events-list { gap: 2rem; }
-  .page-timeline .tl-events-list::before { display: none; }
-  .page-timeline .tl-event { grid-template-columns: 1fr; gap: 0.75rem; }
-  .page-timeline .tl-event::before { display: none; }
-  .page-timeline .tl-event-rail {
-    flex-direction: row;
-    align-items: center;
-    text-align: left;
-    gap: 0.75rem;
+/* Tablette : les filtres passent sous le titre. */
+@media (max-width: 64em) {
+  .page-timeline .tl-map-hint { display: none; }
+  .page-timeline .tl-minimap { grid-template-columns: minmax(7rem, 10rem) minmax(0, 1fr); }
+}
+
+/* ============================================================
+   FRISE VERTICALE (< 48em)
+   ============================================================ */
+@media (max-width: 47.99em) {
+  .page-timeline .tl-stage {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+  }
+
+  /* Tête : le bouton « Filtrer » déplie les deux listes. */
+  .page-timeline .tl-head { padding-block: var(--sp-5) var(--sp-3); }
+  .page-timeline .tl-lens-toggle { display: inline-flex; }
+  .page-timeline .tl-lens {
+    display: none;
     flex-wrap: wrap;
+    width: 100%;
   }
-  .page-timeline .tl-event-year { font-size: 1.15rem; }
-  .page-timeline .tl-event-body { padding: 1.15rem 1.1rem; }
-  .page-timeline .tl-event-plane { grid-template-columns: 1fr; }
-  .page-timeline .tl-event-plane-img { aspect-ratio: 21/9; }
-  .page-timeline .tl-aircraft-section { padding: 0 1rem; }
-  .page-timeline .tl-aircraft-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
-  .page-timeline .tl-plane-body { padding: 0.7rem 0.75rem 0.8rem; }
-  .page-timeline .tl-plane-name { font-size: 0.95rem; }
-  .page-timeline .tl-intro { padding: calc(var(--header-h) + 0.75rem) 1rem 2rem; }
-  .page-timeline .tl-outro-inner { padding: 3rem 1rem; }
-  .page-timeline .tl-outro h2 { font-size: 1.5rem; }
-}
-
-@media (max-width: 30em) {
-  /* Chiffres empilés : la marge basse laisse la place à l'indice « Continuer la lecture ». */
-  .page-timeline .tl-intro-stats { gap: 0.75rem; flex-direction: column; align-items: center; margin-bottom: 4rem; }
-  .page-timeline .tl-stat-num { font-size: 2rem; }
-  .page-timeline .tl-stat-lbl { font-size: var(--text-xs); }
-  .page-timeline .tl-title-decade-num { font-size: clamp(4rem, 24vw, 7rem); }
-  .page-timeline .tl-title-era { font-size: 1.3rem; }
-  .page-timeline .tl-title-label { font-size: 0.75rem; }
-  .page-timeline .tl-narrative-text::first-letter { font-size: 2.6em; }
-  .page-timeline .tl-event-title { font-size: 1rem; }
-  .page-timeline .tl-event-text { font-size: 0.92rem; }
-  .page-timeline .tl-plane-card .tl-plane-name { font-size: 0.95rem; }
-  .page-timeline .tl-intro { padding: calc(var(--header-h) + 0.5rem) 1rem 1.5rem; }
-  .page-timeline .tl-outro-inner { padding: 2.5rem 1rem; }
-  .page-timeline .tl-outro h2 { font-size: 1.3rem; }
-  .page-timeline .tl-cta { font-size: 0.85rem; padding: 0.7rem 1.25rem; }
-}
-
-
-/* Règle et blocs ajoutés — tablette */
-@media (max-width: 64em) {
-  .page-timeline .tl-bar-inner {
-    grid-template-columns: auto minmax(0, 1fr);
-    grid-template-areas: "now ruler" "lens lens";
-    row-gap: 0.4rem;
-    padding: 0.5rem 1.25rem 0.4rem;
-    column-gap: 1.25rem;
-  }
-  .page-timeline .tl-lens { justify-content: flex-start; }
-  .page-timeline .tl-conflicts { padding: 0 1.25rem; margin-bottom: 3.5rem; }
-}
-
-/* Mobile : la règle garde l'année et l'axe ; les filtres s'ouvrent à la
-   demande (« Filtrer »). Étiquettes courtes (’50) sur l'axe. */
-@media (max-width: 48em) {
-  .page-timeline .tl-bar-inner {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    grid-template-areas: "now ruler toggle" "lens lens lens";
-    column-gap: 0.75rem;
-    padding: 0.45rem 1rem 0.3rem;
-  }
-  .page-timeline .tl-bar-now { min-width: 0; }
-  .page-timeline .tl-bar-year { font-size: 1.3rem; }
-  .page-timeline .tl-bar-era { display: none; }
-  .page-timeline .tl-ruler { padding-inline: 0.6rem; }
-  .page-timeline .tl-tick { min-width: 1.75rem; letter-spacing: 0; }
-  .page-timeline .tl-tick-full { display: none; }
-  .page-timeline .tl-tick-short { display: inline; }
-  .page-timeline .tl-lens-toggle { display: inline-flex; padding-inline: 0.6rem; }
-  .page-timeline .tl-lens-toggle span { display: none; }
-  .page-timeline .tl-lens { display: none; flex-wrap: wrap; padding-bottom: 0.4rem; }
-  .page-timeline .tl-bar.lens-open .tl-lens { display: flex; }
+  .page-timeline .tl-head.lens-open .tl-lens { display: flex; }
   .page-timeline .tl-lens .cselect,
-  .page-timeline .tl-lens-select { width: calc(50% - 0.25rem); }
-  .page-timeline .tl-conflicts { padding: 0 1rem; margin-bottom: 3rem; }
-  .page-timeline .tl-conflict { grid-template-columns: 1fr; gap: 0.4rem; }
-  .page-timeline .tl-conflict-date-list { gap: 0.85rem; }
-  .page-timeline .tl-conflict-date-list li { grid-template-columns: 1fr; gap: 0.1rem; }
-  .page-timeline .tl-runway-row { grid-template-columns: 1fr; gap: 0.5rem; }
-  .page-timeline .tl-runway-year { padding-top: 0; }
-  .page-timeline .tl-chips { gap: 0.4rem; }
-  .page-timeline .tl-chip { flex: 1 1 100%; }
-}
+  .page-timeline .tl-lens-select { flex: 1 1 10rem; width: auto; }
 
-/* ============================================================
-   MOTION PREFERENCES
-   ============================================================ */
-@media (prefers-reduced-motion: reduce) {
-  .page-timeline .tl-title-line-1,
-  .page-timeline .tl-title-line-2,
-  .page-timeline .tl-lede,
-  .page-timeline .tl-intro-stats,
-  .page-timeline .tl-scroll-hint,
-  .page-timeline .tl-title-card-inner,
-  .page-timeline .tl-narrative,
-  .page-timeline .tl-event,
-  .page-timeline .tl-plane-card {
-    opacity: 1 !important;
-    transform: none !important;
-    animation: none !important;
+  /* Décennies collées sous l'en-tête, avant la piste. */
+  .page-timeline .tl-minimap {
+    position: sticky;
+    top: var(--tl-bar-top, var(--header-h));
+    z-index: var(--z-sticky);
+    display: block;
+    order: 0;
+    padding: 0;
+    background: var(--night-a92);
+    border-top: 0;
+    border-bottom: 1px solid var(--white-a06);
+    backdrop-filter: blur(8px);
   }
-  .page-timeline .tl-chapter-tint { opacity: 0.12; transition: none; }
-  .page-timeline .tl-plane-card,
-  .page-timeline .tl-event-body,
-  .page-timeline .tl-event-plane { transition: none; }
-  .page-timeline .tl-plane-card:hover,
-  .page-timeline .tl-plane-card:focus-visible { transform: none; }
-  .page-timeline .tl-plane-card { translate: none !important; }
-  .page-timeline .tl-plane-card:hover .tl-plane-img img,
-  .page-timeline .tl-plane-card:focus-visible .tl-plane-img img { transform: none; }
-  .page-timeline .tl-plane-img img { transition: none; }
-  .page-timeline .tl-ruler-cursor,
-  .page-timeline .tl-bar-year { transition: none; }
-  body.page-timeline.tl-has-cinematic::before { transition: none; }
+  .page-timeline .tl-head { order: -1; }
+  .page-timeline .tl-scroller { order: 1; }
+  .page-timeline .tl-map-now,
+  .page-timeline .tl-map-bars,
+  .page-timeline .tl-map-window,
+  .page-timeline .tl-map-hint { display: none; }
+  .page-timeline .tl-map {
+    height: auto;
+    overflow-x: auto;
+    cursor: auto;
+    touch-action: auto;
+    scrollbar-width: none;
+  }
+  .page-timeline .tl-map-decades {
+    position: static;
+    display: flex;
+    height: auto;
+    padding-inline: var(--container-pad);
+  }
+  .page-timeline .tl-map-decades li { position: static; }
+  .page-timeline .tl-map-decade {
+    min-height: 2.75rem;
+    padding: 0 var(--sp-3);
+    line-height: 2.75rem;
+  }
+  .page-timeline .tl-map-decade::before { content: none; }
+  .page-timeline .tl-map-decade.active { box-shadow: inset 0 -2px 0 var(--gold); }
+
+  /* Piste : la page défile, plus la piste. */
+  .page-timeline .tl-scroller {
+    overflow: visible;
+    cursor: auto;
+  }
+  .page-timeline .tl-track {
+    display: block;
+    width: auto;
+    height: auto;
+    padding: 0 var(--container-pad) var(--sp-12);
+  }
+  .page-timeline .tl-chapter {
+    display: block;
+    height: auto;
+    scroll-margin-top: calc(var(--tl-bar-top, var(--header-h)) + 3.5rem);
+  }
+  .page-timeline .tl-panel {
+    width: auto;
+    height: auto;
+    margin: var(--sp-10) 0 var(--sp-6);
+    padding: var(--sp-6) var(--sp-5);
+    border: 1px solid var(--gold-a20);
+    border-radius: var(--r-lg);
+  }
+  .page-timeline .tl-panel-text { font-size: var(--text-base); }
+  .page-timeline .tl-panel-wars { display: block; }
+  .page-timeline .tl-panel-sub {
+    margin: var(--sp-2) 0;
+    color: var(--text-muted);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .page-timeline .tl-panel-wars ul {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .page-timeline .tl-panel-wars a {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--sp-3);
+    min-height: 2.75rem;
+    align-items: center;
+    color: var(--text-primary);
+    font-size: var(--text-sm);
+    text-decoration: none;
+  }
+  .page-timeline .tl-panel-wars-years {
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+  }
+
+  /* Une année par ligne : repère à gauche sur l'axe vertical, puis
+     événements et appareils. Les années vides disparaissent. */
+  .page-timeline .tl-years { display: block; height: auto; }
+  .page-timeline .tl-year {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    min-width: 0;
+    height: auto;
+    border-left: 1px solid var(--gold-a30);
+    scroll-margin-top: calc(var(--tl-bar-top, var(--header-h)) + 3.5rem);
+  }
+  .page-timeline .tl-year.is-empty { display: none; }
+  .page-timeline .tl-tick {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: auto;
+    height: auto;
+    min-height: 2.75rem;
+    padding: var(--sp-3) var(--sp-2) var(--sp-3) var(--sp-3);
+  }
+  .page-timeline .tl-tick::before {
+    left: -1px;
+    right: auto;
+    top: var(--sp-4);
+    width: 9px;
+    height: 1px;
+  }
+  .page-timeline .tl-tick-bar {
+    left: auto;
+    right: var(--sp-2);
+    bottom: auto;
+    top: var(--sp-3);
+    width: calc(4px + var(--d, 0) * 1.5rem);
+    height: 3px;
+  }
+  .page-timeline .tl-tick-year { font-size: var(--text-lg); }
+  .page-timeline .tl-year-events,
+  .page-timeline .tl-year-planes {
+    grid-column: 2;
+    flex-wrap: wrap;
+    padding-inline: 0;
+  }
+  .page-timeline .tl-year-events {
+    grid-row: 1;
+    flex-direction: column;
+    align-items: stretch;
+    padding-block: var(--sp-3) 0;
+  }
+  .page-timeline .tl-year-events:empty,
+  .page-timeline .tl-year-planes:empty { display: none; }
+  .page-timeline .tl-year-planes {
+    grid-row: 2;
+    padding-block: var(--sp-3);
+  }
+  .page-timeline .tl-event { width: auto; max-height: none; }
+  .page-timeline .tl-event::after { content: none; }
+  .page-timeline .tl-event-text {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 5;
+    max-height: none;
+    mask-image: none;
+  }
+  .page-timeline .tl-plane { width: calc(50% - var(--sp-3) / 2); }
+  .page-timeline .tl-wars { display: none; }
+
+  /* Tiroir : feuille qui monte du bas. */
+  .page-timeline .tl-sheet {
+    width: 100vw;
+    height: 88dvh;
+    margin: auto 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--white-a08);
+    border-radius: var(--r-xl) var(--r-xl) 0 0;
+  }
+  .page-timeline .tl-sheet[open] { animation-name: tl-sheet-up; }
+  .page-timeline .tl-sheet.is-closing { animation-name: tl-sheet-down; }
+  .page-timeline .tl-sheet-head { padding-inline: var(--sp-3); }
+  .page-timeline .tl-sheet-body { padding-inline: var(--sp-4); }
+  .page-timeline .tl-outro { padding-block: var(--sp-20) var(--sp-16); }
+  .page-timeline .tl-outro-btn { min-height: 3.75rem; padding-inline: var(--sp-6); font-size: var(--text-xl); }
 }
 
-/* Message « aucune donnée » */
-.page-timeline .tl-empty-msg {
-  text-align: center;
-  padding: 6rem;
-  color: var(--text-secondary);
-}
-
-/* ============================================================
-   COULEURS D'ÈRE
-   ------------------------------------------------------------
-   Source CSS des couleurs de chapitre (data-decade posé par timeline.js).
-   Elles vivaient dans ERA_COLORS (js/timeline.js), recopiées en style en
-   ligne : tant que ce script pose encore --era-color sur l'élément, c'est
-   sa valeur qui gagne. 1990 passe de #7b5cf0 (4,3:1 sur #0D0D0D, 3,8:1 sur
-   #1A1A1A : texte des libellés sous AA) à #8f75f5 (5,6:1 / 5,0:1).
-   ============================================================ */
-.page-timeline .tl-chapter[data-decade="1940"] { --era-color: #d4a017; }
-.page-timeline .tl-chapter[data-decade="1950"] { --era-color: #3aff6e; }
-.page-timeline .tl-chapter[data-decade="1960"] { --era-color: #ff8c00; }
-.page-timeline .tl-chapter[data-decade="1970"] { --era-color: #ff4500; }
-.page-timeline .tl-chapter[data-decade="1980"] { --era-color: #C8A96E; }
-.page-timeline .tl-chapter[data-decade="1990"] { --era-color: #8f75f5; }
-.page-timeline .tl-chapter[data-decade="2000"] { --era-color: #2979ff; }
-.page-timeline .tl-chapter[data-decade="2010"] { --era-color: #e040fb; }
-.page-timeline .tl-chapter[data-decade="2020"] { --era-color: #ff3d6e; }
-
-/* Chapitres rendus par le serveur (texte lisible sans JavaScript, remplacés
-   par la version interactive) : visibles d'emblée, sans révélation. */
-.page-timeline .tl-chapter--ssr .tl-title-card-inner,
-.page-timeline .tl-chapter--ssr .tl-narrative,
-.page-timeline .tl-chapter--ssr .tl-event {
-  opacity: 1;
-  transform: none;
-}
-
-/* Listes déroulantes de la règle : plus compactes que dans un formulaire. */
-.page-timeline .tl-lens .cselect-trigger {
-  padding: 0.45rem 0.8rem;
-  font-size: 0.8rem;
-}
+@keyframes tl-sheet-up { from { translate: 0 100%; } }
+@keyframes tl-sheet-down { to { translate: 0 100%; } }

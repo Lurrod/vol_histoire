@@ -7,6 +7,28 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.39.0] - 2026-12-20
+
+### Added
+
+- Dans la chronologie, un clic sur une année ou sur un événement ouvre le tiroir de cette année : tous ses
+  événements, les conflits en cours et la liste complète de ses appareils. Les flèches passent à l'année
+  voisine.
+
+### Changed
+
+- La chronologie se parcourt désormais à l'horizontale, comme une vraie frise : on avance à la molette, en
+  faisant glisser la frise à la souris ou avec les flèches du clavier. Chaque année a sa colonne, avec ses
+  événements au-dessus de l'axe et ses appareils marquants en dessous.
+- La page s'ouvre directement sur la frise : le titre, les chiffres clés et les filtres par nation et par
+  type tiennent dans un bandeau au-dessus.
+- Sous la frise, une mini-carte montre les huit décennies d'un coup d'œil : un trait par année, d'autant
+  plus haut que l'année compte d'appareils, et l'année que l'on est en train de lire. Un clic sur la carte
+  ou sur une décennie y mène directement.
+- Les conflits s'affichent en bandes au bas de la frise, de leur première à leur dernière année ; chacune
+  mène à la page du conflit.
+- Sur téléphone, la frise reste verticale et la barre des décennies reste en haut de l'écran.
+
 ## [4.38.0] - 2026-12-18
 
 ### Changed
@@ -969,6 +991,7 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
 [unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.38.0...HEAD
+[4.39.0]: https://github.com/Lurrod/vol_histoire/compare/v4.38.0...v4.39.0
 [4.38.0]: https://github.com/Lurrod/vol_histoire/compare/v4.37.0...v4.38.0
 [4.37.0]: https://github.com/Lurrod/vol_histoire/compare/v4.36.1...v4.37.0
 [4.36.1]: https://github.com/Lurrod/vol_histoire/compare/v4.36.0...v4.36.1

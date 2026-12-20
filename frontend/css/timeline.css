@@ -1,46 +1,498 @@
 /* ======================================================================
-   VOL D'HISTOIRE — TIMELINE « LE JOURNAL DE BORD »
-   Récit documentaire : couverture → règle des années (fixe) → chapitres
-   (title card, récit, événements, conflits, appareils marquants puis piste
-   année par année) → générique.
+   VOL D'HISTOIRE — FRISE « LE JOURNAL DE BORD »
+   Une piste horizontale de 1945 à aujourd'hui, qui tient dans la hauteur de
+   l'écran : chaque décennie s'ouvre sur son panneau de récit, puis une
+   colonne par année. Dans chaque colonne, de haut en bas : les événements,
+   le repère de l'année sur l'axe (trait de densité = nombre d'appareils),
+   les appareils marquants, puis tout en bas la zone des bandes de conflits
+   (posées par conflicts.js). Tout en or champagne : plus aucune couleur par décennie.
+   Tête, filtres, mini-carte et tiroir : timeline-navigation.css. Frise
+   verticale (petits écrans) : timeline-responsive.css.
    ====================================================================== */
 
-body.page-timeline { background: var(--night); }
-
-/* Teinte ambiante globale qui suit la décennie active */
-body.page-timeline.tl-has-cinematic::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background: radial-gradient(ellipse at 30% 30%, var(--tl-active-era, transparent) 0%, transparent 55%),
-              radial-gradient(ellipse at 70% 70%, var(--tl-active-era, transparent) 0%, transparent 60%);
-  opacity: 0.10;
-  z-index: 0;
-  pointer-events: none;
-  transition: background var(--dur-slower) var(--ease-out), opacity var(--dur-slower) var(--ease-out);
-  mix-blend-mode: screen;
+.page-timeline .tl-page {
+  position: relative;
+  padding-top: var(--header-h);
 }
 
-.page-timeline .tl-cinematic {
-  position: relative;
-  min-height: 100vh;
-  padding: 0;
-  /* clip et non hidden : hidden ferait de <main> un conteneur de défilement
-     et la règle des années (sticky) ne collerait plus à l'écran. */
-  overflow-x: clip;
+/* La scène tient dans l'écran : tête, piste (le reste), mini-carte. */
+.page-timeline .tl-stage {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: calc(100svh - var(--header-h));
+  min-height: 34rem;
 }
 
 /* ============================================================
-   LOADING
+   PISTE
    ============================================================ */
+.page-timeline .tl-scroller {
+  position: relative;
+  min-height: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold-a30) transparent;
+  cursor: grab;
+}
+.page-timeline .tl-scroller.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+.page-timeline .tl-scroller.is-dragging a,
+.page-timeline .tl-scroller.is-dragging button { cursor: grabbing; }
+.page-timeline .tl-scroller:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+.page-timeline .tl-track {
+  /* Hauteurs des bandes de la colonne d'une année. --lanes est posé par
+     conflicts.js (nombre de couloirs de conflits). */
+  --tick-h: 4.5rem;
+  --lane-h: clamp(0.75rem, 1.65svh, 1.05rem);
+  --wars-h: calc(var(--lanes, 6) * var(--lane-h) + var(--sp-3));
+  --planes-h: clamp(8.5rem, 21svh, 12rem);
+  --panel-w: clamp(20rem, 25vw, 27rem);
+  --event-w: 17rem;
+  --plane-w: 11rem;
+  position: relative;
+  display: flex;
+  width: max-content;
+  height: 100%;
+  padding-inline: var(--sp-6) var(--sp-16);
+}
+
+.page-timeline .tl-chapter {
+  display: flex;
+  height: 100%;
+}
+
+/* ============================================================
+   PANNEAU DE RÉCIT — passe devant l'axe et les bandes de
+   conflits, qui reprennent de l'autre côté
+   ============================================================ */
+.page-timeline .tl-panel {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--sp-3);
+  width: var(--panel-w);
+  height: 100%;
+  margin-inline: var(--sp-4) var(--sp-6);
+  padding: var(--sp-6) var(--sp-8);
+  overflow: hidden;
+  background: var(--night-mid);
+  border-inline: 1px solid var(--gold-a20);
+}
+.page-timeline .tl-panel-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  margin: 0;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+}
+.page-timeline .tl-panel-decade {
+  margin: 0;
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 7svh, 5rem);
+  font-weight: 700;
+  line-height: 0.9;
+}
+.page-timeline .tl-panel-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  text-transform: uppercase;
+}
+.page-timeline .tl-panel-label {
+  order: 1;
+  margin: calc(-1 * var(--sp-2)) 0 0;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.page-timeline .tl-panel-title { order: 0; }
+.page-timeline .tl-panel-text,
+.page-timeline .tl-panel-counts,
+.page-timeline .tl-panel-wars,
+.page-timeline .tl-lens-empty,
+.page-timeline .tl-panel .tl-hangar-link { order: 2; }
+.page-timeline .tl-panel-text {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+.page-timeline .tl-panel-counts {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+}
+.page-timeline .tl-lens-empty {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  font-style: italic;
+}
+/* Conflits de la décennie : seulement en frise verticale (les bandes
+   n'y ont plus de place). */
+.page-timeline .tl-panel-wars { display: none; }
+
+.page-timeline .tl-hangar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  align-self: flex-start;
+  min-height: 2.75rem;
+  color: var(--gold);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
+}
+.page-timeline .tl-hangar-link .icon {
+  transition: translate var(--dur-fast) var(--ease-out);
+}
+.page-timeline .tl-hangar-link:hover { color: var(--gold-hover); }
+.page-timeline .tl-hangar-link:hover .icon { translate: 3px 0; }
+
+/* ============================================================
+   COLONNE D'UNE ANNÉE
+   ============================================================ */
+.page-timeline .tl-years {
+  display: flex;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.page-timeline .tl-year {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) var(--tick-h) var(--planes-h) var(--wars-h);
+  flex: 0 0 auto;
+  min-width: 5rem;
+  height: 100%;
+}
+.page-timeline .tl-year-events,
+.page-timeline .tl-year-planes {
+  display: flex;
+  gap: var(--sp-3);
+  min-height: 0;
+  padding-inline: var(--sp-2);
+}
+.page-timeline .tl-year-events {
+  align-items: flex-end;
+  padding-block: var(--sp-4) var(--sp-3);
+}
+.page-timeline .tl-year-planes {
+  grid-row: 3;
+  align-items: flex-start;
+  margin: 0;
+  padding-block: var(--sp-2) var(--sp-4);
+  list-style: none;
+}
+
+/* ── Événement ─────────────────────────────────────────────── */
+.page-timeline .tl-event {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: var(--event-w);
+  max-height: 100%;
+  padding: var(--sp-4);
+  background: var(--night-soft);
+  border: 1px solid var(--white-a08);
+  border-radius: var(--r-lg);
+  transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
+}
+/* Filet qui relie la carte à l'axe : il traverse la marge sous la carte et
+   la moitié haute du repère, et tombe à l'aplomb du trait de densité de
+   l'année (même retrait --sp-2 que la carte, centré sur ses 3 px). */
+.page-timeline .tl-event::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 1px;
+  height: calc(var(--sp-3) + var(--tick-h) / 2 + 2px);
+  background: var(--gold-a40);
+  pointer-events: none;
+}
+.page-timeline .tl-event:hover,
+.page-timeline .tl-event:focus-within {
+  background: var(--night-mid);
+  border-color: var(--gold-a40);
+}
+.page-timeline .tl-event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1) var(--sp-2);
+  margin: 0;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+.page-timeline .tl-event-kind { color: var(--gold); }
+.page-timeline .tl-event-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+}
+/* Le titre est un bouton étiré sur toute la carte : un clic n'importe où
+   ouvre le tiroir de l'année. */
+.page-timeline .tl-event-open {
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--text-primary);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+/* z-index : le masque de fondu du texte (mask-image) crée un contexte
+   d'empilement peint après le bouton ; sans lui, le texte capte le clic. */
+.page-timeline .tl-event-open::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+.page-timeline .tl-event-open:focus-visible { outline: none; }
+.page-timeline .tl-event:has(.tl-event-open:focus-visible) {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+/* Le texte prend la hauteur qui reste et s'efface vers le bas : la carte
+   s'adapte à la hauteur de l'écran sans couper une ligne en deux. Le texte
+   entier est dans le tiroir de l'année. */
+.page-timeline .tl-event-text {
+  flex: 1 1 auto;
+  min-height: 2.6em;
+  max-height: 7.5em;
+  margin: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, black calc(100% - 1.4em), transparent);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}
+
+/* ── Repère de l'année sur l'axe ───────────────────────────── */
+.page-timeline .tl-tick {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 2px;
+  width: 100%;
+  height: var(--tick-h);
+  padding: calc(var(--tick-h) / 2 + var(--sp-2)) var(--sp-2) 0;
+  background: none;
+  border: 0;
+  color: var(--text-secondary);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+/* L'axe : un filet continu de colonne en colonne. */
+.page-timeline .tl-tick::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(var(--tick-h) / 2);
+  height: 1px;
+  background: var(--gold-a30);
+}
+/* Trait de densité, debout sur l'axe : nombre d'appareils de l'année. */
+.page-timeline .tl-tick-bar {
+  position: absolute;
+  left: var(--sp-2);
+  bottom: calc(var(--tick-h) / 2);
+  width: 3px;
+  height: calc(4px + var(--d, 0) * (var(--tick-h) / 2 - var(--sp-2)));
+  background: var(--gold-a50);
+  border-radius: 1px 1px 0 0;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+.page-timeline .tl-tick-year {
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  font-weight: 600;
+  line-height: 1;
+}
+.page-timeline .tl-tick-count {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+.page-timeline .tl-years > .tl-year:first-child .tl-tick-year { color: var(--gold); }
+.page-timeline .tl-tick:hover,
+.page-timeline .tl-tick:focus-visible { color: var(--gold); }
+.page-timeline .tl-tick:hover .tl-tick-bar,
+.page-timeline .tl-tick:focus-visible .tl-tick-bar { background: var(--gold); }
+.page-timeline .tl-tick:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+.page-timeline .tl-tick:disabled {
+  color: var(--text-faint);
+  cursor: default;
+}
+.page-timeline .tl-tick:disabled .tl-tick-bar { background: var(--white-a10); }
+
+/* ── Appareil marquant ─────────────────────────────────────── */
+.page-timeline .tl-plane {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: var(--plane-w);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: scale var(--dur-instant) var(--ease-out);
+}
+.page-timeline .tl-plane-img {
+  display: block;
+  aspect-ratio: 16 / 9;
+  margin-bottom: var(--sp-2);
+  overflow: hidden;
+  background: var(--night-soft);
+  border: 1px solid var(--white-a08);
+  border-radius: var(--r-md);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.page-timeline .tl-plane-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: scale var(--dur-slow) var(--ease-out);
+}
+.page-timeline .tl-plane-name {
+  overflow: hidden;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.page-timeline .tl-plane-meta {
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.page-timeline .tl-plane-tag { color: var(--gold); }
+.page-timeline .tl-plane:hover .tl-plane-img,
+.page-timeline .tl-plane:focus-visible .tl-plane-img { border-color: var(--gold-a50); }
+.page-timeline .tl-plane:hover .tl-plane-img img { scale: 1.04; }
+.page-timeline .tl-plane:hover .tl-plane-name { color: var(--gold); }
+
+/* Rendu serveur (sans JavaScript) : tous les appareils de l'année, en
+   liste de noms, à la place des appareils marquants en photo. */
+.page-timeline .tl-chapter--ssr .tl-year-planes {
+  flex-direction: column;
+  gap: var(--sp-1);
+  overflow: hidden;
+}
+.page-timeline .tl-chapter--ssr .tl-plane { width: 9rem; }
+
+/* ============================================================
+   BANDES DE CONFLITS — en bas de la piste, derrière les panneaux
+   ============================================================ */
+.page-timeline .tl-wars {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--wars-h);
+  margin: 0;
+  padding: var(--sp-1) 0 0;
+  list-style: none;
+  pointer-events: none;
+}
+.page-timeline .tl-war {
+  position: absolute;
+  left: var(--x, 0);
+  top: calc(var(--sp-1) + var(--lane, 0) * var(--lane-h));
+  width: var(--w, 0);
+  height: calc(var(--lane-h) - 3px);
+  pointer-events: auto;
+}
+.page-timeline .tl-war-link {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  /* clip et non hidden : le nom (sticky) se colle au bord de la piste, pas
+     de la bande, et reste lisible quand le début du conflit est sorti. */
+  overflow: clip;
+  background: var(--gold-a12);
+  border-radius: var(--r-sm);
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+.page-timeline .tl-war.is-ongoing .tl-war-link {
+  background: linear-gradient(90deg, var(--gold-a12) 70%, var(--gold-a02));
+}
+.page-timeline .tl-war-name {
+  position: sticky;
+  left: var(--sp-2);
+  padding-inline: var(--sp-2);
+  overflow: hidden;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.page-timeline .tl-war.is-tight .tl-war-name { visibility: hidden; }
+.page-timeline .tl-war-link:hover,
+.page-timeline .tl-war-link:focus-visible {
+  background: var(--gold);
+  color: var(--night);
+}
+.page-timeline .tl-war-link:focus-visible {
+  outline: 2px solid var(--gold-pale);
+  outline-offset: 1px;
+}
+
+/* ============================================================
+   MESSAGES, CHARGEMENT, GÉNÉRIQUE
+   ============================================================ */
+.page-timeline .tl-empty-msg {
+  align-self: center;
+  padding: var(--sp-12);
+  color: var(--text-muted);
+}
+
 .page-timeline .tl-loading {
   position: fixed;
   inset: 0;
+  z-index: var(--z-hud);
   display: flex;
   align-items: center;
   justify-content: center;
   background: var(--night);
-  z-index: var(--z-hud);
   transition: opacity var(--dur-fast) var(--ease-in);
 }
 .page-timeline .tl-loading.gone {
@@ -55,692 +507,41 @@ body.page-timeline.tl-has-cinematic::before {
   border-radius: 50%;
   animation: tl-spin 1s linear infinite; /* boucle */
 }
-@keyframes tl-spin { to { transform: rotate(360deg); } }
+@keyframes tl-spin { to { rotate: 360deg; } }
 
-/* ============================================================
-   COUVERTURE / HERO
-   ============================================================ */
-.page-timeline .tl-intro {
-  position: relative;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: var(--header-h) 2rem 4rem;
-  overflow: hidden;
-  isolation: isolate;
-}
-.page-timeline .tl-intro-bg {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    radial-gradient(ellipse at 30% 40%, var(--gold-a10) 0%, transparent 50%),
-    radial-gradient(ellipse at 70% 60%, rgba(74, 127, 160, 0.08) 0%, transparent 55%),
-    linear-gradient(180deg, var(--night) 0%, var(--night-mid) 100%);
-}
-.page-timeline .tl-intro-bg::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(var(--gold-a025) 1px, transparent 1px),
-    linear-gradient(90deg, var(--gold-a025) 1px, transparent 1px);
-  background-size: 80px 80px;
-  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
-  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
-}
-
-.page-timeline .tl-intro-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  text-align: center;
-  position: relative;
-}
-.page-timeline .tl-eyebrow {
-  display: inline-block;
-  color: var(--gold);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  padding: 0.4rem 1rem;
-  border: 1px solid var(--border-cyan-md);
-  border-radius: 2px;
-  margin-bottom: 2rem;
-}
-.page-timeline .tl-title {
-  font-family: var(--font-display);
-  font-weight: 700;
-  color: var(--text-primary);
-  font-size: clamp(3rem, 9vw, 7.5rem);
-  line-height: 0.92;
-  letter-spacing: -0.01em;
-  margin-bottom: 1.5rem;
-  text-transform: uppercase;
-}
-.page-timeline .tl-title-line-1, .page-timeline .tl-title-line-2 {
-  display: block;
-  opacity: 0;
-  animation: vh-enter var(--dur-slower) var(--ease-out) forwards;
-}
-.page-timeline .tl-title-line-1 {
-  color: var(--gold);
-  font-size: 0.58em;
-  font-weight: 400;
-  letter-spacing: 0.05em;
-  margin-bottom: 0.3rem;
-  animation-delay: calc(var(--stagger-step) * 2);
-}
-.page-timeline .tl-title-line-2 {
-  animation-delay: calc(var(--stagger-step) * 5);
-}
-
-.page-timeline .tl-lede {
-  max-width: 48em;
-  margin: 0 auto 3rem;
-  color: var(--text-secondary);
-  font-size: clamp(1rem, 1.5vw, 1.15rem);
-  line-height: 1.7;
-  opacity: 0;
-  animation: vh-enter var(--dur-slower) var(--ease-out) calc(var(--stagger-step) * 10) forwards;
-}
-.page-timeline .tl-intro-stats {
-  display: flex;
-  gap: 4rem;
-  justify-content: center;
-  margin-bottom: 4rem;
-  opacity: 0;
-  animation: vh-enter var(--dur-slower) var(--ease-out) calc(var(--stagger-step) * 14) forwards;
-}
-.page-timeline .tl-stat {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.25rem;
-}
-.page-timeline .tl-stat-num {
-  font-family: var(--font-display);
-  font-size: clamp(2.2rem, 5vw, 3.5rem);
-  font-weight: 700;
-  color: var(--text-primary);
-  line-height: 1;
-  letter-spacing: 0.02em;
-}
-.page-timeline .tl-stat-lbl {
-  font-size: var(--text-xs);
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-}
-.page-timeline .tl-scroll-hint {
-  position: absolute;
-  bottom: -1rem;
-  left: 50%;
-  transform: translateX(-50%);
-  /* Positionné à left: 50% sans largeur, l'indice ne disposait que de la moitié
-     du bloc et passait sur deux lignes sur téléphone. */
-  width: max-content;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--text-muted);
-  font-size: var(--text-xs);
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  opacity: 0;
-  /* Indice « défiler » : trois appels (tl-bounce) puis repos — WCAG 2.2.2,
-     A11Y-010 : aucun mouvement de plus de 5 s sans commande d'arrêt. */
-  animation: vh-enter var(--dur-slower) var(--ease-out) calc(var(--stagger-step) * 20) forwards, tl-bounce 2.2s var(--ease-in-out) 1.8s 3;
-}
-.page-timeline .tl-scroll-hint i, .page-timeline .tl-scroll-hint .icon {
-  font-size: 0.85rem;
-  color: var(--gold);
-}
-@keyframes tl-bounce {
-  0%, 100% { transform: translate(-50%, 0); }
-  50%      { transform: translate(-50%, 8px); }
-}
-
-/* ============================================================
-   CHAPITRES — STRUCTURE GÉNÉRALE
-   ============================================================ */
-.page-timeline .tl-chapters { position: relative; }
-
-.page-timeline .tl-chapter {
-  position: relative;
-  isolation: isolate;
-  padding: 0 0 8rem;
-}
-
-.page-timeline .tl-chapter-tint {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  background: radial-gradient(ellipse at 20% 20%, var(--era-color, var(--gold)) 0%, transparent 45%);
-  opacity: 0;
-  transition: opacity var(--dur-slower) var(--ease-out);
-  pointer-events: none;
-}
-.page-timeline .tl-chapter.in-view .tl-chapter-tint { opacity: 0.12; }
-
-.page-timeline .tl-chapter::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-image:
-    linear-gradient(var(--white-a015) 1px, transparent 1px),
-    linear-gradient(90deg, var(--white-a015) 1px, transparent 1px);
-  background-size: 60px 60px;
-  pointer-events: none;
-}
-
-/* ============================================================
-   TITLE CARD — écran pleine hauteur par décennie
-   ============================================================ */
-.page-timeline .tl-title-card {
-  position: relative;
-  min-height: 72vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 4rem 2rem;
-  overflow: hidden;
-}
-.page-timeline .tl-title-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: radial-gradient(ellipse at 50% 50%, var(--era-color, var(--gold)) 0%, transparent 60%);
-  opacity: 0.08;
-}
-.page-timeline .tl-title-card-inner {
-  max-width: 1200px;
-  width: 100%;
-  text-align: center;
-  position: relative;
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity var(--dur-slower) var(--ease-out), transform var(--dur-slower) var(--ease-out);
-}
-.page-timeline .tl-title-card.reveal .tl-title-card-inner {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.page-timeline .tl-title-meta {
-  display: flex;
-  gap: 1.5rem;
-  justify-content: center;
-  align-items: center;
-  margin-bottom: 2rem;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-}
-.page-timeline .tl-title-chapter {
-  color: var(--era-color, var(--gold));
-  padding: 0.35rem 0.8rem;
-  border: 1px solid var(--era-color, var(--border-cyan-md));
-  border-radius: 2px;
-}
-.page-timeline .tl-title-span {
-  color: var(--text-muted);
-  letter-spacing: 0.15em;
-}
-
-.page-timeline .tl-title-decade {
-  position: relative;
-  display: inline-block;
-  margin-bottom: 2rem;
-}
-.page-timeline .tl-title-decade-num {
-  font-family: var(--font-display);
-  font-size: clamp(8rem, 22vw, 18rem);
-  font-weight: 700;
-  line-height: 0.82;
-  letter-spacing: -0.03em;
-  background: linear-gradient(180deg, var(--era-color, var(--gold)) 0%, transparent 95%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  display: inline-block;
-}
-.page-timeline .tl-title-decade-suffix {
-  position: absolute;
-  top: 0.45em;
-  right: -0.6em;
-  font-family: var(--font-display);
-  font-size: 0.18em;
-  color: var(--era-color, var(--gold));
-  letter-spacing: 0.1em;
-}
-
-.page-timeline .tl-title-label {
-  display: inline-block;
-  color: var(--era-color, var(--gold));
-  font-family: var(--font-mono);
-  font-size: 0.9rem;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  padding: 0.4rem 1rem;
-  border: 1px solid var(--era-color, var(--border-cyan-md));
-  border-radius: 2px;
-  margin-bottom: 1.5rem;
-}
-.page-timeline .tl-title-era {
-  font-family: var(--font-display);
-  font-size: clamp(1.75rem, 4vw, 3rem);
-  font-weight: 600;
-  color: var(--text-primary);
-  line-height: 1.1;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
-  margin: 0;
-  max-width: 22em;
-  margin-inline: auto;
-}
-
-/* ============================================================
-   NARRATIVE — paragraphe éditorial introductif
-   ============================================================ */
-.page-timeline .tl-narrative {
-  max-width: 52em;
-  margin: 0 auto 5rem;
-  padding: 0 2rem;
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity var(--dur-slower) var(--ease-out), transform var(--dur-slower) var(--ease-out);
-}
-.page-timeline .tl-narrative.reveal {
-  opacity: 1;
-  transform: translateY(0);
-}
-.page-timeline .tl-section-label {
-  display: inline-block;
-  color: var(--era-color, var(--gold));
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  margin-bottom: 1.5rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 1px solid var(--era-color, var(--border-cyan-md));
-}
-.page-timeline .tl-section-label strong {
-  color: var(--text-primary);
-  font-weight: 600;
-  font-family: var(--font-display);
-  letter-spacing: 0.05em;
-}
-.page-timeline .tl-narrative-text {
-  color: var(--text-primary);
-  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
-  line-height: 1.75;
-  font-weight: 300;
-  letter-spacing: 0.005em;
-}
-.page-timeline .tl-narrative-text::first-letter {
-  font-family: var(--font-display);
-  font-size: 3.2em;
-  font-weight: 700;
-  float: left;
-  line-height: 0.85;
-  padding: 0.1em 0.15em 0 0;
-  color: var(--era-color, var(--gold));
-}
-
-/* ============================================================
-   EVENTS — événements éditoriaux (frise verticale)
-   ============================================================ */
-.page-timeline .tl-events {
-  max-width: 62em;
-  margin: 0 auto 5rem;
-  padding: 0 2rem;
-}
-.page-timeline .tl-events-list {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 3rem;
-}
-.page-timeline .tl-events-list::before {
-  content: "";
-  position: absolute;
-  left: 7.5rem;
-  top: 0.5rem;
-  bottom: 0.5rem;
-  width: 1px;
-  background: linear-gradient(180deg,
-    transparent 0%,
-    var(--era-color, var(--gold)) 10%,
-    var(--era-color, var(--gold)) 90%,
-    transparent 100%);
-  opacity: 0.35;
-}
-
-.page-timeline .tl-event {
-  position: relative;
-  display: grid;
-  grid-template-columns: 7rem 1fr;
-  gap: 2.5rem;
-  opacity: 0;
-}
-.page-timeline .tl-event.reveal {
-  animation: vh-enter var(--dur-slower) var(--ease-out) forwards;
-}
-.page-timeline .tl-event::before {
-  content: "";
-  position: absolute;
-  left: 7.5rem;
-  top: 0.85rem;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--era-color, var(--gold));
-  box-shadow: 0 0 0 3px var(--night), 0 0 12px var(--era-color, var(--gold));
-  transform: translate(-50%, 0);
-  z-index: 1;
-}
-
-.page-timeline .tl-event-rail {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.3rem;
-  text-align: right;
-  padding-top: 0.25rem;
-}
-.page-timeline .tl-event-year {
-  font-family: var(--font-display);
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: var(--era-color, var(--gold));
-  line-height: 1;
-  letter-spacing: 0.02em;
-}
-.page-timeline .tl-event-kind {
-  display: inline-block;
-  padding: 0.2rem 0.55rem;
-  background: var(--night-a70);
-  border: 1px solid var(--era-color, var(--border-cyan-md));
-  color: var(--era-color, var(--gold));
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  border-radius: 2px;
-}
-.page-timeline .tl-event-date {
-  color: var(--text-muted);
-  font-size: var(--text-xs);
-  letter-spacing: 0.05em;
-  font-family: var(--font-mono);
-}
-
-.page-timeline .tl-event-body {
-  position: relative;
-  background: var(--night-mid-a55);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--r-lg);
-  padding: 1.5rem 1.75rem;
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  transition: border-color var(--dur-fast) var(--ease-out);
-}
-.page-timeline .tl-event:hover .tl-event-body {
-  border-color: var(--era-color, var(--gold));
-}
-.page-timeline .tl-event-title {
-  font-family: var(--font-display);
-  font-size: clamp(1.1rem, 1.8vw, 1.4rem);
-  font-weight: 600;
-  color: var(--text-primary);
-  margin: 0 0 0.75rem;
-  line-height: 1.25;
-  letter-spacing: 0.005em;
-}
-.page-timeline .tl-event-text {
-  color: var(--text-secondary);
-  font-size: 0.98rem;
-  line-height: 1.7;
-  margin: 0 0 1rem;
-}
-.page-timeline .tl-event-author {
-  display: block;
-  color: var(--text-muted);
-  font-size: 0.82rem;
-  font-style: italic;
-  letter-spacing: 0.02em;
-  margin-top: 0.75rem;
-}
-
-/* Carte d'appareil intégrée à l'événement */
-.page-timeline .tl-event-plane {
-  display: grid;
-  grid-template-columns: 120px 1fr;
-  gap: 1rem;
-  margin-top: 1.25rem;
-  padding: 0.6rem;
-  background: var(--black-a35);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--r-md);
-  text-decoration: none;
-  color: inherit;
-  transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
-}
-.page-timeline .tl-event-plane:hover,
-.page-timeline .tl-event-plane:focus-visible {
-  border-color: var(--era-color, var(--gold));
-  background: var(--black-a55);
-}
-.page-timeline .tl-event-plane:focus-visible {
-  outline: 2px solid var(--era-color, var(--gold));
-  outline-offset: 2px;
-}
-.page-timeline .tl-event-plane-img {
-  aspect-ratio: 16/9;
-  border-radius: var(--r-sm);
-  overflow: hidden;
-  background: var(--night-soft);
-}
-.page-timeline .tl-event-plane-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.page-timeline .tl-event-plane-body {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.4rem;
-}
-.page-timeline .tl-event-plane-name {
-  font-family: var(--font-display);
-  font-size: 1rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-}
-.page-timeline .tl-event-plane-cta {
-  color: var(--era-color, var(--gold));
-  font-size: var(--text-xs);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-
-/* ============================================================
-   AIRCRAFT SECTION — grille des appareils de la décennie
-   ============================================================ */
-.page-timeline .tl-aircraft-section {
-  max-width: 75em;
-  margin: 0 auto 2rem;
-  padding: 0 2rem;
-}
-.page-timeline .tl-aircraft-grid {
-  display: grid;
-  /* Huit appareils marquants : deux rangées pleines de quatre. */
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.5rem;
-}
-
-.page-timeline .tl-plane-card {
-  position: relative;
-  background: var(--night-mid-a72);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--r-lg);
-  overflow: hidden;
-  cursor: pointer;
-  transition: border-color var(--dur-fast) var(--ease-out), transform var(--dur-base) var(--ease-out);
-  opacity: 0;
-  /* L'entrée anime la propriété indépendante `translate` : une animation
-     `forwards` sur `transform` figeait la valeur finale et écrasait le
-     soulèvement au survol, qui reste porté par `transform`. */
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  text-decoration: none;
-}
-.page-timeline .tl-plane-card.reveal {
-  animation: vh-enter var(--dur-slower) var(--ease-out) forwards;
-}
-.page-timeline .tl-plane-card:hover,
-.page-timeline .tl-plane-card:focus-visible {
-  border-color: var(--era-color, var(--gold));
-  transform: translateY(-4px);
-}
-.page-timeline .tl-plane-card:focus-visible {
-  outline: 2px solid var(--era-color, var(--gold));
-  outline-offset: 3px;
-}
-.page-timeline .tl-plane-card:hover .tl-plane-img img,
-.page-timeline .tl-plane-card:focus-visible .tl-plane-img img {
-  transform: scale(1.06);
-}
-.page-timeline .tl-plane-img {
-  aspect-ratio: 16/9;
-  overflow: hidden;
-  position: relative;
-  background: var(--night-soft);
-}
-.page-timeline .tl-plane-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform var(--dur-slow) var(--ease-out);
-  display: block;
-}
-.page-timeline .tl-plane-img::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, transparent 50%, var(--night-a90) 100%);
-  pointer-events: none;
-}
-.page-timeline .tl-plane-year {
-  position: absolute;
-  top: 0.75rem;
-  left: 0.75rem;
-  background: var(--night-a85);
-  backdrop-filter: blur(8px);
-  color: var(--era-color, var(--gold));
-  padding: 0.25rem 0.6rem;
-  border-radius: var(--r-sm);
-  font-family: var(--font-display);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  border: 1px solid var(--era-color, var(--border-cyan));
-  z-index: 2;
-}
-.page-timeline .tl-plane-gen {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.75rem;
-  background: var(--night-a85);
-  backdrop-filter: blur(8px);
-  color: var(--text-primary);
-  padding: 0.25rem 0.6rem;
-  border-radius: var(--r-sm);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.1em;
-  border: 1px solid var(--border-subtle);
-  z-index: 2;
-}
-.page-timeline .tl-plane-body {
-  padding: 0.9rem 1rem 1rem;
-}
-.page-timeline .tl-plane-name {
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  margin: 0 0 0.2rem;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
-  line-height: 1.2;
-}
-.page-timeline .tl-plane-country {
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-/* ============================================================
-   OUTRO
-   ============================================================ */
+/* Fin de page : même appel que celui de l'accueil (.lp-close, home.css) —
+   titre, phrase, puis un large bouton doré, flèche à droite qui avance au
+   survol au lieu de soulever le bouton. */
 .page-timeline .tl-outro {
-  position: relative;
-  min-height: 60vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 6rem 2rem;
-  background: linear-gradient(180deg, transparent 0%, var(--night-mid) 100%);
+  padding-block: var(--sp-32) var(--sp-24);
 }
-.page-timeline .tl-outro-inner { text-align: center; max-width: 48em; }
 .page-timeline .tl-outro h2 {
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin: 0;
   color: var(--text-primary);
-  margin: 1rem 0 1rem;
-  text-transform: uppercase;
-  letter-spacing: 0.01em;
-  font-weight: 600;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
 }
 .page-timeline .tl-outro p {
+  margin: var(--sp-3) 0 0;
   color: var(--text-secondary);
-  font-size: 1rem;
-  line-height: 1.7;
-  margin-bottom: 2.5rem;
+  font-size: var(--text-lg);
 }
-.page-timeline .tl-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  background: transparent;
-  color: var(--gold);
-  border: 1px solid var(--gold);
-  padding: 0.9rem 1.75rem;
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  text-decoration: none;
-  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
-  border-radius: 2px;
+.page-timeline .tl-outro-btn {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: var(--sp-10);
+  min-height: 4.5rem;
+  padding-inline: var(--sp-10);
+  font-size: var(--text-2xl);
+  font-weight: 600;
 }
-.page-timeline .tl-cta:hover {
-  background: var(--gold);
-  color: var(--night);
+.page-timeline .tl-outro-btn:hover { transform: none; }
+.page-timeline .tl-outro-btn .icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  transition: translate var(--dur-base) var(--ease-out);
 }
+.page-timeline .tl-outro-btn:hover .icon-arrow-right,
+.page-timeline .tl-outro-btn:focus-visible .icon-arrow-right { translate: 6px 0; }

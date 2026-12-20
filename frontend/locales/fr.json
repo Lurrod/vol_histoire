@@ -753,7 +753,22 @@
     "conflict_dates_one": "{n} date clé",
     "conflict_dates_other": "{n} dates clés",
     "conflict_read": "Lire la page du conflit",
-    "conflict_aircraft_other": "{n} appareils engagés"
+    "conflict_aircraft_other": "{n} appareils engagés",
+    "stat_events_lbl": "événements",
+    "frise_aria": "Frise de 1945 à aujourd’hui",
+    "frise_hint": "Molette, glisser ou ← →",
+    "sheet_prev": "Année précédente",
+    "sheet_next": "Année suivante",
+    "sheet_close": "Fermer",
+    "sheet_events": "Événements",
+    "sheet_wars": "Conflits en cours",
+    "sheet_empty": "Aucun appareil cette année.",
+    "sheet_hangar": "Les années {decade} dans le hangar",
+    "year_aircraft_one": "{n} appareil",
+    "year_aircraft_other": "{n} appareils",
+    "year_events_one": "{n} événement",
+    "year_events_other": "{n} événements",
+    "wars_aria": "Conflits"
   },
   "login": {
     "title": "Connexion | Vol d'Histoire",
