@@ -11,6 +11,10 @@
   function data() { return VH.timeline.data; }
   function t(key, fallback, params) { return util().t(key, fallback, params); }
 
+  // Largeur affichée des photos d'appareils (attribut sizes) : liste en
+  // dessous de 30em, vignette de 12rem au plus ailleurs.
+  const PLANE_SIZES = '(max-width: 29.99em) 5.5rem, 12rem';
+
   /* Pastille d'un appareil placé à son premier vol : annulé, ou pas encore
    * en service. Rien pour un appareil placé à sa mise en service. */
   function aircraftTag(a) {
@@ -34,7 +38,7 @@
     const country = util().localName(a, 'country_name');
     const tag = aircraftTag(a);
     const img = a.image_url
-      ? VH.shared.picture.pictureHtml(a.image_url, { alt: '', loading: 'lazy', width: '320', height: '180' })
+      ? VH.shared.picture.pictureHtml(a.image_url, { alt: '', loading: 'lazy', width: '320', height: '180', sizes: PLANE_SIZES })
       : '';
     return `
               <li><a class="tl-plane${tag ? ' is-proto' : ''}" href="${VH.shared.buildDetailsPath(a.id, a.name)}" data-morph-id="${Number(a.id)}">

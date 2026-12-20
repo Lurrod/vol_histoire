@@ -15,7 +15,7 @@ window.VH = {
   shared: {
     buildDetailsPath: (id, name) => `/details/${String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${id}`,
     picture: {
-      pictureHtml: (src, o) => `<picture data-src="${src}"><img alt="${o.alt}"></picture>`,
+      pictureHtml: (src, o) => `<picture data-src="${src}" data-sizes="${o.sizes || ''}"><img alt="${o.alt}"></picture>`,
     },
   },
 };
@@ -265,6 +265,8 @@ describe('render : colonnes d\'année', () => {
     expect(proto.dataset.morphId).toBe('1');
     expect(text('.tl-plane-tag', proto)).toBe('En développement');
     expect($('.tl-plane-img picture', proto).dataset.src).toBe('/assets/airplanes/a1.jpg');
+    // Photo dimensionnée à la vignette, pas à la largeur de l'écran.
+    expect($('.tl-plane-img picture', proto).dataset.sizes).toBe('(max-width: 29.99em) 5.5rem, 12rem');
     const service = $('#y-1950 .tl-plane');
     expect(service.classList.contains('is-proto')).toBe(false);
     expect($('.tl-plane-tag', service)).toBeNull();

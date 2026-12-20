@@ -217,18 +217,43 @@
   border-radius: var(--r-lg);
   transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out), scale var(--dur-instant) var(--ease-out);
 }
-/* Filet qui relie la carte à l'axe : il traverse la marge sous la carte et
-   la moitié haute du repère, et tombe à l'aplomb du trait de densité de
-   l'année (même retrait --sp-2 que la carte, centré sur ses 3 px). */
-.page-timeline .tl-event::after {
+/* Filets qui relient les cartes à leur année : une seule tige par année,
+   qui monte du trait de densité (retrait --sp-2, centrée sur ses 3 px)
+   jusque sous les cartes, puis un rail sous les cartes où chacune
+   s'accroche par une attache à l'aplomb de son texte (retrait --sp-4).
+   Chaque carte trace son tronçon de rail : de la tige (première carte) ou
+   de l'attache précédente (les suivantes, une carte et un écart plus loin)
+   jusqu'à la sienne. */
+.page-timeline .tl-year-events { position: relative; }
+.page-timeline .tl-event::before,
+.page-timeline .tl-event::after,
+.page-timeline .tl-year-events:has(.tl-event)::before {
   content: "";
   position: absolute;
-  left: 0;
-  top: 100%;
-  width: 1px;
-  height: calc(var(--sp-3) + var(--tick-h) / 2 + 2px);
   background: var(--gold-a40);
   pointer-events: none;
+}
+.page-timeline .tl-event::after {
+  left: var(--sp-4);
+  top: 100%;
+  width: 1px;
+  height: var(--sp-3);
+}
+.page-timeline .tl-event::before {
+  left: 0;
+  top: calc(100% + var(--sp-3) - 1px);
+  width: calc(var(--sp-4) + 1px);
+  height: 1px;
+}
+.page-timeline .tl-event + .tl-event::before {
+  left: calc(var(--sp-4) - var(--event-w) - var(--sp-3));
+  width: calc(var(--event-w) + var(--sp-3) + 1px);
+}
+.page-timeline .tl-year-events:has(.tl-event)::before {
+  left: calc(var(--sp-2) + 1px);
+  top: 100%;
+  width: 1px;
+  height: calc(var(--tick-h) / 2);
 }
 .page-timeline .tl-event:hover,
 .page-timeline .tl-event:focus-within {
@@ -282,7 +307,7 @@
    entier est dans le tiroir de l'année. */
 .page-timeline .tl-event-text {
   flex: 1 1 auto;
-  min-height: 2.6em;
+  min-height: 0; /* faute de place, le texte se replie sous le titre plutôt que de déborder de la carte */
   max-height: 7.5em;
   margin: 0;
   overflow: hidden;

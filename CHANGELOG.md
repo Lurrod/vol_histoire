@@ -7,6 +7,22 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.40.2] - 2026-12-20
+
+### Changed
+
+- La chronologie se lit mieux sur téléphone : chaque année est marquée d'un point sur la ligne du temps,
+  son millésime sert de titre, et ses événements et appareils occupent toute la largeur de l'écran.
+  Sur les petits écrans, les appareils s'affichent en liste avec leur nom complet.
+- Sur tablette tenue en hauteur et sur téléphone tenu à l'horizontale, la chronologie défile désormais
+  de haut en bas, comme sur téléphone.
+- Sur ordinateur, les événements d'une même année sont tous reliés à leur date sur la frise.
+
+### Fixed
+
+- Sur les écrans peu hauts, le texte des événements ne déborde plus de leur carte.
+- Les photos des appareils de la chronologie se chargent dans une taille adaptée, donc plus vite.
+
 ## [4.40.1] - 2026-12-20
 
 ### Added
@@ -1012,7 +1028,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.1...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.2...HEAD
+[4.40.2]: https://github.com/Lurrod/vol_histoire/compare/v4.40.1...v4.40.2
 [4.40.1]: https://github.com/Lurrod/vol_histoire/compare/v4.40.0...v4.40.1
 [4.40.0]: https://github.com/Lurrod/vol_histoire/compare/v4.39.0...v4.40.0
 [4.39.0]: https://github.com/Lurrod/vol_histoire/compare/v4.38.0...v4.39.0

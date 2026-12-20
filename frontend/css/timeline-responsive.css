@@ -1,12 +1,13 @@
 /* ======================================================================
-   FRISE — adaptations : écrans peu hauts, puis frise verticale sous 48em
-   (la piste horizontale n'y a pas la place : la page défile normalement,
-   une année par ligne, l'axe à gauche ; les décennies restent collées sous
-   l'en-tête).
+   FRISE — adaptations : écrans peu hauts, puis frise verticale là où la
+   piste horizontale n'a pas la place (téléphone, tablette en portrait,
+   écran très bas comme un téléphone à l'horizontale) : la page défile
+   normalement, une année par ligne, l'axe à gauche ; les décennies restent
+   collées sous l'en-tête. Les deux conditions s'excluent.
    ====================================================================== */
 
-/* Écrans peu hauts : cartes plus serrées. */
-@media (min-width: 48em) and (max-height: 50em) {
+/* Écrans peu hauts (paysage) : cartes plus serrées. */
+@media (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) and (max-height: 50em) {
   .page-timeline .tl-track {
     --tick-h: 3.75rem;
     --event-w: 15rem;
@@ -26,9 +27,9 @@
 }
 
 /* ============================================================
-   FRISE VERTICALE (< 48em)
+   FRISE VERTICALE (< 48em, tablette en portrait, hauteur ≤ 30em)
    ============================================================ */
-@media (max-width: 47.99em) {
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-height: 30em) {
   .page-timeline .tl-stage {
     display: flex;
     flex-direction: column;
@@ -73,6 +74,7 @@
     cursor: auto;
     touch-action: auto;
     scrollbar-width: none;
+    mask-image: linear-gradient(to right, transparent, #000 var(--sp-4), #000 calc(100% - var(--sp-8)), transparent);
   }
   .page-timeline .tl-map-decades {
     position: static;
@@ -146,63 +148,75 @@
     font-size: var(--text-xs);
   }
 
-  /* Une année par ligne : repère à gauche sur l'axe vertical, puis
-     événements et appareils. Les années vides disparaissent. */
+  /* Une année par bloc, le long de l'axe vertical : un point sur l'axe,
+     le millésime en tête (bouton qui ouvre le tiroir de l'année), puis
+     ses événements et ses appareils sur toute la largeur. Les années vides
+     disparaissent. */
   .page-timeline .tl-years { display: block; height: auto; }
   .page-timeline .tl-year {
+    --tl-node: 9px;
+    --tl-indent: var(--sp-5);
     display: grid;
-    grid-template-columns: 4.5rem minmax(0, 1fr);
-    grid-template-rows: auto auto;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
     min-width: 0;
     height: auto;
+    padding-left: var(--tl-indent);
     border-left: 1px solid var(--gold-a30);
     scroll-margin-top: calc(var(--tl-bar-top, var(--header-h)) + 3.5rem);
   }
   .page-timeline .tl-year.is-empty { display: none; }
   .page-timeline .tl-tick {
-    grid-column: 1;
-    grid-row: 1 / span 2;
+    grid-row: 1;
+    flex-direction: row;
+    align-items: baseline;
+    gap: var(--sp-2);
     width: auto;
     height: auto;
     min-height: 2.75rem;
-    padding: var(--sp-3) var(--sp-2) var(--sp-3) var(--sp-3);
+    padding: var(--sp-5) 0 var(--sp-2);
   }
+  /* Point de l'année, centré sur l'axe et sur la hauteur du millésime ;
+     plein quand l'année a des événements. */
   .page-timeline .tl-tick::before {
-    left: -1px;
+    left: calc(-1 * var(--tl-indent) - 1px - var(--tl-node) / 2 + 0.5px);
     right: auto;
-    top: var(--sp-4);
-    width: 9px;
-    height: 1px;
+    top: calc(var(--sp-5) + var(--text-lg) / 2 - var(--tl-node) / 2);
+    width: var(--tl-node);
+    height: var(--tl-node);
+    background: var(--night);
+    border: 1px solid var(--gold-a50);
+    border-radius: 50%;
+    transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
   }
-  .page-timeline .tl-tick-bar {
-    left: auto;
-    right: var(--sp-2);
-    bottom: auto;
-    top: var(--sp-3);
-    width: calc(4px + var(--d, 0) * 1.5rem);
-    height: 3px;
-  }
+  .page-timeline .tl-year:has(.tl-event) .tl-tick::before { background: var(--gold-a50); }
+  .page-timeline .tl-tick:hover::before,
+  .page-timeline .tl-tick:focus-visible::before { background: var(--gold); border-color: var(--gold); }
+  .page-timeline .tl-tick-bar { display: none; }
   .page-timeline .tl-tick-year { font-size: var(--text-lg); }
+  .page-timeline .tl-tick-count:not(:empty)::before { content: "· "; }
   .page-timeline .tl-year-events,
   .page-timeline .tl-year-planes {
-    grid-column: 2;
     flex-wrap: wrap;
     padding-inline: 0;
   }
   .page-timeline .tl-year-events {
-    grid-row: 1;
+    grid-row: 2;
     flex-direction: column;
     align-items: stretch;
-    padding-block: var(--sp-3) 0;
+    padding-block: var(--sp-1) 0;
   }
   .page-timeline .tl-year-events:empty,
   .page-timeline .tl-year-planes:empty { display: none; }
   .page-timeline .tl-year-planes {
-    grid-row: 2;
-    padding-block: var(--sp-3);
+    grid-row: 3;
+    padding-block: var(--sp-3) var(--sp-2);
   }
   .page-timeline .tl-event { width: auto; max-height: none; }
-  .page-timeline .tl-event::after { content: none; }
+  /* Pas de filets : le point et l'en-tête de l'année suffisent. */
+  .page-timeline .tl-event::before,
+  .page-timeline .tl-event::after,
+  .page-timeline .tl-year-events:has(.tl-event)::before { content: none; }
   .page-timeline .tl-event-text {
     display: -webkit-box;
     -webkit-box-orient: vertical;
@@ -210,7 +224,12 @@
     max-height: none;
     mask-image: none;
   }
-  .page-timeline .tl-plane { width: calc(50% - var(--sp-3) / 2); }
+  .page-timeline .tl-year-planes:not(:empty) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  }
+  .page-timeline .tl-year-planes > li { min-width: 0; }
+  .page-timeline .tl-plane { width: auto; }
   .page-timeline .tl-wars { display: none; }
 
   /* Tiroir : feuille qui monte du bas. */
@@ -228,6 +247,34 @@
   .page-timeline .tl-sheet-body { padding-inline: var(--sp-4); }
   .page-timeline .tl-outro { padding-block: var(--sp-20) var(--sp-16); }
   .page-timeline .tl-outro-btn { min-height: 3.75rem; padding-inline: var(--sp-6); font-size: var(--text-xl); }
+}
+
+@media (max-width: 29.99em) {
+  .page-timeline .tl-year { --tl-indent: var(--sp-4); }
+  .page-timeline .tl-year-planes:not(:empty) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-2);
+  }
+  .page-timeline .tl-plane {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: var(--sp-3);
+    align-content: center;
+    align-items: center;
+  }
+  .page-timeline .tl-plane-img {
+    grid-row: 1 / span 2;
+    margin-bottom: 0;
+  }
+  .page-timeline .tl-plane-name {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    align-self: end;
+    white-space: normal;
+  }
+  .page-timeline .tl-plane-meta { align-self: start; }
 }
 
 @keyframes tl-sheet-up { from { translate: 0 100%; } }

@@ -346,4 +346,36 @@ test.describe('Timeline — frise verticale (mobile)', () => {
     await expect.poll(async () => (await page.locator('#tl-ruler').boundingBox()).y).toBeLessThan(140);
     await expect(page.locator('#tl-map .tl-map-decade[aria-current="true"]')).toHaveCount(1);
   });
+
+  test("les appareils d'une année occupent toute la largeur de la colonne", async ({ page }) => {
+    await page.goto('/timeline');
+    await page.waitForSelector('.tl-chapter:not(.tl-chapter--ssr)', { timeout: 15000 });
+    const plane = page.locator('#tl-chapters .tl-year-planes > li').first();
+    await plane.scrollIntoViewIfNeeded();
+    const widths = await plane.evaluate(li => ({
+      card: li.querySelector('.tl-plane').getBoundingClientRect().width,
+      column: li.parentElement.getBoundingClientRect().width,
+    }));
+    expect(widths.card).toBeGreaterThan(widths.column - 2);
+  });
 });
+
+for (const [label, viewport] of [
+  ['tablette en portrait', { width: 768, height: 1024 }],
+  ["téléphone à l'horizontale", { width: 844, height: 390 }],
+]) {
+  test.describe(`Timeline — frise verticale (${label})`, () => {
+    test.use({ viewport });
+
+    test("la piste ne défile pas à l'horizontale et les chapitres s'empilent", async ({ page }) => {
+      await page.goto('/timeline');
+      await page.waitForSelector('.tl-chapter:not(.tl-chapter--ssr)', { timeout: 15000 });
+      const overflowX = await page.locator('#tl-scroller').evaluate(el => el.scrollWidth - el.clientWidth);
+      expect(overflowX).toBeLessThanOrEqual(1);
+      const tops = await page.locator('#tl-chapters .tl-chapter')
+        .evaluateAll(els => els.map(el => el.getBoundingClientRect().top + window.scrollY));
+      expect(tops.every((top, i) => i === 0 || top > tops[i - 1])).toBe(true);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+    });
+  });
+}
