@@ -16,6 +16,7 @@ const { pickLang } = require('../i18n');
 const { escapeHtml } = require('./ssr-head');
 const { slugify } = require('./url');
 const markdown = require('./markdown');
+const { photoSources } = require('./photo-url');
 
 const dictionaries = {};
 function strings(lang) {
@@ -103,8 +104,8 @@ function splitSources(text) {
 /** Vignette : la version 320 px en WebP (le client pose ensuite sa <picture>). */
 function thumbHtml(imageUrl) {
   if (!imageUrl) return '<span class="role-thumb-empty"><i class="fas fa-plane" aria-hidden="true"></i></span>';
-  const name = String(imageUrl).replace(/^\/assets\/airplanes\//, '').replace(/\.(jpe?g|png|webp|avif)$/i, '');
-  return `<img src="/assets/airplanes/thumbs/${escapeHtml(name)}.webp" alt="" width="160" height="107" loading="lazy" decoding="async">`;
+  const photo = photoSources(imageUrl);
+  return `<img src="${escapeHtml(photo ? photo.thumbWebp : imageUrl)}" alt="" width="160" height="107" loading="lazy" decoding="async">`;
 }
 
 function roleCardHtml(row, lang) {

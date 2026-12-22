@@ -8,15 +8,18 @@
   window.VH = window.VH || {};
   window.VH.details = window.VH.details || {};
 
-  const RETICLE_SVG =
-    '<svg class="cmp-reticle" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
-    + '<circle cx="12" cy="12" r="6.5"/>'
-    + '<path class="cmp-tick cmp-tick-top" d="M12 1.5V7"/>'
-    + '<path class="cmp-tick cmp-tick-bottom" d="M12 17v5.5"/>'
-    + '<path class="cmp-tick cmp-tick-left" d="M1.5 12H7"/>'
-    + '<path class="cmp-tick cmp-tick-right" d="M17 12h5.5"/>'
-    + '<path class="cmp-check" pathLength="20" d="M8.7 12.3l2.3 2.3 4.3-4.6"/>'
-    + '</svg>';
+  function reticleIcon() {
+    const holder = document.createElement('span');
+    holder.innerHTML = '<svg class="cmp-reticle" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+      + '<circle cx="12" cy="12" r="6.5"/>'
+      + '<path class="cmp-tick cmp-tick-top" d="M12 1.5V7"/>'
+      + '<path class="cmp-tick cmp-tick-bottom" d="M12 17v5.5"/>'
+      + '<path class="cmp-tick cmp-tick-left" d="M1.5 12H7"/>'
+      + '<path class="cmp-tick cmp-tick-right" d="M17 12h5.5"/>'
+      + '<path class="cmp-check" pathLength="20" d="M8.7 12.3l2.3 2.3 4.3-4.6"/>'
+      + '</svg>';
+    return holder.firstChild;
+  }
 
   function setup(state) {
     const btn = document.getElementById('compare-btn');
@@ -45,10 +48,8 @@
         if (i18n.isLoaded !== false) label.textContent = i18n.t(key);
       }
       if (!btn.querySelector('.cmp-reticle')) {
-        const holder = document.createElement('span');
-        holder.innerHTML = RETICLE_SVG;
         const oldIcon = btn.querySelector('svg.icon, i');
-        if (oldIcon) oldIcon.replaceWith(holder.firstChild); else btn.prepend(holder.firstChild);
+        if (oldIcon) oldIcon.replaceWith(reticleIcon()); else btn.prepend(reticleIcon());
       }
     }
 

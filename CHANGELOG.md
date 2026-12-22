@@ -7,6 +7,32 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.40.3] - 2026-12-22
+
+### Changed
+
+- La chronologie s'affiche beaucoup plus vite, surtout sur téléphone, et la page ne saute plus pendant
+  son chargement.
+- Après une mise à jour du site, les photos déjà vues ne sont plus retéléchargées.
+- Sur l'accueil, les conflits très courts de la frise sont plus faciles à toucher du doigt.
+- La politique de confidentialité indique combien de temps les sauvegardes sont conservées : 30 jours au plus.
+
+### Fixed
+
+- Vitesses maximales corrigées sur plusieurs fiches, dont le Rafale, le F-22, le F-35, le Su-57, le Su-24
+  et le B-21, ainsi que des vitesses en Mach (Draken, Su-7, Tu-128…).
+- Le conflit tchado-libyen a désormais une date de début : il apparaît dans la chronologie.
+- Dans le hangar, « Précédent » et « Suivant » ne sont plus des liens sans destination en début et en fin
+  de liste.
+- Un message de contact mal rempli reçoit une explication au lieu d'une erreur du site.
+- Deux textes trop pâles sont plus lisibles, et les lecteurs d'écran annoncent le même texte que celui
+  affiché sur la mini-carte de la chronologie.
+
+### Security
+
+- Une même adresse ne peut plus recevoir qu'un code par minute, et cinq par jour.
+- Le dernier administrateur du site ne peut plus perdre ses droits par erreur.
+
 ## [4.40.2] - 2026-12-20
 
 ### Changed
@@ -1028,7 +1054,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.2...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...HEAD
+[4.40.3]: https://github.com/Lurrod/vol_histoire/compare/v4.40.2...v4.40.3
 [4.40.2]: https://github.com/Lurrod/vol_histoire/compare/v4.40.1...v4.40.2
 [4.40.1]: https://github.com/Lurrod/vol_histoire/compare/v4.40.0...v4.40.1
 [4.40.0]: https://github.com/Lurrod/vol_histoire/compare/v4.39.0...v4.40.0

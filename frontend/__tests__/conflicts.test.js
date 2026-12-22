@@ -10,6 +10,7 @@ global.i18n = {
 global.escapeHtml = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
+global.safeSetHTML = (el, html) => { el.innerHTML = html; };
 window.VH = { details: { data: { slugify: () => 'x', updateSeoMeta: () => {} } } };
 
 const render = require('../js/details/render');

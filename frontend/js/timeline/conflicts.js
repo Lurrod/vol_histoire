@@ -81,8 +81,9 @@
     return li;
   }
 
-  /* Pose les bandes ; sans effet quand la liste est masquée (frise verticale). */
-  function place() {
+  /* Pose les bandes ; sans effet quand la liste est masquée (frise verticale).
+   * `columns` : positions déjà lues par frise.measure() (relues sinon). */
+  function place(columns) {
     const track = document.getElementById('tl-chapters');
     const list = document.getElementById('tl-wars');
     if (!track || !list) return;
@@ -90,7 +91,7 @@
       list.replaceChildren();
       return;
     }
-    const { placed, lanes } = packLanes(spans(current, readColumns(track), util().currentYear()));
+    const { placed, lanes } = packLanes(spans(current, columns || readColumns(track), util().currentYear()));
     list.replaceChildren(...placed.map(renderItem));
     Array.from(list.children).forEach((li, i) => {
       const p = placed[i];
@@ -105,14 +106,13 @@
 
   /* Conflits à afficher. L'orchestrateur (timeline.js) les replace quand la
    * piste change de taille (polices chargées, fenêtre redimensionnée). */
-  function render(wars) {
+  function setWars(wars) {
     current = Array.isArray(wars) ? wars : [];
-    place();
   }
 
   function _reset() { current = []; }
 
-  const api = { LANE_GAP, TIGHT_WIDTH, packLanes, column, readColumns, spans, place, render, _reset };
+  const api = { LANE_GAP, TIGHT_WIDTH, packLanes, column, readColumns, spans, place, setWars, _reset };
   window.VH.timeline.conflicts = api;
 
   // Export conditionnel pour les tests unitaires (Node.js / jsdom)

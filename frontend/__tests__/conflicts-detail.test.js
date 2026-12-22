@@ -35,14 +35,14 @@ function load({ lang = 'fr', picture = true } = {}) {
   window.i18n = global.i18n;
   window.VH = {
     shared: {
-      renderAircraftCard: jest.fn((a) => `<article class="aircraft-card" data-id="${a.id}"></article>`),
+      renderAircraftCard: jest.fn((a) => window.VH.html`<article class="aircraft-card" data-id="${a.id}"></article>`),
       buildDetailsPath: (id, name) => `/details/${String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${id}`,
     },
   };
   if (picture) {
     window.VH.shared.picture = {
-      thumbHtml: jest.fn((url) => `<picture data-url="${url}"></picture>`),
-      pictureHtml: jest.fn((url) => `<picture data-url="${url}"></picture>`),
+      thumbHtml: jest.fn((url) => window.VH.html`<picture data-url="${url}"></picture>`),
+      pictureHtml: jest.fn((url) => window.VH.html`<picture data-url="${url}"></picture>`),
     };
   }
   require('../js/details/markdown.js');
@@ -87,10 +87,10 @@ describe('sourceHost / inline', () => {
 
   test('texte échappé, italique rendu, typographie française seulement en français', () => {
     load();
-    expect(detail.inline('<b>Opération *Granby* :</b>')).toBe('&lt;b&gt;Opération <em>Granby</em> :&lt;/b&gt;');
-    expect(detail.inline(null)).toBe('');
+    expect(String(detail.inline('<b>Opération *Granby* :</b>'))).toBe('&lt;b&gt;Opération <em>Granby</em> :&lt;/b&gt;');
+    expect(String(detail.inline(null))).toBe('');
     load({ lang: 'en' });
-    expect(detail.inline('Operation *Granby*: done')).toBe('Operation <em>Granby</em>: done');
+    expect(String(detail.inline('Operation *Granby*: done'))).toBe('Operation <em>Granby</em>: done');
   });
 });
 

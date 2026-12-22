@@ -242,13 +242,6 @@ describe('renderAircraftDetails — description', () => {
     expect(desc.querySelector('a[href^="javascript"]')).toBeNull();
   });
 
-  test('repli sans safeSetHTML : le HTML Markdown est inséré directement', () => {
-    boot();
-    delete global.safeSetHTML;
-    render.renderAircraftDetails({ aircraftId: '30', aircraftData: { ...RAFALE, description: '## Titre' } });
-    expect($('#aircraft-description h3').textContent).toBe('Titre');
-  });
-
   test('passage Markdown → texte simple : la classe markdown-body est retirée', () => {
     boot();
     render.renderAircraftDetails({ aircraftId: '30', aircraftData: { ...RAFALE, description: '## A' } });
@@ -500,13 +493,6 @@ describe('renderProduction (strate 3)', () => {
     expect(block.querySelector('script')).toBeNull();
     // Seules les variantes : la section reste visible
     expect(document.getElementById('production-section').classList.contains('hidden')).toBe(false);
-  });
-
-  test('variantes sans safeSetHTML : insertion directe', () => {
-    boot();
-    delete global.safeSetHTML;
-    render.renderAircraftDetails({ aircraftId: '30', aircraftData: { ...RAFALE, variants: '- A' } });
-    expect(document.querySelector('#variants-content li').textContent).toBe('A');
   });
 
   test('ni production ni variantes : section et bloc masqués', () => {

@@ -5,8 +5,8 @@
    sous l'axe. Un clic sur une année ouvre son tiroir (tous ses appareils).
    Sur téléphone, tablette en portrait ou écran très bas, la frise passe à la verticale.
    Données : GET /api/timeline (cache Redis 30 min). Le serveur rend déjà la
-   piste (SEO, sans JavaScript) ; ce script la remplace par la version
-   interactive.
+   piste ; ce script la garde et lui ajoute bandes de conflits, mini-carte,
+   filtres et tiroir. Il ne la redessine que filtrée ou dans une autre langue.
 
    Orchestrateur : les modules VH.timeline.* (util, era, data, frise,
    minimap, render, lens, conflicts, sheet, keyboard) sont concaténés avant ce
@@ -24,11 +24,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     else if (el) el.textContent = String(value);
   }
 
-  /* Mesure la piste et reporte les positions (mini-carte, conflits). */
+  /* Mesure la piste et reporte les positions (mini-carte, conflits). Toutes
+   * les lectures d'abord, les écritures ensuite : chaque lecture faite après
+   * une écriture obligeait le navigateur à recalculer la page (PERF-002). */
   function layout() {
-    T.conflicts.place();
-    T.minimap.place(T.frise.measure());
+    const positions = T.frise.measure();
     T.frise.update();
+    T.conflicts.place(positions.years);
+    T.minimap.place(positions);
   }
 
   T.minimap.syncBarTop();
@@ -51,7 +54,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       const view = T.data.applyLens(decades, wars, lens);
       T.render.renderChapters(view.decades, view.wars, lens);
       T.minimap.render(decades);
-      T.conflicts.render(view.wars);
+      T.conflicts.setWars(view.wars);
       T.sheet.update(view.decades, view.wars, lens);
       layout();
       T.lens.announce(lens, T.data.countTotals(view.decades).aircraft);
@@ -98,7 +101,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (track && typeof ResizeObserver === 'function') new ResizeObserver(relayout).observe(track);
 
     requestAnimationFrame(() => {
-      layout();
       T.minimap.jumpToHash(window.location.hash);
       hideLoading();
     });

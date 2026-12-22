@@ -1,8 +1,7 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.40.2-C8A96E?style=for-the-badge&labelColor=0D0D0D" alt="Version">
+  <img src="https://img.shields.io/badge/version-4.40.3-C8A96E?style=for-the-badge&labelColor=0D0D0D" alt="Version">
   <img src="https://img.shields.io/badge/node-24-339933?style=for-the-badge&logo=node.js&labelColor=0D0D0D" alt="Node.js">
   <img src="https://img.shields.io/badge/PostgreSQL-%3E%3D14-4169E1?style=for-the-badge&logo=postgresql&labelColor=0D0D0D&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/tests-2120-27ae60?style=for-the-badge&labelColor=0D0D0D" alt="Tests">
   <img src="https://img.shields.io/badge/licence-All%20Rights%20Reserved-C0392B?style=for-the-badge&labelColor=0D0D0D" alt="Licence">
 </p>
 
@@ -63,9 +62,9 @@ vol_histoire/
 │   │   ├── observability.js       Request tracing + metrics
 │   │   └── serveHtml.js           Cache busting assets + injection CSP nonce
 │   ├── routes/
-│   │   ├── auth.js                Register, login (lockout par compte), refresh, logout
-│   │   ├── users.js               CRUD utilisateurs + admin (revocation sessions)
-│   │   ├── airplanes.js           CRUD avions + recherche FTS + referentiels
+│   │   ├── auth/                  Register, login (lockout par compte), refresh, logout, codes email
+│   │   ├── users/                 CRUD utilisateurs + admin (revocation sessions)
+│   │   ├── airplanes/             CRUD avions + recherche FTS + referentiels
 │   │   ├── favorites.js           Favoris
 │   │   ├── contact.js             Formulaire contact (hCaptcha)
 │   │   ├── details-ssr.js         SSR + 301 canonicalisation URL
@@ -76,7 +75,7 @@ vol_histoire/
 │   │   └── sitemap.js             Sitemap XML (cache Redis 24h)
 │   ├── repositories/              Requetes SQL par domaine (pool en parametre, lignes en retour)
 │   ├── utils/
-│   │   ├── airplane-fields.js     Table unique des 52 champs d'un appareil (INSERT/UPDATE)
+│   │   ├── airplane-fields.js     Table unique des champs d'un appareil (INSERT/UPDATE)
 │   │   └── ssr-head.js            Meta, JSON-LD et en-tetes communs du SSR
 │   ├── __tests__/
 │   │   ├── integration/           Suite sur vraie base PostgreSQL (IT_DATABASE_URL, base *_it)
@@ -87,7 +86,7 @@ vol_histoire/
 │   │   ├── mailer / logger / cache Tests des gabarits d'email, du logger, du cache
 │   │   └── load.test.js           Tests de charge (autocannon)
 │   └── db_backup/
-│       ├── db.sql                 Schema complet (19 tables + triggers)
+│       ├── db.sql                 Schema complet (22 tables + triggers)
 │       └── *.sql                  983 fichiers avions (INSERT + enrichissement complet)
 │
 ├── frontend/                      Vanilla HTML / CSS / JS (pas de framework)
@@ -101,7 +100,7 @@ vol_histoire/
 │   │   └── [page].css + .min.css  Sources + bundles page-specifiques
 │   ├── fonts/                     DM Sans + Barlow Condensed (woff2 self-hosted)
 │   ├── js/
-│   │   ├── icons.js               Dictionnaire SVG local (159 icones FA)
+│   │   ├── icons.js               Dictionnaire SVG local (162 icones FA)
 │   │   ├── utils.js               escapeHtml, showToast, safeSetHTML (DOMPurify)
 │   │   ├── nav.js                 Navigation partagee
 │   │   ├── auth.js                Module auth (tokens memoire, refresh, multi-tab)
@@ -133,10 +132,10 @@ vol_histoire/
 │   │   └── [page].js              Point d'entree court par page
 │   ├── locales/                   fr.json, en.json (parite 100%)
 │   ├── partials/                  header.html, footer.html (inclus par serveHtml au demarrage)
-│   ├── __tests__/                 72 suites Jest + jsdom (couverture mesuree sur tout js/**)
-│   └── *.html                     19 pages
+│   ├── __tests__/                 Suites Jest + jsdom (couverture mesuree sur tout js/**)
+│   └── *.html                     15 pages
 │
-├── e2e/                           Tests Playwright (21 specs)
+├── e2e/                           Tests Playwright
 │   ├── tests/
 │   │   ├── auth-flow.spec.js      Register, login, favoris, logout
 │   │   ├── admin-crud.spec.js     CRUD avions (admin)
@@ -166,7 +165,7 @@ vol_histoire/
 
 ## Base de donnees
 
-**19 tables** PostgreSQL avec relations many-to-many, audit trail (`created_at`, `updated_at`), triggers automatiques, colonne `tsvector` generee pour la recherche full-text :
+**22 tables** PostgreSQL avec relations many-to-many, audit trail (`created_at`, `updated_at`), triggers automatiques, colonne `tsvector` generee pour la recherche full-text :
 
 ```
 roles ──────────┐
@@ -185,7 +184,7 @@ users ─── favorites ───┐
   └── email_tokens (codes : verification, reset, email ; essais, TTL)
 ```
 
-La table `airplanes` contient 61 colonnes incluant les strates d'enrichissement, et
+La table `airplanes` regroupe l'identite de l'appareil, les strates d'enrichissement, et
 15 contraintes `CHECK` de coherence (ordre chronologique, plages de valeurs,
 `mtow >= empty_weight`, pas d'auto-reference predecesseur/successeur/rival) :
 
@@ -225,7 +224,7 @@ Le schema et les donnees (y compris l'enrichissement complet) sont distribues da
 ```bash
 createdb vol_histoire
 
-# 1. Schema complet (19 tables, triggers, index, FTS)
+# 1. Schema complet (22 tables, triggers, index, FTS)
 psql -U vol_user -d vol_histoire -f backend/db_backup/db.sql
 
 # 2. Importer les 983 avions (chaque fichier contient INSERT + enrichissement)
@@ -291,11 +290,12 @@ La documentation API Swagger est sur `http://localhost:3000/api/docs` (mode dev 
 
 ## Tests
 
-Le projet dispose de **1 186 tests backend**, **2 046 tests frontend** et **23 specs E2E** (153 scénarios) :
+Le nombre exact de tests n'est pas recopie ici : il change a chaque PR, la CI affiche le vrai
+(`npm run check:release` refuse un total ecrit a la main et recompte les autres chiffres de ce fichier).
 
 ```bash
-# Backend — 1 081 tests (routes, validators, SSR, mailer, logger…) ; la suite
-# d'integration (105 tests sur vraie base) est sautee sans IT_DATABASE_URL
+# Backend — routes, validators, SSR, mailer, logger… ; la suite d'integration
+# (vraie base) est sautee sans IT_DATABASE_URL
 cd backend && npm test
 
 # Backend — suite d'integration sur vraie base (nom de base obligatoirement en *_it)
@@ -310,19 +310,19 @@ npm run test:load
 # Frontend — tests unitaires et DOM (jsdom) de tout js/**
 cd frontend && npx jest --coverage
 
-# E2E — Playwright (23 specs ; serveur sur le port 3000, NODE_ENV=test)
+# E2E — Playwright (Chromium, et WebKit sur les parcours essentiels ; serveur sur le port 3000, NODE_ENV=test)
 cd e2e && npx playwright test
 ```
 
-| Suite | Tests | Outil |
-|-------|-------|-------|
-| Backend (routes, unitaires) | 940 | Jest + Supertest |
-| Backend integration (vraie base) | 90 | Jest + PostgreSQL |
-| Backend charge | inclus | autocannon |
-| Frontend unit + DOM | 1 518 | Jest + jsdom |
-| E2E | 136 scenarios (21 specs) | Playwright |
+| Suite | Outil |
+|-------|-------|
+| Backend (routes, unitaires) | Jest + Supertest |
+| Backend integration (vraie base) | Jest + PostgreSQL |
+| Backend charge | autocannon |
+| Frontend unit + DOM | Jest + jsdom |
+| E2E | Playwright (Chromium et WebKit) |
 
-Couverture : backend 96,0 % des lignes (seuil 80), frontend 99,8 % des lignes et 90,0 % des branches sur tout `js/**` (seuils globaux 95/85/95/95 ; plancher par fichier : 80 % des lignes, instructions et fonctions, 60 % des branches).
+Seuils de couverture bloquants : backend 80 % ; frontend, sur tout `js/**`, 95/85/95/95 au global et par fichier 80 % des lignes, instructions et fonctions, 60 % des branches.
 
 ---
 
@@ -404,7 +404,7 @@ Puis faire un revert sur `main`, sinon le prochain push redéploie la version fa
 | **Mots de passe** | bcryptjs cost 12, validation 8-128 chars, 1 maj/min/chiffre |
 | **Email** | Verification obligatoire par **code a 6 chiffres** saisi sur /login (inscription, mot de passe oublie) ou dans les reglages (changement d'adresse) : usage unique, valable 30 min (activation, changement d'adresse) ou 15 min (reinitialisation), 5 essais par code, stocke en empreinte HMAC-SHA256 liee au compte ; 3 envois / 15 min |
 | **Captcha** | hCaptcha invisible sur register, forgot-password, contact |
-| **XSS** | escapeHtml() partout, DOMPurify 3.x pour injection HTML, safeSetHTML() wrapper |
+| **XSS** | Gabarits `VH.html` (echappement automatique) et escapeHtml(), DOMPurify 3.x pour injection HTML, safeSetHTML() wrapper |
 | **Headers** | CSP nonce (style-src-attr 'none'), HSTS (1 an + preload), COOP same-origin, CORP same-site, X-Frame-Options DENY, Permissions-Policy |
 | **Rate limiting** | Par route, fenetre de 15 min : inscription 10, connexion 20, rafraichissement 30, envoi d'email (verification, mot de passe oublie) 3, saisie d'un code 15, contact 5, export des donnees 10, global 200 + Redis fallback memoire |
 | **SQL** | Requetes parametrees, transactions atomiques, whitelist sort |
@@ -449,7 +449,7 @@ Puis faire un revert sur `main`, sinon le prochain push redéploie la version fa
 | **Sanitization** | DOMPurify 3.2.x (SRI sur vendor), parser Markdown safe maison |
 | **CI/CD** | GitHub Actions |
 | **Typographie** | DM Sans + Barlow Condensed (woff2 self-hosted) |
-| **Icones** | 159 icones Font Awesome self-hosted (script `build-icons.py`) |
+| **Icones** | 162 icones Font Awesome self-hosted (script `build-icons.py`) |
 | **Images** | 983 appareils en tri-format AVIF + WebP + JPG, servis via `<picture>` (pas de CDN tiers) |
 
 ---

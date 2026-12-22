@@ -40,7 +40,7 @@ INSERT INTO airplanes (
     '1982-01-01',
     '1989-05-28',
     '1994-01-01',
-    1275.0,
+    1911.0,
     1100.0,
     (SELECT id FROM manufacturer WHERE code = 'AIDC'),
     (SELECT id FROM generation WHERE generation = 4),

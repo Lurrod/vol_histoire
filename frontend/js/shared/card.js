@@ -27,48 +27,45 @@
    * (« Comparer ») reste contenu dans le nom accessible (WCAG 2.5.3).
    * hangar/compare.js la trouve déjà posée et se contente de la cocher. */
   function compareCheckHtml(aircraft) {
-    const esc = window.escapeHtml;
     const id = Number(aircraft.id);
     const name = aircraft.name || '';
     const label = tr('hangar.compare_label', 'Comparer');
     const named = tr('hangar.compare_label_named', `${label} ${name}`, { name });
-    return `<label class="compare-check"><input type="checkbox" data-compare-id="${id}" aria-label="${esc(named)}"><span>${esc(label)}</span></label>`;
+    return VH.html`<label class="compare-check"><input type="checkbox" data-compare-id="${id}" aria-label="${named}"><span>${label}</span></label>`;
   }
 
-  /* options:
+  /* Renvoie un fragment VH.html. options :
    *   - removeBtn: true  → affiche un bouton "retirer des favoris" (page favorites)
-   *   - footerHtml: string → HTML injecté en bas de la carte (ex: date de favori)
+   *   - footerHtml: fragment VH.html posé en bas de la carte (ex: date de favori)
    *   - showDescription: bool (default true) → masque la description courte
    *   - compare: true → pose la case « Comparer <nom> » (hangar)
    */
   function renderAircraftCard(aircraft, options = {}) {
-    const esc = window.escapeHtml;
     const alpha = VH.shared.ALPHA3_TO_ALPHA2;
     const noDesc = tr('details.no_desc_available', '');
     // Poubelle partagée (shared/confirm-action.js) plutôt qu'une icône Font
     // Awesome : couvercle, cuve et coche sont trois tracés animés séparément.
-    const removeLabel = esc(tr('details.remove_favorite', 'Retirer'));
+    const removeLabel = tr('details.remove_favorite', 'Retirer');
     const removeBtn = options.removeBtn
-      ? `<button type="button" class="favorite-remove" data-airplane-id="${aircraft.id}" title="${removeLabel}" aria-label="${removeLabel}" aria-keyshortcuts="Delete Backspace">` +
-        window.VH.confirmAction.binMarkup('fav-bin') + '</button>'
+      ? VH.html`<button type="button" class="favorite-remove" data-airplane-id="${aircraft.id}" title="${removeLabel}" aria-label="${removeLabel}" aria-keyshortcuts="Delete Backspace">${VH.confirmAction.binMarkup('fav-bin')}</button>`
       : '';
     const footer = options.footerHtml || '';
     const description = options.showDescription === false
       ? ''
-      : `<p class="aircraft-description">${esc(aircraft.little_description) || noDesc}</p>`;
+      : VH.html`<p class="aircraft-description">${aircraft.little_description || noDesc}</p>`;
     const yearLine = aircraft.date_operationel
-      ? `<div class="spec-item"><i class="fas fa-calendar"></i><span>${window.VH.calendarDate.year(aircraft.date_operationel)}</span></div>`
+      ? VH.html`<div class="spec-item"><i class="fas fa-calendar"></i><span>${window.VH.calendarDate.year(aircraft.date_operationel)}</span></div>`
       : '';
     const speedLine = aircraft.max_speed
-      ? `<div class="spec-item"><i class="fas fa-gauge-high"></i><span>${esc(aircraft.max_speed)} km/h</span></div>`
+      ? VH.html`<div class="spec-item"><i class="fas fa-gauge-high"></i><span>${aircraft.max_speed} km/h</span></div>`
       : '';
     const flag = (aircraft.country_code && alpha[aircraft.country_code])
-      ? `<img class="country-flag" src="/assets/flags/${alpha[aircraft.country_code]}.png" alt="${esc(aircraft.country_name)}" width="24" height="18" loading="lazy">`
+      ? VH.html`<img class="country-flag" src="/assets/flags/${alpha[aircraft.country_code]}.png" alt="${aircraft.country_name}" width="24" height="18" loading="lazy">`
       : '';
     const genBadge = aircraft.generation
-      ? `<span class="aircraft-badge generation">${esc(aircraft.generation)}e Gén</span>` : '';
+      ? VH.html`<span class="aircraft-badge generation">${aircraft.generation}e Gén</span>` : '';
     const typeBadge = aircraft.type_name
-      ? `<span class="aircraft-badge type">${esc(aircraft.type_name)}</span>` : '';
+      ? VH.html`<span class="aircraft-badge type">${aircraft.type_name}</span>` : '';
     const compare = options.compare ? compareCheckHtml(aircraft) : '';
 
     const lang = (window.i18n && i18n.currentLang === 'en') ? 'en' : 'fr';
@@ -83,7 +80,7 @@
       sizes: '(max-width: 40em) 92vw, (max-width: 64em) 45vw, 400px',
     });
     const href = buildDetailsPath(aircraft.id, aircraft.name);
-    return `
+    return VH.html`
       <article class="aircraft-card" data-id="${Number(aircraft.id)}" data-morph-id="${Number(aircraft.id)}">
         ${removeBtn}
         <div class="aircraft-image" data-morph="photo">
@@ -96,7 +93,7 @@
           <div class="aircraft-header">
             <div class="aircraft-title">
               <div class="aircraft-name-row">
-                <h3><a class="aircraft-card-link" href="${esc(href)}">${esc(aircraft.name)}</a></h3>
+                <h3><a class="aircraft-card-link" href="${href}">${aircraft.name}</a></h3>
                 ${flag}
               </div>
             </div>

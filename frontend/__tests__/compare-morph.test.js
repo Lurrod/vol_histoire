@@ -58,8 +58,8 @@ function baseVH() {
   window.VH = {
     shared: {
       picture: {
-        pictureHtml: (src, o) => `<img class="pic" src="${src}" alt="${o.alt}">`,
-        thumbHtml: (src) => `<img class="thumb" src="${src}" alt="">`,
+        pictureHtml: (src, o) => window.VH.html`<img class="pic" src="${src}" alt="${o.alt}">`,
+        thumbHtml: (src) => window.VH.html`<img class="thumb" src="${src}" alt="">`,
       },
     },
   };

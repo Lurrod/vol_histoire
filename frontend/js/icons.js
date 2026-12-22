@@ -167,11 +167,27 @@
     "youtube": ["0 0 576 512", "M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"],
   };
 
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+
   function svg(name) {
     var d = ICONS[name];
     if (!d) return null;
     return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + d[0] +
       '" fill="currentColor" aria-hidden="true"><path d="' + d[1] + '"/></svg>';
+  }
+
+  // Même icône en nœud. Ce fichier ne dépend pas d'app.min.js (VH.html).
+  function svgNode(name) {
+    var d = ICONS[name];
+    if (!d) return null;
+    var node = document.createElementNS(SVG_NS, 'svg');
+    node.setAttribute('viewBox', d[0]);
+    node.setAttribute('fill', 'currentColor');
+    node.setAttribute('aria-hidden', 'true');
+    var path = document.createElementNS(SVG_NS, 'path');
+    path.setAttribute('d', d[1]);
+    node.appendChild(path);
+    return node;
   }
 
   function pickIconName(el) {
@@ -206,11 +222,8 @@
       if (el.dataset && el.dataset.iconSwapped) continue;
       var name = pickIconName(el);
       if (!name) continue;
-      var markup = svg(name);
-      if (!markup) continue;
-      var wrap = document.createElement('span');
-      wrap.innerHTML = markup;
-      var node = wrap.firstChild;
+      var node = svgNode(name);
+      if (!node) continue;
 
       // Classes : 'icon icon-<name>' + toutes les classes non-FA héritées du <i>
       var classes = ['icon', 'icon-' + name];

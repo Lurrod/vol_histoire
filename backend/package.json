@@ -1,6 +1,6 @@
 {
   "name": "Vol d'histoire",
-  "version": "4.40.2",
+  "version": "4.40.3",
   "main": "server.js",
   "engines": {
     "node": ">=24 <25"

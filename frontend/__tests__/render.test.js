@@ -20,6 +20,7 @@ global.i18n = {
 global.escapeHtml = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
+global.safeSetHTML = (el, html) => { el.innerHTML = html; };
 window.VH = { details: { data: { slugify: () => 'x', updateSeoMeta: () => {} } } };
 
 const render = require('../js/details/render');
@@ -251,7 +252,7 @@ describe('renderHeroImage() — element LCP (PERF-005)', () => {
     const img = document.getElementById('hero-image');
     expect(img.loading).not.toBe('lazy');
     expect(img.getAttribute('fetchpriority')).toBe('high');
-    expect(img.getAttribute('src')).toBe('/assets/airplanes/rafale.jpg');
+    expect(img.getAttribute('src')).toBe('/assets/airplanes/rafale.jpg?v=1');
   });
 
   test('sans image : placeholder SVG localise', () => {

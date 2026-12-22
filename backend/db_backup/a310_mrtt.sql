@@ -40,7 +40,7 @@ INSERT INTO airplanes (
     '1996-01-01',
     NULL,
     '2004-10-01',
-    978,
+    900,
     13000,
     (SELECT id FROM manufacturer WHERE code = 'ADS'),
     (SELECT id FROM generation WHERE generation = 4),

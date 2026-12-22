@@ -68,11 +68,6 @@
     return steps.filter(function (s) { return !s.target || document.querySelector(s.target); });
   }
 
-  // Signe Livre-delta (frontend/assets/logo) : deux pages qui s'ouvrent.
-  var SIGN = '<svg class="ob-sign" viewBox="0 0 128 128" aria-hidden="true" focusable="false">' +
-    '<path class="ob-sign-page ob-sign-left" d="M61.5 16 L6 100 Q36 91 61.5 104 Z"/>' +
-    '<path class="ob-sign-page ob-sign-right" d="M66.5 16 L122 100 Q92 91 66.5 104 Z"/></svg>';
-
   function createTour() {
     var userName = '';
     try {
@@ -96,7 +91,11 @@
     root.innerHTML =
       '<div class="ob-spot" aria-hidden="true"></div>' +
       '<div class="ob-card">' +
-        '<div class="ob-head">' + SIGN +
+        '<div class="ob-head">' +
+          // Signe Livre-delta (frontend/assets/logo) : deux pages qui s'ouvrent.
+          '<svg class="ob-sign" viewBox="0 0 128 128" aria-hidden="true" focusable="false">' +
+            '<path class="ob-sign-page ob-sign-left" d="M61.5 16 L6 100 Q36 91 61.5 104 Z"/>' +
+            '<path class="ob-sign-page ob-sign-right" d="M66.5 16 L122 100 Q92 91 66.5 104 Z"/></svg>' +
           '<p class="ob-count" aria-live="polite"></p>' +
           '<button type="button" class="ob-btn ob-skip"></button>' +
         '</div>' +
@@ -124,7 +123,7 @@
     var prevBtn = root.querySelector('.ob-prev');
     var nextBtn = root.querySelector('.ob-next');
 
-    dots.innerHTML = steps.map(function () { return '<li class="ob-dot"></li>'; }).join('');
+    dots.innerHTML = VH.html`${steps.map(function () { return VH.html`<li class="ob-dot"></li>`; })}`;
     skipBtn.textContent = t('onboarding.skip', 'Passer');
     prevBtn.textContent = t('onboarding.prev', 'Précédent');
 

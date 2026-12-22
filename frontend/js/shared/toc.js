@@ -58,18 +58,21 @@
     nav.className = 'toc';
     nav.setAttribute('aria-labelledby', id + '-title');
     nav.innerHTML =
-      '<button type="button" class="toc-toggle" aria-expanded="false" aria-controls="' + id + '-list">' +
+      '<button type="button" class="toc-toggle" aria-expanded="false">' +
         '<span class="toc-toggle-title"></span><span class="toc-toggle-current"></span>' +
         '<i class="fas fa-chevron-down" aria-hidden="true"></i>' +
       '</button>' +
       '<div class="toc-panel">' +
-        '<p class="toc-title" id="' + id + '-title"></p>' +
+        '<p class="toc-title"></p>' +
         '<div class="toc-track">' +
           '<span class="toc-rail toc-rail--hover" aria-hidden="true"></span>' +
           '<span class="toc-rail toc-rail--active" aria-hidden="true"></span>' +
-          '<ol class="toc-list" id="' + id + '-list"></ol>' +
+          '<ol class="toc-list"></ol>' +
         '</div>' +
       '</div>';
+    nav.querySelector('.toc-toggle').setAttribute('aria-controls', id + '-list');
+    nav.querySelector('.toc-title').id = id + '-title';
+    nav.querySelector('.toc-list').id = id + '-list';
     host.parentNode.insertBefore(nav, host);
     host.parentNode.classList.add('has-toc');
     return nav;

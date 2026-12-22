@@ -293,6 +293,22 @@ describe('VH.login.ui', () => {
     expect(toasts).toContainEqual(['error', 't:login.server_error']);
   });
 
+  test('renvoi refusé (429) : message du serveur, bouton rendu, pas d\'étape « code »', async () => {
+    const login = loadModules();
+    const ctx = login.state.createContext(document);
+    login.ui.showEmailNotVerifiedNotice(ctx, 'a@x.fr');
+    const btn = document.getElementById('resend-verify-btn');
+    auth.fetchWithTimeout.mockResolvedValueOnce(jsonResponse(429, { message: 'Patientez une minute' }));
+    await login.ui.resendVerification(btn, 'a@x.fr', ctx);
+    expect(toasts).toEqual([['error', 'Patientez une minute']]);
+    expect(btn.disabled).toBe(false);
+    expect(ctx.state.flow).toBeNull();
+
+    auth.fetchWithTimeout.mockResolvedValueOnce(jsonResponse(400, {}));
+    await login.ui.resendVerification(btn, 'a@x.fr', ctx);
+    expect(toasts.at(-1)).toEqual(['error', 't:login.server_error']);
+  });
+
   test('renvoi du lien : l\'adresse part telle quelle, pas échappée pour le HTML', async () => {
     const login = loadModules();
     const ctx = login.state.createContext(document);

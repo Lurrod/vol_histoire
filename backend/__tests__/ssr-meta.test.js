@@ -9,6 +9,7 @@ const {
   DEFAULT_OG_IMAGE, PUBLISHER_LOGO,
 } = require('../utils/ssr-head');
 const details = require('../routes/details-ssr');
+const { photoSources } = require('../utils/photo-url');
 const conflicts = require('../routes/conflicts-ssr');
 const { findAircraftForSsr } = require('../repositories/ssr-details');
 const { listEngagedWars } = require('../repositories/ssr-conflicts');
@@ -143,17 +144,21 @@ describe('details-ssr — construction', () => {
     created_at: '2026-01-02T00:00:00Z', updated_at: '2026-03-04T00:00:00Z',
   };
 
-  test('buildHeroSources : sources versionnées pour un asset local, null sinon', () => {
-    expect(details.buildHeroSources('/assets/airplanes/rafale.jpg', '4.14.0')).toEqual({
-      avif: '/assets/airplanes/rafale.avif?v=4.14.0',
-      webp: '/assets/airplanes/rafale.webp?v=4.14.0',
-      img: '/assets/airplanes/rafale.jpg?v=4.14.0',
+  test('photoSources : ?v= propre à la photo (1, ou empreinte si remplacée), null hors du site', () => {
+    expect(photoSources('/assets/airplanes/rafale.jpg', {})).toEqual({
+      avif: '/assets/airplanes/rafale.avif?v=1',
+      avifMedium: '/assets/airplanes/m800/rafale.avif?v=1',
+      webp: '/assets/airplanes/rafale.webp?v=1',
+      img: '/assets/airplanes/rafale.jpg?v=1',
+      thumbAvif: '/assets/airplanes/thumbs/rafale.avif?v=1',
+      thumbWebp: '/assets/airplanes/thumbs/rafale.webp?v=1',
     });
-    expect(details.buildHeroSources('https://cdn.example.com/a.jpg', '1')).toBeNull();
+    expect(photoSources('/assets/airplanes/rafale.jpg', { rafale: '3fa94c1b' }).avif).toBe('/assets/airplanes/rafale.avif?v=3fa94c1b');
+    expect(photoSources('https://cdn.example.com/a.jpg')).toBeNull();
   });
 
   test('buildDetailsMeta en anglais : description EN, og:image absolue non versionnée', () => {
-    const meta = details.buildDetailsMeta(aircraft, 'en', '4.14.0');
+    const meta = details.buildDetailsMeta(aircraft, 'en');
     expect(meta.title).toBe("Rafale — Multirole, France (2001) | Vol d'Histoire");
     expect(meta.description).toBe('French omnirole fighter. Specifications, armament, production and history of the Rafale.');
     expect(meta.canonical).toBe('https://vol-histoire.titouan-borde.com/details/rafale-42?lang=en');
@@ -162,7 +167,7 @@ describe('details-ssr — construction', () => {
   });
 
   test('buildDetailsMeta : repli EN générique si la description anglaise manque', () => {
-    const meta = details.buildDetailsMeta({ id: 1, name: 'X-1' }, 'en', '1');
+    const meta = details.buildDetailsMeta({ id: 1, name: 'X-1' }, 'en');
     expect(meta.description).toBe('Specifications, armament, production and history of the X-1.');
     expect(meta.ogImage).toBe(DEFAULT_OG_IMAGE);
   });
@@ -173,10 +178,10 @@ describe('details-ssr — construction', () => {
       type_name: 'Bombardier', type_name_en: 'Bomber', country_name: 'Royaume-Uni', country_name_en: 'United Kingdom',
       date_operationel: '1958-04-01',
     };
-    const fr = details.buildDetailsMeta(victor, 'fr', '1');
+    const fr = details.buildDetailsMeta(victor, 'fr');
     expect(fr.title).toBe("Handley Page Victor — Bombardier, Royaume-Uni | Vol d'Histoire");
     expect(fr.title).not.toMatch(/Chasseur|génération|1e /);
-    const en = details.buildDetailsMeta(victor, 'en', '1');
+    const en = details.buildDetailsMeta(victor, 'en');
     expect(en.title).toBe("Handley Page Victor — Bomber, United Kingdom | Vol d'Histoire");
     expect(en.title).not.toMatch(/fighter|th gen/);
     expect(fr.ogImageAlt).toBe('Handley Page Victor — Bombardier — Royaume-Uni');
@@ -188,14 +193,14 @@ describe('details-ssr — construction', () => {
       date_operationel: '2016-01-01',
       complete_name: 'Lockheed Martin F-35A/B Lightning II (Aeronautica Militare / Marina Militare)',
     };
-    expect(details.buildDetailsMeta(f35, 'fr', '1').title)
+    expect(details.buildDetailsMeta(f35, 'fr').title)
       .toBe("F-35 Lightning II Italien — Multirôle, Italie | Vol d'Histoire");
     const huge = { id: 1, name: 'Un nom d\'appareil vraiment très long qui dépasse seul la limite', type_name: 'Transport' };
-    expect(details.buildDetailsMeta(huge, 'fr', '1').title).toBe(`${huge.name} | Vol d'Histoire`);
+    expect(details.buildDetailsMeta(huge, 'fr').title).toBe(`${huge.name} | Vol d'Histoire`);
     // Sans mise en service : année du premier vol ; sans type : le pays.
     const proto = { id: 2, name: 'X-1', type_name: 'Recherche', date_first_fly: '1946-01-19' };
-    expect(details.buildDetailsMeta(proto, 'fr', '1').title).toBe("X-1 — Recherche (1946) | Vol d'Histoire");
-    expect(details.buildDetailsMeta({ id: 3, name: 'Y', country_name: 'France' }, 'fr', '1').title)
+    expect(details.buildDetailsMeta(proto, 'fr').title).toBe("X-1 — Recherche (1946) | Vol d'Histoire");
+    expect(details.buildDetailsMeta({ id: 3, name: 'Y', country_name: 'France' }, 'fr').title)
       .toBe("Y — France | Vol d'Histoire");
   });
 
@@ -204,7 +209,7 @@ describe('details-ssr — construction', () => {
       id: 31, name: 'SR-71 Blackbird', little_description: 'Avion de reconnaissance stratégique',
       description: '## Genèse\nProgramme top-secret développé par le **Skunk Works** de Lockheed.',
     };
-    expect(details.buildDetailsMeta(sr71, 'fr', '1').description)
+    expect(details.buildDetailsMeta(sr71, 'fr').description)
       .toBe('Avion de reconnaissance stratégique. Programme top-secret développé par le Skunk Works de Lockheed.');
   });
 
@@ -213,7 +218,7 @@ describe('details-ssr — construction', () => {
     const evil = {
       ...aircraft, name: `Proto $${tick} fin`, complete_name: 'Proto $\' fin', little_description: 'A $& B',
     };
-    const html = details.renderHtml(TEMPLATE, evil, 'fr', '1');
+    const html = details.renderHtml(TEMPLATE, evil, 'fr');
     const title = /<title>([^<]*)<\/title>/.exec(html)[1];
     expect(title.startsWith(`Proto $${tick} fin — Multirôle`)).toBe(true);
     expect(html.match(/<html/g)).toHaveLength(1);
@@ -223,7 +228,7 @@ describe('details-ssr — construction', () => {
   });
 
   test('HTML-003 / HTML-004 : un Article dont l\'objet est le Vehicle, logo éditeur carré', () => {
-    const meta = details.buildDetailsMeta(aircraft, 'fr', '1');
+    const meta = details.buildDetailsMeta(aircraft, 'fr');
     const article = details.buildArticleLd(aircraft, meta);
     expect(article['@type']).toBe('Article');
     expect(article.publisher.logo.url).toBe(PUBLISHER_LOGO);
@@ -233,7 +238,7 @@ describe('details-ssr — construction', () => {
     expect(article.about.vehicleConfiguration).toBe('Multirôle');
     expect(article.datePublished).toBe('2026-01-02');
     expect(article.url).toBe('https://vol-histoire.titouan-borde.com/details/rafale-42');
-    const metaEn = details.buildDetailsMeta(aircraft, 'en', '1');
+    const metaEn = details.buildDetailsMeta(aircraft, 'en');
     const articleEn = details.buildArticleLd(aircraft, metaEn);
     expect(articleEn.url).toBe('https://vol-histoire.titouan-borde.com/details/rafale-42?lang=en');
     expect(articleEn.about.url).toBe(articleEn.url);
@@ -245,14 +250,14 @@ describe('details-ssr — construction', () => {
   });
 
   test('renderHtml : deux blocs JSON-LD (Article, BreadcrumbList) aux id partagés avec le client', () => {
-    const html = details.renderHtml(TEMPLATE, aircraft, 'fr', '4.14.0');
+    const html = details.renderHtml(TEMPLATE, aircraft, 'fr');
     expect(jsonLdTypes(html)).toEqual(['Article', 'BreadcrumbList']);
     expect(html).toContain('id="jsonld-article"');
     expect(html).toContain('id="jsonld-breadcrumb"');
-    expect(html).toContain('<link rel="preload" as="image" href="/assets/airplanes/rafale.avif?v=4.14.0" type="image/avif" fetchpriority="high">');
-    expect(html).toContain('<img id="hero-image" src="/assets/airplanes/rafale.jpg?v=4.14.0"');
+    expect(html).toContain('<link rel="preload" as="image" href="/assets/airplanes/rafale.avif?v=1" type="image/avif" fetchpriority="high">');
+    expect(html).toContain('<img id="hero-image" src="/assets/airplanes/rafale.jpg?v=1"');
     expect(html).toContain('<h1 id="aircraft-name">Rafale</h1>');
-    expect(details.renderHtml('', aircraft, 'fr', '1')).toBeNull();
+    expect(details.renderHtml('', aircraft, 'fr')).toBeNull();
   });
 });
 

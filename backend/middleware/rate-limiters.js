@@ -1,5 +1,9 @@
 'use strict';
+const crypto = require('crypto');
 const { rateLimit, ipKeyGenerator } = require('express-rate-limit');
+
+const MINUTE_MS = 60 * 1000;
+const DAY_MS = 24 * 60 * MINUTE_MS;
 
 // -----------------------------------------------------------------------------
 // Rate-limiter (express-rate-limit)
@@ -35,27 +39,76 @@ const LIMITER_DEFS = [
   // plafond par compte, un compte pouvait faire envoyer ~200 mails par IP et
   // par quart d'heure à des inconnus. Réussites comprises, par compte.
   { key: 'emailChange', max: 3, msg: "Trop de demandes de changement d'adresse, réessayez dans 15 minutes.", perUser: true, appliesTo: isSelfEmailChange },
+  // Plafonds par DESTINATAIRE (SEC-001) : les limites ci-dessus portent sur
+  // l'IP ou le compte ; depuis plusieurs IP, on pouvait inonder une boîte et
+  // annuler sans cesse le code en cours de son titulaire. Un envoi par minute
+  // et cinq par jour, par adresse et par usage. La clé est l'adresse demandée,
+  // que le compte existe ou non : un 429 n'apprend rien sur les inscrits.
+  ...recipientDefs('activationMail'),
+  ...recipientDefs('resetMail'),
+  ...recipientDefs('emailChangeMail', isSelfEmailChange),
 ];
 
-/** Demande du titulaire portant une nouvelle adresse (PUT /users/:id). */
-function isSelfEmailChange(req) {
-  const email = req.body && req.body.email;
-  return typeof email === 'string' && email.trim() !== ''
-    && req.user != null && String(req.user.id) === String(req.params.id);
+/** Les deux plafonds d'un usage : `<usage>Minute` et `<usage>Day`. */
+function recipientDefs(usage, appliesTo = hasEmail) {
+  return [
+    { key: `${usage}Minute`, max: 1, windowMs: MINUTE_MS, perRecipient: true, appliesTo,
+      msg: 'Un message vient déjà d\'être envoyé à cette adresse. Patientez une minute avant d\'en demander un autre.' },
+    { key: `${usage}Day`, max: 5, windowMs: DAY_MS, perRecipient: true, appliesTo,
+      msg: 'Trop de messages envoyés à cette adresse aujourd\'hui. Réessayez demain ou écrivez-nous.' },
+  ];
 }
 
-function buildLimiter({ max, msg, perUser = false, failuresOnly = false, appliesTo = null }, store) {
+/** Adresse demandée, normalisée comme dans les routes ; '' si absente. */
+function recipientOf(req) {
+  const email = req.body && req.body.email;
+  return typeof email === 'string' ? email.trim().toLowerCase() : '';
+}
+
+function hasEmail(req) {
+  return recipientOf(req) !== '';
+}
+
+/**
+ * Clé d'un destinataire : empreinte, pour ne pas ranger d'adresse dans Redis.
+ * nom+1@… et nom+2@… arrivent dans la même boîte : une seule clé.
+ */
+function recipientKey(req) {
+  const mailbox = recipientOf(req).replace(/\+[^@]*(?=@)/, '');
+  return `mail:${crypto.createHash('sha256').update(mailbox).digest('hex')}`;
+}
+
+/**
+ * Demande du titulaire portant une nouvelle adresse (PUT /users/:id).
+ * L'adresse actuelle (portée par le jeton) renvoyée telle quelle n'envoie
+ * aucun message : elle ne compte pas.
+ */
+function isSelfEmailChange(req) {
+  const email = recipientOf(req);
+  return email !== '' && req.user != null && String(req.user.id) === String(req.params.id)
+    && email !== String(req.user.email || '').toLowerCase();
+}
+
+function clientKey(req, perUser) {
+  // ipKeyGenerator normalise les IPv6 (sinon v8 bloque au boot : ERR_ERL_KEY_GEN_IPV6).
+  return perUser && req.user && req.user.id != null ? `user:${req.user.id}` : ipKeyGenerator(req.ip);
+}
+
+function buildLimiter({
+  max, msg, windowMs = 15 * MINUTE_MS, perUser = false, perRecipient = false, failuresOnly = false, appliesTo = null,
+}, store) {
   return rateLimit({
-    windowMs: 15 * 60 * 1000,
+    windowMs,
     // v8 a renommé `max` → `limit` ; on garde un alias pour la lisibilité.
     limit: max,
     message: { message: msg },
     standardHeaders: true,
     legacyHeaders: false,
-    // ipKeyGenerator normalise les IPv6 (sinon v8 bloque au boot : ERR_ERL_KEY_GEN_IPV6).
-    keyGenerator: (req) => (perUser && req.user && req.user.id != null
-      ? `user:${req.user.id}`
-      : ipKeyGenerator(req.ip)),
+    keyGenerator: (req) => (perRecipient ? recipientKey(req) : clientKey(req, perUser)),
+    // Demande refusée (champ invalide, mot de passe faux) : rien n'est parti,
+    // l'essai est rendu. Pas par skipFailedRequests, qui le rend aussi quand le
+    // client coupe la connexion avant la réponse : le message, lui, part.
+    ...(perRecipient ? { skipSuccessfulRequests: true, requestWasSuccessful: (req, res) => res.statusCode >= 400 } : {}),
     // failuresOnly : seul un refus du mot de passe actuel (403) compte ; une
     // erreur de validation (400), un conflit (409) ou un 404 ne doivent pas
     // bloquer les modifications de profil.

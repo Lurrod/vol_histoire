@@ -87,6 +87,17 @@ grep -n "ERROR\|ERREUR" "$SORTIE/neuve.log" | head -20 || true
 echo "-- erreurs SQL (migration) :"
 grep -n "ERROR\|ERREUR" "$SORTIE/migr.log" | head -20 || true
 
+# Vitesse et Mach de la même fiche doivent s'accorder : Mach 1 vaut 1 062 km/h
+# en altitude et 1 235 au niveau de la mer. Au-delà de 1 300 km/h par Mach, une
+# des deux valeurs est fausse ; entre 1 235 et 1 300, à vérifier.
+echo "-- vitesse / Mach :"
+psql -A -t -d vh_lots_neuve <<'SQL'  # par l'entrée standard : accents abîmés par -c sous Windows
+SELECT CASE WHEN max_speed / mach_max > 1300 THEN '   REFUSÉ : ' ELSE '   à vérifier : ' END
+  || name || ' — ' || max_speed || ' km/h pour Mach ' || mach_max || ' (' || round((max_speed / mach_max)::numeric) || ' km/h par Mach)'
+  FROM airplanes WHERE max_speed / NULLIF(mach_max, 0) > 1235 ORDER BY max_speed / mach_max DESC;
+SQL
+VITESSES=$(psql -A -t -d vh_lots_neuve -c "SELECT count(*) FROM airplanes WHERE max_speed / NULLIF(mach_max, 0) > 1300")
+
 exporter vh_lots_neuve "$SORTIE/neuve.txt"
 exporter vh_lots_migr "$SORTIE/migr.txt"
 echo "-- lignes comparées : $(wc -l <"$SORTIE/neuve.txt")"
@@ -95,4 +106,8 @@ if diff -q "$SORTIE/neuve.txt" "$SORTIE/migr.txt" >/dev/null; then
 else
   echo "ÉCARTS :"
   diff "$SORTIE/neuve.txt" "$SORTIE/migr.txt" | head -40
+fi
+if [ "$VITESSES" -gt 0 ]; then
+  echo "ÉCHEC : $VITESSES fiche(s) avec une vitesse et un Mach incompatibles"
+  exit 1
 fi

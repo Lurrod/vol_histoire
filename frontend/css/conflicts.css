@@ -342,7 +342,7 @@
   display: grid;
   place-items: center;
   height: 100%;
-  color: var(--gold-a40);
+  color: var(--gold-a60);
   font-family: var(--font-display);
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 600;

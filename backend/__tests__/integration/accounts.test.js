@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Intégration SQL — comptes et sessions : routes/auth.js, routes/users.js,
+ * Intégration SQL — comptes et sessions : routes/auth/, routes/users/,
  * routes/favorites.js, middleware/auth.js (refresh tokens, token_version).
  */
 
@@ -613,6 +613,37 @@ describeIt('Intégration SQL — comptes et sessions', () => {
       const missing = await api().put('/api/admin/users/999999').set('Authorization', `Bearer ${adminToken}`)
         .send({ name: 'Personne', role_id: 3 });
       expect(missing.status).toBe(404);
+    });
+
+    test('dernier administrateur : ni rétrogradé ni supprimé ; deux rétrogradations simultanées en laissent un (SEC-002)', async () => {
+      const admin = await userByEmail('admin@it.local');
+      const demote = (id) => api().put(`/api/admin/users/${id}`).set('Authorization', `Bearer ${adminToken}`)
+        .send({ name: 'Admin IT', role_id: 3 });
+      const alone = await demote(admin.id);
+      expect(alone.status).toBe(409);
+      expect(alone.body.code).toBe('LAST_ADMIN');
+      const removed = await api().delete(`/api/users/${admin.id}`).set('Authorization', `Bearer ${adminToken}`)
+        .send({ currentPassword: IT_PASSWORD });
+      expect(removed.status).toBe(409);
+
+      const { rows } = await ctx.pool.query(
+        "INSERT INTO users (name, email, password, role_id, email_verified) VALUES ('Second', 'second@it.local', $1, 1, TRUE) RETURNING id", [admin.password]
+      );
+      const usersRepo = require('../../repositories/users');
+      const { withTransaction } = require('../../db');
+      const tryDemote = (id) => withTransaction(ctx.pool, async (client) => {
+        if (await usersRepo.isLastAdmin(client, id)) return false;
+        await usersRepo.adminUpdate(client, id, { roleId: 3 });
+        return true;
+      });
+      const outcomes = await Promise.all([tryDemote(admin.id), tryDemote(rows[0].id)]);
+      expect(outcomes.filter(Boolean)).toHaveLength(1);
+      const left = await ctx.pool.query('SELECT id FROM users WHERE role_id = 1');
+      expect(left.rows).toHaveLength(1);
+
+      // Remise en état pour les tests suivants
+      await ctx.pool.query('UPDATE users SET role_id = 1 WHERE id = $1', [admin.id]);
+      await ctx.pool.query('DELETE FROM users WHERE id = $1', [rows[0].id]);
     });
 
     test('DELETE /api/users/:id — compte supprimé, favoris en cascade', async () => {

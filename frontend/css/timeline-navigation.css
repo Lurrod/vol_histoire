@@ -41,7 +41,11 @@
   color: var(--text-muted);
   font-size: var(--text-sm);
 }
+/* Les chiffres déroulants (rolling-number) sont moins hauts que le texte qu'ils
+   remplacent : la hauteur de la ligne ne dépend plus d'eux. */
+.page-timeline .tl-stat { height: 1.5rem; }
 .page-timeline .tl-stat-num {
+  line-height: 1;
   color: var(--text-primary);
   font-family: var(--font-display);
   font-size: var(--text-md);
@@ -53,6 +57,8 @@
   display: flex;
   align-items: center;
   gap: var(--sp-2);
+  /* Hauteur des listes améliorées par le script, réservée d'avance. */
+  min-height: 2.75rem;
 }
 .page-timeline .tl-lens .cselect,
 .page-timeline .tl-lens-select { width: 11.5rem; min-width: 0; }
@@ -109,6 +115,7 @@
   line-height: 1;
 }
 .page-timeline .tl-map-era {
+  min-height: 1lh; /* vide jusqu'au script : place réservée */
   overflow: hidden;
   color: var(--text-muted);
   font-size: var(--text-xs);

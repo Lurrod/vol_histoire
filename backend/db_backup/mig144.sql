@@ -40,7 +40,7 @@ INSERT INTO airplanes (
     '1983-01-01',
     '2000-02-29',
     NULL,
-    3200.0,
+    2480.0,
     4000.0,
     (SELECT id FROM manufacturer WHERE code = 'MIG'),
     (SELECT id FROM generation WHERE generation = 5),

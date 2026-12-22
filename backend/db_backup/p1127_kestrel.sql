@@ -40,7 +40,7 @@ INSERT INTO airplanes (
     '1957-01-01',
     '1960-10-21',
     NULL,
-    1176.0,
+    1142.0,
     1500.0,
     (SELECT id FROM manufacturer WHERE code = 'HS'),
     (SELECT id FROM generation WHERE generation = 2),

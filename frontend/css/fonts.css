@@ -27,6 +27,29 @@
   font-display: swap;
   src: url('../fonts/BarlowCondensed-700.woff2') format('woff2');
 }
+/* Police de secours de Barlow Condensed, aux mêmes proportions : Arial est
+   40 % plus large, et un titre écrit avec elle passait à la ligne le temps que
+   la vraie police arrive, puis toute la page remontait (chronologie, CLS 0,5
+   entre 1280 et 1440 px). size-adjust = rapport des chasses moyennes,
+   ascent / descent-override = 1,0 / 0,2 divisés par ce rapport. */
+@font-face {
+  font-family: 'Barlow Condensed Fallback';
+  font-weight: 400 500;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Roboto');
+  size-adjust: 70%;
+  ascent-override: 143%;
+  descent-override: 28.6%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Barlow Condensed Fallback';
+  font-weight: 600 700;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Roboto Bold');
+  size-adjust: 71%;
+  ascent-override: 141%;
+  descent-override: 28.2%;
+  line-gap-override: 0%;
+}
 /* DM Sans : police VARIABLE (table fvar, axe wght 100-1000, vérifié avec
    fontTools). La plage de graisses doit donc être déclarée en entier : avec
    « font-weight: 400 » seul, le navigateur bornait l'axe à 400 et fabriquait

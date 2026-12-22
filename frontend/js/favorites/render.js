@@ -25,7 +25,7 @@
     const container = document.getElementById('favorites-container');
     if (!container) return;
     container.classList.remove('hidden');
-    container.innerHTML = Array.from({ length: 6 }).map(() => `
+    container.innerHTML = VH.html`${Array.from({ length: 6 }, () => VH.html`
       <div class="skeleton-card">
         <div class="skeleton-image"></div>
         <div class="skeleton-content">
@@ -35,7 +35,7 @@
           <div class="skeleton-line short"></div>
         </div>
       </div>
-    `).join('');
+    `)}`;
   }
 
   function updateResultsCount(state) {
@@ -48,7 +48,7 @@
   }
 
   function cardHtml(aircraft) {
-    const footer = `<div class="favorited-date"><i class="fas fa-heart"></i><span>${formatRelativeDate(aircraft.favorited_at)}</span></div>`;
+    const footer = VH.html`<div class="favorited-date"><i class="fas fa-heart"></i><span>${formatRelativeDate(aircraft.favorited_at)}</span></div>`;
     return VH.shared.renderAircraftCard(aircraft, {
       removeBtn: true,
       showDescription: false,
@@ -96,7 +96,7 @@
       return;
     }
 
-    container.innerHTML = state.filtered.map(cardHtml).join('');
+    container.innerHTML = VH.html`${state.filtered.map(cardHtml)}`;
     bindCards(container, state);
   }
 

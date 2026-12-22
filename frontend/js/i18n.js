@@ -158,7 +158,8 @@ const i18n = (() => {
     root.querySelectorAll('[data-i18n-html]').forEach(el => {
       const key = el.getAttribute('data-i18n-html');
       const translated = t(key);
-      if (translated !== key) el.innerHTML = sanitizeHtml(translated);
+      // trusted : sortie de DOMPurify, ou texte échappé par le repli de sanitizeHtml.
+      if (translated !== key) el.innerHTML = VH.html`${VH.html.trusted(sanitizeHtml(translated))}`;
     });
 
     // Placeholders

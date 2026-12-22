@@ -26,6 +26,26 @@ function tokenEgal(fourni, attendu) {
   return crypto.timingSafeEqual(a, b);
 }
 
+/** true si la requête porte le jeton de supervision (`Authorization: Bearer …`). */
+function hasToken(req, token) {
+  const auth = req.headers.authorization || '';
+  return tokenEgal(auth.startsWith('Bearer ') ? auth.slice(7) : '', token);
+}
+
+/** État de Redis, informatif : son absence ne rend pas le service indisponible. */
+async function redisState(client) {
+  if (!client) return { configured: false };
+  const start = Date.now();
+  try {
+    await client.ping();
+    return { configured: true, ok: true, latencyMs: Date.now() - start };
+  } catch (err) {
+    // Le message (hôte, port, cause) va au journal, pas à la réponse publique.
+    logger.warn('readiness_redis_failed', { error: err });
+    return { configured: true, ok: false };
+  }
+}
+
 module.exports = function createMonitoringRouter(getPool) {
   const router = express.Router();
   const startedAt = new Date();
@@ -55,19 +75,7 @@ module.exports = function createMonitoringRouter(getPool) {
     if (!pool) {
       return res.status(503).json({ status: 'not_ready', reason: 'pool_not_initialized' });
     }
-    const redisClient = req.app._redisClient;
-    let redisStatus = { configured: false };
-    if (redisClient) {
-      const start = Date.now();
-      try {
-        await redisClient.ping();
-        redisStatus = { configured: true, ok: true, latencyMs: Date.now() - start };
-      } catch (err) {
-        // Le message (hôte, port, cause) va au journal, pas à la réponse publique.
-        logger.warn('readiness_redis_failed', { error: err });
-        redisStatus = { configured: true, ok: false };
-      }
-    }
+    const redisStatus = await redisState(req.app._redisClient);
     try {
       const start = Date.now();
       await pool.query('SELECT 1');
@@ -89,13 +97,7 @@ module.exports = function createMonitoringRouter(getPool) {
     if (!token && process.env.NODE_ENV === 'production') {
       return res.status(403).json({ message: 'METRICS_TOKEN requis en production.' });
     }
-    if (token) {
-      const auth = req.headers.authorization || '';
-      const provided = auth.startsWith('Bearer ') ? auth.slice(7) : '';
-      if (!tokenEgal(provided, token)) {
-        return res.status(401).end();
-      }
-    }
+    if (token && !hasToken(req, token)) return res.status(401).end();
     try {
       res.setHeader('Content-Type', register.contentType);
       res.end(await register.metrics());
@@ -107,13 +109,7 @@ module.exports = function createMonitoringRouter(getPool) {
   // Statut applicatif — protégé par le même token que /metrics
   router.get('/status', (req, res) => {
     const token = process.env.METRICS_TOKEN;
-    if (token) {
-      const auth = req.headers.authorization || '';
-      const provided = auth.startsWith('Bearer ') ? auth.slice(7) : '';
-      if (!tokenEgal(provided, token)) {
-        return res.status(401).end();
-      }
-    }
+    if (token && !hasToken(req, token)) return res.status(401).end();
     res.json({
       status: 'ok',
       service: pkg.name,

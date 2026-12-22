@@ -6,7 +6,7 @@
   function renderSkeletons() {
     const container = document.getElementById('airplanes-container');
     if (!container) return;
-    container.innerHTML = Array.from({ length: 6 }).map(() => `
+    container.innerHTML = VH.html`${Array.from({ length: 6 }, () => VH.html`
       <div class="skeleton-card">
         <div class="skeleton-image"></div>
         <div class="skeleton-content">
@@ -16,7 +16,7 @@
           <div class="skeleton-line short"></div>
         </div>
       </div>
-    `).join('');
+    `)}`;
   }
 
   /* Chargement : au premier affichage (aucune carte), des squelettes ; ensuite
@@ -83,7 +83,7 @@
     // Chaque carte est un lien (titre étendu à la carte) : aucun gestionnaire
     // de navigation à poser. La case « Comparer <nom> » est rendue avec la
     // carte ; hangar/compare.js la coche d'après la sélection.
-    container.innerHTML = state.aircraft.map(a => VH.shared.renderAircraftCard(a, { compare: true })).join('');
+    container.innerHTML = VH.html`${state.aircraft.map(a => VH.shared.renderAircraftCard(a, { compare: true }))}`;
   }
 
   function renderPagination(state) {
@@ -99,23 +99,24 @@
     // départ et le chiffre sauterait au lieu de glisser (VH.rollingNumber).
     // Des liens /hangar?page=N plutôt que des boutons (SEO-005) : un robot
     // suit la pagination ; le clic reste intercepté (changePage, sans
-    // rechargement). Bout de liste : ni href ni focus, aria-disabled.
+    // rechargement). Bout de liste : un <span> annoncé comme lien indisponible
+    // (un <a> sans href n'a ni rôle ni nom utilisable), hors du parcours clavier.
     const pageLink = (cls, page, enabled, inner) => (enabled
-      ? `<a class="${cls} page-link" href="${escapeHtml(VH.hangar.filters.urlForPage(state, page))}">${inner}</a>`
-      : `<a class="${cls} page-link" aria-disabled="true">${inner}</a>`);
+      ? VH.html`<a class="${cls} page-link" href="${VH.hangar.filters.urlForPage(state, page)}">${inner}</a>`
+      : VH.html`<span class="${cls} page-link" role="link" aria-disabled="true">${inner}</span>`);
     const prevHtml = pageLink('prev-page-btn', state.currentPage - 1, state.currentPage > 1,
-      `<i class="fas fa-chevron-left"></i> ${i18n.t('hangar.prev_page')}`);
+      VH.html`<i class="fas fa-chevron-left"></i> ${i18n.t('hangar.prev_page')}`);
     const nextHtml = pageLink('next-page-btn', state.currentPage + 1, state.currentPage < totalPages,
-      `${i18n.t('hangar.next_page')} <i class="fas fa-chevron-right"></i>`);
+      VH.html`${i18n.t('hangar.next_page')} <i class="fas fa-chevron-right"></i>`);
     let info = container.querySelector('.page-info');
     if (info) {
       const fresh = document.createElement('div');
-      fresh.innerHTML = prevHtml + nextHtml;
+      fresh.innerHTML = VH.html`${prevHtml}${nextHtml}`;
       const [prev, next] = fresh.children;
       container.querySelector('.prev-page-btn')?.replaceWith(prev);
       container.querySelector('.next-page-btn')?.replaceWith(next);
     } else {
-      container.innerHTML = `${prevHtml}<span class="page-info"></span>${nextHtml}`;
+      container.innerHTML = VH.html`${prevHtml}<span class="page-info"></span>${nextHtml}`;
       info = container.querySelector('.page-info');
     }
     VH.rollingNumber.setText(info, i18n.t('hangar.page_info', { current: state.currentPage, total: totalPages }));

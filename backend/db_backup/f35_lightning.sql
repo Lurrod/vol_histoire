@@ -34,7 +34,7 @@ INSERT INTO airplanes (
     '1996-01-01',
     '2006-12-15',
     '2016-08-02',
-    2000.0,
+    1930.0,
     2200.0,
     (SELECT id FROM manufacturer WHERE code = 'LM'),
     (SELECT id FROM generation WHERE generation = 5),

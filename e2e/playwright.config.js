@@ -23,6 +23,16 @@ module.exports = defineConfig({
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
+    // Safari : les parcours essentiels seulement (accueil, hangar, fiche,
+    // connexion, chronologie). Le code porte des contournements propres à
+    // WebKit que Chromium ne peut pas vérifier. Après Chromium, jamais en même
+    // temps : certaines specs partagent un compte de test.
+    {
+      name: 'webkit',
+      testMatch: /(home-landing|hangar|details|login|timeline-interaction)\.spec\.js$/,
+      use: { ...devices['Desktop Safari'] },
+      dependencies: ['chromium'],
+    },
   ],
   // Si le backend est déjà démarré (CI : démarré séparément avant playwright),
   // on ne le respawn pas. En local, on le démarre.

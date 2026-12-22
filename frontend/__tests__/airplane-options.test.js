@@ -80,7 +80,7 @@ describe('shared/airplane-options', () => {
     setupGlobals(jest.fn());
     opts = require('../js/shared/airplane-options');
     const html = opts.optionsHtml([{ id: 2, name: 'Zéro <b>' }, { id: 1, name: 'Alpha' }, { id: 3, name: 'Moi' }], 3);
-    expect(html).toBe('<option value="">—</option><option value="1">Alpha</option><option value="2">Zéro &lt;b&gt;</option>');
+    expect(String(html)).toBe('<option value="">—</option><option value="1">Alpha</option><option value="2">Zéro &lt;b&gt;</option>');
   });
 
   test('selectValue ajoute une option manquante au lieu de retomber sur vide', () => {

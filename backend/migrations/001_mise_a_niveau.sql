@@ -331,7 +331,7 @@ INSERT INTO wars (name, name_en, date_start, date_end, country_id, description, 
 SELECT 'Guerre de l''Ogaden', 'Ogaden War', '1977-07-13', '1978-03-15', NULL, 'Invasion somalienne de l''Ogaden éthiopien, repoussée avec l''aide soviétique et cubaine. Les F-5E éthiopiens y obtiennent la supériorité aérienne face aux MiG somaliens.', 'Somali invasion of Ethiopia''s Ogaden, repelled with Soviet and Cuban help. Ethiopian F-5Es won air superiority over Somali MiGs.'
 WHERE NOT EXISTS (SELECT 1 FROM wars WHERE name = 'Guerre de l''Ogaden');
 INSERT INTO wars (name, name_en, date_start, date_end, country_id, description, description_en)
-SELECT 'Conflit tchado-libyen', 'Chadian–Libyan War', NULL, '1987-09-11', NULL, 'Guerre entre la Libye de Kadhafi et le Tchad, appuyé par la France (opérations Tacaud, Manta puis Épervier). Elle s''achève par la « guerre des Toyota » et la défaite libyenne à Ouadi Doum.', 'War between Gaddafi''s Libya and Chad, backed by France (Operations Tacaud, Manta and Épervier). It ended with the ''Toyota War'' and the Libyan defeat at Ouadi Doum.'
+SELECT 'Conflit tchado-libyen', 'Chadian–Libyan War', '1978-01-29', '1987-09-11', NULL, 'Guerre entre la Libye de Kadhafi et le Tchad, appuyé par la France (opérations Tacaud, Manta puis Épervier). Elle s''achève par la « guerre des Toyota » et la défaite libyenne à Ouadi Doum.', 'War between Gaddafi''s Libya and Chad, backed by France (Operations Tacaud, Manta and Épervier). It ended with the ''Toyota War'' and the Libyan defeat at Ouadi Doum.'
 WHERE NOT EXISTS (SELECT 1 FROM wars WHERE name = 'Conflit tchado-libyen');
 INSERT INTO wars (name, name_en, date_start, date_end, country_id, description, description_en)
 SELECT 'Guerre civile salvadorienne', 'Salvadoran Civil War', '1979-10-15', '1992-01-16', NULL, 'Guerre entre le gouvernement salvadorien, soutenu par les États-Unis, et la guérilla du FMLN, close par les accords de Chapultepec. L''aviation salvadorienne y emploie avions d''attaque légers et canonnières.', 'War between the US-backed Salvadoran government and the FMLN guerrillas, ended by the Chapultepec accords. The Salvadoran air force used light attack aircraft and gunships.'
@@ -9716,5 +9716,35 @@ UPDATE airplanes
    SET production_start = 2012
  WHERE name = 'Mitsubishi X-2 Shinshin'
    AND production_start IS DISTINCT FROM 2012;
+
+-- Vitesses maximales en altitude incompatibles avec le Mach de la fiche
+-- (F-22 : 3 065 km/h pour Mach 2,25). En altitude, Mach 1 vaut environ
+-- 1 062 km/h : valeurs reprises d'une source, ou calculées depuis le Mach
+-- quand aucune ne donne de km/h. Les Mach corrigés sont dans zz_specs_strate7.sql.
+UPDATE airplanes a
+   SET max_speed = v.max_speed
+  FROM (VALUES
+  ('Su-24', 1700),
+  ('F-22 Raptor', 2414),
+  ('MiG 1.44', 2480),
+  ('Rafale', 1912),
+  ('HAL Tejas Mk2', 1910),
+  ('AIDC F-CK-1 Ching-kuo', 1911),
+  ('F5D Skylancer', 1590),
+  ('Hawker P.1127 Kestrel', 1142),
+  ('F-35 Lightning II', 1930),
+  ('B-21 Raider', 850),
+  ('Airbus A310 MRTT', 900),
+  ('Su-57', 2135)
+) AS v(name, max_speed)
+ WHERE a.name = v.name
+   AND a.max_speed IS DISTINCT FROM v.max_speed;
+
+-- Conflit tchado-libyen : début au 29 janvier 1978 (offensive du FROLINAT
+-- appuyée par la Libye). Sans date, il manquait sur les frises.
+UPDATE wars
+   SET date_start = DATE '1978-01-29'
+ WHERE name = 'Conflit tchado-libyen'
+   AND date_start IS DISTINCT FROM DATE '1978-01-29';
 
 COMMIT;

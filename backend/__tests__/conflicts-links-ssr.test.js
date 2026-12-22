@@ -44,7 +44,7 @@ describe('appareils engagés', () => {
     const out = applySides(TEMPLATE, AIRPLANES, SIDES, 'fr');
     expect(out).toContain('<div id="conflict-sides" class="conflict-sides">');
     expect(out).toContain('<h4 class="role-name"><a href="/details/f-86-sabre-7">F-86 Sabre</a></h4>');
-    expect(out).toContain('src="/assets/airplanes/thumbs/f86.webp"');
+    expect(out).toContain('src="/assets/airplanes/thumbs/f86.webp?v=1"');
     expect(out).toContain('Chasseur d’escorte face au <em>MiG-15</em>');
     expect(out).toContain('fr.wikipedia.org</a>, <a href="https://www.af.mil/x"');
     expect(out).toContain('Dans plusieurs camps');

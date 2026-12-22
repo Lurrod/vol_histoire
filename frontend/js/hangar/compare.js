@@ -25,10 +25,7 @@
         if (existing) { existing.checked = store.has(id); return; }
         const label = document.createElement('label');
         label.className = 'compare-check';
-        label.innerHTML =
-          '<input type="checkbox" data-compare-id="' + id + '"' +
-          (store.has(id) ? ' checked' : '') + '>' +
-          '<span>' + escapeHtml(i18n.t('hangar.compare_label')) + '</span>';
+        label.innerHTML = VH.html`<input type="checkbox" data-compare-id="${id}"${store.has(id) ? ' checked' : ''}><span>${i18n.t('hangar.compare_label')}</span>`;
         label.addEventListener('click', e => e.stopPropagation());
         card.appendChild(label);
       });

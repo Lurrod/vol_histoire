@@ -10,7 +10,7 @@ function boot({ withI18n = true } = {}) {
   window.VH = {
     shared: {
       ALPHA3_TO_ALPHA2: { FRA: 'fr' },
-      picture: { pictureHtml: (src, { alt }) => `<img src="${src}" alt="${alt}">` },
+      picture: { pictureHtml: (src, { alt }) => window.VH.html`<img src="${src}" alt="${alt}">` },
     },
   };
   window.escapeHtml = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({
@@ -98,7 +98,7 @@ describe('shared/card — carte « block link »', () => {
   });
 
   test('removeBtn, footer et description masquée (favoris)', () => {
-    const article = render(RAFALE, { removeBtn: true, footerHtml: '<div class="favorited-date">hier</div>', showDescription: false });
+    const article = render(RAFALE, { removeBtn: true, footerHtml: window.VH.html`<div class="favorited-date">hier</div>`, showDescription: false });
     const btn = article.querySelector('.favorite-remove');
     expect(btn.dataset.airplaneId).toBe('30');
     expect(btn.getAttribute('title')).toBe('Retirer des favoris');
@@ -118,6 +118,12 @@ describe('shared/card — carte « block link »', () => {
     expect(article.querySelector('img').getAttribute('src')).toBe('/assets/logo/placeholder-airplane-fr.svg');
     expect(article.querySelector('.country-flag')).toBeNull();
     expect(article.querySelector('.aircraft-description').textContent).toBe('Pas de description');
+  });
+
+  test('footerHtml en chaîne : échappé, seul un fragment VH.html est inséré', () => {
+    const article = render(RAFALE, { footerHtml: '<img src=x onerror=alert(1)>' });
+    expect(article.querySelector('[onerror]')).toBeNull();
+    expect(article.querySelector('.aircraft-content').textContent).toContain('<img src=x onerror=alert(1)>');
   });
 
   test('sans i18n : libellés de repli en français', () => {

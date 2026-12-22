@@ -223,11 +223,6 @@ describe('util : dates et éléments', () => {
     expect(pic.querySelector('img').getAttribute('src')).toBe('/c.jpg');
     delete window.VH.shared.picture.getThumbSources;
   });
-
-  test('escapeAttr échappe les cinq caractères et tolère le vide', () => {
-    expect(util.escapeAttr('<a href="x" b=\'y\'>&')).toBe('&lt;a href=&quot;x&quot; b=&#39;y&#39;&gt;&amp;');
-    expect(util.escapeAttr(null)).toBe('');
-  });
 });
 
 /* ---------------------------------------------------------------------- */

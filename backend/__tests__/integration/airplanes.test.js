@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Intégration SQL — catalogue (routes/airplanes.js, routes/facets.js).
+ * Intégration SQL — catalogue (routes/airplanes/, routes/facets.js).
  * Exécute réellement chaque requête contre PostgreSQL (voir helpers/it-db.js).
  */
 

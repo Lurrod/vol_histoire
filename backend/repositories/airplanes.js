@@ -5,7 +5,7 @@
 //
 // Chaque fonction reçoit `db` (le pool, ou un client de transaction) et renvoie
 // des lignes brutes : la validation HTTP, la traduction (pickLang) et la forme
-// de la réponse restent dans routes/airplanes.js. SQL paramétré uniquement.
+// de la réponse restent dans routes/airplanes/. SQL paramétré uniquement.
 // -----------------------------------------------------------------------------
 
 const { prefixTsquery } = require('../utils/search');

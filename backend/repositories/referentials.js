@@ -3,7 +3,7 @@
 // -----------------------------------------------------------------------------
 // Accès aux données — référentiels (pays, générations, types, constructeurs,
 // conflits et missions vus du hangar). Lignes brutes ; la traduction et les
-// clés dérivées (name_fr, slug) sont ajoutées par routes/airplanes.js.
+// clés dérivées (name_fr, slug) sont ajoutées par routes/airplanes/referentials.js.
 // -----------------------------------------------------------------------------
 
 /** Pays ayant au moins une fiche. */

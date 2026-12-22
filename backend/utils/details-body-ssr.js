@@ -38,7 +38,7 @@ function noDescription(lang) {
 /** Contenu de #aircraft-description : HTML et classe du conteneur. */
 function descriptionBody(aircraft, lang) {
   const isEn = lang === 'en';
-  // Même choix de langue que GET /api/airplanes/:id (routes/airplanes.js).
+  // Même choix de langue que GET /api/airplanes/:id (routes/airplanes/sheet.js).
   const { description } = pickLang(aircraft, isEn ? 'en' : 'fr', ['description']);
   if (markdown.isMarkdown(description)) {
     return { markdown: true, html: markdown.parse(description, { lang: isEn ? 'en' : 'fr' }) };

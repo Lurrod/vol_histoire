@@ -48,7 +48,7 @@ const pool = new Pool({
   port: process.env.DB_PORT,
 });
 
-async function seed() {
+async function seedReferentials() {
   // ── Countries ──────────────────────────────────────────────
   await pool.query(`
     INSERT INTO countries (id, name, code) VALUES
@@ -95,8 +95,9 @@ async function seed() {
     ON CONFLICT (id) DO NOTHING
   `);
   await pool.query("SELECT setval('type_id_seq', GREATEST((SELECT MAX(id) FROM type), 1))");
+}
 
-  // ── Airplanes ──────────────────────────────────────────────
+async function seedAirplanes() {
   // image_url pointe sur des assets locaux versionnés (et leurs jumeaux
   // .webp / .avif, exigés par VH.shared.picture qui remplit les <source>).
   // Surtout pas un service d'images distant : la CSP de production ne liste
@@ -135,7 +136,9 @@ async function seed() {
     ON CONFLICT (id) DO NOTHING
   `);
   await pool.query("SELECT setval('airplanes_id_seq', GREATEST((SELECT MAX(id) FROM airplanes), 1))");
+}
 
+async function seedRelations() {
   // ── Relations airplane_armement / airplane_tech / airplane_missions ───
   // Au moins id=1 (Rafale) doit avoir ≥1 item par colonne pour que les tests
   // E2E de la section capabilities passent (details.spec.js).
@@ -164,6 +167,12 @@ async function seed() {
     ON CONFLICT DO NOTHING
   `);
   console.log(`Relations id=1 : armement=${armRes.rowCount} tech=${techRes.rowCount} missions=${missRes.rowCount} conflits=${warRes.rowCount}`);
+}
+
+async function seed() {
+  await seedReferentials();
+  await seedAirplanes();
+  await seedRelations();
 
   // ── Compteurs ──────────────────────────────────────────────
   const counts = await pool.query(`

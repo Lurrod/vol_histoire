@@ -14,6 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 const esbuild = require('esbuild');
+const { writePhotoRevisions } = require('./photo-revisions');
 
 const JS   = path.join(__dirname, '..', 'frontend', 'js');
 const DIST = path.join(JS, 'dist');
@@ -26,6 +27,8 @@ const BUNDLES = {
   // sentry-init.js est chargé en <script defer> séparé après app.min.js (non-critique).
   'app.min.js': [
     'app-version.js',
+    // VH.html : gabarit de tout innerHTML, avant ses consommateurs.
+    'shared/html.js',
     'i18n.js',
     'auth.js',
     'utils.js',
@@ -40,6 +43,7 @@ const BUNDLES = {
     'nav.js',
     'cookies.js',
     'shared/alpha3.js',
+    'shared/photo-revisions.js',
     'shared/picture.js',
     'shared/card.js',
     'shared/view-morph.js',
@@ -422,6 +426,8 @@ async function build() {
   const version = writeAppVersion();
   console.log(`  app-version.js         ${version}`);
   console.log(`  airplane-fields.js     ${writeAirplaneFields()} champs`);
+  const photos = writePhotoRevisions();
+  console.log(`  photo-revisions.js     ${photos.photos} photos, ${photos.revised} remplacée(s)`);
   writeMetaDescription();
   console.log('  meta-description.js    copie de backend/utils/meta-description.js');
   writeMarkdown();

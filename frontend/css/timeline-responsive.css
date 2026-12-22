@@ -20,7 +20,18 @@
   .page-timeline .tl-head { padding-block: var(--sp-3); }
 }
 
-/* Tablette : les filtres passent sous le titre. */
+/* Frise horizontale : titre et filtres toujours sur une ligne, compteurs sous
+   le titre en dessous de 80em. La disposition dépend de l'écran, jamais de la
+   largeur du texte : elle basculait sinon pendant le chargement (PERF-001). */
+@media (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .page-timeline .tl-head { flex-wrap: nowrap; }
+  .page-timeline .tl-lens { flex: none; }
+}
+@media (min-width: 48em) and (max-width: 79.99em) and (orientation: landscape) and (min-height: 30.01em) {
+  .page-timeline .tl-head-title { flex-direction: column; }
+}
+
+/* Tablette : mini-carte sans mode d'emploi. */
 @media (max-width: 64em) {
   .page-timeline .tl-map-hint { display: none; }
   .page-timeline .tl-minimap { grid-template-columns: minmax(7rem, 10rem) minmax(0, 1fr); }
@@ -70,6 +81,7 @@
   .page-timeline .tl-map-hint { display: none; }
   .page-timeline .tl-map {
     height: auto;
+    min-height: 2.75rem; /* place des boutons, réservée avant le script */
     overflow-x: auto;
     cursor: auto;
     touch-action: auto;
@@ -247,6 +259,19 @@
   .page-timeline .tl-sheet-body { padding-inline: var(--sp-4); }
   .page-timeline .tl-outro { padding-block: var(--sp-20) var(--sp-16); }
   .page-timeline .tl-outro-btn { min-height: 3.75rem; padding-inline: var(--sp-6); font-size: var(--text-xl); }
+}
+
+@media (scripting: none) and (max-width: 47.99em), (scripting: none) and (max-width: 64em) and (orientation: portrait), (scripting: none) and (max-height: 30em) {
+  .page-timeline .tl-year-events,
+  .page-timeline .tl-tick { grid-column: 1; }
+  .page-timeline .tl-tick { grid-row: 1; }
+  .page-timeline .tl-year-events { grid-row: 2; }
+  .page-timeline .tl-year-planes--more {
+    grid-row: 4;
+    grid-column: 1;
+    grid-auto-flow: row;
+    grid-template-rows: none;
+  }
 }
 
 @media (max-width: 29.99em) {

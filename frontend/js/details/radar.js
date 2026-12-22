@@ -42,19 +42,19 @@
       const isOuter = gi === 4;
       const fill = gi % 2 === 0 && !isOuter ? 'rgba(200,169,110,0.02)' : 'none';
       const stroke = isOuter ? 'rgba(200,169,110,0.25)' : 'rgba(255,255,255,0.07)';
-      return `<polygon points="${pts}" fill="${fill}" stroke="${stroke}" stroke-width="${isOuter ? 1.5 : 1}" />`;
-    }).join('');
+      return VH.html`<polygon points="${pts}" fill="${fill}" stroke="${stroke}" stroke-width="${isOuter ? 1.5 : 1}" />`;
+    });
 
     const axisLines = angles.map(ang => {
       const [x2, y2] = pt(ang, 100);
-      return `<line x1="${cx}" y1="${cy}" x2="${x2}" y2="${y2}" stroke="rgba(255,255,255,0.12)" stroke-width="1" />`;
-    }).join('');
+      return VH.html`<line x1="${cx}" y1="${cy}" x2="${x2}" y2="${y2}" stroke="rgba(255,255,255,0.12)" stroke-width="1" />`;
+    });
 
     const dataPolygonPts = angles.map((ang, i) => pt(ang, axes[i].score).join(',')).join(' ');
     const dataDots = angles.map((ang, i) => {
       const [x, y] = pt(ang, axes[i].score);
-      return `<circle cx="${x}" cy="${y}" r="4.5" fill="#C8A96E" stroke="#0D0D0D" stroke-width="2" />`;
-    }).join('');
+      return VH.html`<circle cx="${x}" cy="${y}" r="4.5" fill="#C8A96E" stroke="#0D0D0D" stroke-width="2" />`;
+    });
 
     const labelR = 118;
     const textAnchors = ['middle', 'start', 'start', 'end', 'end'];
@@ -62,10 +62,10 @@
     const axisLabels = angles.map((ang, i) => {
       const lx = +(cx + labelR * Math.cos(ang)).toFixed(2);
       const ly = +(cy + labelR * Math.sin(ang) + dyOffsets[i]).toFixed(2);
-      return `<text x="${lx}" y="${ly}" text-anchor="${textAnchors[i]}" dominant-baseline="middle" fill="rgba(255,255,255,0.6)" font-size="11" font-family="DM Sans, sans-serif" font-weight="600" letter-spacing="0.05em">${axes[i].label.toUpperCase()}</text>`;
-    }).join('');
+      return VH.html`<text x="${lx}" y="${ly}" text-anchor="${textAnchors[i]}" dominant-baseline="middle" fill="rgba(255,255,255,0.6)" font-size="11" font-family="DM Sans, sans-serif" font-weight="600" letter-spacing="0.05em">${axes[i].label.toUpperCase()}</text>`;
+    });
 
-    chartEl.innerHTML = `
+    chartEl.innerHTML = VH.html`
       <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="radar-svg" aria-hidden="true" focusable="false">
         <defs>
           <radialGradient id="radarFill_${state.aircraftId}" cx="50%" cy="50%" r="50%">
@@ -86,18 +86,18 @@
     // Valeurs brutes (km/h, nombre d'armes…) : déjà dans les chiffres clés,
     // la fiche technique et les capacités. Ici, seulement le profil.
     const pct = (score) => `${Math.round(score)}${i18n.currentLang === 'en' ? '' : '\u00a0'}%`;
-    legendEl.innerHTML = axes.map(axis => `
+    legendEl.innerHTML = VH.html`${axes.map(axis => VH.html`
       <div class="radar-stat">
         <div class="radar-stat-head">
           <div class="radar-stat-icon"><i class="fas fa-${axis.icon}"></i></div>
-          <span class="radar-stat-label">${escapeHtml(axis.label)}</span>
+          <span class="radar-stat-label">${axis.label}</span>
           <span class="radar-stat-pct">${pct(axis.score)}</span>
         </div>
         <div class="radar-bar">
           <div class="radar-bar-fill" data-target="${axis.score.toFixed(1)}"></div>
         </div>
       </div>
-    `).join('');
+    `)}`;
 
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {

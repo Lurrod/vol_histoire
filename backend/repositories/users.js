@@ -271,6 +271,23 @@ async function adminUpdate(db, id, { name, email, roleId }) {
 }
 
 /**
+ * true si `id` est le seul administrateur capable de se connecter (adresse
+ * vérifiée). À appeler dans la transaction qui le rétrograde ou le supprime :
+ * les lignes des administrateurs sont verrouillées (FOR UPDATE), si bien que
+ * deux administrateurs qui se retirent leurs droits en même temps passent
+ * l'un après l'autre, et le second est refusé.
+ * @returns {Promise<boolean>}
+ */
+async function isLastAdmin(db, id) {
+  const result = await db.query(
+    'SELECT id, email_verified FROM users WHERE role_id = 1 ORDER BY id FOR UPDATE'
+  );
+  const isTarget = (row) => Number(row.id) === Number(id);
+  return result.rows.some(isTarget)
+    && !result.rows.some((row) => !isTarget(row) && row.email_verified);
+}
+
+/**
  * Incrémente users.token_version : tous les access tokens déjà émis pour ce
  * compte cessent d'être acceptés par authorize().
  * @returns {Promise<number|null>} nouvelle version, null si l'id n'existe pas
@@ -332,6 +349,7 @@ module.exports = {
   resetPassword,
   updateProfile,
   adminUpdate,
+  isLastAdmin,
   bumpTokenVersion,
   lockTokenVersion,
   deleteById,

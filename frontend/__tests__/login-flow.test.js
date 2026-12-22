@@ -128,6 +128,23 @@ describe('mot de passe oublié', () => {
     expect($('code-email').textContent).toBe('pilote@x.fr');
   });
 
+  test('même adresse redemandée trop tôt (429) : message, et l’étape « code » se rouvre', async () => {
+    $('forgot-email').value = 'pilote@x.fr';
+    await flow.onForgotSubmit(ctx, ev);
+    flow.onChangeEmail(ctx);
+    expect(active()).toBe('forgot-slide');
+    auth.fetchWithTimeout.mockResolvedValueOnce(jsonResponse(429, { message: 'Patientez' }));
+    await flow.onForgotSubmit(ctx, ev);
+    expect(toasts).toContainEqual(['error', 'Patientez']);
+    expect(active()).toBe('code-slide');
+    // Autre adresse : aucun code n'y est parti, on reste sur l'étape.
+    flow.onChangeEmail(ctx);
+    $('forgot-email').value = 'autre@x.fr';
+    auth.fetchWithTimeout.mockResolvedValueOnce(jsonResponse(429, { message: 'Patientez' }));
+    await flow.onForgotSubmit(ctx, ev);
+    expect(active()).toBe('forgot-slide');
+  });
+
   test('refus (429) et erreur réseau : message, on reste sur l’étape', async () => {
     $('forgot-email').value = 'pilote@x.fr';
     auth.fetchWithTimeout.mockResolvedValueOnce(jsonResponse(429, { message: 'Trop' }));
@@ -212,12 +229,30 @@ describe('étape « code »', () => {
     expect(toasts).toContainEqual(['success', 't:login.code_resent']);
     const button = $('code-resend');
     expect(button.disabled).toBe(true);
-    expect(button.querySelector('span').textContent).toBe('t:login.code_resend (30)');
+    expect(button.querySelector('span').textContent).toBe('t:login.code_resend (60)');
     await flow.onResend(ctx); // bouton indisponible : rien
     expect(auth.fetchWithTimeout).toHaveBeenCalledTimes(1);
-    jest.advanceTimersByTime(31000);
+    jest.advanceTimersByTime(61000);
     expect(button.disabled).toBe(false);
     expect(button.querySelector('span').textContent).toBe('t:login.code_resend');
+  });
+
+  test('renvoi (activation) : jeton hCaptcha joint', async () => {
+    window.getHcaptchaToken = jest.fn(() => Promise.resolve('cap'));
+    jest.useFakeTimers();
+    await flow.onResend(ctx);
+    expect(window.getHcaptchaToken).toHaveBeenCalledWith('resend');
+    expect(lastBody()).toEqual({ email: 'pilote@x.fr', 'h-captcha-response': 'cap' });
+  });
+
+  test.each([
+    [{ message: 'Patientez une minute' }, 'Patientez une minute'],
+    [{}, 't:login.server_error'],
+  ])('renvoi refusé par le serveur : aucun envoi annoncé (%j)', async (body, message) => {
+    auth.fetchWithTimeout.mockResolvedValueOnce(jsonResponse(429, body));
+    await flow.onResend(ctx);
+    expect(toasts).toEqual([['error', message]]);
+    expect($('code-resend').disabled).toBe(false);
   });
 
   test('renvoi (réinitialisation) : captcha joint ; échec réseau : bouton rendu', async () => {

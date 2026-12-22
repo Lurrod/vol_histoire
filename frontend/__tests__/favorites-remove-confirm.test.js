@@ -278,7 +278,7 @@ describe('binIcon : poubelle partagée', () => {
     const svg = holder.firstChild;
     expect(svg.getAttribute('class')).toBe('cfm-bin fav-bin');
     expect(svg.innerHTML).toBe(window.VH.confirmAction.binIcon().innerHTML);
-    expect(window.VH.confirmAction.binMarkup()).toContain('class="cfm-bin"');
+    expect(String(window.VH.confirmAction.binMarkup())).toContain('class="cfm-bin"');
   });
 
   test('un nœud neuf à chaque appel', () => {

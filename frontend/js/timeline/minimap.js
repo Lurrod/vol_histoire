@@ -31,7 +31,8 @@
       const btn = util().el('button', 'tl-map-decade', tickYear(d.decade));
       btn.type = 'button';
       btn.dataset.decade = String(d.decade);
-      btn.setAttribute('aria-label', util().t('timeline.ruler_jump', `Aller aux années ${d.decade}`, { decade: String(d.decade) }));
+      // Le nom commence par le texte affiché : à la voix, « 1945 » suffit (WCAG 2.5.3).
+      btn.setAttribute('aria-label', util().t('timeline.ruler_jump', `${tickYear(d.decade)}, aller aux années ${d.decade}`, { year: String(tickYear(d.decade)), decade: String(d.decade) }));
       const li = util().el('li');
       li.append(btn);
       return li;

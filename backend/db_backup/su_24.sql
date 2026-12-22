@@ -34,7 +34,7 @@ INSERT INTO airplanes (
     '1965-01-01',
     '1970-01-17',
     '1974-02-01',
-    2320.0,
+    1700.0,
     2775.0,
     (SELECT id FROM manufacturer WHERE code = 'SUK'),
     (SELECT id FROM generation WHERE generation = 3),

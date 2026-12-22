@@ -148,11 +148,27 @@ def main():
 
 
 JS_RUNTIME = r'''
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+
   function svg(name) {
     var d = ICONS[name];
     if (!d) return null;
     return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + d[0] +
       '" fill="currentColor" aria-hidden="true"><path d="' + d[1] + '"/></svg>';
+  }
+
+  // Même icône en nœud. Ce fichier ne dépend pas d'app.min.js (VH.html).
+  function svgNode(name) {
+    var d = ICONS[name];
+    if (!d) return null;
+    var node = document.createElementNS(SVG_NS, 'svg');
+    node.setAttribute('viewBox', d[0]);
+    node.setAttribute('fill', 'currentColor');
+    node.setAttribute('aria-hidden', 'true');
+    var path = document.createElementNS(SVG_NS, 'path');
+    path.setAttribute('d', d[1]);
+    node.appendChild(path);
+    return node;
   }
 
   function pickIconName(el) {
@@ -187,11 +203,8 @@ JS_RUNTIME = r'''
       if (el.dataset && el.dataset.iconSwapped) continue;
       var name = pickIconName(el);
       if (!name) continue;
-      var markup = svg(name);
-      if (!markup) continue;
-      var wrap = document.createElement('span');
-      wrap.innerHTML = markup;
-      var node = wrap.firstChild;
+      var node = svgNode(name);
+      if (!node) continue;
 
       // Classes : 'icon icon-<name>' + toutes les classes non-FA héritées du <i>
       var classes = ['icon', 'icon-' + name];

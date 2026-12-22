@@ -68,6 +68,58 @@ function checkChangelog(content, version) {
   return errors;
 }
 
+function listFiles(root, rel, test) {
+  try {
+    return fs.readdirSync(path.join(root, rel)).filter(test);
+  } catch {
+    return [];
+  }
+}
+
+// Pages servies : ni le fragment du bandeau cookies, ni le fichier Google.
+const NOT_A_PAGE = /^(cookie-consent|google[0-9a-f]+)\.html$/;
+const isSheet = (f) => f.endsWith('.sql') && !/^(db|timeline_events|zz_.*)\.sql$/.test(f);
+
+/** Chiffres que le README peut citer, comptés dans le dépôt. */
+const README_COUNTS = [
+  { label: 'appareils', pattern: /(\d{3,}) (?:appareils|avions|fichiers avions)/g,
+    count: (root) => listFiles(root, 'backend/db_backup', isSheet).length },
+  { label: 'nations', pattern: /(\d+) nations/g,
+    count: (root) => new Set(listFiles(root, 'backend/db_backup', isSheet)
+      .map((f) => /FROM countries WHERE code = '(\w+)'/.exec(read(root, `backend/db_backup/${f}`))?.[1])
+      .filter(Boolean)).size },
+  { label: 'conflits', pattern: /(\d+) conflits/g,
+    count: (root) => listFiles(root, 'tools/lots/conflits', (f) => f.endsWith('.json') && !f.endsWith('.api.json')).length },
+  { label: 'tables', pattern: /(\d+) tables/g,
+    count: (root) => (read(root, 'backend/db_backup/db.sql') || '').match(/^CREATE TABLE/gm)?.length || 0 },
+  { label: 'pages HTML', pattern: /(\d+) pages/g,
+    count: (root) => listFiles(root, 'frontend', (f) => f.endsWith('.html') && !NOT_A_PAGE.test(f)).length },
+  { label: 'icônes', pattern: /(\d+) icones/g,
+    count: (root) => Number(/— (\d+) icônes/.exec(read(root, 'frontend/js/icons.js') || '')?.[1] || 0) },
+];
+
+/**
+ * Chiffres du README. Le nombre de tests change à chaque PR : aucun total n'y
+ * est admis (la CI affiche le vrai). Les autres chiffres sont recomptés.
+ * @returns {string[]} erreurs
+ */
+function checkReadmeFigures(content, root) {
+  const errors = [];
+  const tests = /badge\/tests-\d+|\d+[*\s]*(?:tests|suites|specs|sc[ée]narios)\b/gi;
+  for (const [found] of content.matchAll(tests)) {
+    errors.push(`nombre de tests écrit à la main (« ${found} ») : le retirer, il se périme à chaque PR`);
+  }
+  for (const { label, pattern, count } of README_COUNTS) {
+    const cited = [...content.matchAll(pattern)].map((m) => Number(m[1]));
+    if (!cited.length) continue;
+    const real = count(root);
+    for (const n of new Set(cited)) {
+      if (n !== real) errors.push(`${n} ${label} annoncés, ${real} dans le dépôt`);
+    }
+  }
+  return errors;
+}
+
 /**
  * @param {string} root - racine du dépôt
  * @param {number} [now] - horodatage de référence (tests)
@@ -102,6 +154,7 @@ function checkRelease(root, now = Date.now()) {
     `info.version doit valoir ${version}`);
   expect('README.md', (c) => new RegExp(`badge/version-${v}-`).test(c),
     `badge de version différent de ${version}`);
+  errors.push(...checkReadmeFigures(read(root, 'README.md') || '', root).map((e) => `README.md : ${e}`));
   // Format Keep a Changelog 1.1.0 (https://keepachangelog.com/fr/1.1.0/).
   const changelog = read(root, 'CHANGELOG.md');
   if (changelog == null) errors.push('CHANGELOG.md : fichier introuvable');
@@ -123,4 +176,4 @@ if (require.main === module) {
   console.log(`✓ Version ${version} cohérente (packages, verrou, service worker, OpenAPI, README, CHANGELOG, security.txt)`);
 }
 
-module.exports = { checkRelease, checkSecurityTxtExpiry, checkChangelog };
+module.exports = { checkRelease, checkSecurityTxtExpiry, checkChangelog, checkReadmeFigures };
