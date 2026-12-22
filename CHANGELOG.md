@@ -7,6 +7,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.40.3] - 2026-12-22
+
 ### Changed
 
 - La chronologie s'affiche beaucoup plus vite, surtout sur téléphone, et la page ne saute plus pendant
@@ -1052,7 +1054,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.2...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...HEAD
+[4.40.3]: https://github.com/Lurrod/vol_histoire/compare/v4.40.2...v4.40.3
 [4.40.2]: https://github.com/Lurrod/vol_histoire/compare/v4.40.1...v4.40.2
 [4.40.1]: https://github.com/Lurrod/vol_histoire/compare/v4.40.0...v4.40.1
 [4.40.0]: https://github.com/Lurrod/vol_histoire/compare/v4.39.0...v4.40.0
