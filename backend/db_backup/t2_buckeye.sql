@@ -54,10 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'T-2 Buckeye'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'T-2 Buckeye'), (SELECT id FROM tech WHERE name = 'Système de décollage et d''atterrissage sur porte-avions'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'T-2 Buckeye'), (SELECT id FROM armement WHERE name = 'FFAR Mighty Mouse'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'T-2 Buckeye'), (SELECT id FROM missions WHERE name = 'Entraînement au combat'));

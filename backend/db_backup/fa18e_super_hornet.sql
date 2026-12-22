@@ -57,17 +57,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM tech WHERE name = 'Système navalisé')),
 ((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM armement WHERE name = 'AGM-84 Harpoon')),
-((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM armement WHERE name = 'AGM-88 HARM')),
-((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM armement WHERE name = 'AGM-154 JSOW')),
-((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM armement WHERE name = 'AGM-158 JASSM')),
-((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F/A-18E Super Hornet'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

@@ -1,0 +1,28 @@
+{
+  "code": "MHI",
+  "founded": 1884,
+  "ended": null,
+  "place": {
+    "fr": "Tokyo, Japon",
+    "en": "Tokyo, Japan"
+  },
+  "fate": {
+    "fr": "Toujours en activité, premier groupe de défense japonais, engagé dans le programme de chasseur GCAP.",
+    "en": "Still active, Japan's largest defence contractor and a partner in the GCAP fighter programme."
+  },
+  "history": {
+    "fr": "Le groupe fait remonter ses origines à 1884, quand Iwasaki Yatarō, fondateur de Mitsubishi, reprend le chantier naval de Nagasaki. L'aviation commence en 1920 avec une usine à Nagoya, et le nom Mitsubishi Heavy Industries apparaît en 1934. L'entreprise produit alors le chasseur embarqué A6M, connu sous le nom de Zero. Après la défaite, elle est divisée en trois sociétés en 1950 ; elles ne se réunissent qu'en 1964.\n\nLe retour à l'aviation passe par la licence américaine. L'usine de Komaki, près de Nagoya, est construite en 1952, et la fabrication du F-86 commence en 1955. Suivent le Mitsubishi F-104J, le F-4EJ, puis le Mitsubishi F-15J. En parallèle, l'entreprise retrouve la capacité de concevoir : le Mitsubishi T-2, avion d'entraînement supersonique, vole en 1971, et sa version d'attaque, le Mitsubishi F-1, en 1975. C'est le premier avion de combat supersonique mis au point au Japon.\n\nLe Mitsubishi F-2, qui vole en 1995, est développé avec les États-Unis à partir du F-16 ; le dernier est livré en 2011. Le démonstrateur furtif Mitsubishi X-2 Shinshin prend l'air en avril 2016. L'expérience acquise sert au programme GCAP, un chasseur que le Japon prépare avec le Royaume-Uni et l'Italie depuis décembre 2022.",
+    "en": "The group traces its origins to 1884, when Iwasaki Yatarō, the founder of Mitsubishi, took over the Nagasaki shipyard. Aviation began in 1920 with a factory in Nagoya, and the name Mitsubishi Heavy Industries appeared in 1934. The company then built the A6M carrier fighter, known as the Zero. After Japan's defeat it was split into three companies in 1950, and they were not reunited until 1964.\n\nIt returned to aviation through American licences. The Komaki plant, near Nagoya, was built in 1952 and production of the F-86 began in 1955. The Mitsubishi F-104J, the F-4EJ and then the Mitsubishi F-15J followed. Meanwhile the company regained the ability to design aircraft of its own: the Mitsubishi T-2 supersonic trainer flew in 1971, and its attack version, the Mitsubishi F-1, in 1975. The F-1 was the first supersonic combat aircraft developed in Japan.\n\nThe Mitsubishi F-2, first flown in 1995, was developed with the United States from the F-16, and the last one was delivered in 2011. The Mitsubishi X-2 Shinshin stealth demonstrator took to the air in April 2016. That experience feeds into GCAP, a fighter that Japan has been preparing with the United Kingdom and Italy since December 2022."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries",
+    "https://www.mhi.com/jp/company/location/nagoyaaerow/history",
+    "https://www.mhi.com/business/products-services/space-defense/defense-aircraft/f-2-fighter",
+    "https://snl.no/Mitsubishi_-_flyproduksjon",
+    "https://en.wikipedia.org/wiki/Mitsubishi_F-1",
+    "https://en.wikipedia.org/wiki/Mitsubishi_F-15J",
+    "https://en.wikipedia.org/wiki/Mitsubishi_X-2_Shinshin",
+    "https://en.wikipedia.org/wiki/Global_Combat_Air_Programme"
+  ],
+  "note": "Date de création ambiguë : 1884 (origine revendiquée par le groupe), 1934 (nom Mitsubishi Heavy Industries), 1950 (société actuelle), 1964 (réunion des trois sociétés). 1884 est retenu et expliqué dans le texte. F-15J : le premier vol de 1980 retenu par le catalogue concerne un avion construit à Saint-Louis par McDonnell Douglas ; le premier assemblé à Komaki vole en août 1981. Nombre de F-15J construits par Mitsubishi variable selon les sources, non cité."
+}

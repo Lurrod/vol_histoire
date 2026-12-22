@@ -54,13 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Soko J-22 Orao'), (SELECT id FROM tech WHERE name = 'Aile en flèche')),
 ((SELECT id FROM airplanes WHERE name = 'Soko J-22 Orao'), (SELECT id FROM tech WHERE name = 'Réacteur Rolls-Royce Viper'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Soko J-22 Orao'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Soko J-22 Orao'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'Soko J-22 Orao'), (SELECT id FROM armement WHERE name = 'FAB-250')),
-((SELECT id FROM airplanes WHERE name = 'Soko J-22 Orao'), (SELECT id FROM armement WHERE name = 'S-5'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Soko J-22 Orao'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

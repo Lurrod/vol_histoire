@@ -54,12 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-84 Thunderjet'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'F-84 Thunderjet'), (SELECT id FROM tech WHERE name = 'Système de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-84 Thunderjet'), (SELECT id FROM armement WHERE name = 'M3 Browning 12,7 mm')),
-((SELECT id FROM airplanes WHERE name = 'F-84 Thunderjet'), (SELECT id FROM armement WHERE name = 'HVAR 127 mm')),
-((SELECT id FROM airplanes WHERE name = 'F-84 Thunderjet'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-84 Thunderjet'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

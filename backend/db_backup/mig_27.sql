@@ -55,15 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM tech WHERE name = 'Pod désignateur laser'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM armement WHERE name = 'GSh-6-23')),
-((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM armement WHERE name = 'Kh-25ML')),
-((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM armement WHERE name = 'Kh-29L')),
-((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM armement WHERE name = 'R-60')),
-((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM armement WHERE name = 'FAB-500')),
-((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM armement WHERE name = 'S-24'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-27'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

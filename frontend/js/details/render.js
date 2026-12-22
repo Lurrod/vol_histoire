@@ -22,6 +22,21 @@
     }
   }
 
+  /* Constructeur : lien vers sa page s'il en a une (même balisage que
+   * backend/utils/details-hero-ssr.js). */
+  function renderHeroManufacturer(a) {
+    const el = document.getElementById('hero-manufacturer');
+    const name = a.manufacturer_name || i18n.t('details.not_specified');
+    if (!a.manufacturer_slug) {
+      el.textContent = name;
+      return;
+    }
+    const link = document.createElement('a');
+    link.href = `/constructeurs/${encodeURIComponent(a.manufacturer_slug)}${i18n.currentLang === 'en' ? '?lang=en' : ''}`;
+    link.textContent = name;
+    el.replaceChildren(link);
+  }
+
   /* Génération : dernier élément de la ligne pays · constructeur · année
    * (« 4e génération », « 4th generation »), masqué si elle est inconnue.
    * Elle était dans une ligne d'accroche au-dessus du titre, supprimée. */
@@ -59,7 +74,7 @@
     renderHeroGeneration(a);
 
     document.getElementById('hero-country').textContent = a.country_name || i18n.t('details.not_specified');
-    document.getElementById('hero-manufacturer').textContent = a.manufacturer_name || i18n.t('details.not_specified');
+    renderHeroManufacturer(a);
     if (a.date_operationel) {
       document.getElementById('hero-year').textContent = window.VH.calendarDate.year(a.date_operationel);
     } else {
@@ -96,6 +111,7 @@
         p.textContent = a.description || i18n.t('details.no_description');
         descEl.replaceChildren(p);
       }
+      VH.details.glossary.apply(descEl);
     }
 
     // Nouvelles sections (strates 1-3-4-6)
@@ -103,6 +119,7 @@
     renderProduction(a);
     renderRelatedAircraft(a);
     renderSources(a);
+    VH.details.nextSheet.render(a);
   }
 
   // Attribution de la photo. Les licences Creative Commons imposent de citer
@@ -167,56 +184,17 @@
   }
 
   // ── Strate 1 + 2 : Fiche technique étendue ──────────────────────
-  /* Une ligne « libellé — valeur » (dt / dd), valeur déjà formatée. */
+  /* Une ligne « libellé — valeur » (dt / dd), valeur déjà formatée : texte ou
+   * nombre, ou fragment VH.html (le Mach et son cône). */
   function specRow(labelKey, value, translated = false) {
     const label = translated ? labelKey : i18n.t(labelKey);
-    return VH.html`<div class="spec-row"><dt class="spec-label">${label}</dt><dd class="spec-value">${String(value)}</dd></div>`;
+    return VH.html`<div class="spec-row"><dt class="spec-label">${label}</dt><dd class="spec-value">${value}</dd></div>`;
   }
 
   const present = (v) => v != null && v !== '';
 
-  /* Nombre strictement positif (l'API renvoie des nombres, des chaînes pour
-   * les BIGINT, ou null) ; null sinon. */
-  function positive(v) {
-    if (!present(v)) return null;
-    const n = Number(v);
-    return Number.isFinite(n) && n > 0 ? n : null;
-  }
-
-  /* Valeurs calculées à partir des colonnes existantes. La poussée est
-   * stockée PAR MOTEUR (B-52 : 8 × 75,6 kN) ; la plus forte des deux
-   * (post-combustion si elle existe) sert aux totaux et au rapport. Les
-   * rapports sont pris à la masse maximale au décollage, seule masse
-   * « chargée » connue pour tout le catalogue — le libellé le dit. */
-  const G = 9.80665;
-  /* Motorisation mixte, écrite « A + 8 B » ou « A (+ 2 B d'appoint) »
-   * (Mirage III V, Do 31, Yak-38, Trident…) : la poussée stockée est celle
-   * du moteur principal, la multiplier par le nombre de moteurs serait faux. */
-  const MIXED_ENGINES = /\s\+\s|\(\+/;
-  const derived = {
-    maxThrust: (a) => positive(a.thrust_wet) || positive(a.thrust_dry),
-    totalThrust(a) {
-      if (MIXED_ENGINES.test(String(a.engine_name || ''))) return null;
-      const per = derived.maxThrust(a);
-      const count = positive(a.engine_count);
-      return per && count ? per * count : null;
-    },
-    payload(a) {
-      const mtow = positive(a.mtow);
-      const empty = positive(a.empty_weight);
-      return mtow && empty && mtow > empty ? mtow - empty : null;
-    },
-    wingLoading(a) {
-      const mtow = positive(a.mtow);
-      const area = positive(a.wing_area);
-      return mtow && area ? mtow / area : null;
-    },
-    thrustToWeight(a) {
-      const total = derived.totalThrust(a);
-      const mtow = positive(a.mtow);
-      return total && mtow ? (total * 1000) / (mtow * G) : null;
-    },
-  };
+  /* Poussée totale, charge emportable, rapports… : shared/aircraft-figures.js. */
+  const figures = VH.shared.aircraftFigures;
 
   /* Fabriques de lignes : chacune renvoie la valeur affichée, ou null pour
    * ne pas afficher la ligne. `num` est formatNumber (langue du site). */
@@ -238,7 +216,7 @@
   const perEngine = (labelKey) => (a) => {
     const label = i18n.t(labelKey);
     if (Number(a.engine_count) <= 1) return label;
-    const mixed = MIXED_ENGINES.test(String(a.engine_name || ''));
+    const mixed = figures.isMixed(a);
     return `${label} (${i18n.t(mixed ? 'details.spec_main_engine' : 'details.spec_per_engine')})`;
   };
 
@@ -255,13 +233,13 @@
       ['details.spec_wing_area', col('wing_area', 'm²')],
       ['details.spec_empty_weight', col('empty_weight', 'kg')],
       ['details.spec_mtow', col('mtow', 'kg')],
-      ['details.spec_payload', calc(derived.payload, 'kg', 0)],
+      ['details.spec_payload', calc(figures.payload, 'kg', 0)],
       ['details.spec_internal_fuel', col('internal_fuel', 'kg', 0)],
       ['details.spec_crew', col('crew')],
     ]],
     ['details.spec_group_performance', [
       ['details.spec_max_speed', col('max_speed', 'km/h', 0)],
-      ['details.spec_mach_max', (a, num) => (positive(a.mach_max) ? `Mach ${num(a.mach_max, 2)}` : null)],
+      ['details.spec_mach_max', (a, num) => (figures.positive(a.mach_max) ? `Mach ${num(a.mach_max, 2)}` : null)],
       // Sans objet pour un appareil subsonique : affichée si elle est
       // confirmée, ou si l'appareil passe Mach 1.
       ['details.spec_supercruise', (a) => {
@@ -285,13 +263,13 @@
       // Utile seulement à plusieurs moteurs : « 151,24 kN (2 × 75,62) ».
       ['details.spec_thrust_total', (a, num) => {
         const count = Number(a.engine_count);
-        const total = derived.totalThrust(a);
-        return count > 1 && total ? `${num(total, 1)} kN (${count} × ${num(derived.maxThrust(a), 2)})` : null;
+        const total = figures.totalThrust(a);
+        return count > 1 && total ? `${num(total, 1)} kN (${count} × ${num(figures.maxThrust(a), 2)})` : null;
       }],
     ]],
     ['details.spec_group_ratios', [
-      ['details.spec_wing_loading', calc(derived.wingLoading, 'kg/m²', 0)],
-      ['details.spec_thrust_weight', calc(derived.thrustToWeight, null, 2)],
+      ['details.spec_wing_loading', calc(figures.wingLoading, 'kg/m²', 0)],
+      ['details.spec_thrust_weight', calc(figures.thrustToWeight, null, 2)],
     ]],
     ['details.spec_group_stores', [
       ['details.spec_hardpoints', col('hardpoints')],
@@ -305,6 +283,7 @@
     const grid = document.getElementById('specs-grid');
     if (!section || !grid) return;
 
+    VH.details.altitudeScale.render(a);
     const num = VH.details.data.formatNumber;
     const groups = SPEC_GROUPS.map(([titleKey, fields]) => {
       const rows = fields
@@ -451,7 +430,18 @@
     list.innerHTML = VH.html`${items}`;
   }
 
-  // hrefFor(item) : lien optionnel sur le nom (missions → hangar filtré).
+  // hrefFor(item) : lien optionnel sur le nom (missions → hangar filtré, arme → sa page).
+  function capabilityItem(item, hrefFor) {
+    const href = hrefFor ? hrefFor(item) : null;
+    const label = href
+      ? VH.html`<a class="capability-name capability-link" href="${href}">${item.name}</a>`
+      : VH.html`<span class="capability-name">${item.name}</span>`;
+    return VH.html`<li class="capability-item">
+        ${label}
+        ${item.description ? VH.html`<span class="capability-desc">${item.description}</span>` : ''}
+      </li>`;
+  }
+
   function renderCapabilityList(items, listId, countId, columnId, hrefFor) {
     const list = document.getElementById(listId);
     const column = document.getElementById(columnId);
@@ -465,21 +455,27 @@
     }
     column.classList.remove('hidden');
     if (count) count.textContent = String(items.length);
-    list.innerHTML = VH.html`${items.map(item => {
-      const href = hrefFor ? hrefFor(item) : null;
-      const label = href
-        ? VH.html`<a class="capability-name capability-link" href="${href}">${item.name}</a>`
-        : VH.html`<span class="capability-name">${item.name}</span>`;
-      return VH.html`<li class="capability-item">
-        ${label}
-        ${item.description ? VH.html`<span class="capability-desc">${item.description}</span>` : ''}
-      </li>`;
-    })}`;
+    list.innerHTML = VH.html`${items.map((item) => capabilityItem(item, hrefFor))}`;
     return items.length;
   }
 
+  // Au-delà, la liste prend toute la largeur et se range par famille d'armes.
+  const LONG_ARMAMENT = 12;
+
   function renderArmament(armament) {
-    return renderCapabilityList(armament, 'armament-list', 'armament-count', 'col-armament');
+    const lang = i18n.currentLang === 'en' ? '?lang=en' : '';
+    const href = (w) => (w.slug ? `/armement/${encodeURIComponent(w.slug)}${lang}` : null);
+    const total = renderCapabilityList(armament, 'armament-list', 'armament-count', 'col-armament', href);
+    const long = total > LONG_ARMAMENT;
+    document.getElementById('col-armament')?.classList.toggle('is-long', long);
+    if (long) {
+      const families = [...new Set(armament.map((w) => w.category || 'autre'))];
+      document.getElementById('armament-list').innerHTML = VH.html`${families.map((family) => VH.html`<li class="capability-family">
+        <h4>${i18n.t(`weapons.cat_${family.replace(/-/g, '_')}`)}</h4>
+        <ul>${armament.filter((w) => (w.category || 'autre') === family).map((w) => capabilityItem(w, href))}</ul>
+      </li>`)}`;
+    }
+    return total;
   }
 
   function renderTechnologies(tech) {

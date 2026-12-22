@@ -1,0 +1,25 @@
+{
+  "code": "FAI",
+  "founded": 1915,
+  "ended": 1960,
+  "place": {
+    "fr": "Hayes (Londres), Royaume-Uni",
+    "en": "Hayes (London), United Kingdom"
+  },
+  "fate": {
+    "fr": "Branche aéronautique reprise par Westland en 1960 ; le reste du groupe est devenu Spectris en 2001.",
+    "en": "Aircraft business taken over by Westland in 1960; the rest of the group became Spectris in 2001."
+  },
+  "history": {
+    "fr": "Charles Richard Fairey fonde son entreprise en 1915 avec l'ingénieur belge Ernest Oscar Tips, après leur départ de Short Brothers. Ils fabriquent d'abord les avions des autres, puis les leurs, et se tournent très vite vers l'aviation navale. La production s'installe à Hayes, à l'ouest de Londres, et une seconde usine ouvre près de Manchester dans les années 1930.\n\nAprès 1945, la Royal Navy reste son grand client. Le Fairey Firefly, conçu pendant la guerre, continue d'être produit. Le Fairey Gannet, essayé en 1949, réunit dans un même avion embarqué la recherche et l'attaque des sous-marins ; ses deux turbines accolées entraînent des hélices contrarotatives, et l'une peut être coupée pour économiser le carburant. Le Fairey Gannet AEW.3, version de guet radar, sert jusqu'en décembre 1978. Fairey explore aussi les grandes vitesses : le Fairey Delta 2 porte le record du monde à 1 822 km/h le 10 mars 1956, et l'un des deux exemplaires, transformé, servira aux études de l'aile de Concorde.\n\nQuand le gouvernement pousse les constructeurs à se regrouper, Fairey cède ses activités aéronautiques à Westland, en 1960. Son dernier pari, le Fairey Rotodyne, mi-autogire mi-avion, perd ses crédits publics en février 1962. Le groupe industriel qui subsiste est placé sous administration judiciaire en 1977, revendu, puis rebaptisé Spectris en 2001.",
+    "en": "Charles Richard Fairey founded his company in 1915 with the Belgian engineer Ernest Oscar Tips, after both had left Short Brothers. They first built other firms' aircraft, then their own, and soon turned to naval aviation. Production settled at Hayes, west of London, and a second factory opened near Manchester in the 1930s.\n\nAfter 1945 the Royal Navy remained its main customer. The Fairey Firefly, designed during the war, stayed in production. The Fairey Gannet, first flown in 1949, combined the search for submarines and the attack on them in a single carrier aircraft; its two side-by-side turbines drove contra-rotating propellers, and one could be shut down to save fuel. The Fairey Gannet AEW.3, a radar early warning version, served until December 1978. Fairey also explored high speed: the Fairey Delta 2 raised the world record to 1,132 mph (1,822 km/h) on 10 March 1956, and one of the two built was later converted to study Concorde's wing.\n\nAs the government pressed manufacturers to merge, Fairey gave up its aircraft business to Westland in 1960. Its last gamble, the Fairey Rotodyne, part autogyro and part aeroplane, lost its public funding in February 1962. The remaining engineering group went into receivership in 1977, was sold on, and was renamed Spectris in 2001."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fairey_Aviation_Company",
+    "https://collection.sciencemuseumgroup.org.uk/people/cp34878/fairey-aviation-company-limited",
+    "https://en.wikipedia.org/wiki/Fairey_Gannet",
+    "https://en.wikipedia.org/wiki/Fairey_Delta_2",
+    "https://en.wikipedia.org/wiki/Fairey_Rotodyne"
+  ],
+  "note": "Reprise par Westland datée du début de 1960 (Wikipédia, page de l'entreprise) ou de mai 1960 (page du Rotodyne) ; seule l'année est donnée. L'usine de Heaton Chapel est acquise fin 1934 ou en 1935 selon les passages, d'où « années 1930 »."
+}

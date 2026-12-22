@@ -49,11 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-5'), (SELECT id FROM tech WHERE name = 'Réacteur Klimov VK-1')),
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-5'), (SELECT id FROM tech WHERE name = 'Système de navigation semi-automatique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-5'), (SELECT id FROM armement WHERE name = 'NR-23')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-5'), (SELECT id FROM armement WHERE name = 'FAB-250'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-5'), (SELECT id FROM wars WHERE name = 'Guerre du Vietnam'));

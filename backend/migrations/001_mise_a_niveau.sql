@@ -74,6 +74,32 @@ ALTER TABLE wars ADD COLUMN IF NOT EXISTS narrative    TEXT;
 ALTER TABLE wars ADD COLUMN IF NOT EXISTS narrative_en TEXT;
 ALTER TABLE wars ADD COLUMN IF NOT EXISTS sources      TEXT;
 
+-- Pages constructeurs (contenu : db_backup/zz_constructeurs.sql). Mêmes
+-- colonnes que la migration 006, qui suffit à une base déjà à jour.
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS founded    SMALLINT;
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS ended      SMALLINT;
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS place      TEXT;
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS place_en   TEXT;
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS fate       TEXT;
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS fate_en    TEXT;
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS history    TEXT;
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS history_en TEXT;
+ALTER TABLE manufacturer ADD COLUMN IF NOT EXISTS sources    TEXT;
+
+-- Pages armement (contenu : db_backup/zz_armement.sql). Mêmes colonnes que la
+-- migration 007, qui suffit à une base déjà à jour.
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS category     VARCHAR(20);
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS country_id   INTEGER REFERENCES countries(id) ON DELETE SET NULL;
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS maker        TEXT;
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS service_year SMALLINT;
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS mass_kg      NUMERIC(8,2);
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS range_km     NUMERIC(8,2);
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS caliber_mm   NUMERIC(6,2);
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS fire_rate    INTEGER;
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS history      TEXT;
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS history_en   TEXT;
+ALTER TABLE armement ADD COLUMN IF NOT EXISTS sources      TEXT;
+
 CREATE TABLE IF NOT EXISTS war_sides (
     id SERIAL PRIMARY KEY,
     war_id INTEGER NOT NULL REFERENCES wars(id) ON DELETE CASCADE,
@@ -1028,9 +1054,6 @@ INSERT INTO armement (name, name_en, description, description_en)
 SELECT 'AS-30L', NULL, 'Missile air-sol, guidage laser, portée 11 km', 'Air-to-surface missile, laser guidance, 11 km range'
 WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'AS-30L');
 INSERT INTO armement (name, name_en, description, description_en)
-SELECT 'AS-37 Martel', NULL, 'Missile air-sol anti-radar ou guidage TV, portée 60 km', 'Anti-radar or TV-guided air-to-surface missile, 60 km range'
-WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'AS-37 Martel');
-INSERT INTO armement (name, name_en, description, description_en)
 SELECT 'Apache', NULL, 'Missile de croisière anti-piste, portée 140 km', 'Anti-runway cruise missile, 140 km range'
 WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'Apache');
 INSERT INTO armement (name, name_en, description, description_en)
@@ -1393,9 +1416,6 @@ WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'HVAR 127 mm');
 INSERT INTO armement (name, name_en, description, description_en)
 SELECT 'RP-3', NULL, 'Roquettes non guidées britanniques, 76 mm (3 pouces), tête de 60 lb', 'British unguided rockets, 76 mm (3 in), 60 lb warhead'
 WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'RP-3');
-INSERT INTO armement (name, name_en, description, description_en)
-SELECT 'FFAR 70 mm', NULL, 'Roquettes non guidées, 70 mm (2,75 pouces), en paniers', 'Unguided rockets, 70 mm (2.75 in), podded'
-WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'FFAR 70 mm');
 INSERT INTO armement (name, name_en, description, description_en)
 SELECT 'APR-3', NULL, 'Torpille légère anti-sous-marine, guidage acoustique', 'Lightweight anti-submarine torpedo, acoustic guidance'
 WHERE NOT EXISTS (SELECT 1 FROM armement WHERE name = 'APR-3');
@@ -3178,6 +3198,7 @@ UPDATE airplanes SET image_credit = 'Jim Ross, NASA', image_licence = 'Public do
 -- échouait et la suite du fichier était perdue : ces appareils sont en base
 -- sans leurs armements, missions ni conflits. `db.sql` corrige le cas à
 -- neuf ; une base déjà installée garde le trou, que ce bloc comble.
+-- (Armements : tous repris par zz_armement.sql, source unique.)
 
 INSERT INTO airplane_tech (id_airplane, id_tech)
 SELECT a.id, r.id FROM airplanes a, tech r
@@ -3191,22 +3212,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech)
 SELECT a.id, r.id FROM airplanes a, tech r
 WHERE a.name = 'F-5 Freedom Fighter' AND r.name = 'Système de navigation inertielle'
   AND NOT EXISTS (SELECT 1 FROM airplane_tech x WHERE x.id_airplane = a.id AND x.id_tech = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'F-5 Freedom Fighter' AND r.name = 'M39'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'F-5 Freedom Fighter' AND r.name = 'AIM-9 Sidewinder'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'F-5 Freedom Fighter' AND r.name = 'Mk 82'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'F-5 Freedom Fighter' AND r.name = 'Hydra 70'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, r.id FROM airplanes a, wars r
 WHERE a.name = 'F-5 Freedom Fighter' AND r.name = 'Guerre du Vietnam'
@@ -3251,22 +3256,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech)
 SELECT a.id, r.id FROM airplanes a, tech r
 WHERE a.name = 'F-8E (FN) Crusader' AND r.name = 'Radar AN/APQ-94'
   AND NOT EXISTS (SELECT 1 FROM airplane_tech x WHERE x.id_airplane = a.id AND x.id_tech = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'F-8E (FN) Crusader' AND r.name = 'Colt Mk 12'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'F-8E (FN) Crusader' AND r.name = 'Matra R530'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'F-8E (FN) Crusader' AND r.name = 'Matra R550 Magic'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'F-8E (FN) Crusader' AND r.name = 'Zuni 127 mm'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, r.id FROM airplanes a, wars r
 WHERE a.name = 'F-8E (FN) Crusader' AND r.name = 'Guerre de Yougoslavie'
@@ -3307,26 +3296,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech)
 SELECT a.id, r.id FROM airplanes a, tech r
 WHERE a.name = 'Xian H-6' AND r.name = 'Radar AESA'
   AND NOT EXISTS (SELECT 1 FROM airplane_tech x WHERE x.id_airplane = a.id AND x.id_tech = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Xian H-6' AND r.name = 'CJ-10'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Xian H-6' AND r.name = 'CJ-20'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Xian H-6' AND r.name = 'YJ-83'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Xian H-6' AND r.name = 'KD-88'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Xian H-6' AND r.name = 'FAB-500'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
 INSERT INTO airplane_missions (id_airplane, id_mission)
 SELECT a.id, r.id FROM airplanes a, missions r
 WHERE a.name = 'Xian H-6' AND r.name = 'Frappe stratégique'
@@ -3371,34 +3340,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech)
 SELECT a.id, r.id FROM airplanes a, tech r
 WHERE a.name = 'Shenyang J-16' AND r.name = 'Système de fusion de capteurs'
   AND NOT EXISTS (SELECT 1 FROM airplane_tech x WHERE x.id_airplane = a.id AND x.id_tech = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-16' AND r.name = 'GSh-30-1'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-16' AND r.name = 'PL-10'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-16' AND r.name = 'PL-12'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-16' AND r.name = 'PL-15'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-16' AND r.name = 'YJ-91'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-16' AND r.name = 'KD-88'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-16' AND r.name = 'LS-6'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
 INSERT INTO airplane_missions (id_airplane, id_mission)
 SELECT a.id, r.id FROM airplanes a, missions r
 WHERE a.name = 'Shenyang J-16' AND r.name = 'Supériorité aérienne'
@@ -3439,14 +3380,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech)
 SELECT a.id, r.id FROM airplanes a, tech r
 WHERE a.name = 'Shenyang J-5' AND r.name = 'Système de navigation semi-automatique'
   AND NOT EXISTS (SELECT 1 FROM airplane_tech x WHERE x.id_airplane = a.id AND x.id_tech = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-5' AND r.name = 'NR-23'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Shenyang J-5' AND r.name = 'FAB-250'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, r.id FROM airplanes a, wars r
 WHERE a.name = 'Shenyang J-5' AND r.name = 'Guerre du Vietnam'
@@ -3475,30 +3408,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech)
 SELECT a.id, r.id FROM airplanes a, tech r
 WHERE a.name = 'Nanchang Q-5' AND r.name = 'Système de navigation semi-automatique'
   AND NOT EXISTS (SELECT 1 FROM airplane_tech x WHERE x.id_airplane = a.id AND x.id_tech = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Nanchang Q-5' AND r.name = 'NR-23'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Nanchang Q-5' AND r.name = 'FAB-250'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Nanchang Q-5' AND r.name = 'FAB-500'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Nanchang Q-5' AND r.name = 'Type 90-1'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Nanchang Q-5' AND r.name = 'HF-16'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Nanchang Q-5' AND r.name = 'PL-2'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
 INSERT INTO airplane_missions (id_airplane, id_mission)
 SELECT a.id, r.id FROM airplanes a, missions r
 WHERE a.name = 'Nanchang Q-5' AND r.name = 'Appui aérien rapproché'
@@ -3535,26 +3444,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech)
 SELECT a.id, r.id FROM airplanes a, tech r
 WHERE a.name = 'Su-30' AND r.name = 'Système de fusion de capteurs'
   AND NOT EXISTS (SELECT 1 FROM airplane_tech x WHERE x.id_airplane = a.id AND x.id_tech = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Su-30' AND r.name = 'GSh-30-1'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Su-30' AND r.name = 'R-27R'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Su-30' AND r.name = 'R-73'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Su-30' AND r.name = 'R-77'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, r.id FROM airplanes a, armement r
-WHERE a.name = 'Su-30' AND r.name = 'Kh-29L'
-  AND NOT EXISTS (SELECT 1 FROM airplane_armement x WHERE x.id_airplane = a.id AND x.id_armement = r.id);
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, r.id FROM airplanes a, wars r
 WHERE a.name = 'Su-30' AND r.name = 'Guerre civile syrienne'
@@ -7331,63 +7220,6 @@ UPDATE airplanes SET
    AND strpos(description, 'Front Polisario') = 0
    AND strpos(description, 'au Mali (2013).') > 0;
 
--- HVAR : l'entrée servait aussi de fourre-tout « roquettes de 70 mm ». Elle
--- reste aux appareils qui l'ont réellement tirée ; les autres prennent la
--- roquette attestée (RP-3 britannique, SNEB, Hydra 70, FFAR, HF-16) ou n'en
--- gardent aucune quand aucune source ne nomme de type.
-DELETE FROM airplane_armement l USING armement x, airplanes a
- WHERE l.id_armement = x.id AND l.id_airplane = a.id AND x.name = 'HVAR 127 mm'
-   AND a.name IN (
-  'de Havilland Venom',
-  'Fairey Firefly',
-  'Hawker Sea Hawk',
-  'Supermarine Attacker',
-  'de Havilland Vampire',
-  'Westland Wyvern',
-  'Breguet Alizé',
-  'Atlas Impala',
-  'FFA P-16',
-  'Dassault MD 315 Flamant',
-  'Ouragan',
-  'T-28 Trojan',
-  'KAI KT-1 Woongbi',
-  'TAI Hürkuş',
-  'Hispano HA-200 Saeta',
-  'Hongdu K-8 Karakorum',
-  'Britten-Norman Defender',
-  'Pilatus PC-7',
-  'SF.260',
-  'T-33 Shooting Star',
-  'SOCATA TB-30 Epsilon',
-  'PAC Super Mushshak',
-  'Soko G-2 Galeb',
-  'T-34 Mentor'
-);
-INSERT INTO airplane_armement (id_airplane, id_armement)
-SELECT a.id, x.id
-  FROM (VALUES
-  ('Gloster Meteor', 'RP-3'),
-  ('de Havilland Venom', 'RP-3'),
-  ('Fairey Firefly', 'RP-3'),
-  ('Hawker Sea Hawk', 'RP-3'),
-  ('Supermarine Attacker', 'RP-3'),
-  ('de Havilland Vampire', 'RP-3'),
-  ('Westland Wyvern', 'RP-3'),
-  ('Breguet Alizé', 'SNEB 68 mm'),
-  ('Atlas Impala', 'SNEB 68 mm'),
-  ('FFA P-16', 'SNEB 68 mm'),
-  ('Dassault MD 315 Flamant', 'SNEB 68 mm'),
-  ('Ouragan', 'SNEB 68 mm'),
-  ('T-28 Trojan', 'SNEB 68 mm'),
-  ('KAI KT-1 Woongbi', 'Hydra 70'),
-  ('TAI Hürkuş', 'Hydra 70'),
-  ('Hispano HA-200 Saeta', 'FFAR 70 mm'),
-  ('Hongdu K-8 Karakorum', 'HF-16')
-  ) AS v(avion, arme)
-  JOIN airplanes a ON a.name = v.avion
-  JOIN armement x ON x.name = v.arme
-ON CONFLICT DO NOTHING;
-
 -- Tu-95 : la colonne de poussée portait la puissance d'arbre du NK-12MV
 -- (11 185 kW). Un turbopropulseur n'a pas de poussée en kN dans ce schéma.
 UPDATE airplanes SET thrust_dry = NULL
@@ -9746,5 +9578,13 @@ UPDATE wars
    SET date_start = DATE '1978-01-29'
  WHERE name = 'Conflit tchado-libyen'
    AND date_start IS DISTINCT FROM DATE '1978-01-29';
+
+-- YF-93 : les six canons étaient proposés, jamais montés sur les prototypes.
+UPDATE airplanes
+   SET description = replace(description, 'accueille désormais un radar de recherche SCR-720 et six canons de 20 mm. Les ingénieurs', 'doit accueillir un radar de recherche SCR-720 et six canons de 20 mm, que les prototypes ne recevront pas. Les ingénieurs'),
+       description_en = replace(description_en, 'now housed an SCR-720 search radar and six 20 mm cannon. The engineers', 'was to house an SCR-720 search radar and six 20 mm cannon, which the prototypes never received. The engineers')
+ WHERE name = 'North American YF-93'
+   AND (description, description_en) IS DISTINCT FROM (replace(description, 'accueille désormais un radar de recherche SCR-720 et six canons de 20 mm. Les ingénieurs', 'doit accueillir un radar de recherche SCR-720 et six canons de 20 mm, que les prototypes ne recevront pas. Les ingénieurs'),
+       replace(description_en, 'now housed an SCR-720 search radar and six 20 mm cannon. The engineers', 'was to house an SCR-720 search radar and six 20 mm cannon, which the prototypes never received. The engineers'));
 
 COMMIT;

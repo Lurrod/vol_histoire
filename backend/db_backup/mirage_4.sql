@@ -51,13 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage IV'), (SELECT id FROM tech WHERE name = 'Soute à armement pressurisée')),
 ((SELECT id FROM airplanes WHERE name = 'Mirage IV'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mirage IV'), (SELECT id FROM armement WHERE name = 'AN-11')),
-((SELECT id FROM airplanes WHERE name = 'Mirage IV'), (SELECT id FROM armement WHERE name = 'AN-22')),
-((SELECT id FROM airplanes WHERE name = 'Mirage IV'), (SELECT id FROM armement WHERE name = 'ASMP')),
-((SELECT id FROM airplanes WHERE name = 'Mirage IV'), (SELECT id FROM armement WHERE name = 'ASMP-A'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage IV'), (SELECT id FROM wars WHERE name = 'Guerre froide'));

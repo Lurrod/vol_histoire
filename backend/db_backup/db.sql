@@ -81,7 +81,17 @@ CREATE TABLE manufacturer (
     name VARCHAR(255) NOT NULL,
     name_en VARCHAR(255),
     country_id INTEGER REFERENCES countries(id) ON DELETE SET NULL,
-    code VARCHAR(10) UNIQUE NOT NULL
+    code VARCHAR(10) UNIQUE NOT NULL,
+    -- Page du constructeur (contenu : zz_constructeurs.sql) ; sans history, pas de page.
+    founded SMALLINT,
+    ended SMALLINT,
+    place TEXT,
+    place_en TEXT,
+    fate TEXT,
+    fate_en TEXT,
+    history TEXT,
+    history_en TEXT,
+    sources TEXT
 );
 
 CREATE TABLE generation (
@@ -298,7 +308,19 @@ CREATE TABLE armement (
     name VARCHAR(255) NOT NULL,
     name_en VARCHAR(255),
     description TEXT,
-    description_en TEXT
+    description_en TEXT,
+    -- Page de l'arme (zz_armement.sql) : sans texte (history), pas de page.
+    category VARCHAR(20),
+    country_id INTEGER REFERENCES countries(id) ON DELETE SET NULL,
+    maker TEXT,
+    service_year SMALLINT,
+    mass_kg NUMERIC(8,2),
+    range_km NUMERIC(8,2),
+    caliber_mm NUMERIC(6,2),
+    fire_rate INTEGER,          -- coups par minute
+    history TEXT,
+    history_en TEXT,
+    sources TEXT                -- une URL par ligne
 );
 
 CREATE TABLE missions (
@@ -853,7 +875,6 @@ INSERT INTO armement (name, name_en, description, description_en) VALUES
 ('PL-12', NULL, 'Missile air-air moyenne/longue portée, guidage radar actif, 70-100 km', 'Medium/long-range air-to-air missile, active radar guidance, 70-100 km'),
 ('AS-30', NULL, 'Missile air-sol, guidage radio', 'Air-to-surface missile, radio guidance'),
 ('AS-30L', NULL, 'Missile air-sol, guidage laser, portée 11 km', 'Air-to-surface missile, laser guidance, 11 km range'),
-('AS-37 Martel', NULL, 'Missile air-sol anti-radar ou guidage TV, portée 60 km', 'Anti-radar or TV-guided air-to-surface missile, 60 km range'),
 ('Apache', NULL, 'Missile de croisière anti-piste, portée 140 km', 'Anti-runway cruise missile, 140 km range'),
 ('SCALP EG', NULL, 'Missile de croisière, portée 500 km', 'Cruise missile, 500 km range'),
 ('AGM-65 Maverick', NULL, 'Missile air-sol à guidage optique/TV, portée 27 km', 'Optical/TV-guided air-to-surface missile, 27 km range'),
@@ -974,7 +995,6 @@ INSERT INTO armement (name, name_en, description, description_en) VALUES
 ('HF-16', NULL, 'Roquettes non guidées, 57 mm', 'Unguided rockets, 57 mm'),
 ('HVAR 127 mm', NULL, 'Roquettes non guidées américaines, 127 mm (5 pouces)', 'American unguided rockets, 127 mm (5 in)'),
 ('RP-3', NULL, 'Roquettes non guidées britanniques, 76 mm (3 pouces), tête de 60 lb', 'British unguided rockets, 76 mm (3 in), 60 lb warhead'),
-('FFAR 70 mm', NULL, 'Roquettes non guidées, 70 mm (2,75 pouces), en paniers', 'Unguided rockets, 70 mm (2.75 in), podded'),
 ('APR-3', NULL, 'Torpille légère anti-sous-marine, guidage acoustique', 'Lightweight anti-submarine torpedo, acoustic guidance'),
 ('RGB-75', NULL, 'Bouée acoustique pour détection sous-marine', 'Acoustic sonobuoy for underwater detection'),
 ('Shafrir 2', NULL, 'Missile air-air courte portée israélien, guidage infrarouge, 5 km', 'Israeli short-range air-to-air missile, infrared guidance, 5 km'),
@@ -1265,5 +1285,7 @@ INSERT INTO schema_migrations (name) VALUES
   ('002_securite_sessions'),
   ('003_jetons_haches'),
   ('004_codes_email'),
-  ('005_suivi_migrations')
+  ('005_suivi_migrations'),
+  ('006_pages_constructeurs'),
+  ('007_pages_armement')
 ON CONFLICT (name) DO NOTHING;

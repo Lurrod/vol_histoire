@@ -51,17 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle')),
 ((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM armement WHERE name = 'R-3S')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM armement WHERE name = 'R-13M')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM armement WHERE name = 'R-60')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM armement WHERE name = 'FAB-250')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM armement WHERE name = 'FAB-500')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM armement WHERE name = 'S-5')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM armement WHERE name = 'S-24'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'), (SELECT id FROM wars WHERE name = 'Guerre froide'));

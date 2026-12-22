@@ -1,0 +1,24 @@
+{
+  "code": "CDR",
+  "founded": 1944,
+  "ended": 1986,
+  "place": {
+    "fr": "Montréal (Québec), Canada",
+    "en": "Montreal, Quebec, Canada"
+  },
+  "fate": {
+    "fr": "Vendue par l'État canadien à Bombardier en 1986, elle devient le cœur de Bombardier Aéronautique.",
+    "en": "Sold by the Canadian government to Bombardier in 1986, it became the core of Bombardier Aerospace."
+  },
+  "history": {
+    "fr": "Canadair naît à la fin de 1944, lorsque le gouvernement canadien sépare de Canadian Vickers son activité aéronautique, installée à l'aéroport de Cartierville, à Montréal. L'entreprise passe peu après la guerre sous le contrôle de l'américaine Electric Boat, qui devient General Dynamics en 1952.\n\nElle grandit grâce à la production sous licence. Entre 1950 et 1958, elle construit 1 815 Canadair Sabre, version du chasseur américain F-86, dont une partie reçoit un réacteur canadien Orenda. Elle fabrique ensuite des CF-104 et des CF-5, que ce catalogue range chez leurs concepteurs, Lockheed et Northrop. Canadair développe aussi ses propres appareils. Le Canadair CP-107 Argus, avion de patrouille maritime de 1957, est tiré du Bristol Britannia britannique. Le Canadair CT-114 Tutor, conçu par la maison, forme les pilotes militaires canadiens pendant plus de trente ans.\n\nL'entreprise se distingue enfin par des projets moins classiques. Le Canadair CL-89, drone de reconnaissance étudié avec le Royaume-Uni, est livré à partir de 1969 et adopté par plusieurs armées européennes. Le Canadair CL-84 Dynavert, à aile basculante, ne dépasse pas les essais. Le Canadair CL-215 est conçu dès l'origine pour lutter contre les incendies. L'État canadien rachète Canadair en 1976. Les pertes causées par l'avion d'affaires Challenger le conduisent à la vendre à Bombardier en 1986, date de fin retenue ici.",
+    "en": "Canadair was born in late 1944, when the Canadian government separated the aircraft business of Canadian Vickers, based at Cartierville Airport in Montreal, from its parent. Soon after the war the company came under the control of the American firm Electric Boat, which became General Dynamics in 1952.\n\nLicence production made it grow. Between 1950 and 1958 it built 1,815 examples of the Canadair Sabre, a version of the American F-86 fighter, some of them with a Canadian Orenda jet engine. It later built the CF-104 and CF-5, which this catalogue lists under their designers, Lockheed and Northrop. Canadair also developed aircraft of its own. The Canadair CP-107 Argus, a maritime patrol aircraft of 1957, was based on the British Bristol Britannia. The Canadair CT-114 Tutor, an in-house design, trained Canadian military pilots for more than thirty years.\n\nThe company also took on less conventional projects. The Canadair CL-89, a reconnaissance drone developed with British support, was delivered from 1969 and adopted by several European armies. The tilt-wing Canadair CL-84 Dynavert never went beyond trials. The Canadair CL-215 was designed from the outset to fight fires. The Canadian government bought Canadair back in 1976. Losses on the Challenger business jet led it to sell the company to Bombardier in 1986, the end date used here."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Canadair",
+    "https://encyclopedia.com/books/politics-and-business-magazines/canadair-inc",
+    "https://en.wikipedia.org/wiki/Canadair_Sabre",
+    "https://en.wikipedia.org/wiki/Canadair_CL-89"
+  ],
+  "note": "Création : 11 novembre 1944 (Wikipédia) ou 3 octobre 1944 (encyclopedia.com), d'où « à la fin de 1944 ». Prise de contrôle par Electric Boat : 1946 (Wikipédia) ou 1947 (encyclopedia.com). Rachat par l'État : 1976 (Wikipédia), « fin des années 1980 » selon encyclopedia.com, manifestement erroné. Fin fixée à 1986 ; Canadair reste ensuite une filiale de Bombardier et le nom survit un temps. Tutor : premier vol en 1960 selon liste.txt, 1962 dans l'article Wikipédia sur Canadair ; date non écrite."
+}

@@ -1,0 +1,29 @@
+{
+  "code": "BAY",
+  "founded": 1984,
+  "ended": null,
+  "place": {
+    "fr": "Istanbul, Turquie",
+    "en": "Istanbul, Turkey"
+  },
+  "fate": {
+    "fr": "Toujours en activité, entreprise privée dirigée par la famille Bayraktar ; elle a repris l'italien Piaggio Aerospace en 2025.",
+    "en": "Still in business as a private firm run by the Bayraktar family; it took over Italy's Piaggio Aerospace in 2025."
+  },
+  "history": {
+    "fr": "Baykar Makina est fondée en 1984 par Özdemir Bayraktar pour usiner des pièces destinées à l'industrie automobile turque. L'entreprise se tourne vers les avions sans pilote au début des années 2000, avec l'aide de Selçuk Bayraktar, fils du fondateur. Le petit Bayraktar Mini, qui vole en 2006, entre l'année suivante dans l'armée turque, qui l'emploie pour la reconnaissance à courte distance.\n\nLe Bayraktar TB2 change l'échelle de l'entreprise. Ce drone de moyenne altitude vole en 2014 et tire ses premiers missiles d'essai en 2015. Son développement doit beaucoup au refus américain de vendre des drones armés à la Turquie. Engagé en Syrie, en Libye, au Haut-Karabagh puis en Ukraine, il est vendu à plus de trente pays. Baykar tire dès lors l'essentiel de ses revenus de l'exportation : 1,8 milliard de dollars en 2023.\n\nLa gamme s'étend ensuite vers le haut. Le bimoteur Bayraktar Akıncı, qui vole en 2019, emporte plus d'une tonne et demie de charge. Le Bayraktar Kızılelma, avion de combat sans pilote à réaction, effectue son premier vol en décembre 2022. Le Bayraktar TB3, à ailes repliables, décolle du navire turc TCG Anadolu et s'y pose en novembre 2024. En 2025, Baykar achève le rachat de Piaggio Aerospace et crée une société commune avec l'italien Leonardo.",
+    "en": "Baykar Makina was founded in 1984 by Özdemir Bayraktar to machine parts for the Turkish car industry. The company turned to unmanned aircraft in the early 2000s, with the help of the founder's son Selçuk Bayraktar. The small Bayraktar Mini, first flown in 2006, entered Turkish army service the following year for short-range reconnaissance.\n\nThe Bayraktar TB2 put the firm on a different scale. This medium-altitude drone flew in 2014 and test-fired its first missiles in 2015. Its development owed much to the American refusal to sell armed drones to Turkey. Used in Syria, Libya, Nagorno-Karabakh and then Ukraine, it has been sold to more than thirty countries. Exports have since provided most of Baykar's revenue, reaching 1.8 billion dollars in 2023.\n\nThe range then grew upwards. The twin-engined Bayraktar Akıncı, first flown in 2019, carries a load of more than one and a half tonnes. The Bayraktar Kızılelma, a jet-powered unmanned combat aircraft, made its first flight in December 2022. The Bayraktar TB3, which has folding wings, took off from and landed on the Turkish ship TCG Anadolu in November 2024. In 2025 Baykar completed its purchase of Piaggio Aerospace and set up a joint venture with Italy's Leonardo."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Baykar",
+    "https://www.trtworld.com/magazine/the-early-architect-of-turkey-s-drone-success-ozdemir-bayraktar-50879",
+    "https://www.baykartech.com/en/press/turkiyes-first-indigenous-ucav-bayraktar-tb2-exceeds-1-million-flight-hours/",
+    "https://baykartech.com/en/press/baykar-finalizes-acquisition-of-italian-aviation-giant-piaggio/",
+    "https://en.wikipedia.org/wiki/Bayraktar_Mini_UAV",
+    "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+    "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Ak%C4%B1nc%C4%B1",
+    "https://en.wikipedia.org/wiki/Baykar_Bayraktar_K%C4%B1z%C4%B1lelma",
+    "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB3"
+  ],
+  "note": "Création : 1984 (Wikipédia, TRT World), mais le pied de page du site de Baykar affiche « Since 1986 ». Début des drones : 2003 selon Baykar, 2004 selon Wikipédia. Rachat de Piaggio : signé le 27 décembre 2024, achevé le 30 juin 2025."
+}

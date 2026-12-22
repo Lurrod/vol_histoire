@@ -57,13 +57,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Nimrod'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique')),
 ((SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Nimrod'), (SELECT id FROM tech WHERE name = 'Système de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Nimrod'), (SELECT id FROM armement WHERE name = 'Sting Ray')),
-((SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Nimrod'), (SELECT id FROM armement WHERE name = 'AGM-84 Harpoon')),
-((SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Nimrod'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Nimrod'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Nimrod'), (SELECT id FROM missions WHERE name = 'Reconnaissance stratégique')),

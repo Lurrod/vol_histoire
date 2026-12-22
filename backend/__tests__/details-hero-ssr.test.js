@@ -33,6 +33,12 @@ test('écrit fil d\'Ariane, sous-titre, ligne de faits, génération et chiffres
   expect(html).toContain('id="stat-status">En service<');
 });
 
+test('constructeur qui a une page : lien vers elle, dans la langue de la fiche', () => {
+  const a = { ...RAFALE, has_manufacturer_page: true };
+  expect(applyHeroFacts(TEMPLATE, a, 'fr')).toContain('<span id="hero-manufacturer"><a href="/constructeurs/dassault-aviation">Dassault &lt;Aviation&gt;</a></span>');
+  expect(applyHeroFacts(TEMPLATE, a, 'en')).toContain('href="/constructeurs/dassault-aviation?lang=en"');
+});
+
 test('anglais : séparateur de milliers et statut traduits, génération « 4th »', () => {
   const f = heroFacts(RAFALE, 'en');
   expect(f).toMatchObject({ speed: '1,912 km/h', status: 'In service', generation: '4th generation' });

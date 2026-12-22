@@ -9,6 +9,7 @@
 // -----------------------------------------------------------------------------
 
 const { prefixTsquery } = require('../utils/search');
+const WEAPON_CATEGORIES = require('../utils/weapon-categories');
 const { AIRPLANE_COLUMNS, toDbValue, toDbValues, presentFields } = require('../utils/airplane-fields');
 
 const LIST_COLUMNS = `
@@ -145,6 +146,7 @@ async function findById(db, id) {
   const result = await db.query(
     `SELECT airplanes.*,
             manufacturer.name AS manufacturer_name, manufacturer.name_en AS manufacturer_name_en,
+            manufacturer.history IS NOT NULL AS has_manufacturer_page,
             generation.generation,
             generation.description AS generation_description, generation.description_en AS generation_description_en,
             type.name AS type_name, type.name_en AS type_name_en,
@@ -168,10 +170,14 @@ async function findById(db, id) {
 
 // --- Liaisons n-n -------------------------------------------------------------
 
-const ARMAMENT_SQL = `SELECT armement.name, armement.name_en, armement.description, armement.description_en
+// Rangées par famille (canons d'abord), dans l'ordre de utils/weapon-categories.js.
+const ARMAMENT_SQL = `SELECT armement.name, armement.name_en, armement.description, armement.description_en,
+            armement.category, armement.history IS NOT NULL AS has_page
      FROM airplane_armement
      JOIN armement ON airplane_armement.id_armement = armement.id
-     WHERE airplane_armement.id_airplane = $1`;
+     WHERE airplane_armement.id_airplane = $1
+     ORDER BY array_position(ARRAY[${WEAPON_CATEGORIES.map((c) => `'${c}'`).join(', ')}]::text[], armement.category::text) NULLS LAST,
+              armement.name`;
 
 const TECH_SQL = `SELECT t.name, t.name_en, t.description, t.description_en
      FROM airplane_tech at

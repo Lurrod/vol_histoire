@@ -56,10 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'TAI Anka'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique')),
 ((SELECT id FROM airplanes WHERE name = 'TAI Anka'), (SELECT id FROM tech WHERE name = 'Matériaux composites'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'TAI Anka'), (SELECT id FROM armement WHERE name = 'MAM-L'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'TAI Anka'), (SELECT id FROM missions WHERE name = 'Reconnaissance tactique')),

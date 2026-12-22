@@ -1,0 +1,1064 @@
+[
+ {
+  "name": "AGM-114 Hellfire",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Lockheed Martin",
+  "service_year": 1984,
+  "mass_kg": 47,
+  "range_km": 11,
+  "caliber_mm": 178,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol américain antichar, guidage laser ou radar",
+   "en": "American anti-armour air-to-surface missile, laser or radar guided"
+  },
+  "history": {
+   "fr": "Le Hellfire a été lancé en 1974 pour l'armée de terre américaine, qui cherchait un missile antichar tiré d'hélicoptère. La plupart des versions suivent le reflet d'un laser pointé sur la cible, depuis le tireur ou un autre observateur. La version AGM-114L Longbow, à radar, n'a plus besoin de guidage après le tir.\n\nEntré en service en 1984, il est aussi devenu l'arme des drones armés pour des frappes de précision, notamment contre des chefs de groupes armés. Il a servi depuis la guerre du Golfe et peut également être tiré depuis des véhicules ou des navires.",
+   "en": "The Hellfire was started in 1974 for the US Army, which wanted a helicopter-launched anti-tank missile. Most versions follow the reflection of a laser aimed at the target by the shooter or another observer. The radar-guided AGM-114L Longbow needs no further guidance after launch.\n\nIn service since 1984, it also became the weapon of armed drones for precision strikes, including against leaders of armed groups. It has been used since the Gulf War and can also be fired from vehicles or ships."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-114_Hellfire"
+  ],
+  "note": "Portée et masse variables selon les versions (7 à 11 km, 45 à 49 kg) ; l'ancienne description disait 8 km."
+ },
+ {
+  "name": "AGM-12 Bullpup",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Martin Marietta",
+  "service_year": 1959,
+  "mass_kg": null,
+  "range_km": 19,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol américain radiocommandé par le pilote",
+   "en": "American air-to-ground missile radio-guided by the pilot"
+  },
+  "history": {
+   "fr": "Le Bullpup naît en 1953 de l'expérience de Corée, où le bombardement classique échouait contre des cibles ponctuelles comme les ponts. Entré en service en 1959 dans la marine américaine, il est le premier missile air-sol de précision produit en masse.\n\nLe pilote suit des fusées éclairantes à l'arrière de l'engin et le corrige par radio au moyen d'un petit manche, jusqu'à l'impact. Au Viêt Nam, cette contrainte exposait l'avion, et la charge des premières versions s'avéra trop faible, notamment contre le pont de Thanh Hóa en 1965. Le Maverick et les bombes guidées par laser ont pris la relève.",
+   "en": "The Bullpup grew out of the Korean War, where conventional bombing had failed against point targets such as bridges. Development began in 1953, and it entered US Navy service in 1959 as the first mass-produced precision air-to-ground missile.\n\nThe pilot watched flares on the tail and steered it by radio with a small joystick until impact. In Vietnam this exposed the aircraft, and the warhead of the early versions proved too weak, notably against the Thanh Hóa Bridge in 1965. The Maverick and laser-guided bombs took over."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-12_Bullpup"
+  ],
+  "note": "Total produit : 22 100 (fiche) contre environ 56 000 (texte), non cité. Portée 10 milles marins (fiche), 16,3 km selon l'article Maverick. Masse de la B non donnée."
+ },
+ {
+  "name": "AGM-130",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1994,
+  "mass_kg": 1323,
+  "range_km": 75,
+  "caliber_mm": 460,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée américaine à propulsion-fusée pour frappes à distance",
+   "en": "American rocket-boosted guided bomb for standoff strikes"
+  },
+  "history": {
+   "fr": "L'AGM-130 est en substance une bombe guidée GBU-15 à laquelle on a ajouté un moteur-fusée, pour tirer de plus loin et exposer moins l'avion aux défenses. Son développement débute en 1984.\n\nUne caméra ou un capteur infrarouge transmet à l'équipage l'image de la cible par liaison de données : l'opérateur peut piloter l'arme, changer d'objectif ou la laisser finir seule. Un guidage par GPS a ensuite été ajouté. En 1999, des F-15E l'emploient contre des batteries antiaériennes en Irak ; la même année, l'arme sert aussi à l'OTAN contre un pont ferroviaire à Grdelica, en Serbie. L'US Air Force, seule utilisatrice, l'a retiré en 2013 après 502 exemplaires.",
+   "en": "The AGM-130 is essentially a GBU-15 guided bomb with a rocket motor added, to be launched from farther away and expose the aircraft less to defences. Development began in 1984.\n\nA camera or infrared sensor sends the crew a picture of the target over a data link: the operator can steer the weapon, switch targets or let it finish on its own. GPS guidance was added later. In 1999, F-15Es used it against air defence sites in Iraq; the same year NATO also used the weapon against a railway bridge at Grdelica in Serbia. The US Air Force, its only operator, retired it in 2013 after 502 were built."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-130"
+  ],
+  "note": "Entrée en service : 1994 (infobox et développement) ou premier emploi opérationnel en janvier 1999 (introduction)."
+ },
+ {
+  "name": "AGM-176 Griffin",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Raytheon",
+  "service_year": 2008,
+  "mass_kg": 20,
+  "range_km": 15,
+  "caliber_mm": 140,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petit missile de précision à faibles dégâts collatéraux",
+   "en": "Small precision missile designed to limit collateral damage"
+  },
+  "history": {
+   "fr": "Le Griffin est une petite munition de précision de Raytheon, construite à partir d'éléments du Javelin et du Sidewinder AIM-9X. Guidé par laser ou par GPS, il porte une faible charge afin de limiter les dégâts autour de la cible dans les conflits irréguliers.\n\nIl existe en version sans moteur, larguée comme une bombe depuis la rampe d'un avion de transport, et en version propulsée tirée par des drones, des avions, des hélicoptères ou des patrouilleurs. Trois Griffin peuvent remplacer un missile Hellfire sur un drone. Les forces américaines l'ont employé au combat en Afghanistan.",
+   "en": "The Griffin is a small precision munition from Raytheon, built with components from the Javelin and the AIM-9X Sidewinder. Guided by laser or GPS, it carries a small warhead to limit damage around the target in irregular warfare.\n\nIt comes as an unpowered version, dropped like a bomb from the ramp of a transport aircraft, and as a rocket-powered version fired by drones, aircraft, helicopters or patrol ships. Three Griffins can replace one Hellfire missile on a drone. US forces have used it in combat in Afghanistan."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-176_Griffin"
+  ],
+  "note": "Masse : 45 lb avec tube de lancement. Portée air-sol : 15 km dans le texte, 20 km dans l'infobox."
+ },
+ {
+  "name": "AGM-65 Maverick",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Hughes",
+  "service_year": 1972,
+  "mass_kg": 210,
+  "range_km": 22,
+  "caliber_mm": 305,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol américain tactique à autoguidage",
+   "en": "American tactical homing air-to-ground missile"
+  },
+  "history": {
+   "fr": "Le Maverick est conçu par Hughes à partir de 1966 pour remplacer le Bullpup, qui obligeait l'avion à rester face à la cible. Ses premières versions verrouillent l'image de l'objectif avant le tir puis s'y dirigent seules ; des variantes ultérieures utilisent l'infrarouge ou le laser. Il vise blindés, défenses antiaériennes, navires ou dépôts.\n\nEn service depuis 1972, il connaît le feu au Viêt Nam, puis pendant la guerre du Kippour, le conflit Iran-Irak et la guerre du Golfe. Exporté dans plus de trente pays, c'est le missile guidé de précision le plus produit en Occident.",
+   "en": "Hughes designed the Maverick from 1966 to replace the Bullpup, which forced the launch aircraft to keep flying towards its target. Early versions lock on to the picture of the target before launch and then home on their own; later variants use infrared or laser guidance. It is used against armour, air defences, ships and depots.\n\nIn service since 1972, it saw combat in Vietnam, then in the Yom Kippur, Iran-Iraq and Gulf wars. Exported to more than thirty countries, it is the Western world's most produced precision-guided missile."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-65_Maverick"
+  ],
+  "note": "Chiffres de l'AGM-65A/B (210 kg)."
+ },
+ {
+  "name": "AGM-84E SLAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "McDonnell Douglas",
+  "service_year": 1990,
+  "mass_kg": 627,
+  "range_km": 111,
+  "caliber_mm": 343,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière américain d'attaque au sol dérivé du Harpoon",
+   "en": "American land-attack cruise missile derived from the Harpoon"
+  },
+  "history": {
+   "fr": "Le SLAM est un missile de croisière subsonique que McDonnell Douglas a tiré du missile antinavire Harpoon, pour frapper de jour comme de nuit des cibles fixes et des navires au port. Il associe navigation inertielle, GPS et autodirecteur infrarouge, l'image étant retransmise à un avion qui peut guider la phase finale.\n\nDéveloppé en 48 mois, il est engagé dès la guerre du Golfe : le 18 janvier 1991, des A-6E en tirent contre une centrale hydroélectrique irakienne. Il sert ensuite au-dessus de la Bosnie, avant d'être remplacé en 2000 par le SLAM-ER, à la portée presque doublée.",
+   "en": "SLAM is a subsonic cruise missile that McDonnell Douglas derived from the Harpoon anti-ship missile, to strike fixed targets and ships in port by day or night. It combines inertial navigation, GPS and an infrared seeker, whose picture is relayed to an aircraft that can guide the final phase.\n\nDeveloped in 48 months, it saw action in the Gulf War: on 18 January 1991, A-6Es fired it at an Iraqi hydroelectric plant. It was later used over Bosnia before being replaced in 2000 by the SLAM-ER, with nearly twice the range."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-84E_Standoff_Land_Attack_Missile"
+  ],
+  "note": "Service 1990 (infobox) ; production en série approuvée en juin 1991. Portée donnée comme supérieure à 60 milles marins."
+ },
+ {
+  "name": "AGM-84H/K SLAM-ER",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Boeing",
+  "service_year": 2000,
+  "mass_kg": 675,
+  "range_km": 270,
+  "caliber_mm": 343,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière subsonique de précision, dérivé du Harpoon",
+   "en": "Precision subsonic cruise missile derived from the Harpoon"
+  },
+  "history": {
+   "fr": "Le SLAM-ER est un missile de croisière destiné à frapper des cibles terrestres ou navales, fixes ou mobiles, jusqu'à 270 km. Il dérive du SLAM, lui-même issu du missile antinavire Harpoon. Il navigue par inertie et GPS, puis se guide à l'infrarouge ; une liaison de données permet à l'équipage de choisir le point d'impact ou de changer de cible en vol.\n\nProduit par Boeing et opérationnel depuis juin 2000, il a été tiré en Irak et en Afghanistan, puis contre les Houthis en 2025.",
+   "en": "SLAM-ER is a cruise missile meant to strike fixed or moving targets on land or at sea out to 270 km. It derives from SLAM, itself developed from the Harpoon anti-ship missile. It navigates by inertial guidance and GPS, then homes by infrared, while a data link lets the crew choose the aim point or switch targets in flight.\n\nBuilt by Boeing and operational since June 2000, it has been fired in Iraq and Afghanistan, and against the Houthis in 2025."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-84H/K_SLAM-ER"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AKD-10",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 7,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antichar chinois lancé depuis les airs",
+   "en": "Chinese air-launched anti-tank missile"
+  },
+  "history": {
+   "fr": "L'AKD-10, aussi appelé Blue Arrow 10, est un missile antichar chinois tiré depuis les airs. Ses premières versions se guident sur la tache laser posée sur la cible ; des versions plus récentes pourraient employer un radar à ondes millimétriques.\n\nSes dimensions et ses performances sont proches de celles de l'AGM-114 Hellfire américain. Il ne faut pas le confondre avec le HJ-10, missile antichar chinois tiré depuis le sol. Une version améliorée, le BA-21, porterait plus loin.",
+   "en": "The AKD-10, also known as Blue Arrow 10, is a Chinese air-launched anti-tank missile. Early versions home on a laser spot placed on the target, while later versions may use millimetre-wave radar.\n\nIn size and performance it is similar to the American AGM-114 Hellfire. It should not be confused with the HJ-10, a Chinese anti-tank missile launched from the ground. An improved version, the BA-21, reportedly reaches farther."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AKD-10"
+  ],
+  "note": "Portée : 4,3 milles ; BA-21 annoncé à 18 km. Source très brève."
+ },
+ {
+  "name": "AKF-088C",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière air-sol chinois tiré à distance de sécurité",
+   "en": "Chinese stand-off air-to-ground cruise missile"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Trop peu documentée (dévoilée à Zhuhai en 2022, sources secondaires)."
+ },
+ {
+  "name": "AR-1",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASC",
+  "service_year": null,
+  "mass_kg": 45,
+  "range_km": 8,
+  "caliber_mm": 180,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol léger chinois à guidage laser, conçu pour les drones",
+   "en": "Light Chinese laser-guided air-to-surface missile designed for drones"
+  },
+  "history": {
+   "fr": "L'AR-1 est un missile air-sol léger chinois conçu pour armer des drones, notamment le CH-4. Développé au sein de la China Aerospace Science and Technology Corporation, il mesure environ 1,45 m pour 180 mm de diamètre et pèse 45 kg.\n\nDestiné à la lutte antichar, il se dirige vers la tache laser posée sur la cible, qu'il peut accrocher à environ 8 km de distance horizontale. Il peut être tiré depuis une altitude de 5 000 m, ce qui permet au drone de rester à l'écart des armes légères.",
+   "en": "The AR-1 is a light Chinese air-to-surface missile designed to arm drones, notably the CH-4. Developed within the China Aerospace Science and Technology Corporation, it is about 1.45 m long with a diameter of 180 mm and weighs 45 kg.\n\nIntended for use against armour, it homes on a laser spot placed on the target, which it can lock on to at a horizontal distance of about 8 km. It can be fired from an altitude of 5,000 m, allowing the drone to stay out of reach of small arms."
+  },
+  "sources": [
+   "http://www.xinhuanet.com//mil/2015-04/09/c_127673261_2.htm",
+   "https://www.uasvision.com/2015/03/23/iraqi-air-force-got-ch-4b-uav-from-china/"
+  ],
+  "note": "Sources lues via résumé de recherche. Masse 40 kg selon Wikipédia."
+ },
+ {
+  "name": "AR-2",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 20,
+  "range_km": 8,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petit missile air-sol chinois pour drones armés",
+   "en": "Small Chinese air-to-ground missile for armed drones"
+  },
+  "history": {
+   "fr": "L'AR-2 est un petit missile air-sol chinois dévoilé en 2017 et destiné à l'exportation. D'environ 20 kg, avec une charge de 5 kg et une portée annoncée de 8 km, il a été conçu pour les drones armés de la famille CH.\n\nSa légèreté, moins de la moitié du poids de l'AR-1, permet à un drone d'en emporter davantage pour traiter des objectifs de petite taille. L'Indonésie en a reçu un premier lot en 2021 pour ses drones CH-4.",
+   "en": "The AR-2 is a small Chinese air-to-ground missile unveiled in 2017 and intended for export. Weighing about 20 kg, with a 5 kg warhead and a stated range of 8 km, it was designed for the CH family of armed drones.\n\nAt less than half the weight of the AR-1, it lets a drone carry more missiles to deal with small targets. Indonesia received a first batch in 2021 for its CH-4 drones."
+  },
+  "sources": [
+   "https://quwa.org/daily-news/china-unveils-small-precision-guided-missile-ar-2",
+   "https://www.janes.com/defence-intelligence-insights/defence-news/indonesia-receives-first-batch-of-chinese-made-ar-2-missiles-for-its-ch-4-uavs"
+  ],
+  "note": "Une source donne 17 kg."
+ },
+ {
+  "name": "AR-4",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 80,
+  "range_km": 20,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol léger chinois pour drones armés",
+   "en": "Light Chinese air-to-ground missile for armed drones"
+  },
+  "history": {
+   "fr": "L'AR-4 est un missile air-sol chinois d'environ 80 kg, rattaché à la famille des missiles AR conçus pour armer des drones. Il est destiné aux véhicules fortement blindés et aux ouvrages fortifiés, avec une charge à effet de souffle, de fragmentation et de pénétration.\n\nLa portée annoncée est de 20 kilomètres pour un tir depuis 7 000 mètres d'altitude. Il figure parmi les armements indiqués pour le drone TB-001. Les informations publiques restent limitées et son emploi au combat n'est pas documenté.",
+   "en": "The AR-4 is a Chinese air-to-ground missile weighing about 80 kg, part of the AR family of missiles designed to arm drones. It is intended for use against heavily armoured vehicles and fortified structures, with a blast, fragmentation and penetration warhead.\n\nThe stated range is 20 kilometres when launched from an altitude of 7,000 metres. It is listed among the weapons of the TB-001 drone. Public information remains limited and no combat use is documented."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AR-1_(missile)",
+   "https://en.wikipedia.org/wiki/Tengden_TB-001"
+  ],
+  "note": "Source = résumé de recherche de l'article AR-1 ; emport sur TB-001 selon porteurs du catalogue."
+ },
+ {
+  "name": "AS-20",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Nord Aviation",
+  "service_year": 1961,
+  "mass_kg": 143,
+  "range_km": 10,
+  "caliber_mm": 250,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol français radiocommandé à vue par le pilote",
+   "en": "French air-to-surface missile radio-steered by sight by the pilot"
+  },
+  "history": {
+   "fr": "L'AS-20 est un missile air-sol français mis au point à la fin des années 1950 à partir du missile air-air AA.20 de Nord Aviation, avec une charge plus forte et une fusée d'impact. Le pilote le dirige lui-même après le tir : il garde les feux arrière du missile alignés sur la cible et envoie ses corrections par radio à l'aide d'un petit manche.\n\nEnviron 8 000 exemplaires ont été construits. Comparable à l'AGM-12 Bullpup américain, il fut l'une des principales armes des Fiat G.91 allemands et italiens avant de céder la place à l'AS-30 en France.",
+   "en": "The AS-20 is a French air-to-surface missile developed in the late 1950s from Nord Aviation's AA.20 air-to-air missile, with a larger warhead and an impact fuze. The pilot steers it after launch, keeping the flares at the rear of the missile lined up with the target and sending corrections by radio with a small joystick.\n\nAbout 8,000 were built. Comparable to the American AGM-12 Bullpup, it was one of the main weapons of German and Italian Fiat G.91s before giving way to the AS-30 in France."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS-20"
+  ],
+  "note": "Portée : 10 km (l'ancienne description disait 7 km)."
+ },
+ {
+  "name": "AS-30",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Nord Aviation",
+  "service_year": 1960,
+  "mass_kg": 520,
+  "range_km": 11,
+  "caliber_mm": 340,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol français télécommandé par radio",
+   "en": "French radio-command guided air-to-surface missile"
+  },
+  "history": {
+   "fr": "Construit par Nord Aviation, l'AS-30 est une version agrandie de l'AS-20, destinée aux objectifs importants comme les ponts et les abris fortifiés. Après le tir, le pilote devait suivre le missile des yeux et le corriger avec un petit manche, les ordres passant par radio, tout en continuant de piloter son avion. Ce type de guidage s'est révélé très difficile à employer.\n\nEn 1971, des Buccaneer sud-africains ont tiré des AS-30 contre le pétrolier Wafra, échoué, sans parvenir à le couler. La version AS-30L à guidage laser lui a succédé.",
+   "en": "Built by Nord Aviation, the AS-30 was an enlarged AS-20 intended for high-value targets such as bridges and hardened shelters. After launch, the pilot had to watch the missile and steer it with a small joystick, sending commands by radio while still flying the aircraft. This kind of guidance proved very hard to use.\n\nIn 1971, South African Buccaneers fired AS-30s at the stranded tanker Wafra but failed to sink it. The laser-guided AS-30L succeeded it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS-30"
+  ],
+  "note": "La source écrit que les Buccaneer ont tenté de couler le Wafra « sans succès »."
+ },
+ {
+  "name": "AS-30L",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Aérospatiale",
+  "service_year": 1988,
+  "mass_kg": 520,
+  "range_km": 12,
+  "caliber_mm": 340,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol français à guidage laser semi-actif",
+   "en": "French semi-active laser guided air-to-surface missile"
+  },
+  "history": {
+   "fr": "L'AS-30L reprend l'AS-30 en remplaçant la télécommande radio par un autodirecteur laser : le missile se dirige seul vers la tache laser posée sur l'objectif, depuis les airs ou le sol. Il permet d'attaquer avec précision, à distance de sécurité, des cibles défendues ou protégées.\n\nL'Irak l'a tiré depuis ses Mirage F1 pendant la guerre contre l'Iran. La France en a lancé environ 60 pendant la guerre du Golfe et la campagne de Bosnie, avec un taux de réussite annoncé de 97 %, puis l'a encore employé en Libye en 2011.",
+   "en": "The AS-30L is the AS-30 with its radio command guidance replaced by a laser seeker: the missile flies on its own to the laser spot placed on the target from the air or the ground. It allows defended or hardened targets to be attacked accurately from a safer distance.\n\nIraq fired it from Mirage F1s during the war with Iran. France launched about 60 during the Gulf War and the Bosnian campaign, with a claimed hit rate of 97 per cent, and used it again over Libya in 2011."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS-30"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AS.11",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Nord Aviation",
+  "service_year": 1956,
+  "mass_kg": 30,
+  "range_km": 3,
+  "caliber_mm": 165,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version air-sol du missile filoguidé français SS.11",
+   "en": "Air-to-surface version of the French SS.11 wire-guided missile"
+  },
+  "history": {
+   "fr": "L'AS.11 est la version aérienne du missile antichar SS.11 de Nord Aviation. Le tireur le pilote à la main, à l'aide d'un petit manche : des ordres transitent par un fil déroulé derrière le missile, qu'il suit des yeux grâce à des fusées éclairantes. La version air-sol bénéficiait d'une visée stabilisée.\n\nL'armée de l'air l'employa dès la guerre d'Algérie, notamment contre des grottes fortifiées, depuis des bimoteurs Dassault MD 311. Les États-Unis l'adoptèrent sous le nom AGM-22. Sa famille resta en service jusque dans les années 1980.",
+   "en": "The AS.11 is the air-launched version of Nord Aviation's SS.11 anti-tank missile. The operator steers it by hand with a small joystick: commands travel along a wire paid out behind the missile, which he follows visually thanks to flares. The air-to-surface version had a stabilised sight.\n\nThe French Air Force used it from the Algerian War onwards, notably against fortified caves, from twin-engined Dassault MD 311s. The United States adopted it as the AGM-22. The family stayed in service into the 1980s."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/SS.11"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AS.12",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Nord Aviation",
+  "service_year": 1960,
+  "mass_kg": 76,
+  "range_km": 7,
+  "caliber_mm": 180,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile filoguidé français, surtout employé contre les navires",
+   "en": "French wire-guided missile, mainly used against ships"
+  },
+  "history": {
+   "fr": "L'AS.12 est un missile air-surface français conçu par Nord Aviation entre 1955 et 1957, en agrandissant le SS.11 antichar pour gagner en portée et en charge. Il entre en service dans la marine française en 1960.\n\nL'opérateur le dirige à vue jusqu'à la cible au moyen de deux fils qui se déroulent derrière le missile, des feux de queue l'aidant à le suivre. En 1982, des hélicoptères britanniques l'ont tiré aux Malouines, notamment contre le sous-marin argentin Santa Fe.",
+   "en": "The AS.12 is a French air-to-surface missile designed by Nord Aviation between 1955 and 1957 as a scaled-up SS.11 anti-tank missile, with more range and a heavier warhead. It entered French Navy service in 1960.\n\nThe operator steers it by eye to the target through two wires that pay out behind the missile, with tail flares to help follow it. In 1982 British helicopters fired it in the Falklands, notably at the Argentine submarine Santa Fe."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/SS.12/AS.12"
+  ],
+  "note": "Portée 7 à 8 km selon l'infobox, 7 km dans le texte. L'AS.12 a servi des deux côtés en 1982."
+ },
+ {
+  "name": "Almas",
+  "name_en": null,
+  "country": "IRN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiblindé iranien à courte portée pour drones et lanceurs au sol",
+   "en": "Iranian short-range anti-armour missile for drones and ground launchers"
+  },
+  "history": {
+   "fr": "L'Almas est un missile antichar iranien conçu pour frapper les blindés par le dessus. Il existe en version emportée par les drones de la famille Ababil et en version tirée depuis le sol.\n\nEn janvier 2021, la presse iranienne a rapporté que des drones Ababil de l'armée avaient tiré des missiles Almas lors d'un exercice dans la province de Semnan. La version sol-sol a été dévoilée en juillet 2021 par les Gardiens de la révolution, avec une portée annoncée de 8 km.",
+   "en": "The Almas is an Iranian anti-tank missile designed to strike armoured vehicles from above. It exists in a version carried by the Ababil family of drones and in a ground-launched version.\n\nIn January 2021, the Iranian press reported that army Ababil drones had fired Almas missiles during an exercise in Semnan province. The ground-launched version was unveiled in July 2021 by the Revolutionary Guard Corps, with a stated range of 8 km."
+  },
+  "sources": [
+   "https://www.tehrantimes.com/news/456707/Iran-s-Army-fires-Azarakhsh-missile-in-large-scale-drone-exercise",
+   "https://defensemirror.com/news/34007/Iran_Tests_Top_attack_Anti_tank_Munition"
+  ],
+  "note": "Première présentation 2019 ou 2021 selon les sources ; portée de 8 km non attribuable : nulle."
+ },
+ {
+  "name": "BA-7",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 47,
+  "range_km": 7,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol chinois léger guidé par laser",
+   "en": "Light Chinese laser-guided air-to-surface missile"
+  },
+  "history": {
+   "fr": "Le BA-7, ou Blue Arrow 7, est un missile air-sol chinois à guidage laser proposé à l'exportation, présenté comme une arme antichar. Il pèse environ 47 kg pour une portée maximale de 7 km.\n\nIl est surtout connu comme l'armement des drones de la famille Wing Loong, qui peuvent ainsi surveiller une zone puis frapper eux-mêmes un véhicule ou un petit objectif désigné au laser. Des appareils égyptiens ont été montrés avec ce missile. Les caractéristiques publiées restent approximatives, faute de document officiel.",
+   "en": "The BA-7, or Blue Arrow 7, is a Chinese laser-guided air-to-surface missile offered for export and described as an anti-tank weapon. It weighs about 47 kg and has a maximum range of 7 km.\n\nIt is best known as armament for the Wing Loong family of drones, which can watch an area and then strike a vehicle or small target marked by laser. Egyptian aircraft have been shown carrying it. Published figures remain approximate, as no official document is available."
+  },
+  "sources": [
+   "https://www.strategypage.com/htmw/htairw/20120714.aspx",
+   "https://www.strategypage.com/htmw/htairfo/20140517.aspx",
+   "https://www.oryxspioenkop.com/2021/12/the-middle-easts-game-of-drones-egypts.html"
+  ],
+  "note": "Pas d'article ; parfois assimilé à l'AKD-10 ou Lanjian-7."
+ },
+ {
+  "name": "Barq",
+  "name_en": null,
+  "country": "PAK",
+  "maker": "NESCOM",
+  "service_year": 2015,
+  "mass_kg": 45,
+  "range_km": 8,
+  "caliber_mm": 180,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol pakistanais guidé par laser pour drones",
+   "en": "Pakistani laser-guided air-to-surface missile for drones"
+  },
+  "history": {
+   "fr": "Le Barq, ou Burq, c'est-à-dire « foudre », est un missile pakistanais à guidage laser semi-actif conçu par l'organisme NESCOM et produit par le groupe GIDS. Il vise des cibles fixes ou mobiles depuis des appareils à faible capacité d'emport, comme les drones de combat.\n\nRévélé en 2015 lors d'un tir depuis le drone Burraq, il est employé au combat la même année contre des insurgés au Waziristan du Nord. Le modèle initial pèse 45 kg et porte à 8 km ; il a depuis donné naissance à une famille de variantes.",
+   "en": "The Barq, or Burq, meaning \"lightning\", is a Pakistani semi-active laser-guided missile designed by the NESCOM organisation and produced by the GIDS group. It engages stationary or moving targets from platforms with a low payload capacity, such as combat drones.\n\nRevealed in 2015 with a launch from the Burraq drone, it was used in combat the same year against insurgents in North Waziristan. The original model weighs 45 kg and reaches 8 km; it has since grown into a family of variants."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burq"
+  ],
+  "note": "L'article n'évoque pas le Super Mushshak ; identité Barq/Burq admise (redirection de l'article)."
+ },
+ {
+  "name": "Brimstone",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "MBDA",
+  "service_year": 2005,
+  "mass_kg": 50,
+  "range_km": 20,
+  "caliber_mm": 180,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol britannique à radar millimétrique et guidage laser",
+   "en": "British air-to-surface missile with millimetre-wave radar and laser guidance"
+  },
+  "history": {
+   "fr": "Le Brimstone, produit par MBDA pour la Royal Air Force, a d'abord été conçu contre les formations de blindés : après le tir, son petit radar millimétrique trouve seul la cible, même en mouvement. Trois missiles tiennent sur un seul point d'emport.\n\nEntré en service en 2005 sur Tornado, il a reçu en 2008, d'après l'expérience d'Afghanistan, un second mode de guidage laser qui permet de désigner précisément une cible et de limiter les dommages alentour. Il a été très employé en Afghanistan et en Libye.",
+   "en": "The Brimstone, produced by MBDA for the Royal Air Force, was first designed against armoured formations: after launch, its small millimetre-wave radar finds the target on its own, even when it is moving. Three missiles fit on a single weapon station.\n\nIn service on the Tornado since 2005, it gained in 2008, following experience in Afghanistan, a second laser guidance mode that allows a specific target to be designated and limits damage around it. It was used extensively in Afghanistan and Libya."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brimstone_(missile)"
+  ],
+  "note": "Portée : Brimstone I 20 km depuis un avion ; Brimstone II 60 km."
+ },
+ {
+  "name": "CM-400AKG",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": 2012,
+  "mass_kg": 910,
+  "range_km": 240,
+  "caliber_mm": 400,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-surface supersonique chinois, contre navires ou radars",
+   "en": "Chinese supersonic air-launched missile against ships or radars"
+  },
+  "history": {
+   "fr": "Le CM-400AKG est un missile à propergol solide dérivé d'une roquette guidée chinoise. Il croise à haute altitude puis plonge sur sa cible à une vitesse annoncée de Mach 4,5 à 5. Selon l'autodirecteur, radar passif, infrarouge ou télévision, il sert contre des radars, des navires ou des objectifs au sol.\n\nPrésenté en 2012 et acheté par le Pakistan, il a connu le feu en mai 2025, quand des JF-17 l'ont tiré contre une batterie antiaérienne indienne S-400. Le Pakistan affirme l'avoir détruite, l'Inde dément tout dégât.",
+   "en": "The CM-400AKG is a solid-fuel missile derived from a Chinese guided rocket. It cruises high and then dives on its target at a claimed Mach 4.5 to 5. Depending on the seeker, passive radar, infrared or television, it is used against radars, ships or ground targets.\n\nUnveiled in 2012 and bought by Pakistan, it saw combat in May 2025, when JF-17s fired it at an Indian S-400 air defence battery. Pakistan says it destroyed it; India denies any damage."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CM-400"
+  ],
+  "note": "Portée 100 à 240 km (le Pakistan annonce 400 km). Entrée en service 2012 seulement affirmée."
+ },
+ {
+  "name": "CM-802AKG",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Hongdu",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 220,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version d'exportation du missile air-sol chinois KD-88",
+   "en": "Export version of the Chinese KD-88 air-to-surface missile"
+  },
+  "history": {
+   "fr": "Le CM-802AKG est la version d'exportation du KD-88, missile air-sol chinois à distance de sécurité construit par Hongdu. Il dérive du missile antinavire aéroporté YJ-83, dont il reprend le corps en remplaçant le radar par un autodirecteur télévisuel ou à imagerie infrarouge, qui permet de viser des objectifs à terre. Par rapport à ses modèles, sa cellule redessinée emporte davantage de carburant et il dispose d'une liaison de données. Sa portée annoncée est de 220 km, contre environ 200 km pour le KD-88.",
+   "en": "The CM-802AKG is the export version of the KD-88, a Chinese stand-off air-to-surface missile built by Hongdu. It derives from the air-launched YJ-83 anti-ship missile, keeping its body but replacing the radar with a television or imaging infrared seeker that can pick out targets on land. Compared with its predecessors, its redesigned airframe holds more fuel and it has a data link. Its quoted range is 220 km, against about 200 km for the KD-88."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KD-88"
+  ],
+  "note": ""
+ },
+ {
+  "name": "FT-8D",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petit projectile chinois guidé par laser pour drones armés",
+   "en": "Small Chinese laser-guided projectile for armed drones"
+  },
+  "history": {
+   "fr": "La FT-8D est une petite arme chinoise guidée par laser destinée aux drones, que les sources qualifient tantôt de roquette, tantôt de missile. Elle se dirige vers la tache d'un désignateur laser.\n\nElle figure dans l'armement du drone serbe Pegaz, mis au point par l'Institut technique militaire et construit par Utva, qui peut en emporter deux. La Serbie a par ailleurs acquis auprès de la Chine des drones CH-92A, présentés avec des missiles FT-8 dont le ministère serbe de la Défense annonce la portée à 9 km.",
+   "en": "The FT-8D is a small Chinese laser-guided weapon for drones, described by sources sometimes as a rocket and sometimes as a missile. It homes on the spot of a laser designator.\n\nIt is part of the armament of the Serbian Pegaz drone, developed by the Military Technical Institute and built by Utva, which can carry two. Serbia has also bought CH-92A drones from China, shown with FT-8 missiles for which the Serbian defence ministry quotes a range of 9 km."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pegaz",
+   "https://aviationweek.com/defense/aircraft-propulsion/serbia-reveals-chinese-armed-uav-fleet"
+  ],
+  "note": "Portée annoncée 5 à 9 km pour la famille FT-8, non retenue."
+ },
+ {
+  "name": "Grom-1",
+  "name_en": null,
+  "country": "YUG",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol yougoslave dérivé du Kh-23 soviétique",
+   "en": "Yugoslav air-to-surface missile derived from the Soviet Kh-23"
+  },
+  "history": {
+   "fr": "Le Grom-1 est la version yougoslave du missile tactique soviétique Kh-23, produite sous licence et apparue dans les années 1980. Comme son modèle, il est radiocommandé : après le tir, le pilote le guide vers la cible en lui transmettant des ordres par radio, ce qui l'oblige à garder l'objectif en vue jusqu'à l'impact.\n\nIl était destiné aux avions d'attaque, en particulier au Soko J-22 Orao conçu avec la Roumanie. Une évolution serbe, Grom-B, a ensuite adopté un guidage par télévision.",
+   "en": "The Grom-1 is the Yugoslav version of the Soviet Kh-23 tactical missile, produced under licence and introduced in the 1980s. Like the original, it is radio commanded: after launch the pilot steers it to the target by radio, which means keeping the objective in sight until impact.\n\nIt was meant for attack aircraft, in particular the Soko J-22 Orao designed jointly with Romania. A later Serbian development, the Grom-B, switched to television guidance."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-23_Grom",
+   "https://en.wikipedia.org/wiki/Soko_J-22_Orao"
+  ],
+  "note": "Appellations variables selon les sources : Grom-1, Grom-A, Grom 02."
+ },
+ {
+  "name": "IHA-122",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Roketsan",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 122,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol supersonique turc pour drones",
+   "en": "Turkish supersonic air-to-surface missile for drones"
+  },
+  "history": {
+   "fr": "L'IHA-122 est un missile air-sol supersonique destiné aux drones, produit par la société turque Roketsan. Il dérive de la famille d'engins de 122 mm de ce fabricant, dont la roquette guidée par satellite TRG-122, et reçoit un guidage laser ou un guidage par télévision.\n\nEn mars 2025, un Bayraktar TB3 a atteint avec lui une cible flottante à plus de 50 km dès le premier essai, tandis qu'un TB2 la désignait au laser.",
+   "en": "The IHA-122 is a supersonic air-to-surface missile for drones, produced by the Turkish company Roketsan. It derives from that maker's family of 122 mm weapons, including the satellite-guided TRG-122 rocket, and is given laser or television guidance.\n\nIn March 2025, a Bayraktar TB3 used it to hit a floating target more than 50 km away on its first attempt, while a TB2 marked the target with a laser."
+  },
+  "sources": [
+   "https://www.calibredefence.co.uk/defence-in-brief-bayraktar-tb3-test-fires-iha-122-missile/",
+   "https://baykartech.com/en/press/bayraktar-tb3-ucav-scores-direct-hit-with-supersonic-missile",
+   "https://www.janes.com/defence-intelligence-insights/defence-news/weapons/roketsans-new-iha-122-variants-test-fired-from-akinci-uav"
+  ],
+  "note": "Portée non publiée ; Baykar cite plus de 50 km puis 55 km en essai, TRG-122 à 30 km."
+ },
+ {
+  "name": "KD-88",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Hongdu",
+  "service_year": 2006,
+  "mass_kg": 600,
+  "range_km": 200,
+  "caliber_mm": 360,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière air-sol chinois guidé par télévision ou infrarouge",
+   "en": "Chinese air-launched land-attack missile with TV or infrared guidance"
+  },
+  "history": {
+   "fr": "Le KD-88 est un missile chinois d'attaque à distance de sécurité construit par Hongdu. Il reprend la cellule du missile antinavire YJ-83, mais remplace son autodirecteur par une caméra de télévision. Un turboréacteur le propulse à environ Mach 0,85. La version KD-88A utilise l'imagerie infrarouge, utile de nuit, pour l'approche finale.\n\nEn service depuis 2006, il peut être tiré par des chasseurs comme par des bombardiers. Il est proposé à l'exportation sous les noms TL-7 et TL-17.",
+   "en": "The KD-88 is a Chinese stand-off attack missile built by Hongdu. It uses the airframe of the YJ-83 anti-ship missile but replaces its seeker with a television camera. A turbojet drives it at about Mach 0.85. The KD-88A version uses imaging infrared, useful at night, for the final approach.\n\nIn service since 2006, it can be launched by fighters and bombers alike. It is offered for export under the names TL-7 and TL-17."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KD-88"
+  ],
+  "note": ""
+ },
+ {
+  "name": "KUZGUN",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "TÜBİTAK SAGE",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Famille turque de munitions guidées modulaires",
+   "en": "Turkish family of modular guided munitions"
+  },
+  "history": {
+   "fr": "Kuzgun désigne une famille de munitions conçue par l'institut turc TÜBİTAK SAGE, pouvant être tirée depuis le sol, la mer ou les airs. Elle comprend une version planante, une version à moteur-fusée et une version à turboréacteur.\n\nToutes naviguent par satellite et par inertie. Pour la phase finale, plusieurs autodirecteurs sont proposés : laser, infrarouge à imagerie ou caméra de jour. Une variante réduite, Bozok, vise spécialement les drones. La version à moteur-fusée a été dévoilée au salon IDEF en 2021.",
+   "en": "Kuzgun is a family of munitions designed by the Turkish institute TÜBİTAK SAGE that can be launched from land, sea or air. It includes a gliding version, a rocket-powered version and a turbojet-powered version.\n\nAll navigate by satellite and inertial guidance. Several seekers are offered for the final phase: laser, imaging infrared or daylight camera. A smaller variant, Bozok, is aimed specifically at drones. The rocket-powered version was unveiled at the IDEF exhibition in 2021."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kuzgun_(rocket_family)"
+  ],
+  "note": "Aucun chiffre ni date de mise en service dans la source."
+ },
+ {
+  "name": "Kh-15",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "MKB Raduga",
+  "service_year": 1980,
+  "mass_kg": 1200,
+  "range_km": 300,
+  "caliber_mm": 455,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile aéroporté soviétique à trajectoire balistique, très rapide",
+   "en": "Very fast Soviet air-launched ballistic missile"
+  },
+  "history": {
+   "fr": "Le Kh-15 est un missile soviétique lancé par bombardier, proche dans son principe de l'AGM-69 américain. Développé par le bureau Raduga à partir du début des années 1970, il est d'abord une arme nucléaire tirée à distance de sécurité, puis reçoit des versions à charge classique.\n\nAprès le tir, il grimpe à environ 40 000 mètres puis plonge sur sa cible à près de Mach 5. Son moteur est à propergol solide. Des variantes prévoient un autodirecteur contre les radars ou contre les navires. Entré en service en 1980, son maintien en service était incertain en 2019.",
+   "en": "The Kh-15 is a Soviet bomber-launched missile, similar in concept to the American AGM-69. Developed by the Raduga bureau from the early 1970s, it was first a stand-off nuclear weapon and later gained conventionally armed versions.\n\nAfter launch it climbs to about 40,000 metres and then dives onto its target at close to Mach 5. It has a solid-fuel motor. Variants were planned with seekers for use against radars or ships. It entered service in 1980, and by 2019 it was uncertain whether it was still in use."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-15"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Kh-23",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Zvezda",
+  "service_year": 1973,
+  "mass_kg": 287,
+  "range_km": 10,
+  "caliber_mm": 275,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol tactique soviétique radiocommandé",
+   "en": "Soviet radio-commanded tactical air-to-surface missile"
+  },
+  "history": {
+   "fr": "En 1965, le Nord-Vietnam demanda aux Soviétiques un missile air-sol comparable à l'AGM-12 Bullpup américain. Une première solution, le Kh-66, reprit la cellule d'un missile air-air et suivait le faisceau du radar, ce qui obligeait l'avion à piquer vers la cible. Le Kh-23 lui substitua une radiocommande, permettant le tir en vol horizontal.\n\nRetardé par un problème de fumée qui brouillait la liaison, il entra en service en 1973. Destiné aux petites cibles terrestres ou navales, il fut produit sous licence en Roumanie et en Yougoslavie et ouvrit la voie au Kh-25.",
+   "en": "In 1965 North Vietnam asked the Soviets for an air-to-surface missile comparable to the American AGM-12 Bullpup. A first answer, the Kh-66, reused an air-to-air missile airframe and rode the radar beam, forcing the aircraft to dive at the target. The Kh-23 replaced this with radio command, allowing launch in level flight.\n\nDelayed by smoke that disrupted the link, it entered service in 1973. Intended for small land or naval targets, it was licence-built in Romania and Yugoslavia and led to the Kh-25."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-23_Grom"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Kh-25ML",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Zvezda-Strela",
+  "service_year": 1975,
+  "mass_kg": 299,
+  "range_km": 11,
+  "caliber_mm": 275,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol léger soviétique à guidage laser",
+   "en": "Soviet lightweight laser-guided air-to-surface missile"
+  },
+  "history": {
+   "fr": "Le Kh-25ML, appelé AS-10 « Karen » par l'OTAN, est un missile air-sol léger soviétique. Il se guide sur la tache laser qui désigne la cible et porte une charge en tandem capable de percer environ un mètre de béton. Zvezda-Strela l'a tiré de la version à guidage laser du Kh-23 puis, vers la fin des années 1970, en a fait un missile modulaire dont on change la tête chercheuse selon la mission.\n\nDes Su-25 soviétiques l'ont utilisé en Afghanistan à partir de 1986 contre des entrées de grottes. Il a ensuite servi en Tchétchénie, en Syrie et en Ukraine.",
+   "en": "The Kh-25ML, known to NATO as the AS-10 'Karen', is a Soviet lightweight air-to-surface missile. It homes on the laser spot that marks the target and carries a tandem warhead able to penetrate about one metre of concrete. Zvezda-Strela derived it from the laser-guided version of the Kh-23 and, by the late 1970s, turned it into a modular missile whose seeker head can be changed to suit the mission.\n\nSoviet Su-25s used it in Afghanistan from 1986 against cave entrances. It later saw action in Chechnya, Syria and Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-25"
+  ],
+  "note": "Portée : infobox 11 km, introduction 10 km ; l'ancienne description disait 20 km."
+ },
+ {
+  "name": "Kh-29L",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1980,
+  "mass_kg": 660,
+  "range_km": 10,
+  "caliber_mm": 380,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol soviétique à guidage laser semi-actif",
+   "en": "Soviet air-to-surface missile with semi-active laser guidance"
+  },
+  "history": {
+   "fr": "Le Kh-29L, que l'OTAN appelle AS-14 Kedge, est un missile air-sol soviétique à charge lourde. Étudié à la fin des années 1970 par le bureau Molniya puis repris par Vympel, il entre en service en 1980.\n\nCette version se dirige vers la tache d'un faisceau laser pointé sur l'objectif. Sa charge d'environ 320 kg vise des cibles solides : ponts, dépôts, abris d'avions, pistes en béton, voire des navires. Sa portée reste courte, de l'ordre de 8 à 10 km. Largement exporté, il a été employé par des Su-24 et des Su-34 russes en Syrie en 2015.",
+   "en": "The Kh-29L, known to NATO as AS-14 Kedge, is a Soviet air-to-surface missile with a heavy warhead. Designed in the late 1970s by the Molniya bureau and then taken over by Vympel, it entered service in 1980.\n\nThis version homes on the spot of a laser beam aimed at the target. Its warhead of about 320 kg is meant for sturdy objectives: bridges, depots, aircraft shelters, concrete runways and even ships. Its range is short, around 8 to 10 km. Widely exported, it was used by Russian Su-24s and Su-34s in Syria in 2015."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-29"
+  ],
+  "note": "Ancienne description : 30 km ; la source donne 8 à 10 km (30 km pour le Kh-29TE). Début d'étude : 1975 dans l'infobox, fin des années 1970 dans le texte."
+ },
+ {
+  "name": "Kh-29T",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1980,
+  "mass_kg": 685,
+  "range_km": 12,
+  "caliber_mm": 380,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol soviétique à autoguidage par télévision",
+   "en": "Soviet air-to-surface missile with television homing"
+  },
+  "history": {
+   "fr": "Le Kh-29T est la version à guidage télévisuel du missile air-sol soviétique Kh-29, appelé AS-14 Kedge par l'OTAN. Le pilote désigne sur l'image un objet bien contrasté, puis le missile s'y dirige seul, ce qui libère l'avion après le tir. Son autodirecteur provient du Kh-59.\n\nEn service à partir de 1980, il emporte une charge d'environ 320 kg contre des ponts, des dépôts, des abris bétonnés ou des navires. La portée est d'environ 12 km ; une variante allongée, le Kh-29TE, atteint 30 km. Le missile a été largement exporté, notamment en Chine et en Inde.",
+   "en": "The Kh-29T is the television-guided version of the Soviet Kh-29 air-to-surface missile, called AS-14 Kedge by NATO. The pilot picks out a well-contrasted object on the screen and the missile then homes on it by itself, leaving the aircraft free after launch. Its seeker comes from the Kh-59.\n\nIn service from 1980, it carries a warhead of about 320 kg against bridges, depots, hardened shelters or ships. Range is about 12 km; a long-range variant, the Kh-29TE, reaches 30 km. The missile has been widely exported, notably to China and India."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-29"
+  ],
+  "note": "Ancienne description : 30 km, chiffre du Kh-29TE ; le Kh-29T est donné à 12 km."
+ },
+ {
+  "name": "Kh-38",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Tactical Missiles Corporation",
+  "service_year": 2012,
+  "mass_kg": 520,
+  "range_km": 70,
+  "caliber_mm": 310,
+  "fire_rate": null,
+  "description": {
+   "fr": "Famille russe de missiles air-sol à guidages interchangeables",
+   "en": "Russian family of air-to-surface missiles with interchangeable seekers"
+  },
+  "history": {
+   "fr": "Le Kh-38 est une famille de missiles tirés à distance de sécurité, destinée à succéder aux Kh-25 et Kh-29. Une structure commune reçoit différents guidages, laser, radar actif, infrarouge ou satellite, et plusieurs types de charges. La version à guidage laser atteint environ 70 km.\n\nPrésenté au salon de Moscou en 2007 et tiré pour la première fois en 2010 depuis un Su-34, il a connu son baptême du feu en Syrie puis a servi en Ukraine. Il sert aussi de base aux bombes planantes Kh-36.",
+   "en": "The Kh-38 is a family of stand-off missiles meant to succeed the Kh-25 and Kh-29. A common airframe takes different seekers, laser, active radar, infrared or satellite, and several kinds of warhead. The laser-guided version reaches about 70 km.\n\nShown at the Moscow air show in 2007 and first fired from a Su-34 in 2010, it first saw combat in Syria and has since been used in Ukraine. It also forms the basis of the Kh-36 glide bombs."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-38"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Kh-47M2 Kinzhal",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 2017,
+  "mass_kg": 4300,
+  "range_km": 480,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile balistique russe lancé par avion",
+   "en": "Russian air-launched ballistic missile"
+  },
+  "history": {
+   "fr": "Le Kinzhal (« poignard »), AS-24 Killjoy pour l'OTAN, est un missile balistique lancé par avion, qui reprend la conception du missile sol-sol Iskander. Il peut porter une charge conventionnelle ou nucléaire et atteindrait Mach 10.\n\nEntré en service fin 2017 et présenté en 2018, il a été employé contre l'Ukraine dès mars 2022. Sa vitesse le rend difficile à intercepter, mais une batterie Patriot en a abattu un au-dessus de Kyiv en mai 2023. Des analystes contestent son caractère réellement hypersonique, faute de manœuvrer comme tel.",
+   "en": "The Kinzhal (\"dagger\"), NATO name AS-24 Killjoy, is an air-launched ballistic missile that shares its design with the ground-launched Iskander. It can carry a conventional or nuclear warhead and reportedly reaches Mach 10.\n\nIn service since late 2017 and unveiled in 2018, it was used against Ukraine from March 2022. Its speed makes it hard to intercept, but a Patriot battery shot one down over Kyiv in May 2023. Some analysts question whether it is truly hypersonic, since it does not manoeuvre like a hypersonic weapon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal"
+  ],
+  "note": "Portée après tir estimée à 460-480 km ; la Russie annonce 2 000 à 3 000 km rayon de l'avion compris (l'ancienne description disait 2 000)."
+ },
+ {
+  "name": "Kh-59",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "MKB Raduga",
+  "service_year": 1980,
+  "mass_kg": 930,
+  "range_km": 115,
+  "caliber_mm": 380,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière air-sol russe guidé par télévision en fin de course",
+   "en": "Russian air-launched cruise missile with terminal television guidance"
+  },
+  "history": {
+   "fr": "Le Kh-59 Ovod, AS-13 « Kingbolt » pour l'OTAN, a été développé par le bureau Raduga dans les années 1970 comme arme de précision tirée à distance. Il rejoint la zone de l'objectif par navigation inertielle, puis un opérateur à bord repère la cible sur l'image transmise par le missile et l'y verrouille.\n\nLa version Kh-59M reçoit un turboréacteur et une charge plus lourde, et la Kh-59MK vise les navires grâce à un radar. Livré notamment à la Chine, le Kh-59 a été employé par la Russie contre l'Ukraine à partir de 2022.",
+   "en": "The Kh-59 Ovod, AS-13 'Kingbolt' to NATO, was developed by the Raduga design bureau in the 1970s as a stand-off precision weapon. It reaches the target area by inertial navigation, then an operator on board identifies the target on the image sent back by the missile and locks onto it.\n\nThe Kh-59M version gained a turbojet and a larger warhead, and the Kh-59MK attacks ships using radar. Supplied to China among others, the Kh-59 has been used by Russia against Ukraine since 2022."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-59"
+  ],
+  "note": "Portée : 115 km (Kh-59M/export), 200 km (introduction et Kh-59ME), 285 à 290 km (MK) : la source se contredit."
+ },
+ {
+  "name": "Mikholit",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Israel Aerospace Industries",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite munition guidée israélienne larguée par drone",
+   "en": "Small Israeli guided munition released from drones"
+  },
+  "history": null,
+  "sources": [
+   "https://osmp.ngo/model/mikholit/"
+  ],
+  "note": "Aucune information officielle ; pas de texte. Le lien avec Spike n'est confirmé par aucune source."
+ },
+ {
+  "name": "Mokopa",
+  "name_en": null,
+  "country": "ZAF",
+  "maker": "Denel",
+  "service_year": null,
+  "mass_kg": 49.8,
+  "range_km": 10,
+  "caliber_mm": 178,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antichar sud-africain guidé par laser",
+   "en": "South African laser-guided anti-armour missile"
+  },
+  "history": {
+   "fr": "Le Mokopa, ou ZT-6, a été lancé en novembre 1996 par Denel parce qu'un embargo américain empêchait l'Afrique du Sud d'acheter le missile Hellfire. Destiné à l'hélicoptère Rooivalk, il suit la tache d'un désignateur laser et peut accrocher sa cible avant ou après le tir, ce qui réduit l'exposition du tireur. Sa portée de 10 km dépassait celle de la plupart de ses concurrents.\n\nLes premiers tirs aériens datent de 1999. Faute de budget, l'armée de l'air sud-africaine a suspendu son intégration ; l'Algérie l'a commandé pour ses hélicoptères navals.",
+   "en": "Mokopa, or ZT-6, was launched by Denel in November 1996 because an American embargo prevented South Africa from buying the Hellfire. Intended for the Rooivalk helicopter, it follows a laser designator's spot and can lock on before or after launch, which reduces the shooter's exposure. Its 10 km range exceeded that of most competitors.\n\nAir firings began in 1999. For budget reasons the South African Air Force suspended integration; Algeria ordered it for its naval helicopters."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mokopa"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Nord SS.10",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Nord Aviation",
+  "service_year": 1955,
+  "mass_kg": 15,
+  "range_km": 1.6,
+  "caliber_mm": 165,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antichar français filoguidé",
+   "en": "French wire-guided anti-tank missile"
+  },
+  "history": {
+   "fr": "Le SS.10, conçu par l'ingénieur Jean Bastien-Thiry, est l'un des premiers missiles antichars. Son étude part en 1948 du missile allemand X-7. Il entre en service dans l'armée française en 1955 : une arme légère et peu coûteuse, reliée au tireur par des fils.\n\nL'opérateur le pilote à la main jusqu'à la cible, ce qui demande beaucoup d'adresse et de concentration. Environ 30 000 exemplaires sont construits jusqu'en 1962. Israël et les États-Unis l'ont aussi utilisé, avant de le remplacer par des modèles plus récents.",
+   "en": "The SS.10, designed by the engineer Jean Bastien-Thiry, was one of the first anti-tank missiles. Work began in 1948 from the German X-7 missile. It entered French Army service in 1955 as a light, cheap weapon linked to its operator by wires.\n\nThe operator steered it by hand all the way to the target, which took considerable skill and concentration. About 30,000 were built up to 1962. Israel and the United States also used it before replacing it with newer designs."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/SS.10"
+  ],
+  "note": "Missile sol-sol à l'origine."
+ },
+ {
+  "name": "Popeye",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Rafael",
+  "service_year": 1985,
+  "mass_kg": 1360,
+  "range_km": 80,
+  "caliber_mm": 533,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol israélien lourd guidé par image télévisée ou infrarouge",
+   "en": "Heavy Israeli air-to-surface missile with TV or infrared image guidance"
+  },
+  "history": {
+   "fr": "Le Popeye a été conçu par la société israélienne Rafael pour frapper avec précision, à distance, des objectifs importants. Entré en service en 1985, il vole grâce à un moteur-fusée et navigue par inertie ; une liaison de données permet à l'équipage de suivre l'image d'une caméra, télévision ou infrarouge, et de le diriger jusqu'au but.\n\nL'US Air Force l'adopta en 1988 sous la désignation AGM-142 Have Nap pour ses B-52, qui l'employèrent contre la Yougoslavie lors de l'opération Allied Force. Une version allégée, Popeye 2, a suivi.",
+   "en": "The Popeye was designed by the Israeli company Rafael for precision stand-off strikes on important targets. In service from 1985, it is rocket powered and navigates inertially; a data link lets the crew watch the picture from a television or infrared camera and steer it to the aim point.\n\nThe US Air Force adopted it in 1988 as the AGM-142 Have Nap for its B-52s, which used it against Yugoslavia during Operation Allied Force. A lighter version, Popeye 2, followed."
+  },
+  "sources": [
+   "https://www.designation-systems.net/dusrm/m-142.html",
+   "https://en.wikipedia.org/wiki/Popeye_(missile)",
+   "https://www.flightglobal.com/combat-debut-for-have-nap-missile/26190.article"
+  ],
+  "note": "Article fourni hors sujet (bande dessinée) ; sources trouvées par recherche. Portée 75 à 90 km selon les sources."
+ },
+ {
+  "name": "Rampage",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Israel Military Industries",
+  "service_year": null,
+  "mass_kg": 570,
+  "range_km": 250,
+  "caliber_mm": 306,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol supersonique israélien à longue distance",
+   "en": "Israeli supersonic stand-off air-to-surface missile"
+  },
+  "history": {
+   "fr": "Le Rampage dérive de la roquette d'artillerie israélienne EXTRA, adaptée au tir depuis un avion par Israel Military Industries et Israel Aerospace Industries. Propulsé par un moteur-fusée et guidé par inertie et satellite, avec une liaison de données, il frappe des objectifs de valeur, comme des radars, des centres de communication, des dépôts d'armes ou des bases aériennes, depuis environ 150 à 250 km.\n\nDévoilé en 2018, il aurait été employé pour la première fois en Syrie en 2019. L'Inde l'a adopté après 2020 et l'a utilisé contre le Pakistan en 2025.",
+   "en": "Rampage is derived from the Israeli EXTRA artillery rocket, adapted for air launch by Israel Military Industries and Israel Aerospace Industries. Rocket powered and guided by inertial and satellite navigation with a data link, it strikes high-value targets such as radars, communications centres, weapons depots or air bases from about 150 to 250 km.\n\nUnveiled in 2018, it was reportedly first used in Syria in 2019. India adopted it after 2020 and used it against Pakistan in 2025."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rampage_(missile)"
+  ],
+  "note": "Concepteur : IMI et IAI (ou Elbit et IAI selon l'infobox). Ancienne portée 150 km : la source donne 150-250."
+ },
+ {
+  "name": "Rb 05A",
+  "name_en": null,
+  "country": "SWE",
+  "maker": "Saab",
+  "service_year": 1972,
+  "mass_kg": 305,
+  "range_km": 9,
+  "caliber_mm": 300,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol suédois à télécommande radio manuelle",
+   "en": "Swedish air-to-surface missile with manual radio command guidance"
+  },
+  "history": {
+   "fr": "Le Rb 05A est un missile à courte portée développé par Saab dans les années 1960 pour le Viggen et le Saab 105. Le pilote, ou un second membre d'équipage, suivait à l'œil le traceur du missile et le dirigeait avec un manche, par une liaison radio protégée du brouillage. Son moteur à propergols liquides ne laissait pas de fumée qui aurait gêné la visée.\n\nTiré à très basse altitude après une courte montée, il atteignait 9 km. Mis en service en 1972, il est resté jusqu'en 2005.",
+   "en": "The Rb 05A was a short-range missile developed by Saab in the 1960s for the Viggen and the Saab 105. The pilot, or a second crewman, followed the missile's tracer by eye and steered it with a stick over a jam-resistant radio link. Its liquid-fuel motor left no smoke to get in the way of aiming.\n\nLaunched from very low level after a short climb, it reached 9 km. It entered service in 1972 and stayed until 2005."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saab_RB05"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Spike",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Rafael",
+  "service_year": 1997,
+  "mass_kg": 14,
+  "range_km": 4,
+  "caliber_mm": 130,
+  "fire_rate": null,
+  "description": {
+   "fr": "Famille israélienne de missiles guidés, d'abord antichars",
+   "en": "Israeli family of guided missiles, originally anti-tank"
+  },
+  "history": {
+   "fr": "Le Spike est une famille de missiles conçue par la firme israélienne Rafael, tirée par des fantassins, des véhicules, des hélicoptères, des navires ou des drones. Son autodirecteur à imagerie infrarouge lui permet de se diriger seul après le tir.\n\nCertaines versions restent reliées au tireur par une fibre optique : il voit ce que voit le missile, peut changer de cible en vol ou frapper un objectif masqué au moment du tir. La portée va de 1,5 km à plusieurs dizaines de kilomètres selon le modèle. Une quarantaine de pays l'ont commandé.",
+   "en": "Spike is a family of missiles designed by the Israeli firm Rafael, fired by infantry, vehicles, helicopters, ships or drones. Its imaging infrared seeker lets it guide itself after launch.\n\nSome versions stay linked to the operator by an optical fibre: the operator sees what the missile sees, can switch targets in flight or strike one that was hidden at the moment of firing. Range runs from 1.5 km to several tens of kilometres depending on the model. Around forty countries have ordered it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spike_(missile)"
+  ],
+  "note": "Chiffres de la version Spike LR ; version emportée par l'Hermes 450 non précisée. Une variante NLOS date de 1981."
+ },
+ {
+  "name": "UMTAS",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Roketsan",
+  "service_year": null,
+  "mass_kg": 37.5,
+  "range_km": 8,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antichar turc à longue portée pour aéronefs et drones",
+   "en": "Turkish long-range anti-tank missile for aircraft and drones"
+  },
+  "history": {
+   "fr": "L'UMTAS est un missile air-sol antichar turc de Roketsan, lancé fin 2003 pour doter l'hélicoptère de combat T129 d'un armement national. Sa production en série a suivi une qualification achevée en 2015.\n\nIl porte à environ 8 km avec une charge en tandem capable de vaincre les blindages réactifs. La version à imagerie infrarouge permet de le tirer puis de l'oublier ou de corriger le point visé par liaison de données ; la L-UMTAS suit un faisceau laser. Il a donné la munition MAM-L.",
+   "en": "UMTAS is a Turkish air-to-surface anti-tank missile by Roketsan, launched in late 2003 to give the T129 attack helicopter a domestic weapon. Series production followed qualification completed in 2015.\n\nIt reaches about 8 km and has a tandem warhead able to defeat reactive armour. The imaging infrared version can be fired and forgotten or have its aim point updated over a data link; the L-UMTAS follows a laser beam. It gave rise to the MAM-L munition."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/UMTAS"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Vikhr",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "KBP",
+  "service_year": 1985,
+  "mass_kg": 45,
+  "range_km": 10,
+  "caliber_mm": 130,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antichar soviétique supersonique guidé par faisceau laser",
+   "en": "Soviet supersonic anti-tank missile guided by laser beam riding"
+  },
+  "history": {
+   "fr": "Le 9K121 Vikhr (« tourbillon »), AT-16 Scallion pour l'OTAN, est un missile antichar conçu par le bureau KBP. Après le tir, il se maintient dans un faisceau laser pointé sur la cible par l'appareil, ce qui le rend peu sensible au brouillage.\n\nSa charge à deux étages est prévue contre les blindés protégés par des briques réactives, et il peut aussi viser des cibles aériennes. Il arme des hélicoptères, des avions Su-25T et des navires, à une portée d'environ 10 km. Il a été montré au public à Farnborough en 1992.",
+   "en": "The 9K121 Vikhr (\"whirlwind\"), NATO name AT-16 Scallion, is an anti-tank missile designed by the KBP bureau. After launch it keeps itself within a laser beam that the carrier aircraft points at the target, which makes it hard to jam.\n\nIts two-stage warhead is intended to defeat armour protected by reactive blocks, and it can also engage air targets. It arms helicopters, Su-25T aircraft and ships, with a range of about 10 km. It was first shown in public at Farnborough in 1992."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/9K121_Vikhr"
+  ],
+  "note": "Infobox : production et service depuis 1985 ; texte : adopté en 1990."
+ },
+ {
+  "name": "YJ-63",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 200,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière air-sol chinois à guidage électro-optique",
+   "en": "Chinese air-launched land-attack cruise missile with electro-optical guidance"
+  },
+  "history": {
+   "fr": "Le YJ-63, aussi appelé KD-63, est un missile de croisière contre objectifs terrestres dérivé du missile antinavire YJ-6. Il reçoit un turboréacteur et un autodirecteur électro-optique : l'image transmise par liaison de données permet à un opérateur de le guider lui-même pendant la phase finale. Sa portée annoncée est d'environ 200 km, et sa version d'exportation porte le nom de C-603.",
+   "en": "The YJ-63, also known as KD-63, is a land-attack cruise missile derived from the YJ-6 anti-ship missile. It has a turbojet engine and an electro-optical seeker: the picture sent back over a data link lets an operator steer it during the final phase of flight. Its quoted range is about 200 km, and the export version is named C-603."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-6"
+  ],
+  "note": "Ni année de service ni masse propres au YJ-63."
+ }
+]

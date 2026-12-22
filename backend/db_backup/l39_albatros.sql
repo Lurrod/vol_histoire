@@ -54,13 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Aero L-39 Albatros'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'Aero L-39 Albatros'), (SELECT id FROM tech WHERE name = 'Système de navigation semi-automatique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Aero L-39 Albatros'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Aero L-39 Albatros'), (SELECT id FROM armement WHERE name = 'R-3S')),
-((SELECT id FROM airplanes WHERE name = 'Aero L-39 Albatros'), (SELECT id FROM armement WHERE name = 'FAB-250')),
-((SELECT id FROM airplanes WHERE name = 'Aero L-39 Albatros'), (SELECT id FROM armement WHERE name = 'S-5'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Aero L-39 Albatros'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

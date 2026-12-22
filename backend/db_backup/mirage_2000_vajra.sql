@@ -51,17 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques')),
 ((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM armement WHERE name = 'DEFA 554')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM armement WHERE name = 'Matra R550 Magic')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM armement WHERE name = 'Matra Super 530D')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM armement WHERE name = 'MICA IR')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM armement WHERE name = 'MICA EM')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM armement WHERE name = 'AS-30L')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000H Vajra'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

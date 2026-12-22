@@ -57,13 +57,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Breguet Atlantique'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique')),
 ((SELECT id FROM airplanes WHERE name = 'Breguet Atlantique'), (SELECT id FROM tech WHERE name = 'Système de caméra intégré'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Breguet Atlantique'), (SELECT id FROM armement WHERE name = 'AM39 Exocet')),
-((SELECT id FROM airplanes WHERE name = 'Breguet Atlantique'), (SELECT id FROM armement WHERE name = 'Mk 46')),
-((SELECT id FROM airplanes WHERE name = 'Breguet Atlantique'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'Breguet Atlantique'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Breguet Atlantique'), (SELECT id FROM missions WHERE name = 'Reconnaissance stratégique')),

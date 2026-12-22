@@ -54,10 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AC-47 Spooky'), (SELECT id FROM tech WHERE name = 'Moteur à pistons en étoile')),
 ((SELECT id FROM airplanes WHERE name = 'AC-47 Spooky'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'AC-47 Spooky'), (SELECT id FROM armement WHERE name = 'M134 Minigun'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AC-47 Spooky'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

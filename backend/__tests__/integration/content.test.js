@@ -308,4 +308,91 @@ describeIt('Intégration SQL — contenus', () => {
       expect(res.body.db.ok).toBe(true);
     });
   });
+
+  describe('Pages constructeurs', () => {
+    const repo = require('../../repositories/manufacturers');
+
+    test('liste : même total que le catalogue, décennies comprises', async () => {
+      const rows = await repo.listWithPages(ctx.pool);
+      expect(rows.length).toBeGreaterThan(0);
+      const { rows: [{ n }] } = await ctx.pool.query(`
+        SELECT COUNT(*)::int AS n FROM airplanes a JOIN manufacturer m ON m.id = a.id_manufacturer
+        WHERE m.history IS NOT NULL`);
+      expect(rows.reduce((sum, r) => sum + r.count, 0)).toBe(n);
+      for (const r of rows) {
+        const dated = Object.values(r.decades).reduce((a, b) => a + b, 0);
+        expect(dated).toBeLessThanOrEqual(r.count);
+        expect(r.founded).toEqual(expect.any(Number));
+      }
+    });
+
+    test('page d’un constructeur, lien depuis la fiche, sitemap et llms.txt', async () => {
+      const [first] = await repo.listWithPages(ctx.pool);
+      const airplanes = await repo.findAirplanes(ctx.pool, first.id);
+      expect(airplanes).toHaveLength(first.count);
+      const sheet = await api().get(`/api/airplanes/${airplanes[0].id}`);
+      const url = `/constructeurs/${sheet.body.manufacturer_slug}`;
+      expect(sheet.body).not.toHaveProperty('has_manufacturer_page');
+      for (const lang of ['', '?lang=en']) {
+        const page = await api().get(url + lang);
+        expect(page.status).toBe(200);
+        expect(page.text.match(/class="mf-model"/g)).toHaveLength(first.count);
+      }
+      expect((await api().get('/sitemap.xml')).text).toContain(`${url}</loc>`);
+      expect((await api().get('/llms.txt')).text).toContain(`${url})`);
+    });
+
+    test('rejouer zz_constructeurs.sql n’écrit rien ; un texte retiré est effacé', async () => {
+      const fs = require('fs');
+      const path = require('path');
+      const sql = fs.readFileSync(path.join(__dirname, '../../db_backup/zz_constructeurs.sql'), 'utf8');
+      const written = async () => (await ctx.pool.query(sql)).reduce((n, r) => n + (r.command === 'UPDATE' ? r.rowCount : 0), 0);
+      expect(await written()).toBe(0);
+      await ctx.pool.query("UPDATE manufacturer SET history = 'x' WHERE history IS NULL AND id = (SELECT MIN(id) FROM manufacturer WHERE history IS NULL)");
+      expect(await written()).toBe(1);
+      expect(await written()).toBe(0);
+    });
+  });
+
+  describe('Pages armement', () => {
+    const repo = require('../../repositories/weapons');
+
+    test('liste : chaque arme a ses porteurs, comptés une fois', async () => {
+      const rows = await repo.listWithPages(ctx.pool);
+      expect(rows.length).toBeGreaterThan(0);
+      const { rows: [{ n }] } = await ctx.pool.query(`
+        SELECT COUNT(*)::int AS n FROM airplane_armement l JOIN armement r ON r.id = l.id_armement WHERE r.history IS NOT NULL`);
+      expect(rows.reduce((sum, r) => sum + r.count, 0)).toBe(n);
+      expect(rows.every((r) => r.count > 0 && r.category)).toBe(true);
+    });
+
+    test('page d’une arme, lien depuis la fiche, sitemap et llms.txt', async () => {
+      const [first] = await repo.listWithPages(ctx.pool);
+      const airplanes = await repo.findAirplanes(ctx.pool, first.id);
+      expect(airplanes).toHaveLength(first.count);
+      const { body } = await api().get(`/api/airplanes/${airplanes[0].id}/armament`);
+      const url = `/armement/${body.find((w) => w.name === first.name).slug}`;
+      for (const lang of ['', '?lang=en']) {
+        const page = await api().get(url + lang);
+        expect(page.status).toBe(200);
+        expect(page.text.match(/class="mf-model"/g)).toHaveLength(first.count);
+      }
+      expect((await api().get('/sitemap.xml')).text).toContain(`${url}</loc>`);
+      expect((await api().get('/llms.txt')).text).toContain(`${url})`);
+    });
+
+    test('rejouer zz_armement.sql n’écrit rien ; une liaison étrangère à la liste est retirée', async () => {
+      const fs = require('fs');
+      const path = require('path');
+      const sql = fs.readFileSync(path.join(__dirname, '../../db_backup/zz_armement.sql'), 'utf8');
+      // Écritures sur les vraies tables : tout ce qui suit le remplissage des deux tables temporaires.
+      const written = async () => (await ctx.pool.query(sql)).slice(5).reduce((n, r) => n + (r.rowCount || 0), 0);
+      expect(await written()).toBe(0);
+      await ctx.pool.query(`INSERT INTO airplane_armement (id_airplane, id_armement)
+        SELECT a.id, r.id FROM airplanes a CROSS JOIN armement r
+         WHERE NOT EXISTS (SELECT 1 FROM airplane_armement l WHERE l.id_airplane = a.id AND l.id_armement = r.id) LIMIT 1`);
+      expect(await written()).toBe(1);
+      expect(await written()).toBe(0);
+    });
+  });
 });

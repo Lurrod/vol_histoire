@@ -1,0 +1,29 @@
+{
+  "code": "ADS",
+  "founded": 2014,
+  "ended": null,
+  "place": {
+    "fr": "Taufkirchen, Allemagne",
+    "en": "Taufkirchen, Germany"
+  },
+  "fate": {
+    "fr": "Toujours en activité : division du groupe Airbus chargée de la défense et de l'espace.",
+    "en": "Still in business: the division of the Airbus group responsible for defence and space."
+  },
+  "history": {
+    "fr": "Airbus Defence and Space est une division récente, mais ses racines sont anciennes. En Allemagne, Daimler-Benz rassemble en 1989 Dornier, MTU et Messerschmitt-Bölkow-Blohm (MBB) dans une même société, la DASA. En 2000, la DASA, sans MTU, s'unit au français Aérospatiale-Matra et à l'espagnol CASA pour former EADS. Au 1er janvier 2014, EADS prend le nom d'Airbus Group et réunit dans une seule division ses activités militaires et spatiales : Cassidian, Astrium et Airbus Military.\n\nPlusieurs avions présentés ici sont donc nés chez ses prédécesseurs. L'Alpha Jet Allemand était assemblé par Dornier. Le Tornado, auquel MBB participait à hauteur de 42,5 %, fit son premier vol à Manching, en Bavière, en 1974. La DASA fit voler le premier prototype de l'Eurofighter en 1994.\n\nLa division assemble à Manching les Eurofighter destinés à l'armée allemande. En Espagne, elle convertit à Getafe des avions de ligne en ravitailleurs Airbus A330 MRTT et assemble à Séville l'avion de transport Airbus A400M Atlas, livré à partir de 2013. Elle participe aussi au projet de drone européen Eurodrone. En octobre 2025, Airbus, Thales et Leonardo ont annoncé vouloir regrouper leurs activités spatiales dans une société commune, attendue en 2027 sous réserve des autorisations.",
+    "en": "Airbus Defence and Space is a recent division with much older roots. In Germany, Daimler-Benz brought Dornier, MTU and Messerschmitt-Bölkow-Blohm (MBB) together in 1989 in a single company, DASA. In 2000 DASA, without MTU, joined France's Aérospatiale-Matra and Spain's CASA to form EADS. On 1 January 2014 EADS became Airbus Group and brought its military and space businesses, Cassidian, Astrium and Airbus Military, together in one division.\n\nSeveral of the aircraft shown here were therefore born under its predecessors. The German Alpha Jet was assembled by Dornier. The Tornado, in which MBB had a 42.5% workshare, made its first flight at Manching, Bavaria, in 1974. DASA flew the first Eurofighter prototype in 1994.\n\nThe division assembles Eurofighters for the German armed forces at Manching. In Spain, it converts airliners into Airbus A330 MRTT tankers at Getafe and assembles the Airbus A400M Atlas transport, delivered since 2013, in Seville. It is also involved in the European Eurodrone project. In October 2025 Airbus, Thales and Leonardo announced plans to combine their space activities in a joint company, expected in 2027 if regulators approve."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Airbus_Defence_and_Space",
+    "https://en.wikipedia.org/wiki/DASA",
+    "https://www.militaryaerospace.com/defense-executive/article/16715283/eads-combines-entities-in-single-defense-and-space-division-changes-name-to-airbus-group",
+    "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-germany/airbus-defence-in-germany",
+    "https://en.wikipedia.org/wiki/Panavia_Tornado",
+    "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+    "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+    "https://en.wikipedia.org/wiki/Airbus_A330_MRTT",
+    "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas"
+  ],
+  "note": "Création : regroupement annoncé à l'été 2013, effectif au 1er janvier 2014 (Wikipédia écrit aussi 2013). Siège : Taufkirchen (Wikipédia) ou Munich (presse de 2013) ; même agglomération. Le catalogue range ici des avions antérieurs à la division (Alpha Jet Allemand, Tornado, Eurofighter) : le texte l'explique. Le premier Alpha Jet (1973) a volé en France, le premier prototype allemand en janvier 1974."
+}

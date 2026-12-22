@@ -54,10 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Fokker F27 Maritime'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'Fokker F27 Maritime'), (SELECT id FROM tech WHERE name = 'Radar multi-mode'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Fokker F27 Maritime'), (SELECT id FROM armement WHERE name = 'Mk 46'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Fokker F27 Maritime'), (SELECT id FROM missions WHERE name = 'Attaque antinavire')),

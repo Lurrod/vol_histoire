@@ -1,0 +1,370 @@
+[
+ {
+  "name": "AGM-122 Sidearm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Motorola",
+  "service_year": 1986,
+  "mass_kg": 88,
+  "range_km": 16.5,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar léger obtenu par transformation d'anciens Sidewinder",
+   "en": "Light anti-radiation missile converted from old Sidewinders"
+  },
+  "history": {
+   "fr": "L'AGM-122 Sidearm est un missile antiradar léger obtenu en transformant des AIM-9C, des Sidewinder à guidage radar retirés du service. Imaginé à China Lake et essayé en 1981, il se dirige sur les émissions d'un radar adverse, surtout ceux de l'artillerie antiaérienne et des missiles à courte portée, même lorsqu'ils se déplacent.\n\nEnviron 700 exemplaires ont été produits par Motorola entre 1986 et 1990. Moins performant que l'AGM-88 HARM mais bien moins coûteux, il pouvait aussi équiper des hélicoptères de combat du corps des Marines. Les stocks sont aujourd'hui épuisés.",
+   "en": "The AGM-122 Sidearm is a light anti-radiation missile made by converting AIM-9C Sidewinders, radar-guided versions withdrawn from service. Conceived at China Lake and first tested in 1981, it homes on the emissions of hostile radars, mainly those of anti-aircraft guns and short-range missiles, even when they are moving.\n\nAbout 700 were produced by Motorola between 1986 and 1990. Less capable than the AGM-88 HARM but far cheaper, it could also arm Marine Corps attack helicopters. Stocks have since been used up."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-122_Sidearm"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AGM-45 Shrike",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Naval Weapons Center China Lake",
+  "service_year": 1965,
+  "mass_kg": 177,
+  "range_km": 16,
+  "caliber_mm": 203,
+  "fire_rate": null,
+  "description": {
+   "fr": "Premier missile antiradar américain en service au Vietnam, dérivé du Sparrow",
+   "en": "American anti-radiation missile derived from the Sparrow, used in Vietnam"
+  },
+  "history": {
+   "fr": "Le Shrike est un missile antiradar conçu au centre d'essais naval de China Lake en montant un autodirecteur sur le corps du missile Sparrow. Il se guide passivement sur les émissions des radars de défense antiaérienne.\n\nLa marine l'a engagé au Vietnam en 1965, puis l'armée de l'air sur les F-105 chargés de neutraliser les sites de missiles. Sa courte portée et sa faible charge limitaient ses résultats, mais son faible coût l'a maintenu aux côtés de l'AGM-78. La Royal Air Force l'a tiré depuis des Vulcan aux Malouines en 1982. Il a été retiré par les États-Unis en 1992.",
+   "en": "The Shrike is an anti-radiation missile designed at the China Lake naval weapons centre by fitting a seeker head to the body of the Sparrow missile. It homes passively on the emissions of air defence radars.\n\nThe US Navy used it in Vietnam from 1965, followed by the Air Force on F-105s tasked with suppressing missile sites. Its short range and small warhead limited its results, but its low cost kept it in use alongside the AGM-78. The Royal Air Force fired it from Vulcans during the Falklands War in 1982. The United States retired it in 1992."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-45_Shrike"
+  ],
+  "note": "Portée : 16 km (AGM-45A), 40 km (AGM-45B)."
+ },
+ {
+  "name": "AGM-78 Standard ARM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Dynamics",
+  "service_year": 1968,
+  "mass_kg": 620,
+  "range_km": 90,
+  "caliber_mm": 343,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar lourd tiré du missile naval sol-air Standard",
+   "en": "Heavy anti-radiation missile based on the Standard naval surface-to-air missile"
+  },
+  "history": {
+   "fr": "L'AGM-78 fut créé à la fin des années 1960 pour pallier les limites de l'AGM-45 Shrike, à la charge faible, à la portée réduite et au guidage médiocre. General Dynamics partit du missile sol-air naval RIM-66 Standard, ce qui réduisit les coûts et permit des essais dès 1967. Il entra en service début 1968.\n\nIl se dirige vers les émissions des radars adverses. La version B ajouta un autodirecteur à large bande et une mémoire : le missile continuait vers sa cible même si l'opérateur éteignait le radar. Employé au Vietnam par les avions chargés de neutraliser la défense antiaérienne, il fut retiré en 1988.",
+   "en": "The AGM-78 was created in the late 1960s to overcome the limits of the AGM-45 Shrike, with its small warhead, short range and poor guidance. General Dynamics started from the RIM-66 Standard naval surface-to-air missile, which cut costs and allowed trials in 1967. It entered service in early 1968.\n\nIt homes on the emissions of enemy radars. The B version added a broadband seeker and a memory circuit, so that the missile carried on towards its target even if the operator switched the radar off. Used in Vietnam by aircraft suppressing air defences, it was retired in 1988."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-78_Standard_ARM"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AGM-88 HARM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Texas Instruments",
+  "service_year": 1985,
+  "mass_kg": 361,
+  "range_km": 148,
+  "caliber_mm": 254,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol antiradar qui se dirige sur les émissions des radars",
+   "en": "Air-to-surface anti-radiation missile that homes on radar emissions"
+  },
+  "history": {
+   "fr": "Le HARM se guide sur les ondes émises par les radars de défense antiaérienne pour les détruire, avec une intervention minimale de l'équipage. Conçu par Texas Instruments pour remplacer les missiles Shrike et Standard ARM, il entre en service au milieu des années 1980, et sa production passe ensuite à Raytheon.\n\nEmployé contre la Libye dès 1986, puis massivement pendant la guerre du Golfe, en Yougoslavie et en Irak, il a aussi été fourni à l'Ukraine en 2022 et adapté à ses avions soviétiques. La version AGM-88E ajoute un radar pour les cibles qui cessent d'émettre.",
+   "en": "The HARM homes on the waves sent out by air defence radars in order to destroy them, with minimal crew input. Designed by Texas Instruments to replace the Shrike and Standard ARM missiles, it entered service in the mid-1980s, and production later passed to Raytheon.\n\nUsed against Libya as early as 1986, then heavily in the Gulf War, over Yugoslavia and Iraq, it was also supplied to Ukraine in 2022 and adapted to its Soviet-built aircraft. The AGM-88E version adds a radar to deal with targets that stop transmitting."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-88_HARM"
+  ],
+  "note": "Portée : 25 km à basse altitude, 80 à moyenne, 148 à distance de sécurité."
+ },
+ {
+  "name": "ALARM",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "BAe Dynamics",
+  "service_year": 1990,
+  "mass_kg": 268,
+  "range_km": 93,
+  "caliber_mm": 230,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar britannique capable d'attendre sa cible sous parachute",
+   "en": "British anti-radar missile able to loiter under a parachute"
+  },
+  "history": {
+   "fr": "L'ALARM est un missile britannique destiné à détruire les radars de la défense aérienne adverse. Choisi en 1983 face à l'américain HARM, il a connu des retards dus surtout à son moteur et n'est entré en service qu'en 1990.\n\nSa particularité est un mode d'attente : le missile monte à environ 13 000 mètres et, si le radar visé cesse d'émettre, déploie un parachute et descend lentement. Dès que le radar se rallume, un second moteur le propulse vers lui. La RAF l'a employé pendant la guerre du Golfe, au Kosovo, en Irak et en Libye, avant de le retirer fin 2013. L'Arabie saoudite l'utilise aussi.",
+   "en": "ALARM is a British missile designed to destroy the radars of enemy air defences. Chosen in 1983 over the American HARM, it suffered delays, mainly because of its motor, and did not enter service until 1990.\n\nIts distinctive feature is a loiter mode: the missile climbs to about 13,000 metres and, if the target radar stops transmitting, opens a parachute and drifts slowly down. When the radar comes back on, a second motor drives it onto the target. The RAF used it in the Gulf War, Kosovo, Iraq and Libya before retiring it at the end of 2013. Saudi Arabia also operates it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/ALARM"
+  ],
+  "note": ""
+ },
+ {
+  "name": "CM-102",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 100,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar chinois pour avions de combat et drones",
+   "en": "Chinese anti-radiation missile for combat aircraft and drones"
+  },
+  "history": {
+   "fr": "Le CM-102 est un missile antiradar chinois produit par le groupe CASIC pour l'Armée populaire de libération. Ce type d'arme remonte le signal émis par un radar pour le détruire ; le CM-102 vise les radars de veille, de poursuite et de désignation de la défense antiaérienne.\n\nPrésenté en 2018, il a été observé en 2020 sous un chasseur J-11B. Il peut armer des chasseurs, des avions d'attaque et des drones, avec une portée annoncée de 100 km et une charge de 80 kg. Une version agrandie, le CM-103, s'attaque aussi aux navires et aux cibles terrestres.",
+   "en": "The CM-102 is a Chinese anti-radiation missile produced by the CASIC group for the People's Liberation Army. A weapon of this kind follows the signal emitted by a radar in order to destroy it; the CM-102 targets the search, tracking and targeting radars of air defences.\n\nRevealed in 2018, it was seen in 2020 under a J-11B fighter. It can arm fighters, attack aircraft and drones, with a stated range of 100 km and an 80 kg warhead. An enlarged version, the CM-103, can also attack ships and land targets."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CM-102"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Kh-25MP",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Zvezda-Strela",
+  "service_year": null,
+  "mass_kg": 315,
+  "range_km": 40,
+  "caliber_mm": 275,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar léger soviétique de la famille modulaire Kh-25",
+   "en": "Soviet lightweight anti-radiation missile of the modular Kh-25 family"
+  },
+  "history": {
+   "fr": "Le Kh-25MP, que l'OTAN désigne AS-12 « Kegler », est la version antiradar de la famille modulaire Kh-25. Il se dirige passivement sur les émissions d'un radar adverse, avec deux têtes chercheuses au choix sensibles à des fréquences différentes. Il est issu du Kh-27, dont la cellule et le moteur ont servi de base à toute la famille, achevée fin 1978.\n\nLe 2 août 1990, lors de l'invasion du Koweït, un Su-22 irakien en tira un contre une batterie antiaérienne Hawk installée sur l'île de Bubiyan, ce qui obligea ses opérateurs à couper le radar.",
+   "en": "The Kh-25MP, designated AS-12 'Kegler' by NATO, is the anti-radiation version of the modular Kh-25 family. It homes passively on the emissions of an enemy radar, with a choice of two seeker heads sensitive to different frequencies. It grew out of the Kh-27, whose airframe and motor formed the basis of the whole family, completed at the end of 1978.\n\nOn 2 August 1990, during the invasion of Kuwait, an Iraqi Su-22 fired one at a Hawk surface-to-air battery on Bubiyan Island, forcing its operators to shut down the radar."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-25"
+  ],
+  "note": "Portée : introduction « jusqu'à 40 km », infobox « jusqu'à 60 km »."
+ },
+ {
+  "name": "Kh-27PS",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Zvezda-Strela",
+  "service_year": 1980,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar tactique soviétique, origine du Kh-25MP",
+   "en": "Soviet tactical anti-radiation missile, forerunner of the Kh-25MP"
+  },
+  "history": {
+   "fr": "Le Kh-27, AS-12 « Kegler » pour l'OTAN, est le premier missile antiradar de la lignée du Kh-25. Il associe un autodirecteur radar passif, qui se guide sur les émissions adverses, à un pilote automatique. Les travaux ont commencé en 1972 à partir du missile Kh-66, et les essais officiels sur MiG-27 ont débuté en août 1975.\n\nEntré en service en septembre 1980, il a remplacé en pratique le Kh-28, beaucoup plus lourd. Sa cellule, dotée d'un moteur plus puissant et d'un nouveau pilote automatique, a ensuite servi de base à la famille modulaire Kh-25.",
+   "en": "The Kh-27, AS-12 'Kegler' to NATO, was the first anti-radiation missile of the Kh-25 line. It combines a passive radar seeker, which homes on enemy emissions, with an autopilot. Work began in 1972 on the basis of the Kh-66 missile, and state testing on a MiG-27 started in August 1975.\n\nIt entered service in September 1980 and in effect replaced the much heavier Kh-28. Its airframe, with a more powerful motor and a new autopilot, then became the basis of the modular Kh-25 family."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-25"
+  ],
+  "note": "La source ne nomme pas la désignation « Kh-27PS » : texte fondé sur le Kh-27 (Kh-27/M)."
+ },
+ {
+  "name": "Kh-28",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": 1973,
+  "mass_kg": 720,
+  "range_km": 110,
+  "caliber_mm": 430,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar soviétique à propulsion liquide",
+   "en": "Soviet liquid-fuelled anti-radiation missile"
+  },
+  "history": {
+   "fr": "Le Kh-28, appelé AS-9 Kyle par l'OTAN, est le premier missile antiradar soviétique destiné à l'aviation tactique. Étudié à partir de 1963, il n'entra en service qu'en 1973, la mise au point de son autodirecteur ayant été longue. Celui-ci se guide sur les émissions des radars de défense aérienne.\n\nLourd, encombrant et propulsé par des ergols liquides qu'il fallait charger juste avant le vol, il fut remplacé au début des années 1980 par le Kh-58, plus petit et à poudre.",
+   "en": "The Kh-28, called AS-9 Kyle by NATO, is the first Soviet anti-radiation missile for tactical aircraft. Design began in 1963, but it only entered service in 1973 because its seeker took a long time to develop. It homes on the emissions of air defence radars.\n\nHeavy, bulky and powered by liquid propellants that had to be loaded just before flight, it was replaced in the early 1980s by the smaller, solid-fuel Kh-58."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-28"
+  ],
+  "note": "Portée : 110 km (infobox), 80 à 95 ou 120 km selon le texte."
+ },
+ {
+  "name": "Kh-31P",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Zvezda",
+  "service_year": 1988,
+  "mass_kg": 600,
+  "range_km": 110,
+  "caliber_mm": 360,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar supersonique à statoréacteur",
+   "en": "Supersonic ramjet anti-radiation missile"
+  },
+  "history": {
+   "fr": "Le Kh-31P est un missile antiradar destiné à neutraliser les radars des défenses antiaériennes. Son autodirecteur passif se guide sur leurs émissions. Lancé par un accélérateur à poudre puis propulsé par un statoréacteur, il vole à haute altitude, ce qui accroît sa vitesse et porte son allonge à environ 110 km.\n\nÉtudié par Zvezda à partir du milieu des années 1970, il a été tiré pour la première fois en 1982 et est entré en service en 1988. La Russie l'a utilisé contre l'Ukraine, et la Chine en a tiré une version, le KR-1.",
+   "en": "The Kh-31P is an anti-radiation missile meant to knock out air-defence radars, homing passively on their emissions. Launched by a solid booster and then driven by a ramjet, it stays at high altitude, which raises its speed and stretches its range to about 110 km.\n\nZvezda began work on it in the mid-1970s, first fired it in 1982 and saw it enter service in 1988. Russia has used it against Ukraine, and China obtained a version called the KR-1."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-31"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Kh-58",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": 1982,
+  "mass_kg": 650,
+  "range_km": 120,
+  "caliber_mm": 380,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar soviétique à longue portée",
+   "en": "Soviet long-range anti-radiation missile"
+  },
+  "history": {
+   "fr": "Au début des années 1970, le bureau Raduga est chargé de remplacer le Kh-28 à carburant liquide par un missile à propergol solide pour le Su-24M. Le Kh-58 entre en service en 1982. Il navigue par inertie et se dirige vers les émissions du radar ennemi.\n\nSa portée dépend beaucoup de l'altitude de tir : environ 36 km à basse altitude, 120 km à 10 000 m. La version Kh-58U peut accrocher sa cible après le lancement. Employé par l'Irak contre l'Iran, il a aussi servi en Ukraine à partir de 2022.",
+   "en": "In the early 1970s the Raduga bureau was tasked with replacing the liquid-fuelled Kh-28 with a solid-fuel missile for the Su-24M. The Kh-58 entered service in 1982. It navigates inertially and homes on the emissions of enemy radars.\n\nIts range depends heavily on launch altitude: about 36 km from low level and 120 km from 10,000 m. The Kh-58U version can lock on after launch. Iraq used it against Iran, and it has also been used in Ukraine since 2022."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-58"
+  ],
+  "note": "OTAN : AS-11 Kilter."
+ },
+ {
+  "name": "LD-10",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar chinois dérivé du missile air-air SD-10",
+   "en": "Chinese anti-radiation missile derived from the SD-10 air-to-air missile"
+  },
+  "history": {
+   "fr": "Le LD-10 est un missile antiradar chinois, conçu pour attaquer des radars en se guidant sur leurs émissions. Il est dérivé du SD-10, la version d'exportation du missile air-air PL-12.\n\nLe PL-12, dont le développement a commencé en 1997 avec une aide russe, est entré en service en 2005. Une version améliorée de ce missile posséderait d'ailleurs un mode de guidage passif utilisable en mission antiradar. Peu d'informations publiques existent sur le LD-10 lui-même.",
+   "en": "The LD-10 is a Chinese anti-radiation missile, designed to attack radars by homing on their emissions. It is derived from the SD-10, the export version of the PL-12 air-to-air missile.\n\nDevelopment of the PL-12 began in 1997 with Russian assistance, and it entered service in 2005. An improved version of that missile is also reported to have a passive mode for anti-radiation missions. Little public information exists about the LD-10 itself."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-12"
+  ],
+  "note": "Source : mention dans les variantes de l'article PL-12."
+ },
+ {
+  "name": "MAR-1",
+  "name_en": null,
+  "country": "BRA",
+  "maker": "Mectron",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 100,
+  "caliber_mm": 231,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar brésilien à autodirecteur passif",
+   "en": "Brazilian anti-radiation missile with a passive seeker"
+  },
+  "history": {
+   "fr": "Le MAR-1 est un missile antiradar brésilien, destiné à neutraliser les radars de surveillance et de conduite de tir de la défense aérienne. Son autodirecteur passif repère leurs émissions. Développé à partir de 1997 par l'entreprise Mectron et le centre de recherche aéronautique militaire, il a longtemps été tenu secret.\n\nLes États-Unis ayant refusé en 1999 de vendre certains composants, le Brésil a conçu lui-même l'autodirecteur et la centrale de navigation. En 2008, la vente de 100 missiles au Pakistan a été approuvée. Les essais en vol se sont poursuivis au moins jusqu'à la fin de 2012.",
+   "en": "The MAR-1 is a Brazilian anti-radiation missile meant to neutralise air-defence surveillance and fire-control radars. Its passive seeker homes on their emissions. Developed from 1997 by the company Mectron and the air force's aerospace research department, it was long kept secret.\n\nAfter the United States refused in 1999 to sell certain components, Brazil designed the seeker and the navigation unit itself. In 2008 the sale of 100 missiles to Pakistan was approved. Flight trials continued at least until late 2012."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MAR-1"
+  ],
+  "note": "Portée 60 à 100 km : maximum retenu (ancienne description : 60 km). Masse incohérente dans la source (586 lb à 350 kg) : nulle. Année de service non établie."
+ },
+ {
+  "name": "Martel AS-37",
+  "name_en": null,
+  "country": null,
+  "maker": "Matra et Hawker Siddeley",
+  "service_year": null,
+  "mass_kg": 550,
+  "range_km": 60,
+  "caliber_mm": 400,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar franco-britannique",
+   "en": "Anglo-French anti-radiation missile"
+  },
+  "history": {
+   "fr": "L'AS.37 est la version antiradar du Martel, programme franco-britannique de Matra et Hawker Siddeley. Il se dirige passivement vers les émissions du radar visé. La fréquence recherchée se réglait au sol, il fallait donc connaître avant le décollage le type de radar à attaquer.\n\nEmployé par les Britanniques et les Français, il a servi au Tchad en 1987 lors de l'opération Épervier : un Martel tiré par un Jaguar français a détruit un radar libyen de missiles SA-6. La France en a tiré ensuite le missile Armat, plus évolué.",
+   "en": "The AS.37 is the anti-radiation version of the Martel, a French and British programme by Matra and Hawker Siddeley. It homes passively on the emissions of the targeted radar. The frequency band was set on the ground, so the type of radar to be attacked had to be known before take-off.\n\nUsed by both the British and the French, it saw action over Chad in 1987 during Operation Épervier, when a Martel fired by a French Jaguar destroyed a Libyan SA-6 missile radar. France later developed the more advanced Armat missile from it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Martel_(missile)"
+  ],
+  "note": "Année de mise en service absente. Programme franco-britannique : pays null."
+ },
+ {
+  "name": "Rudram-1",
+  "name_en": null,
+  "country": "IND",
+  "maker": "DRDO",
+  "service_year": 2022,
+  "mass_kg": 600,
+  "range_km": 250,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-sol antiradar indien développé par la DRDO",
+   "en": "Indian air-to-surface anti-radiation missile developed by DRDO"
+  },
+  "history": {
+   "fr": "Le Rudram-1 est le premier missile antiradar de conception indienne, développé par l'agence de recherche DRDO à partir de 2012. Il vise les radars de surveillance, les stations de communication et les défenses aériennes en repérant leurs émissions radio. Une navigation inertielle recalée par satellite le guide en croisière, et il peut traiter des radars qui cessent d'émettre pour se cacher. Lancé d'un Su-30MKI, il a réussi un premier essai contre une cible en janvier 2019. Sa portée est donnée de 100 à 250 km.",
+   "en": "Rudram-1 is the first anti-radiation missile of Indian design, developed by the DRDO research agency from 2012. It targets surveillance radars, communication stations and air defences by detecting their radio emissions. Satellite-corrected inertial navigation guides it in flight, and it can engage radars that shut down to hide. Launched from a Su-30MKI, it first struck a test target in January 2019. Its range is given as 100 to 250 km."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rudram_(missile)"
+  ],
+  "note": "Entrée en service 2022 selon l'infobox, qui indique aussi « under development » pour la production."
+ },
+ {
+  "name": "YJ-91",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 120,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antiradar chinois dérivé du Kh-31P russe",
+   "en": "Chinese anti-radiation missile derived from the Russian Kh-31P"
+  },
+  "history": {
+   "fr": "Le YJ-91 est un missile air-sol supersonique destiné à détruire des radars en se guidant sur leurs émissions. Il dérive du Kh-31P russe : la Chine a acheté en 1994 le droit de le fabriquer et aurait modifié l'autodirecteur selon ses besoins. Une variante, le YJ-91A, est destinée à l'attaque des navires.\n\nSa vitesse annoncée est de Mach 3,5 et sa portée va de 15 à 120 km. Il est employé par l'armée de l'air et l'aéronavale chinoises.",
+   "en": "The YJ-91 is a supersonic air-to-surface missile meant to destroy radars by homing on their emissions. It derives from the Russian Kh-31P: China bought the right to build it in 1994 and reportedly modified the seeker for its own needs. A variant, the YJ-91A, is meant for attacking ships.\n\nIts quoted speed is Mach 3.5 and its range runs from 15 to 120 km. It is used by the Chinese air force and naval aviation."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-91"
+  ],
+  "note": "Année de service et masse non données."
+ }
+]

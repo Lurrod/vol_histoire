@@ -50,12 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-25'), (SELECT id FROM tech WHERE name = 'Moteurs Tumansky R-15')),
 ((SELECT id FROM airplanes WHERE name = 'MiG-25'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MiG-25'), (SELECT id FROM armement WHERE name = 'R-40R')),
-((SELECT id FROM airplanes WHERE name = 'MiG-25'), (SELECT id FROM armement WHERE name = 'R-40T')),
-((SELECT id FROM airplanes WHERE name = 'MiG-25'), (SELECT id FROM armement WHERE name = 'R-60'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-25'), (SELECT id FROM wars WHERE name = 'Guerre froide')),

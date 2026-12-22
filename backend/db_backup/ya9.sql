@@ -53,11 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Northrop YA-9'), (SELECT id FROM tech WHERE name = 'Moteurs à turbofan'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Northrop YA-9'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'Northrop YA-9'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Northrop YA-9'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

@@ -7,6 +7,34 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.41.0] - 2026-12-22
+
+### Added
+
+- Pages constructeurs : 64 maisons, de Dassault à Mikoyan, avec leur histoire, leurs modèles décennie par
+  décennie et leurs chiffres. Le nom du constructeur mène à sa page depuis chaque fiche.
+- Pages armement : canons, missiles, bombes et roquettes ont chacun leur page, avec leur histoire, leurs
+  chiffres et tous les avions qui les ont portés. Le nom de l'arme y mène depuis chaque fiche.
+- Dans les récits, les termes techniques (post-combustion, aile delta, supercroisière…) sont soulignés :
+  un toucher ou un survol ouvre leur définition.
+- L'altitude maximale de chaque appareil se lit sur une échelle en mètres, à côté de l'Everest et d'un
+  avion de ligne.
+- En bas de fiche, l'appareil suivant de la lignée s'ouvre d'un geste : sa photo grandit jusqu'à la
+  nouvelle page.
+- Le comparateur montre aussi le Mach, le plafond, la poussée, les dimensions et la production, avec les
+  profils de capacités superposés.
+- Une fiche partagée sur un réseau social s'annonce par une vraie carte : photo, nom, pays et année.
+
+### Changed
+
+- L'armement de tous les avions a été revérifié, source à l'appui : les armes jamais montées ont été
+  retirées, les oubliées ajoutées. Quand un avion en porte beaucoup, elles sont rangées par famille.
+- Au défilement d'une fiche, la photo recule et s'assombrit doucement derrière le texte.
+
+### Fixed
+
+- Sur une connexion lente, une fiche n'affiche plus de textes techniques à la place des intitulés.
+
 ## [4.40.3] - 2026-12-22
 
 ### Changed
@@ -1055,6 +1083,7 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
 [unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...HEAD
+[4.41.0]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...v4.41.0
 [4.40.3]: https://github.com/Lurrod/vol_histoire/compare/v4.40.2...v4.40.3
 [4.40.2]: https://github.com/Lurrod/vol_histoire/compare/v4.40.1...v4.40.2
 [4.40.1]: https://github.com/Lurrod/vol_histoire/compare/v4.40.0...v4.40.1

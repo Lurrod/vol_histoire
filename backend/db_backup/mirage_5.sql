@@ -55,14 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage 5'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'Mirage 5'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mirage 5'), (SELECT id FROM armement WHERE name = 'DEFA 552')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 5'), (SELECT id FROM armement WHERE name = 'Matra R550 Magic')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 5'), (SELECT id FROM armement WHERE name = 'AS-30')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 5'), (SELECT id FROM armement WHERE name = 'Bombe lisse 400 kg')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 5'), (SELECT id FROM armement WHERE name = 'SNEB 68 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage 5'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

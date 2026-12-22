@@ -1,0 +1,26 @@
+{
+  "code": "ILY",
+  "founded": 1933,
+  "ended": null,
+  "place": {
+    "fr": "Moscou, Russie",
+    "en": "Moscow, Russia"
+  },
+  "fate": {
+    "fr": "Toujours en activité : l'entreprise dirige la branche transport du groupe public russe OAK.",
+    "en": "Still active: the company heads the transport aircraft division of the Russian state-controlled group UAC."
+  },
+  "history": {
+    "fr": "Le bureau d'études voit le jour à Moscou le 13 janvier 1933, par un ordre officiel signé de Piotr Baranov. Installé à l'usine n° 39, Sergueï Iliouchine y dirige d'abord la section des bombardiers à long rayon d'action, qui devient un bureau complet en 1935. Deux de ses avions comptent pendant la guerre : l'Il-2 blindé d'attaque au sol et le bombardier Il-4.\n\nAprès 1945, Iliouchine partage son activité entre l'armée et le transport civil. L'Il-28, essayé en 1948, est le premier bombardier à réaction soviétique construit en grande série, avec plus de 6 300 exemplaires en URSS ; la Chine en produit aussi une copie. L'Iliouchine Il-38, dérivé d'un avion de ligne, recherche les sous-marins. L'Iliouchine Il-76, qui vole en 1971 et rejoint l'armée de l'air en 1974, devient le principal avion de transport stratégique soviétique. Sa cellule sert aussi au ravitailleur Iliouchine Il-78 Midas et à l'avion radar Beriev A-50. L'avion d'attaque Iliouchine Il-102, lui, reste expérimental.\n\nGuenrikh Novojilov succède au fondateur en 1970. L'entreprise intègre en 2006 OAK, le groupe public des avionneurs russes, et prend la tête de sa branche transport. L'Il-76, longtemps assemblé à Tachkent, en Ouzbékistan, est désormais produit à Oulianovsk, en Russie, dans une version modernisée.",
+    "en": "The design bureau came into being in Moscow on 13 January 1933, under an official order signed by Pyotr Baranov. Based at Plant No. 39, Sergey Ilyushin first headed its long-range bomber section, which became a full bureau in 1935. Two of its aircraft mattered during the war: the armoured Il-2 ground-attack aircraft and the Il-4 bomber.\n\nAfter 1945 Ilyushin divided its work between the armed forces and civil transport. The Il-28, first flown in 1948, was the first Soviet jet bomber to enter large-scale production, with more than 6,300 built in the USSR; China also produced a copy. The Ilyushin Il-38, derived from an airliner, hunts submarines. The Ilyushin Il-76, which flew in 1971 and reached the air force in 1974, became the main Soviet strategic transport. Its airframe is also used for the Ilyushin Il-78 Midas tanker and the Beriev A-50 radar aircraft. The Ilyushin Il-102 attack aircraft, by contrast, remained experimental.\n\nGenrikh Novozhilov succeeded the founder in 1970. In 2006 the company joined United Aircraft Corporation (UAC), the state-controlled group of Russian aircraft makers, and it now heads the group's transport division. The Il-76, long assembled in Tashkent, Uzbekistan, is now built in modernised form in Ulyanovsk, Russia."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ilyushin",
+    "https://nuke.fas.org/guide/russia/industry/ilyushin.htm",
+    "https://finance.rambler.ru/business/53003206-oak-obedinyaet-predpriyatiya-diviziona-transportnoy-aviatsii/",
+    "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+    "https://en.wikipedia.org/wiki/Ilyushin_Il-38",
+    "https://en.wikipedia.org/wiki/Ilyushin_Il-76"
+  ],
+  "note": "founded : 1933 (création du bureau de l'usine n° 39) ; la FAS ne parle d'un bureau complet qu'en 1935. Titre de Baranov laissé de côté : Wikipédia EN en fait le commissaire du peuple à l'industrie lourde, ce qui paraît douteux. La presse russe évoque en 2026 une réorganisation d'OAK touchant Iliouchine, sans confirmation trouvée."
+}

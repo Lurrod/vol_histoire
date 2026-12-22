@@ -51,15 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-11'), (SELECT id FROM tech WHERE name = 'Radar AESA')),
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-11'), (SELECT id FROM tech WHERE name = 'Système de fusion de capteurs'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-11'), (SELECT id FROM armement WHERE name = 'GSh-30-1')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-11'), (SELECT id FROM armement WHERE name = 'PL-8')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-11'), (SELECT id FROM armement WHERE name = 'PL-12')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-11'), (SELECT id FROM armement WHERE name = 'R-73')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-11'), (SELECT id FROM armement WHERE name = 'R-77')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-11'), (SELECT id FROM armement WHERE name = 'FAB-500'));
-
 -- Insertion des guerres
 -- Le J-11 n'a pas été engagé dans des conflits majeurs à ce jour, donc pas d'entrée dans airplane_wars
 

@@ -1,0 +1,28 @@
+{
+  "code": "FMA",
+  "founded": 1927,
+  "ended": 1995,
+  "place": {
+    "fr": "Córdoba, Argentine",
+    "en": "Córdoba, Argentina"
+  },
+  "fate": {
+    "fr": "Confiée à Lockheed en 1995, renationalisée en 2009 sous le nom de FAdeA, toujours en activité.",
+    "en": "Handed to Lockheed in 1995, renationalised in 2009 as FAdeA, which is still active."
+  },
+  "history": {
+    "fr": "La Fábrica Militar de Aviones ouvre à Córdoba le 10 octobre 1927. Cette usine d'État commence par des modèles étrangers sous licence, à partir de l'Avro 504 en 1928, avant de dessiner les siens. Elle change plusieurs fois de nom : Instituto Aerotécnico en 1943, IAME en 1952, DINFIA en 1957, puis de nouveau FMA en 1968. Les préfixes I.Ae. et IA de ses avions viennent de l'Instituto Aerotécnico.\n\nL'après-guerre est sa période la plus ambitieuse. Le bombardier léger I.Ae. 24 Calquin est construit à une centaine d'exemplaires. L'IAe 27 Pulqui I, conçu par l'équipe du Français Émile Dewoitine, vole en août 1947 : c'est le premier avion à réaction d'Amérique latine. L'IAe 33 Pulqui II à aile en flèche, œuvre de l'Allemand Kurt Tank, suit en 1950. Le premier déçoit, le second n'est pas produit en série, faute de moyens, et l'usine se tourne en partie vers l'automobile.\n\nLe FMA IA 58 Pucará, avion d'attaque à deux turbopropulseurs mis en vol en août 1969, est produit en série et combat aux Malouines en 1982. L'avion d'entraînement à réaction FMA IA 63 Pampa vole en 1984. En 1995, l'usine est privatisée et confiée à Lockheed, ce qui met fin à la FMA. L'État la reprend en 2009 et la renomme Fábrica Argentina de Aviones (FAdeA).",
+    "en": "The Fábrica Militar de Aviones opened in Córdoba on 10 October 1927. This state factory started with foreign types built under licence, beginning with the Avro 504 in 1928, before designing its own. It changed name several times: Instituto Aerotécnico in 1943, IAME in 1952, DINFIA in 1957, then FMA again in 1968. The I.Ae. and IA prefixes of its aircraft come from Instituto Aerotécnico.\n\nThe post-war years were its most ambitious. About a hundred I.Ae. 24 Calquin light bombers were built. The IAe 27 Pulqui I, designed by a team under the Frenchman Émile Dewoitine, flew in August 1947 and was the first jet aircraft built in Latin America. The swept-wing IAe 33 Pulqui II, the work of the German Kurt Tank, followed in 1950. The first was a disappointment, the second never reached series production for lack of resources, and the factory turned partly to cars.\n\nThe FMA IA 58 Pucará, a twin-turboprop attack aircraft first flown in August 1969, went into series production and fought in the Falklands in 1982. The FMA IA 63 Pampa jet trainer flew in 1984. In 1995 the factory was privatised and handed to Lockheed, which brought the FMA to an end. The state took it back in 2009 and renamed it Fábrica Argentina de Aviones (FAdeA)."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/F%C3%A1brica_Argentina_de_Aviones",
+    "https://all-aero.com/2025/01/03/fma-fabrica-militar-de-aviones-aerotecnico-dinfia-lmmasa",
+    "https://www.redalyc.org/pdf/2791/279126239007.pdf",
+    "https://www.lanacion.com.ar/politica/la-fabrica-militar-de-aviones-de-cordoba-otro-eje-de-los-cruces-entre-el-kirchnerismo-y-el-macrismo-nid25062021/",
+    "https://www.argentina.gob.ar/noticias/la-fabrica-argentina-de-aviones-brig-san-martin-cumple-91-anos",
+    "https://en.wikipedia.org/wiki/FMA_IA_58_Pucar%C3%A1",
+    "https://en.wikipedia.org/wiki/FMA_I.Ae._27_Pulqui_I",
+    "https://en.wikipedia.org/wiki/FMA_IA-63_Pampa"
+  ],
+  "note": "Noms : l'encadré de Wikipédia inverse les périodes (Instituto Aerotécnico 1927-1943, FMA 1943-1995), contredit par all-aero et par l'article de Redalyc, suivis ici. Fin fixée à 1995 (privatisation) ; le site continue sous le nom de FAdeA. Pucará : 108 à 120 exemplaires selon les sources, nombre non cité. Pulqui II : 4 ou 5 exemplaires selon les sources."
+}

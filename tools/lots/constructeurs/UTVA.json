@@ -1,0 +1,29 @@
+{
+  "code": "UTVA",
+  "founded": 1937,
+  "ended": null,
+  "place": {
+    "fr": "Pančevo, Serbie",
+    "en": "Pančevo, Serbia"
+  },
+  "fate": {
+    "fr": "Toujours en activité à Pančevo, détenue à environ 96 % par le groupe public serbe Yugoimport-SDPR depuis 2017.",
+    "en": "Still in business in Pančevo, about 96 per cent owned by Serbia's state arms group Yugoimport-SDPR since 2017."
+  },
+  "history": {
+    "fr": "Utva est fondée le 5 juin 1937 à Zemun, près de Belgrade, pour construire des planeurs. Elle aborde les avions légers en 1939 et s'installe l'année suivante à Pančevo, qu'elle n'a plus quittée. Elle y assemble alors des biplans d'école Bücker Jungmann.\n\nAprès la guerre, elle devient l'un des principaux fournisseurs d'avions d'école de l'armée yougoslave. Elle produit l'Utva 213 Vihor, issu d'un projet d'Ikarus et construit à 196 exemplaires, puis l'UTVA Aero 3, qui vole en 1956. L'UTVA-66, monomoteur de liaison à décollage court, suit dix ans plus tard. L'UTVA 75, biplace sorti en 1976, forme les pilotes militaires et ceux des aéro-clubs ; 136 exemplaires en sont livrés. L'usine fabrique aussi des éléments des Orao et Super Galeb assemblés par Soko à Mostar.\n\nEn 1999, les bombardements de l'OTAN endommagent gravement les ateliers et détruisent les prototypes du nouvel avion d'entraînement Lasta. Le programme repart en 2006 : l'UTVA Lasta 95 vole en 2009, et 37 appareils sont construits, dont 20 pour l'Irak. Le groupe public d'armement Yugoimport-SDPR prend le contrôle de l'entreprise en 2017. Utva s'est depuis tournée vers les appareils sans pilote, avec le drone armé UTVA Pegaz et la munition rôdeuse UTVA Gavran 145, engin qui patrouille avant de plonger sur sa cible.",
+    "en": "Utva was founded on 5 June 1937 at Zemun, near Belgrade, to build gliders. It moved into light aircraft in 1939 and the following year settled in Pančevo, where it has remained. There it assembled Bücker Jungmann training biplanes.\n\nAfter the war it became one of the Yugoslav air force's main suppliers of trainers. It produced the Utva 213 Vihor, an Ikarus design of which 196 were built, then the UTVA Aero 3, first flown in 1956. The UTVA-66, a short-take-off liaison aircraft, came ten years later. The UTVA 75, a two-seater that appeared in 1976, trained both military and flying-club pilots, and 136 were delivered. The factory also made components for the Orao and Super Galeb jets assembled by Soko in Mostar.\n\nIn 1999 NATO bombing badly damaged the works and destroyed the prototypes of the new Lasta trainer. The programme was restarted in 2006. The UTVA Lasta 95 flew in 2009, and 37 were built, 20 of them for Iraq. The state arms group Yugoimport-SDPR took control of the company in 2017. Utva has since turned to unmanned aircraft, with the UTVA Pegaz armed drone and the UTVA Gavran 145 loitering munition, a weapon that circles before diving on its target."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Utva_Aviation_Industry",
+    "https://all-aero.com/2025/04/28/utva",
+    "https://en.wikipedia.org/wiki/Aircraft_industry_of_Serbia",
+    "https://en.wikipedia.org/wiki/Ikarus_213",
+    "https://en.wikipedia.org/wiki/Utva_Lasta",
+    "https://en.wikipedia.org/wiki/Utva_66",
+    "https://en.wikipedia.org/wiki/Utva_75",
+    "https://n1info.rs/biznis/a413985-Novi-Utvin-skolski-avion-Sova/",
+    "https://en.wikipedia.org/wiki/Pegaz"
+  ],
+  "note": "Vihor : conçu et d'abord réalisé par les usines d'État / Ikarus (Ikarus 213), produit en série par Utva ; le rattachement au constructeur du premier vol serait à vérifier. Gavran 145 : 2022 selon Wikipédia, 2021 dans liste.txt. Nombre de Jungmann : 98 (Wikipédia) ou 148 (all-aero), non cité. Un syndicat affirmait en 2018 que l'usine ne pouvait plus produire d'avions ; Wikipédia signale ensuite la production du Sova à partir de 2022. Pegaz conçu par l'Institut technique militaire, fabriqué par Utva."
+}

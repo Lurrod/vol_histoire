@@ -5,6 +5,8 @@ const cache = require('../utils/cache');
 const logger = require('../logger');
 const sitemapRepo = require('../repositories/sitemap');
 const warsRepo = require('../repositories/wars');
+const manufacturersRepo = require('../repositories/manufacturers');
+const weaponsRepo = require('../repositories/weapons');
 const { yearOf } = require('../utils/calendar-date');
 
 /* /llms.txt — présentation du site aux modèles de langage (format
@@ -43,6 +45,8 @@ Réutilisation : les textes et la base de données sont la propriété de Vol d'
 - [Hangar](${BASE_URL}/hangar): catalogue complet, filtrable par pays, génération, type, conflit, mission et décennie, avec recherche plein texte (\`/hangar?q=mirage\`)
 - [Chronologie](${BASE_URL}/timeline): frise de 1940 à aujourd'hui, par décennie, avec les conflits et les appareils marquants
 - [Conflits](${BASE_URL}/conflits): conflits armés et appareils qui y ont été engagés
+- [Constructeurs](${BASE_URL}/constructeurs): histoire, modèles par décennie et chiffres de chaque constructeur
+- [Armement](${BASE_URL}/armement): canons, missiles, bombes et roquettes, avec leurs avions porteurs
 - [Crédits photo](${BASE_URL}/credits): auteur et licence de chaque photo
 
 ## API publique (JSON)
@@ -80,9 +84,11 @@ function airplaneLine(row) {
 
 async function buildLlmsTxt(getPool) {
   const pool = getPool();
-  const [airplanes, wars] = await Promise.all([
+  const [airplanes, wars, manufacturers, weapons] = await Promise.all([
     sitemapRepo.listAirplanesForLlms(pool),
     warsRepo.listWithCounts(pool),
+    manufacturersRepo.listPageNames(pool),
+    weaponsRepo.listPageNames(pool),
   ]);
   const linked = wars.filter((w) => w.count > 0);
   const warLines = linked.map((w) => {
@@ -99,6 +105,8 @@ async function buildLlmsTxt(getPool) {
 
   return header({ aircraft: airplanes.length, wars: linked.length })
     + `\n## Conflits\n\n${warLines.join('\n')}\n`
+    + `\n## Constructeurs\n\n${manufacturers.map((m) => `- [${mdText(m.name)}](${BASE_URL}/constructeurs/${slugify(m.name)}): ${m.count} appareils`).join('\n')}\n`
+    + `\n## Armement\n\n${weapons.map((w) => `- [${mdText(w.name)}](${BASE_URL}/armement/${slugify(w.name)}): ${w.count} appareil${w.count > 1 ? 's' : ''} porteur${w.count > 1 ? 's' : ''}`).join('\n')}\n`
     + `\n## Fiches d'appareils\n\nType, pays de conception et année de mise en service (à défaut, de premier vol).\n\n`
     + `${airplanes.map(airplaneLine).join('\n')}\n`
     + footer();

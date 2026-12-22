@@ -57,12 +57,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-35'), (SELECT id FROM tech WHERE name = 'Système navalisé')),
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-35'), (SELECT id FROM tech WHERE name = 'Soute à armement pressurisée'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-35'), (SELECT id FROM armement WHERE name = 'PL-10')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-35'), (SELECT id FROM armement WHERE name = 'PL-15')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-35'), (SELECT id FROM armement WHERE name = 'LS-6'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-35'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

@@ -51,14 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Su-34'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'Su-34'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Su-34'), (SELECT id FROM armement WHERE name = 'GSh-30-1')),
-((SELECT id FROM airplanes WHERE name = 'Su-34'), (SELECT id FROM armement WHERE name = 'Kh-29L')),
-((SELECT id FROM airplanes WHERE name = 'Su-34'), (SELECT id FROM armement WHERE name = 'Kh-59')),
-((SELECT id FROM airplanes WHERE name = 'Su-34'), (SELECT id FROM armement WHERE name = 'FAB-500')),
-((SELECT id FROM airplanes WHERE name = 'Su-34'), (SELECT id FROM armement WHERE name = 'KAB-500L'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Su-34'), (SELECT id FROM wars WHERE name = 'Guerre civile syrienne'));

@@ -1,0 +1,31 @@
+{
+  "code": "BAE",
+  "founded": 1999,
+  "ended": null,
+  "place": {
+    "fr": "Londres, Royaume-Uni",
+    "en": "London, United Kingdom"
+  },
+  "fate": {
+    "fr": "Toujours en activité, groupe de défense britannique associé au futur avion de combat GCAP.",
+    "en": "Still active; a British defence group and a partner in the future GCAP combat aircraft."
+  },
+  "history": {
+    "fr": "BAE Systems naît le 30 novembre 1999, quand British Aerospace rachète Marconi Electronic Systems, la branche d'électronique de défense du groupe GEC. British Aerospace avait elle-même été créée le 29 avril 1977 par la nationalisation et la réunion de British Aircraft Corporation, des branches avions et missiles de Hawker Siddeley et de Scottish Aviation, puis privatisée en deux temps, en 1981 et en 1985. Le groupe hérite ainsi de nombreux grands noms de l'aéronautique britannique.\n\nSes avions de combat sont le fruit de coopérations européennes. Le Panavia Tornado, essayé en 1974 avec l'Allemagne et l'Italie, vient de British Aircraft Corporation ; l'Eurofighter Typhoon, qui vole en 1994, a été préparé par British Aerospace, et BAE Systems détient 33 % du consortium Eurofighter. L'entreprise participe aussi au F-35 de Lockheed Martin. Tous ses programmes n'aboutissent pas : l'avion de patrouille maritime Nimrod MRA4, essayé en 2004, est abandonné en 2010 en raison de ses retards et de ses surcoûts.\n\nElle explore en parallèle le vol sans pilote. Le petit BAE Systems Demon vole en 2010 en se passant, pendant une partie du vol, de gouvernes classiques, et le démonstrateur furtif Taranis le suit en 2013. En juin 2025, BAE Systems fonde avec l'italien Leonardo et le japonais JAIEC la société Edgewing, chargée de concevoir un avion de combat attendu pour 2035.",
+    "en": "BAE Systems was formed on 30 November 1999, when British Aerospace bought Marconi Electronic Systems, the defence electronics arm of the GEC group. British Aerospace had itself been created on 29 April 1977 by nationalising and merging the British Aircraft Corporation, Hawker Siddeley's aviation and missile businesses and Scottish Aviation, then privatised in two stages, in 1981 and 1985. The group is therefore heir to many of the great names of British aviation.\n\nIts combat aircraft come from European partnerships. The Panavia Tornado, first flown in 1974 with Germany and Italy, originated with the British Aircraft Corporation; the Eurofighter Typhoon, which flew in 1994, was prepared by British Aerospace, and BAE Systems holds 33% of the Eurofighter consortium. The company also has a share in Lockheed Martin's F-35. Not every programme succeeded: the Nimrod MRA4 maritime patrol aircraft, flown in 2004, was cancelled in 2010 after delays and cost overruns.\n\nIt has also explored unmanned flight. The small BAE Systems Demon flew in 2010 without using conventional control surfaces for part of the flight, and the stealthy Taranis demonstrator followed in 2013. In June 2025 BAE Systems, Italy's Leonardo and Japan's JAIEC launched Edgewing, a joint company set up to design a combat aircraft due in 2035."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/BAE_Systems",
+    "https://en.wikipedia.org/wiki/British_Aerospace",
+    "https://www.baesystems.com/heritage/page/british-aerospace",
+    "https://www.gracesguide.co.uk/BAE_Systems",
+    "https://en.wikipedia.org/wiki/Panavia_Tornado",
+    "https://en.wikipedia.org/wiki/BAE_Systems_Nimrod_MRA4",
+    "https://en.wikipedia.org/wiki/BAE_Systems_Demon",
+    "https://en.wikipedia.org/wiki/BAE_Systems_Taranis",
+    "https://www.baesystems.com/en/article/industry-partners-launch-joint-venture-company-edgewing-to-deliver-next-generation-combat-aircraft",
+    "https://en.wikipedia.org/wiki/BAE_Systems_Phoenix",
+    "https://en.wikipedia.org/wiki/BAE_Systems_Silver_Fox"
+  ],
+  "note": "Fondation : 1999, date du nom actuel ; British Aerospace, son ancêtre direct, date de 1977. Plusieurs appareils du catalogue ont volé avant 1999 chez un prédécesseur : Tornado (British Aircraft Corporation, au sein de Panavia), Typhoon (British Aerospace), Phoenix (GEC-Marconi). La page Wikipédia du Taranis le dit encore « en développement », ses derniers essais connus datant de 2015. Le Silver Fox vient d'Advanced Ceramics Research, société rachetée par BAE Systems en 2009 : attribution à vérifier au regard de la règle du premier vol."
+}

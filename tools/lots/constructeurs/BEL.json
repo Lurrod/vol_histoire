@@ -1,0 +1,30 @@
+{
+  "code": "BEL",
+  "founded": 1935,
+  "ended": null,
+  "place": {
+    "fr": "Fort Worth (Texas), États-Unis",
+    "en": "Fort Worth, Texas, United States"
+  },
+  "fate": {
+    "fr": "Racheté par Textron en 1960, toujours en activité sous le nom de Bell : hélicoptères et convertibles.",
+    "en": "Bought by Textron in 1960 and still active under the name Bell, building helicopters and tiltrotors."
+  },
+  "history": {
+    "fr": "Lawrence « Larry » Bell crée Bell Aircraft à Buffalo, dans l'État de New York, le 10 juillet 1935, dans une usine laissée libre par Consolidated, parti en Californie. Pendant la guerre, l'entreprise construit le chasseur P-39 Airacobra et fait voler en 1942 le P-59 Airacomet, premier avion à réaction américain.\n\nAprès 1945, Bell se distingue par ses avions expérimentaux. Le 14 octobre 1947, Charles Yeager franchit le mur du son en palier à bord du Bell X-1, propulsé par fusée ; le Bell X-2 atteint ensuite Mach 3. L'hélicoptère, étudié depuis 1941, prend peu à peu le dessus : cette activité s'installe au Texas en 1951 et devient une filiale distincte en 1957. Textron la rachète en juillet 1960 avec les autres activités aéronautiques de Bell.\n\nLa maison garde un pied dans l'avion grâce au convertible, dont les rotors basculent pour décoller comme un hélicoptère et voler comme un avion. Le Bell XV-3 de 1955 et le Bell XV-15 de 1977 préparent le V-22 Osprey, réalisé avec Boeing et mis en service par les Marines en 2007. Le Bell V-280 Valor, qui vole en 2017, a servi de base à l'appareil choisi par l'armée de Terre américaine en décembre 2022, désigné MV-75.",
+    "en": "Lawrence \"Larry\" Bell set up Bell Aircraft in Buffalo, New York, on 10 July 1935, in a factory left empty when Consolidated moved to California. During the war the company built the P-39 Airacobra fighter and in 1942 flew the P-59 Airacomet, the first American jet aircraft.\n\nAfter 1945 Bell stood out for its experimental aircraft. On 14 October 1947 Charles Yeager broke the sound barrier in level flight in the rocket-powered Bell X-1; the Bell X-2 later reached Mach 3. Helicopters, under study since 1941, gradually took over: that business moved to Texas in 1951 and became a separate subsidiary in 1957. Textron bought it in July 1960 along with Bell's other aerospace activities.\n\nThe company kept a foothold in fixed-wing flight through the tiltrotor, whose rotors swivel so that it takes off like a helicopter and cruises like an aeroplane. The Bell XV-3 of 1955 and the Bell XV-15 of 1977 paved the way for the V-22 Osprey, built with Boeing and fielded by the Marine Corps in 2007. The Bell V-280 Valor, first flown in 2017, was the basis for the aircraft chosen by the U.S. Army in December 2022 and designated MV-75."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bell_Aircraft",
+    "https://en.wikipedia.org/wiki/Bell_Textron",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/bell-helicopter-textron-inc",
+    "https://news.bellflight.com/en-US/265752-75-years-of-bell-in-fort-worth-texas/",
+    "https://en.wikipedia.org/wiki/Bell_X-1",
+    "https://en.wikipedia.org/wiki/Bell_X-2",
+    "https://en.wikipedia.org/wiki/Bell_XV-15",
+    "https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey",
+    "https://en.wikipedia.org/wiki/Bell_V-280_Valor",
+    "https://www.army.mil/article/285828/army_designates_mv_75_as_mission_design_series_for_future_long_range_assault_aircraft"
+  ],
+  "note": "ended = null : la raison sociale Bell Aircraft disparaît avec le rachat de 1960, mais l'entreprise continue (Bell Helicopter, puis Bell depuis 2018) et le catalogue lui attribue des appareils jusqu'en 2017. Si l'on ne retient que Bell Aircraft : 1960, Buffalo. Site du Texas : Hurst (Wikipédia) ou Fort Worth (Bell), communes voisines."
+}

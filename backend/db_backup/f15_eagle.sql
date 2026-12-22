@@ -56,13 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-15 Eagle'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'F-15 Eagle'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-15 Eagle'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'F-15 Eagle'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-15 Eagle'), (SELECT id FROM armement WHERE name = 'AIM-7 Sparrow')),
-((SELECT id FROM airplanes WHERE name = 'F-15 Eagle'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-15 Eagle'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

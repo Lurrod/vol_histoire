@@ -51,14 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'), (SELECT id FROM tech WHERE name = 'Système navalisé')),
 ((SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'), (SELECT id FROM armement WHERE name = 'AIM-7 Sparrow')),
-((SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'), (SELECT id FROM armement WHERE name = 'AIM-54 Phoenix')),
-((SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'), (SELECT id FROM armement WHERE name = 'Mk 84'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'), (SELECT id FROM wars WHERE name = 'Guerre Iran-Irak')),

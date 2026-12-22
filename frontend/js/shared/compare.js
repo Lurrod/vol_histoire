@@ -503,71 +503,22 @@
     open,
   };
 
-  // ── Modale : chargement des données et rendu ───────────────────────
-
-  const dash = () => VH.html`<span class="cmp-dash">—</span>`;
-
-  function fmt(v, suffix) {
-    if (v == null || v === '') return dash();
-    return VH.html`${String(v)}${suffix && VH.html`<span class="cmp-unit"> ${suffix}</span>`}`;
-  }
-
-  function yearFrom(dateStr) {
-    return window.VH.calendarDate.year(dateStr);
-  }
-
-  // Valeur numérique d'une colonne, ou NaN si elle est absente : Number(null)
-  // et Number('') valent 0, et une donnée inconnue serait alors comptée comme
-  // la meilleure (poids à vide le plus bas) ou dessinée en barre à 0 %.
-  function numeric(raw) {
-    if (raw == null || (typeof raw === 'string' && raw.trim() === '')) return NaN;
-    return Number(raw);
-  }
-
-  function extreme(items, key, highest) {
-    let best = null;
-    items.forEach((item) => {
-      const v = numeric(item[key]);
-      if (isNaN(v)) return;
-      if (best === null || (highest ? v > best : v < best)) best = v;
-    });
-    return best;
-  }
-
-  function bestClass(items, item, key, higherIsBetter) {
-    const v = numeric(item[key]);
-    if (isNaN(v)) return '';
-    const target = extreme(items, key, higherIsBetter);
-    return (target !== null && v === target) ? ' cmp-best' : '';
-  }
-
-  // Les dimensions dynamiques passent par data-* puis par l'API DOM :
-  // un attribut style="..." serait bloqué par la CSP.
-  function barHtml(value, max, color) {
-    if (value == null || isNaN(value) || max == null || max === 0) return '';
-    const pct = Math.min(Math.round((value / max) * 100), 100);
-    return VH.html`<div class="cmp-bar-track"><div class="cmp-bar-fill" data-pct="${pct}" data-bg="${color || 'var(--gold)'}"></div></div>`;
-  }
-
-  function applyCssVars(root) {
-    root.querySelectorAll('.cmp-bar-fill[data-pct]').forEach((el) => {
-      el.style.width = el.dataset.pct + '%';
-      el.style.background = el.dataset.bg || 'var(--gold)';
-    });
-    root.querySelectorAll('[data-cmp-cols]').forEach((el) => {
-      el.style.setProperty('--cmp-cols', el.dataset.cmpCols);
-    });
-  }
+  // ── Modale : chargement des données (rendu : shared/compare-view.js) ──
 
   async function fetchOne(id) {
     const res = await fetch(`/api/airplanes/${id}`);
     if (!res.ok) return null; // fiche supprimée depuis la mise en favori du lien
     const base = await res.json();
-    const [armament, tech] = await Promise.all([
-      fetch(`/api/airplanes/${id}/armament`).then((r) => r.json()).catch(() => []),
-      fetch(`/api/airplanes/${id}/tech`).then((r) => r.json()).catch(() => []),
-    ]);
-    return Object.assign({}, base, { armament, tech });
+    // Armement, technologies et missions en une requête. Sans réponse, les
+    // listes restent vides et le profil n'est pas dessiné : trois de ses axes
+    // tomberaient à zéro (profileReady).
+    const related = await fetch(`/api/airplanes/${id}/related`)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+    const { armament, tech, missions } = related || {};
+    return Object.assign({}, base, {
+      armament: armament || [], tech: tech || [], missions: missions || [], profileReady: !!related,
+    });
   }
 
   async function open() {
@@ -588,7 +539,9 @@
       // Un id qui ne répond plus est purgé ici — c'est le seul endroit où l'on
       // sait vraiment qu'il n'existe pas (l'ancienne purge comparait à la page
       // courante du hangar et supprimait des ids parfaitement valides).
-      const items = loaded.filter(Boolean);
+      // `slot` : couleur et trait de l'appareil dans les profils superposés,
+      // gardés quand une autre colonne est retirée.
+      const items = loaded.filter(Boolean).map((a, i) => Object.assign({}, a, { slot: i + 1 }));
       rememberLoaded(items);
       if (items.length !== ids.length) {
         ids = sanitize(items.map((a) => a.id));
@@ -619,102 +572,20 @@
     if (bar) renderThumbs(bar);
   }
 
-  const chip = (icon, text) => (text ? VH.html`<span class="cmp-chip"><i class="fas fa-${icon}"></i> ${text}</span>` : '');
-
-  /** En-tête d'une colonne : retrait, photo, noms, étiquettes. */
-  function headHtml(a) {
-    const removeLabel = t('hangar.compare_remove_named', 'Retirer {name} du comparateur', { name: a.name || '' });
-    const photo = a.image_url
-      ? VH.shared.picture.pictureHtml(a.image_url, { alt: a.name || '', loading: 'lazy', width: '300', height: '200' })
-      : VH.html`<div class="cmp-img-placeholder"><i class="fas fa-plane"></i></div>`;
-    const generation = a.generation ? VH.html`<span class="cmp-chip cmp-chip-accent">Gen ${a.generation}</span>` : '';
-    return VH.html`<div class="cmp-col-head" data-cmp-id="${a.id}">${[
-      VH.html`<button type="button" class="cmp-remove" data-remove="${a.id}" aria-label="${removeLabel}"><i class="fas fa-times"></i></button>`,
-      VH.html`<div class="cmp-img-wrap">${photo}</div>`,
-      VH.html`<div class="cmp-col-title"><h3>${a.name || '—'}</h3>${a.complete_name ? VH.html`<p>${a.complete_name}</p>` : ''}</div>`,
-      VH.html`<div class="cmp-col-meta">${chip('globe', a.country_name)}${generation}${chip('tags', a.type_name)}</div>`,
-    ]}</div>`;
-  }
-
-  /* Lecteurs d'écran (A11Y-003) : les colonnes sont des div sans sémantique
-   * de tableau ; chaque valeur est donc précédée du nom de son appareil, et
-   * la meilleure valeur, signalée à l'œil par la couleur et l'étoile, est
-   * aussi annoncée en texte. Invisible à l'écran (.sr-only). */
-  function cellHtml(a, extraClass, content) {
-    return VH.html`<div class="cmp-cell${extraClass}" data-cmp-id="${a.id}"><span class="sr-only">${a.name} : </span>${content}</div>`;
-  }
-
-  function rowHtml(label, cells, extraClass = '') {
-    return VH.html`<div class="cmp-row${extraClass}" data-cmp-cols="${cells.length}"><div class="cmp-row-label">${label}</div>${cells}</div>`;
-  }
-
-  function perfRow(items, label, key, unit, higherIsBetter) {
-    const max = extreme(items, key, true) || 1;
-    return rowHtml(label, items.map((a) => {
-      const v = numeric(a[key]);
-      if (isNaN(v)) return cellHtml(a, ' cmp-cell-perf', dash());
-      const best = bestClass(items, a, key, higherIsBetter);
-      return cellHtml(a, ` cmp-cell-perf${best}`, [
-        fmt(a[key], unit),
-        best && VH.html`<span class="sr-only"> (${t('hangar.compare_best', 'meilleure valeur')})</span>`,
-        barHtml(v, max, best ? 'var(--gold)' : 'rgba(255,255,255,0.12)'),
-      ]);
-    }));
-  }
-
-  function textRow(items, label, read) {
-    return rowHtml(label, items.map((a) => cellHtml(a, '', fmt(read(a)))));
-  }
-
-  function tagRow(items, label, key) {
-    return rowHtml(label, items.map((a) => {
-      const list = a[key] || [];
-      if (list.length === 0) return cellHtml(a, '', dash());
-      return cellHtml(a, ' cmp-cell-tags', list.map((x) => VH.html`<span class="cmp-tag">${x.name}</span>`));
-    }), ' cmp-row-tags');
-  }
-
-  function groupHtml(title, icon, rows) {
-    return VH.html`<div class="cmp-group"><div class="cmp-group-header"><i class="fas ${icon}"></i><span>${title}</span></div>${rows}</div>`;
-  }
-
-  function groupsHtml(items) {
-    return [
-      groupHtml(t('hangar.compare_classification', 'Classification'), 'fa-tags', [
-        textRow(items, t('hangar.compare_manufacturer', 'Constructeur'), (a) => a.manufacturer_name),
-        textRow(items, t('hangar.compare_type', 'Type'), (a) => a.type_name),
-        textRow(items, t('hangar.compare_status', 'Statut'), (a) => a.status),
-      ]),
-      groupHtml(t('hangar.compare_timeline', 'Chronologie'), 'fa-calendar', [
-        textRow(items, t('hangar.compare_concept', 'Conception'), (a) => yearFrom(a.date_concept)),
-        textRow(items, t('hangar.compare_first_flight', 'Premier vol'), (a) => yearFrom(a.date_first_fly)),
-        textRow(items, t('hangar.compare_service', 'Mise en service'), (a) => yearFrom(a.date_operationel || a.date_operational)),
-      ]),
-      groupHtml(t('hangar.compare_performance', 'Performances'), 'fa-gauge-high', [
-        perfRow(items, t('hangar.compare_speed', 'Vitesse max'), 'max_speed', 'km/h', true),
-        perfRow(items, t('hangar.compare_range', 'Portée max'), 'max_range', 'km', true),
-        perfRow(items, t('hangar.compare_weight', 'Poids à vide'), 'empty_weight', 'kg', false),
-      ]),
-      groupHtml(t('hangar.compare_armament', 'Armement'), 'fa-burst',
-        tagRow(items, t('hangar.compare_weapons', 'Systèmes'), 'armament')),
-      groupHtml(t('hangar.compare_tech', 'Technologies'), 'fa-microchip',
-        tagRow(items, t('hangar.compare_systems', 'Systèmes'), 'tech')),
-    ];
-  }
-
   function renderModal(body, items) {
+    const view = VH.shared.compareView;
     const n = items.length;
     const unit = n > 1 ? t('hangar.compare_aircraft_plural', 'appareils') : t('hangar.compare_aircraft_single', 'appareil');
     body.innerHTML = VH.html`${[
       VH.html`<div class="cmp-summary"><span class="cmp-eyebrow"><i class="fas fa-crosshairs"></i> ${t('hangar.compare_eyebrow', 'Analyse comparée')}</span><span class="cmp-summary-count">${n} ${unit}</span></div>`,
-      VH.html`<div class="cmp-cols" data-cmp-cols="${n}">${items.map(headHtml)}</div>`,
-      VH.html`<div class="cmp-body">${groupsHtml(items)}</div>`,
+      VH.html`<div class="cmp-cols" data-cmp-cols="${n}">${items.map(view.headHtml)}</div>`,
+      VH.html`<div class="cmp-body">${view.groupsHtml(items)}</div>`,
     ]}`;
 
     const headerTitle = document.querySelector('#compare-modal-title span');
     if (headerTitle) headerTitle.textContent = t('hangar.compare_title', 'Comparaison') + ' — ' + n;
 
-    applyCssVars(body);
+    view.applyCssVars(body);
 
     body.querySelectorAll('.cmp-remove').forEach((btn) => {
       btn.addEventListener('click', () => removeColumn(body, items, Number(btn.dataset.remove)));
@@ -722,7 +593,7 @@
   }
 
   /* Retirer une colonne ne recharge rien : les fiches restantes sont déjà en
-   * mémoire. Avant, open() remettait le spinner et refaisait 3 × 3 requêtes.
+   * mémoire. Avant, open() remettait le spinner et refaisait toutes les requêtes.
    * La colonne s'efface (en-tête + cellules, .is-removing), puis la grille se
    * recompose sur n − 1 à partir des données chargées. */
   function removeColumn(body, items, id) {

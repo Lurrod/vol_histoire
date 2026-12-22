@@ -53,10 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Boeing YAL-1'), (SELECT id FROM tech WHERE name = 'Moteurs à turbofan'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Boeing YAL-1'), (SELECT id FROM armement WHERE name = 'Laser chimique oxygène-iode (COIL)'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Boeing YAL-1'), (SELECT id FROM missions WHERE name = 'Essais en vol')),

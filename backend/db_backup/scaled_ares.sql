@@ -54,12 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Scaled Composites ARES'), (SELECT id FROM tech WHERE name = 'Aile en flèche avec canards')),
 ((SELECT id FROM airplanes WHERE name = 'Scaled Composites ARES'), (SELECT id FROM tech WHERE name = 'Matériaux composites'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Scaled Composites ARES'), (SELECT id FROM armement WHERE name = 'GAU-12 Equalizer')),
-((SELECT id FROM airplanes WHERE name = 'Scaled Composites ARES'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Scaled Composites ARES'), (SELECT id FROM armement WHERE name = 'Hydra 70'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Scaled Composites ARES'), (SELECT id FROM missions WHERE name = 'Essais en vol'));

@@ -49,14 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Hongdu JL-8'), (SELECT id FROM tech WHERE name = 'Réacteur Honeywell TFE731')),
 ((SELECT id FROM airplanes WHERE name = 'Hongdu JL-8'), (SELECT id FROM tech WHERE name = 'Système de navigation semi-automatique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Hongdu JL-8'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Hongdu JL-8'), (SELECT id FROM armement WHERE name = 'PL-5')),
-((SELECT id FROM airplanes WHERE name = 'Hongdu JL-8'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'Hongdu JL-8'), (SELECT id FROM armement WHERE name = 'FAB-250')),
-((SELECT id FROM airplanes WHERE name = 'Hongdu JL-8'), (SELECT id FROM armement WHERE name = 'HF-16'));
-
 -- Insertion des guerres
 -- Le JL-8 n'a pas été engagé dans des conflits majeurs à ce jour, donc pas d'entrée dans airplane_wars
 

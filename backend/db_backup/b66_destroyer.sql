@@ -55,11 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-66 Destroyer'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques')),
 ((SELECT id FROM airplanes WHERE name = 'B-66 Destroyer'), (SELECT id FROM tech WHERE name = 'Système de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'B-66 Destroyer'), (SELECT id FROM armement WHERE name = 'Hispano-Suiza HS.404')),
-((SELECT id FROM airplanes WHERE name = 'B-66 Destroyer'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-66 Destroyer'), (SELECT id FROM missions WHERE name = 'Guerre électronique')),

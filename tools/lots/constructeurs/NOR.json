@@ -1,0 +1,28 @@
+{
+  "code": "NOR",
+  "founded": 1939,
+  "ended": null,
+  "place": {
+    "fr": "West Falls Church (Virginie), États-Unis",
+    "en": "West Falls Church, Virginia, United States"
+  },
+  "fate": {
+    "fr": "Devenue Northrop Grumman en 1994 par le rachat de Grumman, toujours en activité.",
+    "en": "Became Northrop Grumman in 1994 when it bought Grumman; still in business."
+  },
+  "history": {
+    "fr": "Jack Northrop a déjà lancé deux sociétés, absorbées par d'autres groupes, quand il fonde Northrop Aircraft en 1939 à Hawthorne, en Californie. Il y poursuit son idée d'aile volante, un avion sans fuselage ni queue. Les bombardiers YB-35 et YB-49 volent après la guerre, mais l'US Air Force abandonne le programme en 1950. Jack Northrop quitte l'entreprise fin 1952 ; elle devient Northrop Corporation à la fin de la décennie.\n\nLa maison vit alors du chasseur F-89 Scorpion, puis de deux appareils légers qui volent en 1959 : l'avion d'entraînement T-38 Talon, commandé à plus de 1 100 exemplaires, et le F-5 Freedom Fighter, utilisé par une trentaine de pays. Son YF-17 Cobra perd face au F-16, mais sert de base au F/A-18 de McDonnell Douglas. L'aile volante revient avec le B-2 Spirit, bombardier furtif commandé en 1981 et essayé en vol en 1989.\n\nEn avril 1994, Northrop achète Grumman et prend le nom de Northrop Grumman. Le rachat de Ryan, en 1999, lui apporte le drone RQ-4 Global Hawk, qui avait volé un an plus tôt. Le groupe construit aujourd'hui le B-21 Raider, dont le premier vol date du 10 novembre 2023.",
+    "en": "Jack Northrop had already launched two companies, both absorbed by other groups, when he founded Northrop Aircraft in Hawthorne, California, in 1939. There he pursued his idea of the flying wing, an aircraft with neither fuselage nor tail. The YB-35 and YB-49 bombers flew after the war, but the US Air Force dropped the programme in 1950. Jack Northrop left at the end of 1952, and the firm became Northrop Corporation late in the decade.\n\nThe company then lived on the F-89 Scorpion fighter, followed by two light aircraft that flew in 1959: the T-38 Talon trainer, of which more than 1,100 were ordered, and the F-5 Freedom Fighter, flown by some thirty countries. Its YF-17 Cobra lost to the F-16 but became the basis of McDonnell Douglas's F/A-18. The flying wing returned with the B-2 Spirit, a stealth bomber ordered in 1981 and first flown in 1989.\n\nIn April 1994 Northrop bought Grumman and took the name Northrop Grumman. The purchase of Ryan in 1999 brought in the RQ-4 Global Hawk drone, which had flown a year earlier. The group now builds the B-21 Raider, which first flew on 10 November 2023."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Northrop_Corporation",
+    "https://centennialofflight.net/essay/Aerospace/Northrop_modern/Aero41.htm",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/northrop-corporation",
+    "https://en.wikipedia.org/wiki/Northrop_Grumman",
+    "https://en.wikipedia.org/wiki/Northrop_YB-49",
+    "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+    "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
+    "https://en.wikipedia.org/wiki/Northrop_Grumman_B-21_Raider"
+  ],
+  "note": "ended = null : la page couvre aussi Northrop Grumman (appareils jusqu'en 2026) ; le nom Northrop Corporation s'arrête en 1994, année à saisir si l'on veut clore la page à cette date. Changement de nom en Northrop Corporation : 1958 (encyclopedia.com) ou 1959 (Centennial of Flight). Société commune avec Douglas : 1931 ou 1932. Attribution à vérifier dans le catalogue : RQ-4 (1998, Teledyne Ryan, racheté en 1999) et E-8 Joint STARS (1988, contrat Grumman de 1985) n'étaient pas des Northrop à leur premier vol."
+}

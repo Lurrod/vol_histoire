@@ -1,0 +1,29 @@
+{
+  "code": "HUN",
+  "founded": 1933,
+  "ended": 1964,
+  "place": {
+    "fr": "Luton, Royaume-Uni",
+    "en": "Luton, United Kingdom"
+  },
+  "fate": {
+    "fr": "Rachetée par British Aircraft Corporation en 1960, devenue sa division de Luton en 1964.",
+    "en": "Bought by the British Aircraft Corporation in 1960; became its Luton Division in 1964."
+  },
+  "history": {
+    "fr": "L'entreprise est d'abord celle d'Edgar Percival, qui la crée à Gravesend en 1933 pour construire ses propres avions. Elle s'installe à l'aéroport de Luton en 1936. Le groupe Hunting en prend le contrôle en 1944 et son fondateur vend alors ses dernières parts. Percival devient Hunting Percival en 1954, puis Hunting Aircraft en 1957.\n\nSon domaine militaire est la formation des pilotes. Le Percival Prentice, essayé en 1946, équipe les écoles de la Royal Air Force au sortir de la guerre. Le Percival Provost, plus exigeant, le remplace à partir de 1953 et permet aux élèves de passer directement sur Vampire ; 461 exemplaires sont construits. Doté d'un réacteur, il devient le Jet Provost, qui vole à Luton le 26 juin 1954 et forme des pilotes britanniques jusque dans les années 1990. L'entreprise produit aussi un petit bimoteur de transport et de liaison, le Percival Pembroke, livré à plusieurs armées européennes.\n\nBritish Aircraft Corporation rachète Hunting Aircraft en 1960, l'année de sa propre création. Le nom survit un temps : le Hunting H.126, avion de recherche qui souffle de l'air sur ses volets pour voler très lentement, décolle en mars 1963. Le site devient la division de Luton de BAC en janvier 1964, puis ferme vers la fin de 1965. Le Jet Provost poursuit sa carrière sous la marque BAC.",
+    "en": "The company began as Edgar Percival's own, set up at Gravesend in 1933 to build his own designs. It moved to Luton Airport in 1936. The Hunting group took control in 1944, when the founder sold his remaining stake. The name followed later: Percival became Hunting Percival in 1954, then Hunting Aircraft in 1957.\n\nIts military speciality was pilot training. The Percival Prentice, first flown in 1946, equipped Royal Air Force schools just after the war. The more demanding Percival Provost replaced it from 1953 and allowed students to move straight on to the Vampire; 461 were built. Given a jet engine, it became the Jet Provost, which flew at Luton on 26 June 1954 and trained British pilots into the 1990s. The company also produced a small twin-engined transport and communications aircraft, the Percival Pembroke, delivered to several European forces.\n\nThe British Aircraft Corporation bought Hunting Aircraft in 1960, the year BAC itself was created. The name lingered for a while: the Hunting H.126, a research aircraft that blew air over its flaps in order to fly very slowly, took off in March 1963. The site became BAC's Luton Division in January 1964 and closed around the end of 1965. The Jet Provost carried on under the BAC name."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hunting_Aircraft",
+    "https://www.gracesguide.co.uk/Hunting_Aircraft",
+    "https://www.baesystems.com/heritage/page/jet-provost",
+    "https://www.britishaviation-ptp.com/Companies/B/bac.html",
+    "https://en.wikipedia.org/wiki/British_Aircraft_Corporation",
+    "https://en.wikipedia.org/wiki/Percival_Prentice",
+    "https://en.wikipedia.org/wiki/Percival_Provost",
+    "https://en.wikipedia.org/wiki/Percival_Pembroke",
+    "https://en.wikipedia.org/wiki/Hunting_H.126"
+  ],
+  "note": "Fin retenue : 1964, quand Hunting devient « BAC (Luton Division) » (britishaviation-ptp.com, seule source) ; Wikipédia arrête l'entreprise à son rachat de 1960, à préférer si l'on veut la date du rachat (mais le H.126 vole en 1963). Fermeture de Luton : fin 1965 ou 1966 selon les passages de la même source. Part de BAC au rachat : 70 % ou totalité selon les passages de Wikipédia, donc non chiffrée."
+}

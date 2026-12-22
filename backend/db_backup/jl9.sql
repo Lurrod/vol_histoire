@@ -55,11 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Guizhou JL-9'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'Guizhou JL-9'), (SELECT id FROM tech WHERE name = 'Radar multi-mode'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Guizhou JL-9'), (SELECT id FROM armement WHERE name = 'PL-8')),
-((SELECT id FROM airplanes WHERE name = 'Guizhou JL-9'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Guizhou JL-9'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

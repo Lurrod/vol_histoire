@@ -27,9 +27,11 @@ const {
 const { findAircraftForSsr } = require('../repositories/ssr-details');
 const { yearOf, isoDay } = require('../utils/calendar-date');
 const { applyHeroFacts } = require('../utils/details-hero-ssr');
-const { applyDescription, applyRelated } = require('../utils/details-body-ssr');
+const { applyDescription, applyRelated, applyNextSheet } = require('../utils/details-body-ssr');
 const { isValidDbId } = require('../middleware/input-guards');
 const { photoSources } = require('../utils/photo-url');
+const { shareImagePath } = require('../utils/share-image');
+const { WIDTH: SHARE_WIDTH, HEIGHT: SHARE_HEIGHT } = require('../utils/share-card');
 
 const FRONTEND_DIR = path.join(__dirname, '../../frontend');
 
@@ -96,10 +98,13 @@ function buildDetailsMeta(aircraft, lang) {
     : `Fiche technique, armement, production et histoire : ${name}.`;
   const description = buildDescription(lead, narrative, filler, 158, isEn ? 'en' : 'fr');
 
-  // og:image : URL absolue HTTPS, sans ?v= (les robots sociaux la gardent
-  // en cache de leur côté ; elle doit rester stable).
+  // Données structurées : la photo elle-même, sans ?v= (adresse stable).
   const rawImage = aircraft.image_url || DEFAULT_OG_IMAGE;
   const ogImage = toAbsoluteUrl(rawImage);
+  // og:image et twitter:image : carte composée (utils/share-image.js), à
+  // défaut la photo brute.
+  const sharePath = shareImagePath(aircraft, isEn ? 'en' : 'fr');
+  const shareImage = sharePath ? toAbsoluteUrl(sharePath) : ogImage;
 
   // Alt descriptif : "F-16 Fighting Falcon — Multirôle — États-Unis"
   const altParts = [name];
@@ -123,6 +128,8 @@ function buildDetailsMeta(aircraft, lang) {
     canonical: langUrl(url, isEn ? 'en' : 'fr'),
     rawImage,
     ogImage,
+    shareImage,
+    shareImageSize: sharePath ? { width: SHARE_WIDTH, height: SHARE_HEIGHT } : null,
     ogImageAlt: altParts.join(' — '),
     hero: photoSources(rawImage),
   };
@@ -251,7 +258,8 @@ function renderHtml(template, aircraft, lang) {
     title: meta.title,
     description: meta.description,
     url: meta.url,
-    image: meta.ogImage,
+    image: meta.shareImage,
+    imageSize: meta.shareImageSize,
     imageAlt: meta.ogImageAlt,
     lang: meta.lang,
   });
@@ -263,7 +271,8 @@ function renderHtml(template, aircraft, lang) {
   // de mise en page quand le client remplit la fiche (PERF-004). Le récit
   // aussi : sans lui, le HTML servi n'avait aucun contenu indexable (SEO-001).
   html = applyHeroFacts(applyHero(html, meta), aircraft, meta.lang);
-  return applyRelated(applyDescription(html, aircraft, meta.lang), aircraft, meta.lang);
+  return [applyDescription, applyRelated, applyNextSheet]
+    .reduce((out, apply) => apply(out, aircraft, meta.lang), html);
 }
 
 // Construit la querystring canonique à préserver lors d'une 301

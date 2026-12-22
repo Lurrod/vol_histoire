@@ -30,17 +30,24 @@ function boot(lang = 'fr', dict = {}) {
   const utils = require('../js/utils');
   global.escapeHtml = utils.escapeHtml;
   global.safeSetHTML = utils.safeSetHTML;
+  // Glossaire indisponible : le récit reste tel quel.
+  global.fetch = jest.fn(() => Promise.reject(new Error('hors ligne')));
   window.VH = {};
   require('../js/shared/picture');
   require('../js/shared/meta-description');
   require('../js/details/data');
   require('../js/details/markdown');
   require('../js/details/key-dates');
+  require('../js/shared/aircraft-figures');
+  require('../js/details/altitude-scale');
+  require('../js/details/next-sheet');
+  require('../js/details/glossary');
   render = require('../js/details/render');
 }
 
 afterEach(() => {
   delete global.DOMPurify;
+  delete global.fetch;
   delete global.safeSetHTML;
 });
 
@@ -110,6 +117,15 @@ describe('renderAircraftDetails — en-tête et statistiques', () => {
     expect(text('hero-country')).toBe('details.not_specified');
     expect(text('hero-manufacturer')).toBe('details.not_specified');
     expect(text('aircraft-complete-name')).toBe('');
+  });
+
+  test('constructeur qui a une page : lien, dans la langue du site ; texte sinon', () => {
+    boot('en');
+    render.renderAircraftDetails({ aircraftId: '30', aircraftData: { ...RAFALE, manufacturer_slug: 'dassault-aviation' } });
+    expect($('#hero-manufacturer a').getAttribute('href')).toBe('/constructeurs/dassault-aviation?lang=en');
+    boot();
+    render.renderAircraftDetails({ aircraftId: '30', aircraftData: { ...RAFALE } });
+    expect($('#hero-manufacturer a')).toBeNull();
   });
 
   test('nom absent : « N/A » dans le titre principal', () => {
@@ -709,6 +725,32 @@ describe('renderMissions — lien vers le hangar filtré', () => {
     const items = document.querySelectorAll('#armament-list .capability-item');
     expect(items[0].querySelector('.capability-desc').textContent).toBe('Missile air-air');
     expect(items[1].querySelector('.capability-desc')).toBeNull();
+  });
+
+  test('armement : le nom mène à la page de l’arme quand elle existe', () => {
+    boot();
+    render.renderArmament([{ name: 'AIM-9 Sidewinder', slug: 'aim-9-sidewinder' }, { name: 'Mines navales', slug: null }]);
+    const names = document.querySelectorAll('#armament-list .capability-name');
+    expect(names[0].getAttribute('href')).toBe('/armement/aim-9-sidewinder');
+    expect(names[1].tagName).toBe('SPAN');
+  });
+
+  test('plus de douze armes : toute la largeur, rangées par famille, puis retour à la liste simple', () => {
+    boot();
+    const arms = [
+      { name: 'GSh-30-1', slug: 'gsh-30-1', category: 'canon' },
+      ...Array.from({ length: 11 }, (_, i) => ({ name: `Missile ${i}`, category: 'air-air' })),
+      { name: 'Nacelle' },
+    ];
+    expect(render.renderArmament(arms)).toBe(13);
+    const column = document.getElementById('col-armament');
+    expect(column.classList.contains('is-long')).toBe(true);
+    const families = column.querySelectorAll('.capability-family');
+    expect([...families].map((f) => f.querySelectorAll('.capability-item').length)).toEqual([1, 11, 1]);
+    expect(families[0].querySelector('a').getAttribute('href')).toBe('/armement/gsh-30-1');
+    render.renderArmament(arms.slice(0, 12));
+    expect(column.classList.contains('is-long')).toBe(false);
+    expect(column.querySelector('.capability-family')).toBeNull();
   });
 
   test('liste vidée au rendu suivant sans élément : compteur vidé, colonne masquée', () => {

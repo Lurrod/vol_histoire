@@ -49,12 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Chengdu J-7'), (SELECT id FROM tech WHERE name = 'Réacteur WP-7')),
 ((SELECT id FROM airplanes WHERE name = 'Chengdu J-7'), (SELECT id FROM tech WHERE name = 'Radar Type 226'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Chengdu J-7'), (SELECT id FROM armement WHERE name = 'NR-30')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu J-7'), (SELECT id FROM armement WHERE name = 'PL-2')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu J-7'), (SELECT id FROM armement WHERE name = 'FAB-250'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

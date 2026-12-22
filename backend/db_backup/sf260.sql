@@ -53,10 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'SF.260'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'SF.260'), (SELECT id FROM armement WHERE name = 'M3 Browning 12,7 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'SF.260'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

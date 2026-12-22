@@ -53,10 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tu-14'), (SELECT id FROM tech WHERE name = 'Réacteur Klimov VK-1'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Tu-14'), (SELECT id FROM armement WHERE name = 'NR-23'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tu-14'), (SELECT id FROM missions WHERE name = 'Attaque antinavire'));

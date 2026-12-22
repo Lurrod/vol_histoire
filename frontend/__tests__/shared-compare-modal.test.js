@@ -30,6 +30,7 @@ const AIRCRAFT = {
   },
 };
 const ARM = { 1: [{ name: 'MICA <IR>' }, { name: 'Meteor' }], 2: [] };
+const MISSIONS = { 1: [{ name: 'Supériorité aérienne' }] };
 const TECH = { 1: [{ name: 'RBE2' }], 2: null };
 
 function api({ missing = [], fail = false, subFail = false } = {}) {
@@ -39,8 +40,8 @@ function api({ missing = [], fail = false, subFail = false } = {}) {
     const id = Number(rawId);
     if (sub) {
       if (subFail) return Promise.reject(new Error('x'));
-      const body = (sub === 'armament' ? ARM : TECH)[id];
-      return Promise.resolve({ ok: true, json: () => Promise.resolve(body || []) });
+      const body = { armament: ARM[id], tech: TECH[id], missions: MISSIONS[id] || [] };
+      return Promise.resolve({ ok: sub === 'related', json: () => Promise.resolve(body) });
     }
     if (missing.includes(id) || !AIRCRAFT[id]) return Promise.resolve({ ok: false, status: 404 });
     return Promise.resolve({ ok: true, json: () => Promise.resolve(AIRCRAFT[id]) });
@@ -59,6 +60,9 @@ function load({ withI18n = true, search = '' } = {}) {
   global.showToast = jest.fn();
   window.VH = { shared: { picture: { pictureHtml: (src, o) => window.VH.html`<img class="pic" src="${src}" alt="${o.alt}">` } } };
   loadMotion(['.compare-bar.is-leaving', '.cmp-col-head.is-removing']);
+  require('../js/shared/aircraft-figures');
+  require('../js/shared/capability-profile');
+  require('../js/shared/compare-view');
   compare = require('../js/shared/compare');
 }
 
@@ -68,6 +72,12 @@ const countText = () => {
   return ['.cmp-count-pre', '.cmp-count-num .sr-only', '.cmp-count-post'].map(q => c.querySelector(q).textContent).join('');
 };
 const flush = async () => { for (let i = 0; i < 6; i++) await Promise.resolve(); };
+/** Cellules des lignes demandées (l'i18n simulée rend les libellés de repli). */
+const LABELS = { compare_speed: 'Vitesse max', compare_range: 'Portée max', compare_weight: 'Poids à vide' };
+const perfCells = (...keys) => keys.flatMap((k) => {
+  const row = [...body().querySelectorAll('.cmp-row')].find((r) => r.querySelector('.cmp-row-label').textContent === LABELS[k]);
+  return [...row.querySelectorAll('.cmp-cell-perf')];
+});
 const dlg = () => document.getElementById('compare-modal');
 const body = () => document.getElementById('compare-modal-body');
 
@@ -100,8 +110,9 @@ describe('ouverture de la modale', () => {
     await opening;
 
     expect(fetch).toHaveBeenCalledWith('/api/airplanes/1');
-    expect(fetch).toHaveBeenCalledWith('/api/airplanes/1/armament');
-    expect(fetch).toHaveBeenCalledWith('/api/airplanes/2/tech');
+    expect(fetch).toHaveBeenCalledWith('/api/airplanes/1/related');
+    expect(fetch).toHaveBeenCalledWith('/api/airplanes/2/related');
+    expect(fetch).toHaveBeenCalledTimes(4);
     const heads = body().querySelectorAll('.cmp-col-head');
     expect(Array.from(heads).map(h => h.dataset.cmpId)).toEqual(['1', '2']);
     expect(document.querySelector('#compare-modal-title span').textContent).toBe('Comparaison — 2');
@@ -129,8 +140,7 @@ describe('ouverture de la modale', () => {
     [1, 2].forEach(id => compare.toggle(id));
     await compare.open();
 
-    const rows = body().querySelectorAll('.cmp-cell-perf');
-    // Ordre : vitesse (1, 2), portée (1, 2), poids (1, 2)
+    const rows = perfCells('compare_speed', 'compare_range', 'compare_weight');
     const best = Array.from(rows).map(c => c.classList.contains('cmp-best'));
     expect(best).toEqual([false, true, true, false, true, false]);
     const fill = rows[1].querySelector('.cmp-bar-fill');
@@ -151,7 +161,7 @@ describe('ouverture de la modale', () => {
     global.fetch = api();
     compare.init({ urlSync: false });
     compare.renderModal(body(), [AIRCRAFT[1], { ...AIRCRAFT[2], empty_weight: null, max_speed: '' }]);
-    const cells = Array.from(body().querySelectorAll('.cmp-cell-perf'));
+    const cells = perfCells('compare_speed', 'compare_range', 'compare_weight');
     const weight = cells.slice(4);
     expect(weight[1].classList.contains('cmp-best')).toBe(false);
     expect(weight[0].classList.contains('cmp-best')).toBe(true);

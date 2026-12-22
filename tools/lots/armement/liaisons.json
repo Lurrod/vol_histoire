@@ -1,0 +1,3470 @@
+{
+ "A-1 Skyraider": {
+  "1000 lb GP": "a 1,000-pounder on each inboard pylon [https://donhollway.com/skyraider]",
+  "HVAR 127 mm": "Douglas AD-1 Skyraiders often carried a dozen HVARs [https://en.wikipedia.org/wiki/High_Velocity_Aircraft_Rocket]",
+  "Mk 82": "bombe Mk-82 [https://fr.wikipedia.org/wiki/Douglas_A-1_Skyraider]",
+  "Zuni 127 mm": "When his guns quit, he launched his 5-inch Zuni rockets [https://donhollway.com/skyraider]"
+ },
+ "A-10 Thunderbolt II": {
+  "AGM-154 JSOW": "AGM-154 Joint Standoff Weapon",
+  "AGM-65 Maverick": "6× AGM-65 Maverick air-to-ground missiles",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder air-to-air missiles",
+  "APKWS II": "Hydra 70 mm/APKWS rockets",
+  "BL755": "BL755 and CBU-52",
+  "Bombes au napalm": "BLU-1, BLU-27/B",
+  "CBU-52": "CBU-52/58/71/87/89/97 cluster bombs",
+  "CBU-58": "CBU-52/58/71/87/89/97 cluster bombs",
+  "CBU-71": "CBU-52/58/71/87/89/97 cluster bombs",
+  "CBU-87": "CBU-52/58/71/87/89/97 cluster bombs",
+  "CBU-89": "CBU-52/58/71/87/89/97 cluster bombs",
+  "CBU-97": "CBU-52/58/71/87/89/97 cluster bombs",
+  "GAU-8 Avenger": "GAU-8/A Avenger rotary cannon",
+  "GBU-10 Paveway II": "GBU-10 laser-guided bomb [https://man.fas.org/dod-101/sys/ac/a-10.htm]",
+  "GBU-12 Paveway II": "GBU-12 laser-guided bomb [https://man.fas.org/dod-101/sys/ac/a-10.htm]",
+  "GBU-31 JDAM": "one GBU-31(V)1/B with MK-84 warhead (station 7) [https://theaviationist.com/2017/04/24/new-photos-of-u-s-a-10-thunderbolt-ii-refueling-during-anti-isis-mission-show-interesting-weapons-loadout/]",
+  "GBU-38 JDAM": "three GBU-38 JDAMs [https://theaviationist.com/2017/04/24/new-photos-of-u-s-a-10-thunderbolt-ii-refueling-during-anti-isis-mission-show-interesting-weapons-loadout/]",
+  "GBU-39 SDB": "GBU-39 Small Diameter Bomb",
+  "GBU-54 Laser JDAM": "Station 8 has a GBU-54 laser JDAM [https://theaviationist.com/2017/04/24/new-photos-of-u-s-a-10-thunderbolt-ii-refueling-during-anti-isis-mission-show-interesting-weapons-loadout/]",
+  "Hydra 70": "Hydra 70 rocket pods",
+  "Mk 20 Rockeye II": "CBU-20 Rockeye II",
+  "Mk 77": "Mk 77 incendiary bombs",
+  "Mk 82": "Mark 80 bomb series of unguided",
+  "Mk 84": "MK-84 (2000 pound bomb) [https://man.fas.org/dod-101/sys/ac/a-10.htm]"
+ },
+ "A-26 Invader": {
+  "1000 lb GP": "bombs of up to 1,000lb [https://www.historyofwar.org/articles/weapons_B-26K_counter_invader.html]",
+  "HVAR 127 mm": "5-inch (12.7 cm) HVAR rockets",
+  "M2 Browning 12,7 mm": "0.50 in (12.7 mm) M2 Browning machine guns"
+ },
+ "A-3 Skywarrior": {
+  "2000 lb GP": "4 × 2000 lb bombs",
+  "AN/M3 20 mm": "20 mm M3L cannon in the tail turret",
+  "B28": "A3D (later A-3B) Skywarrior, A4D (later A-4) Skyhawk, and A3J (later A-5A) Vigilante. [https://en.wikipedia.org/wiki/B28_nuclear_bomb]",
+  "B43": "aircraft included most USAF, USN and USMC fighters, bombers and attack aircraft, including the A-3 Skywarrior [https://en.wikipedia.org/wiki/B43_nuclear_bomb]",
+  "Mines navales": "free-fall bombs or mines",
+  "Mk 82": "12 × 500 lb Mark 82 bombs",
+  "Mk 83": "6 × 1000 lb Mark 83 bombs",
+  "Mk 84": "often to deliver Mk84 2000 lb bombs. [https://en.wikipedia.org/wiki/Douglas_A-3_Skywarrior]"
+ },
+ "A-37 Dragonfly": {
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
+  "Bombes au napalm": "BLU-32B or BLU-1C/B fire bombs",
+  "CBU-12": "CBU-12, CBU-22 or CBU-24 cluster bombs",
+  "CBU-22": "CBU-12, CBU-22 or CBU-24 cluster bombs",
+  "CBU-24": "CBU-12, CBU-22 or CBU-24 cluster bombs",
+  "FFAR Mighty Mouse": "LAU-3/A rocket pods [https://en.wikipedia.org/wiki/Cessna_A-37_Dragonfly]",
+  "GBU-12 Paveway II": "carry GBU-12 Paveway II LGBs",
+  "M117": "750 lb M117 bombs",
+  "M134 Minigun": "GAU-2B/A minigun in nose",
+  "Mk 81": "250 lb Mark 81",
+  "Mk 82": "500 lb Mark 82 or 750 lb M117 bombs"
+ },
+ "A-4 Skyhawk": {
+  "1000 lb GP": "May be provisioned for Sidewinder, Shrike, and Walleye missiles and 1,000 pound bombs [https://man.fas.org/dod-101/sys/ac/a-4.htm]",
+  "AGM-12 Bullpup": "2× AGM-12 Bullpup",
+  "AGM-45 Shrike": "2× AGM-45 Shrike anti-radiation missile",
+  "AGM-62 Walleye": "AGM-62 Walleye TV-guided glide bomb",
+  "AGM-65 Maverick": "2× AGM-65 Maverick",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "B43": "B43 nuclear bomb",
+  "B57": "B57 nuclear bomb",
+  "B61": "B61 nuclear bomb",
+  "CBU-59 APAM": "Rockeye Mark 7/APAM-59 CBU",
+  "Colt Mk 12": "Colt Mk 12 cannon",
+  "Mk 20 Rockeye II": "Rockeye-II Mark 20 Cluster Bomb Unit",
+  "Mk 82": "Mark 80 series of unguided bombs",
+  "Zuni 127 mm": "127 mm Mk 32 Zuni rockets"
+ },
+ "A-5 Vigilante": {
+  "B27": "B27, B28 or B43 free-fall nuclear bomb",
+  "B28": "B27, B28 or B43 free-fall nuclear bomb",
+  "B43": "B27, B28 or B43 free-fall nuclear bomb",
+  "Mk 83": "B43, Mark 83 or Mark 84 bombs",
+  "Mk 84": "B43, Mark 83 or Mark 84 bombs"
+ },
+ "A-6 Intruder": {
+  "AGM-123 Skipper": "AGM-123 Skipper air-to-ground missile",
+  "AGM-45 Shrike": "AGM-45 Shrike anti-radar missile",
+  "AGM-62 Walleye": "AGM-62 Walleye TV-guided glide bomb",
+  "AGM-65 Maverick": "AGM-65 Maverick air-to-ground missile",
+  "AGM-78 Standard ARM": "AGM-78 Standard ARM anti-radar missile",
+  "AGM-84 Harpoon": "AGM-84 Harpoon anti-ship missile",
+  "AGM-84E SLAM": "AGM-84E Standoff Land Attack Missile",
+  "AGM-88 HARM": "AGM-88 HARM anti-radar missile",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missile",
+  "B43": "B43, B57 or B61 nuclear weapons",
+  "B57": "B43, B57 or B61 nuclear weapons",
+  "B61": "B43, B57 or B61 nuclear weapons",
+  "CBU-72": "CBU-72 Fuel-Air Explosives",
+  "FFAR Mighty Mouse": "2.75 inch (70 mm) FFAR pods",
+  "GBU-10 Paveway II": "GBU-12/16/10 laser-guided bombs",
+  "GBU-12 Paveway II": "GBU-12/16/10 laser-guided bombs",
+  "GBU-16 Paveway II": "GBU-12/16/10 laser-guided bombs",
+  "Mk 20 Rockeye II": "Mk 20 Rockeye II cluster bomb",
+  "Mk 60 CAPTOR": "Mk 60 Captor Mine",
+  "Mk 82": "28× Mk 82 500 lb",
+  "Mk 83": "13× Mk 83 1,000 lb",
+  "Mk 84": "5× Mk 84 2,000 lb",
+  "Zuni 127 mm": "5 inch (127 mm) Zuni pods"
+ },
+ "A-7 Corsair II": {
+  "AGM-45 Shrike": "2× AGM-45 Shrike anti-radiation missile",
+  "AGM-62 Walleye": "2× AGM-62 Walleye",
+  "AGM-65 Maverick": "2× AGM-65 Maverick air-to-ground missile",
+  "AGM-88 HARM": "2× AGM-88 HARM anti-radiation missile",
+  "AIM-9 Sidewinder": "2× AIM-9 Sidewinder air-to-air missile",
+  "B28": "B28, B43, B57, B61 or B83 nuclear bombs",
+  "B43": "B28, B43, B57, B61 or B83 nuclear bombs",
+  "B57": "B28, B43, B57, B61 or B83 nuclear bombs",
+  "B61": "B28, B43, B57, B61 or B83 nuclear bombs",
+  "B83": "B28, B43, B57, B61 or B83 nuclear bombs",
+  "Canon de 20 mm": "two single-barreled 20-mm cannon",
+  "GBU-10 Paveway II": "Platforms A-7, A-10, B-52, F-111 [https://man.fas.org/dod-101/sys/smart/gbu-10.htm]",
+  "GBU-8 HOBOS": "2× GBU-8 HOBOS",
+  "M61 Vulcan": "M61A1 rotary cannon",
+  "Mk 82": "500 lb Mark 82 bombs",
+  "Zuni 127 mm": "127 mm Zuni rockets"
+ },
+ "AC-130 Spectre": {
+  "AGM-114 Hellfire": "AGM-114 Hellfire missiles (AC-130J only)",
+  "AGM-176 Griffin": "AGM-176 Griffin missiles",
+  "Bofors 40 mm L/60": "40 mm (1.58 in) L/60 Bofors cannon",
+  "Canon M102 105 mm": "105 mm (4.13 in) M102 howitzer",
+  "GAU-12 Equalizer": "GAU-12/U Equalizer",
+  "GAU-23/A 30 mm": "30 mm ATK GAU-23/A autocannon",
+  "GBU-39 SDB": "GBU-39 Small Diameter Bombs",
+  "GBU-44/B Viper Strike": "GBU-44/B Viper Strike munitions",
+  "GBU-53/B StormBreaker": "GBU-53/B SDB IIs",
+  "M134 Minigun": "7.62 mm GAU-2/A miniguns",
+  "M61 Vulcan": "20 mm (0.787 in) M61 Vulcan"
+ },
+ "AC-47 Spooky": {
+  "M134 Minigun": "GAU-2/M134 miniguns",
+  "Mitrailleuse 12,7 mm": "equipped with .50 cal machine guns",
+  "Mitrailleuse 7,62 mm": ".30 in Browning AN/M2 machine guns"
+ },
+ "AF Guardian": {
+  "Canon de 20 mm": "armament of two 20 mm cannon",
+  "Grenades sous-marines": "bombs, torpedoes, and depth charges",
+  "HVAR 127 mm": "High Velocity Aircraft Rockets (HVAR)"
+ },
+ "AIDC AT-3 Tzu Chung": {
+  "AIM-9 Sidewinder": "AIM-9P4 Sidewinder air-to-air missiles",
+  "Canon de 20 mm": "20 mm gun pods",
+  "Hsiung Feng II": "HF-2 Mk 2 anti-ship missile",
+  "Mitrailleuse 12,7 mm": "twin 12.7 mm machine guns",
+  "Mk 20 Rockeye II": "Mk20 cluster bombs",
+  "Mk 82": "Mk 82 500 lb bombs",
+  "Mk 84": "Mk84 2000 lb bombs",
+  "Roquettes 127 mm": "5 in and 2.75 in rocket pods",
+  "Roquettes 70 mm": "5 in and 2.75 in rocket pods",
+  "TC-1 Tien Chien I": "Sky Sword I and AIM-9P4 Sidewinder"
+ },
+ "AIDC F-CK-1 Ching-kuo": {
+  "AGM-65 Maverick": "4× AGM-65 Maverick",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "M61 Vulcan": "M61A1 6-barreled Gatling cannon",
+  "Mk 20 Rockeye II": "10x Mk-20 Rockeye II",
+  "Mk 82": "10x Mark 82 bomb",
+  "Mk 84": "3x Mark 84 bomb",
+  "TC-1 Tien Chien I": "4× Sky Sword I",
+  "TC-2 Tien Chien II": "4× Sky Sword II",
+  "Wan Chien": "Wan Chien air-to-ground cruise missile"
+ },
+ "AMX A-1 Brésilien": {
+  "AIM-9 Sidewinder": "2× AIM-9 Sidewinders or MAA-1 Piranha",
+  "Bernardini Mk-164 30 mm": "Bernardini Mk-164 cannon (Brazilian aircraft)",
+  "Lizard": "la FAB compró a AEL un lote de 120 kits Lizard II para usar en bombas MK-83 [https://www.defensa.com/brasil/fuerza-aerea-brasilena-lanza-bombas-inteligentes-lizard-ii]",
+  "MAA-1 Piranha": "AIM-9 Sidewinders or MAA-1 Piranha",
+  "MAR-1": "including MAR-1 missiles",
+  "Mk 82": "uma carga típica consiste de seis bombas tipo Mk. 82 [https://historiadafab.rudnei.cunha.nom.br/2021/01/09/amx-international-a-1/]",
+  "Mk 83": "kits Lizard II para usar en bombas MK-83 [https://www.defensa.com/brasil/fuerza-aerea-brasilena-lanza-bombas-inteligentes-lizard-ii]"
+ },
+ "AMX International AMX": {
+  "AIM-9 Sidewinder": "2× AIM-9 Sidewinders",
+  "GBU-12 Paveway II": "si poterono utilizzare anche le bombe equivalenti nella versione GBU a guida laser: GBU-10 (Mk.84), GBU-12 (Mk.82) e GBU-16 (Mk.83) [https://it.wikipedia.org/wiki/AMX_International_AMX]",
+  "GBU-16 Paveway II": "si poterono utilizzare anche le bombe equivalenti nella versione GBU a guida laser: GBU-10 (Mk.84), GBU-12 (Mk.82) e GBU-16 (Mk.83) [https://it.wikipedia.org/wiki/AMX_International_AMX]",
+  "JDAM": "la bombe JDAM",
+  "M61 Vulcan": "M61A1 Vulcan 6-barreled Gatling cannon (Italian aircraft)",
+  "Mk 82": "dozens of Mk 82 bombs",
+  "Mk 83": "bombe a caduta libera (Mk.82 e Mk.83) [https://it.wikipedia.org/wiki/AMX_International_AMX]"
+ },
+ "AV-8B Harrier II": {
+  "AGM-122 Sidearm": "4x AGM-122 Sidearm",
+  "AGM-65 Maverick": "4× AGM-65 E/F Maverick",
+  "AIM-120 AMRAAM": "4× AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "APKWS II": "Hydra 70/APKWS 70 mm rockets",
+  "GAU-12 Equalizer": "GAU-12 Equalizer 25 mm",
+  "GBU-12 Paveway II": "GBU-12 or GBU-16 laser-guided bombs",
+  "GBU-16 Paveway II": "GBU-12 or GBU-16 laser-guided bombs",
+  "GBU-32 JDAM": "GBU-38, GBU-32, or GBU-54",
+  "GBU-38 JDAM": "GBU-38, GBU-32, or GBU-54",
+  "GBU-54 Laser JDAM": "GBU-38, GBU-32, or GBU-54",
+  "Hydra 70": "Hydra 70/APKWS 70 mm rockets",
+  "Mk 20 Rockeye II": "CBU-100/Mk 20 Rockeye II cluster bombs",
+  "Mk 77": "Mark 77 fire bomb",
+  "Mk 81": "Mark 81, 82, or 83 bombs",
+  "Mk 82": "Mark 81, 82, or 83 bombs",
+  "Mk 83": "Mark 81, 82, or 83 bombs",
+  "Zuni 127 mm": "LAU-10 four-round Zuni pods"
+ },
+ "AVIC Cloud Shadow": {
+  "AKD-10": "Blue Arrow air-to-surface missile",
+  "CS/BBM3 (YL-12)": "CS/BBM3 (YL-12) guided bomb",
+  "GB-4": "GB-4 guided bomb"
+ },
+ "Aeritalia G.91Y": {
+  "AIM-9 Sidewinder": "carry AIM-9 Sidewinder missiles for evaluation",
+  "DEFA 552": "30 mm (1.18 in) DEFA cannons",
+  "SNEB 68 mm": "18 SNEB da 68 mm [https://it.wikipedia.org/wiki/Aeritalia_G.91Y]"
+ },
+ "Aermacchi MB-326": {
+  "AS.12": "2x Nord AS.12 missiles",
+  "DEFA 553": "le second débuta ses essais en vol en 1971 avec le réacteur définitif et des canons DEFA 553 [https://fr.wikipedia.org/wiki/Aermacchi_MB-326]",
+  "Mk 82": "6 × Mark 82 LDGP 241-kg-/500-lb-Freifallbombe [https://de.wikipedia.org/wiki/Aermacchi_MB-326]",
+  "SNEB 68 mm": "Matra 116M-Raketen-Rohrstartbehälter für je 19 × ungelenkte Luft-Boden-Raketen SNEB; Kaliber 68 mm [https://de.wikipedia.org/wiki/Aermacchi_MB-326]"
+ },
+ "Aermacchi MB-339": {
+  "AGM-65 Maverick": "AGM-65 Maverick air-to-surface missile",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder or R.550 Magic",
+  "Canon de 30 mm": "pair of 30mm DEFA cannon",
+  "M2 Browning 12,7 mm": "two 12.7 mm M2 Browning",
+  "Marte Mk2A": "Marte Mk.2 anti-ship missile",
+  "Matra R550 Magic": "AIM-9 Sidewinder or R.550 Magic",
+  "Mk 82": "4 bombe MK-82 da 500 libbre (227 kg) [https://it.wikipedia.org/wiki/Aermacchi_MB-339]",
+  "Mk 83": "4 × Mark 83 LDGP 454-kg-/1000-lb-Freifallbombe [https://de.wikipedia.org/wiki/Aermacchi_MB-339]",
+  "SNEB 68 mm": "pods for Zuni or SNEB",
+  "Zuni 127 mm": "pods for Zuni or SNEB"
+ },
+ "Aero L-159 ALCA": {
+  "AGM-65 Maverick": "AGM-65 Maverick",
+  "AIM-9 Sidewinder": "AIM-9L/M Sidewinder",
+  "CBU-87": "CBU-87 Combined Effects Munition",
+  "CRV7": "6 × CRV7 70 mm rockets",
+  "GBU-12 Paveway II": "GBU-12 Paveway II",
+  "GBU-16 Paveway II": "GBU-16 Paveway II",
+  "Mk 82": "Mark 82 general-purpose bombs",
+  "Mk 83": "Mark 83 general-purpose bombs",
+  "ZVI PL-20 Plamen 20 mm": "ZVI PL-20 Plamen 2×20 mm gun pods"
+ },
+ "Aero L-29 Delfín": {
+  "Mitrailleuse 7,62 mm": "2x 7.62mm machine gun pods",
+  "S-5": "или два блока Р57-4М по четыре НУР С-5 [https://ru.wikipedia.org/wiki/Aero_L-29_Delf%C3%ADn]"
+ },
+ "Aero L-39 Albatros": {
+  "FAB-250": "2–4 × Basalt FAB-250 (250-kg-Freifallbombe) [https://de.wikipedia.org/wiki/Aero_L-39]",
+  "GSh-23": "Gryazev-Shipunov GSh-23 cannon",
+  "R-3S": "pair of K-13 missiles",
+  "S-5": "S-5-Luft-Boden-Raketen [https://de.wikipedia.org/wiki/Aero_L-39]"
+ },
+ "Aero L-39NG Skyfox": {
+  "Canon de 20 mm": "air-to-ground gun pod (12.7/20mm)",
+  "FFAR Mighty Mouse": "FFAR unguided air-to-ground rockets (70mm)",
+  "FZ275 LGR": "FZ275 LGR 70 mm laser-guided rockets",
+  "Mitrailleuse 12,7 mm": "air-to-ground gun pod (12.7/20mm)",
+  "Mk 82": "Free fall air-to-ground bombs (Mk.82)"
+ },
+ "Aero L-60 Brigadýr": {
+  "MG 15 7,92 mm": "mitrailleuse **MG 15** de 7,92 mm"
+ },
+ "Alenia C-27J Spartan": {
+  "Canon de 30 mm": "MC-27J 30 mm cannon"
+ },
+ "Alpha Jet Allemand": {
+  "AGM-65 Maverick": "2 × LAU-117A-Startschiene für je eine Raytheon AGM-65A/B „Maverick“ [https://de.wikipedia.org/wiki/Alpha_Jet]",
+  "AIM-9 Sidewinder": "LAU-7/A-Startschienen für je 1 × Philco-Ford AIM-9P „Sidewinder“ [https://de.wikipedia.org/wiki/Alpha_Jet]",
+  "BL755": "bis zur jeweiligen Ausmusterung für F-104G, Alpha Jet A und F-4F [https://de.wikipedia.org/wiki/BL755]",
+  "Bombe lisse 250 kg": "EU2 (250-kg-Freifallbombe; analog Mk.82) [https://de.wikipedia.org/wiki/Alpha_Jet]",
+  "Mauser BK-27": "The Mauser BK 27 is used in the Panavia Tornado, the Alpha Jet [https://en.wikipedia.org/wiki/Mauser_BK-27]",
+  "SNEB 68 mm": "18 × ungelenkte SNEB-Luft-Boden-Raketen; Kaliber 68 mm [https://de.wikipedia.org/wiki/Alpha_Jet]"
+ },
+ "Anduril YFQ-44A Fury": {
+  "AIM-120 AMRAAM": "Fury had fired an AIM-120"
+ },
+ "Antonov An-12": {
+  "NR-23": "Nudelman-Rikhter NR-23 cannons"
+ },
+ "Antonov An-26": {
+  "Mk 82": "captured South Vietnamese Mark 82 bombs"
+ },
+ "Antonov An-72": {
+  "GSh-23": "23 mm GSh-23L cannon"
+ },
+ "Antonov An-8": {
+  "Canon de 23 mm": "One 23 mm cannon in the tail turret"
+ },
+ "Atlas Cheetah": {
+  "1000 lb GP": "460 kg Bomb [https://mail.saairforce.co.za/the-airforce/aircraft/1/cheetah-c]",
+  "DEFA 552": "30 mm (1.18 in) DEFA 552 cannons",
+  "Matra R530": "Matra R530 missiles",
+  "Python 3": "2 × Python-3 AAMs",
+  "R-Darter": "V4 R-Darter (BVR missile)",
+  "SNEB 68 mm": "18 × SNEB 68 mm rockets",
+  "U-Darter": "and U-Darter",
+  "V3B Kukri": "two V3B (later V3C) missiles",
+  "V3C Darter": "two V3B (later V3C) missiles"
+ },
+ "Atlas Impala": {
+  "ADEN 30 mm": "deux canons **ADEN** de 30 mm",
+  "AS.12": "2x Nord AS.12 missiles",
+  "Bombe lisse 250 kg": "4 x 250 kg bombs",
+  "Matra R550 Magic": "Matra R550 Magic air-to-air missiles",
+  "SNEB 68 mm": "68 mm SNEB rocket-launchers"
+ },
+ "Avia S-199": {
+  "Bombe lisse 250 kg": "1 × 250 kg (551 lb)",
+  "MG 131 13 mm": "2 × 13 mm MG 131 machine guns",
+  "MG 151/20": "2 × MG 151/20 cannon"
+ },
+ "Avro Athena": {
+  "Browning .303 7,7 mm": "1x 0.303 in Browning machine gun",
+  "RP-3": "two 60 lb RP-3 rockets"
+ },
+ "Avro Canada CF-100 Canuck": {
+  "FFAR Mighty Mouse": "\"Mighty Mouse\" folding-fin aerial rocket",
+  "M3 Browning 12,7 mm": ".50 caliber Browning M3 machine guns"
+ },
+ "Avro Lincoln": {
+  "Grand Slam": "22000 lb Grand Slam",
+  "Hispano Mk V 20 mm": "2x 20 mm Hispano Mk.IV cannon or Hispano Mk.V cannon dorsal turret [https://en.wikipedia.org/wiki/Avro_Lincoln]",
+  "M2 Browning 12,7 mm": "0.5 in M2 Browning machine-guns"
+ },
+ "Avro Shackleton": {
+  "1000 lb GP": "the squadron was tasked with heavy bombing using 1,000lb bombs for 3 weeks [https://www.raf.mod.uk/our-organisation/stations/raf-lossiemouth/news/the-history-of-42-the-shackleton-years/]",
+  "Grenades sous-marines": "conventional or nuclear depth charges",
+  "Hispano Mk V 20 mm": "20 mm Hispano Mark V cannon",
+  "Mk 101 Lulu": "Mk 101 Lulu nuclear depth bombs"
+ },
+ "Avro Vulcan": {
+  "1000 lb GP": "21 × 1,000 pounds (454 kg) of conventional bombs",
+  "AGM-45 Shrike": "RAF Shrikes were fitted to modified Vulcan bombers [https://en.wikipedia.org/wiki/AGM-45_Shrike]",
+  "Blue Danube": "Blue Danube nuclear gravity bomb",
+  "Blue Steel": "emportent le missile **Blue Steel**",
+  "Bombe nucléaire Mk 5": "U.S. Mark 5 nuclear gravity bomb",
+  "Red Beard": "Red Beard nuclear gravity bomb",
+  "Violet Club": "Violet Club 400 kt nuclear gravity bomb",
+  "WE.177": "WE.177B parachute-retarded nuclear gravity bomb",
+  "Yellow Sun": "Yellow Sun Mk.1 400 kt"
+ },
+ "B-1 Lancer": {
+  "AGM-154 JSOW": "AGM-154 Joint Standoff Weapon (JSOW)",
+  "AGM-158 JASSM": "AGM-158 Joint Air to Surface Standoff Missile",
+  "AGM-158C LRASM": "AGM-158C Long Range Anti-Ship Missile (LRASM)",
+  "AGM-69 SRAM": "* AGM-69",
+  "B28": "| B28 | 4",
+  "B61": "B61 or B83 nuclear bombs",
+  "B83": "B61 or B83 nuclear bombs",
+  "CBU-105": "CBU-103/104/105",
+  "CBU-87": "CBU-87/89/CBU-97",
+  "CBU-89": "CBU-87/89/CBU-97",
+  "CBU-97": "CBU-87/89/CBU-97",
+  "GBU-31 JDAM": "GBU-31 JDAM GPS guided bombs",
+  "GBU-38 JDAM": "GBU-38 JDAM GPS guided bombs",
+  "GBU-54 Laser JDAM": "GBU-54 LaserJDAM",
+  "Mk 36 DST": "* Mk-36",
+  "Mk 62 Quickstrike": "Mk-62 Quickstrike sea mines",
+  "Mk 65": "Mk-65 naval mines",
+  "Mk 82": "Mk-82 low drag general purpose",
+  "Mk 84": "Mk-84 general-purpose bombs"
+ },
+ "B-2 Spirit": {
+  "AGM-154 JSOW": "AGM-154 Joint Standoff Weapon (JSOW)",
+  "AGM-158 JASSM": "AGM-158 Joint Air-to-Surface Standoff Missile",
+  "AGM-158C LRASM": "AGM-158C Long Range Anti-ship Missile",
+  "B61": "B61 or B83 nuclear bombs",
+  "B83": "B61 or B83 nuclear bombs",
+  "CBU-87": "CBU-87 Combined Effects Munitions",
+  "CBU-89": "GATOR mines",
+  "CBU-97": "CBU-97 Sensor Fuzed Weapon",
+  "GBU-31 JDAM": "16× 2,000 lb class bombs (Mk-84, GBU-31)",
+  "GBU-38 JDAM": "80× 500 lb class bombs (Mk-82, GBU-38)",
+  "GBU-39 SDB": "A-10 Thunderbolt II, B-1 Lancer, B-2 Spirit, B-52 Stratofortress [https://en.wikipedia.org/wiki/GBU-39_Small_Diameter_Bomb]",
+  "GBU-57 MOP": "GBU-57 Massive Ordnance Penetrator",
+  "Mk 82": "80× 500 lb class bombs (Mk-82, GBU-38)",
+  "Mk 84": "16× 2,000 lb class bombs (Mk-84, GBU-31)"
+ },
+ "B-29 Superfortress": {
+  "1000 lb GP": "12 × 454 кг [https://ru.wikipedia.org/wiki/Boeing_B-29_Superfortress]",
+  "2000 lb GP": "8 × 907 кг [https://ru.wikipedia.org/wiki/Boeing_B-29_Superfortress]",
+  "500 lb GP": "General-Purpose AN-M64 TNT 500 LB bombs",
+  "M2 Browning 12,7 mm": "10 × .50 in (12.7 mm) Browning M2/ANs in remote-controlled turrets [https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress]"
+ },
+ "B-36 Peacemaker": {
+  "2000 lb GP": "as many as 132 500-pound bombs, 28 2,000-pound bombs, or 4 12,000-pound bombs [https://thisdayinaviation.com/?p=4908]",
+  "Bombe nucléaire Mk 14": "Mark 14 (5 to 7 megatons)",
+  "Bombe nucléaire Mk 15": "the Mark 15, Mark 21, Mark 36, and Mark 39",
+  "Bombe nucléaire Mk 17": "Mark 14 (5 to 7 megatons), Mark 17",
+  "Bombe nucléaire Mk 18": "deliver the Mark 4, Mark 5, and Mark 18",
+  "Bombe nucléaire Mk 21": "the Mark 15, Mark 21, Mark 36, and Mark 39",
+  "Bombe nucléaire Mk 24": "Mark 17, and Mark 24",
+  "Bombe nucléaire Mk 36": "the Mark 15, Mark 21, Mark 36, and Mark 39",
+  "Bombe nucléaire Mk 39": "the Mark 15, Mark 21, Mark 36, and Mark 39",
+  "Bombe nucléaire Mk 4": "deliver the Mark 4, Mark 5, and Mark 18",
+  "Bombe nucléaire Mk 5": "deliver the Mark 4, Mark 5, and Mark 18",
+  "Bombe nucléaire Mk 6": "a further Mark 6",
+  "M24A1 20 mm": "16 canons M24A1 de 20 mm (armement défensif) [https://fr.wikipedia.org/wiki/Convair_B-36_Peacemaker]",
+  "T-12 Cloudmaker": "T-12 Cloudmaker"
+ },
+ "B-45 Tornado": {
+  "M3 Browning 12,7 mm": "0.50 in M3 machine guns (tail turret)"
+ },
+ "B-47 Stratojet": {
+  "1000 lb GP": "The B-47 was also capable of carrying 13 500-pound or 8 1,000-pound conventional bombs. [https://nuke.fas.org/guide/usa/bomber/b-47.htm]",
+  "500 lb GP": "28 × 500 lb (227 kg) conventional bombs [https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet]",
+  "B28": "4 × B28 nuclear bombs",
+  "B41": "1 × B41 nuclear bomb",
+  "B43": "including the A-3 Skywarrior, A-4 Skyhawk, A-5 Vigilante, A-6 Intruder, A-7 Corsair II, B-47 Stratojet [https://en.wikipedia.org/wiki/B43_nuclear_bomb]",
+  "B53": "1 × B53 nuclear bomb",
+  "Bombe nucléaire Mk 15": "2 × Mk15 nuclear bombs",
+  "Bombe nucléaire Mk 39": "a B-47 with a Mark 39 Mod 1 (sealed pit) weapon on board crashed and exploded shortly after takeoff [https://en.wikipedia.org/wiki/Mark_39_nuclear_bomb]",
+  "M24A1 20 mm": "M24A1 autocannon in a remote controlled tail turret"
+ },
+ "B-50 Superfortress": {
+  "Canon de 20 mm": "one 20 mm cannon",
+  "Grand Slam": "22,376 lb Grand Slam copy",
+  "M2 Browning 12,7 mm": "13 × .50 in (12.7 mm) M2 Browning machine guns",
+  "T-12 Cloudmaker": "T-12 Cloud Maker",
+  "Tallboy": "two 12,660 lb Tallboy copies"
+ },
+ "B-52 Stratofortress": {
+  "500 lb GP": "external payload remained at 24 of 500 lb [https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress]",
+  "AGM-129 ACM": "AGM-129 ACM cruise missile entered service",
+  "AGM-154 JSOW": "the AGM-154 glide bomb",
+  "AGM-158 JASSM": "AGM-158 JASSM missile",
+  "AGM-28 Hound Dog": "Each B-52 Stratofortress would carry two of the missiles, one under each wing [https://en.wikipedia.org/wiki/AGM-28_Hound_Dog]",
+  "AGM-69 SRAM": "20 AGM-69 SRAM nuclear missiles",
+  "AGM-84 Harpoon": "AGM-84 Harpoon anti-ship missiles",
+  "AGM-86 ALCM": "the AGM-86B was selected for operation by the B-52",
+  "B28": "B28 nuclear bombs (background, gray)",
+  "B41": "It was carried only by the B-52 Stratofortress and B-47 Stratojet. [https://en.wikipedia.org/wiki/B41_nuclear_bomb]",
+  "B53": "It entered service aboard B-47 Stratojet, B-52G Stratofortress, and B-58 Hustler bomber aircraft in the mid-1960s. [https://en.wikipedia.org/wiki/B53_nuclear_bomb]",
+  "B61": "up to 8 B61/B83 nuclear bombs, up to 51 Mk 82 500-lb GP, Mk 84 2000-lb GP [https://aerospaceweb.org/aircraft/bomber/b52/]",
+  "B83": "up to 8 B61/B83 nuclear bombs, up to 51 Mk 82 500-lb GP, Mk 84 2000-lb GP [https://aerospaceweb.org/aircraft/bomber/b52/]",
+  "Bombe nucléaire Mk 39": "two Mark 39 Mod 2 nuclear bombs were being carried by a B-52 Stratofortress [https://en.wikipedia.org/wiki/Mark_39_nuclear_bomb]",
+  "GBU-31 JDAM": "GBU-31 Joint Direct Attack Munition",
+  "M117": "dropped up to 153 of the 750 lb M117 bomb [https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress]",
+  "M61 Vulcan": "M61 Vulcan cannon originally mounted",
+  "Mines navales": "Quickstrike naval mines",
+  "Mk 84": "up to 8 B61/B83 nuclear bombs, up to 51 Mk 82 500-lb GP, Mk 84 2000-lb GP [https://aerospaceweb.org/aircraft/bomber/b52/]",
+  "Popeye": "AGM-142 Have Nap stand-off"
+ },
+ "B-58 Hustler": {
+  "B43": "4× B43 or B61 nuclear bombs",
+  "B53": "1× Mark 39 or B53",
+  "B61": "4× B43 or B61 nuclear bombs",
+  "Bombe nucléaire Mk 39": "1× Mark 39 or B53",
+  "M61 Vulcan": "20 mm (0.79 in) T-171E-3 rotary cannon"
+ },
+ "B-66 Destroyer": {
+  "M24A1 20 mm": "2 × 20 mm M24 cannon",
+  "Mk 83": "6 × Mark 83 LDGP (454-kg-/1000-lb-Freifallbombe) [https://de.wikipedia.org/wiki/Douglas_B-66]"
+ },
+ "BAC Strikemaster": {
+  "500 lb GP": "Underwing munitions could include up to four 500lb bombs, 24 SURA R80 rockets [https://en.wikipedia.org/wiki/BAC_Strikemaster]",
+  "Bombes au napalm": "and napalm tanks",
+  "Mitrailleuse 12,7 mm": "four 18-tube SNEB 68mm rocket pods, a pair of 0.5 inch mini-gun pods [https://en.wikipedia.org/wiki/BAC_Strikemaster]",
+  "Mitrailleuse 7,62 mm": "2× 7.62 mm machine guns",
+  "SNEB 68 mm": "four 18-tube SNEB 68mm rocket pods",
+  "SURA 80 mm": "24 SURA R80 rockets"
+ },
+ "BAE Hawk": {
+  "A-Darter": "ASRAAM or A-Darter",
+  "ADEN 30 mm": "1× 30 mm ADEN cannon, in centreline pod",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder or ASRAAM or A-Darter",
+  "ASRAAM": "4× AIM-9 Sidewinder or ASRAAM or A-Darter",
+  "Al Tariq": "2x Umbani or Al Tariq",
+  "CRV7": "each Hawk 200 dropping Mk 82 unguided bombs in the first sortie and firing CRV7 rockets [https://en.wikipedia.org/wiki/BAE_Hawk_200]",
+  "Mk 82": "each Hawk 200 dropping Mk 82 unguided bombs in the first sortie and firing CRV7 rockets [https://en.wikipedia.org/wiki/BAE_Hawk_200]",
+  "R-60": "armed with Soviet Molniya R-60/AA-8",
+  "SAAW": "Smart Anti-Airfield Weapon",
+  "SNEB 68 mm": "Matra Type 155 SNEB rocket pods",
+  "Umbani": "2x Umbani or Al Tariq"
+ },
+ "BAE Sea Harrier": {
+  "ADEN 30 mm": "2× 30 mm (1.18 in) ADEN cannon pods",
+  "AIM-120 AMRAAM": "carried the AIM-120 AMRAAM missile",
+  "AIM-9 Sidewinder": "AIM-9L Sidewinder missiles",
+  "ALARM": "ALARM anti-radiation missile (ARM)",
+  "BL755": "Destroyed at Goose Green by Lieutenant Commander Frederiksen, Lieutenant Hale and Lieutenant McHarg using cluster bombs (BL755), 1 May 1982. [https://en.wikipedia.org/wiki/800_Naval_Air_Squadron]",
+  "Martel AS-37": "***Martel missile ARM",
+  "SNEB 68 mm": "18 SNEB 68 mm rockets each",
+  "Sea Eagle": "fitted with the Sea Eagle anti-ship missile",
+  "WE.177": "**WE.177A"
+ },
+ "BAE Systems Nimrod MRA4": {
+  "Sting Ray": "The Nimrod MRA4 has successfully released the Sting Ray torpedo for the first time. [https://www.defencetalk.com/nimrod-mra4-releases-sting-ray-for-first-time-12262/]"
+ },
+ "Bayraktar Akıncı": {
+  "EREN": "using a Roketsan EREN air-to-air missile",
+  "HGK": "HGK-82 (Mark 82 bomb",
+  "KGK-82": "KGK-82 (Mark 82 bomb",
+  "LGK-82": "LGK-82 (Mark 82 bomb",
+  "MAM-L": "22 Nisan 2021 : MAM-T, MAM-L ve MAM-C mühimmatları ile hedefleri isabetli bir şekilde vurmuştur. [https://tr.wikipedia.org/wiki/Bayraktar_Ak%C4%B1nc%C4%B1]",
+  "NEB": "equipped with the NEB bunker buster bomb",
+  "Teber": "Teber-81 (Mark 81 bomb"
+ },
+ "Bayraktar Kızılelma": {
+  "Gökdoğan": "launching a Gökdoğan missile"
+ },
+ "Bayraktar TB2": {
+  "Bozok": "BOZOK laser-guided bombs were tested",
+  "Cirit": "Roketsan Cirit (70 mm Missile System)",
+  "KAYI-30": "KAYI-30] laser-guided miniature bomb",
+  "Kemankeş 1": "Kemankeş 1] Mini Intelligent Cruise Missile",
+  "MAM-C": "MAM-C and MAM-L laser-guided smart bombs",
+  "MAM-L": "MAM-C and MAM-L laser-guided smart bombs",
+  "TOGAN": "GPS/INS guided 81 mm mortars",
+  "UMTAS": "L-UMTAS (Long Range Anti tank Missile System)"
+ },
+ "Bayraktar TB3": {
+  "Bozok": "TUBITAK-SAGE BOZOK Laser Guided Rockets",
+  "Cirit": "Roketsan Cirit (70 mm Missile System)",
+  "IHA-122": "Roketsan IHA-122. A supersonic missile",
+  "KUZGUN": "TUBITAK-SAGE KUZGUN Modular joint ammunition",
+  "Kemankeş 1": "KEMANKEŞ 1",
+  "MAM-C": "MAM: MAM-C, MAM-L and MAM-T",
+  "MAM-L": "MAM: MAM-C, MAM-L and MAM-T",
+  "MAM-T": "MAM: MAM-C, MAM-L and MAM-T",
+  "TOGAN": "TOGAN] Air-to-surface launched 81 mm mortar munition",
+  "UMTAS": "L-UMTAS (Long Range Anti tank Missile System)"
+ },
+ "Beriev A-50": {
+  "GSh-23": "2 x 23 mm GSh-23 autocannons"
+ },
+ "Beriev Be-12 Chaïka": {
+  "AT-1": "Торпеда АТ-1 … в 1962 г. она поступила на вооружение морской авиации (средства поражения Бе-12). [http://www.airwar.ru/enc/sea/be12.html]",
+  "Grenades sous-marines": "including bombs, depth charges and torpedoes",
+  "SK-1": "SK-1 nuclear depth charge tests"
+ },
+ "Beriev Be-6": {
+  "Berezin UB 12,7 mm": "six 12.7mm UBT machine guns",
+  "Mines navales": "** 8 mines",
+  "NR-23": "Nudelman-Rikhter NR-23 autocannon"
+ },
+ "Blackburn Buccaneer": {
+  "1000 lb GP": "capable of mounting 1000 lb bombs",
+  "AIM-9 Sidewinder": "2 × AIM-9 Sidewinders for self-defence",
+  "AS-30": "tirent des AS-30",
+  "BL755": "Carriage on the Hawker Siddeley Harrier GR.3, SEPECAT Jaguar GR.1, Blackburn Buccaneer S.2. [https://en.wikipedia.org/wiki/BL755]",
+  "GBU-16 Paveway II": "1,000lb laser guided bomb (Paveway) larguée par un Buccaneer. [https://theaviationist.com/2021/02/03/30-years-ago-raf-buccaneer-bombers-carried-out-their-first-mission-in-the-gulf-war/]",
+  "Martel AJ-168": "3x AJ-168 TV Martel",
+  "Martel AS-37": "4× AS-37 Martel missiles",
+  "Raptor": "à la bombe planante Raptor",
+  "Red Beard": "either the Red Beard or WE.177",
+  "SNEB 68 mm": "18 × SNEB 68-mm rockets each",
+  "Sea Eagle": "4 × Sea Eagle missile",
+  "WE.177": "WE.177 tactical nuclear bombs"
+ },
+ "Boeing X-45": {
+  "GBU-39 SDB": "The weapon release used an inert (non-explosive), unguided 250-pound Small Smart Bomb. [https://www.spacewar.com/reports/X45A_UACV_Demonstrator_Drops_Inert_Bomb_.html]"
+ },
+ "Boeing YAL-1": {
+  "Laser chimique oxygène-iode (COIL)": "1 × COIL (Chemical oxygen iodine laser)"
+ },
+ "Boulton Paul Balliol": {
+  "Mitrailleuse 7,7 mm": "0.303 in (7.7 mm) Browning machine gun",
+  "RP-3": "four × \"60-lb\" rockets"
+ },
+ "Breguet Alizé": {
+  "AS.12": "AS.12 wire-guided antiship missiles",
+  "Grenades sous-marines": "a homing torpedo or depth charges",
+  "Mk 46": "1 torpille L4, Mk.44, puis Mk.46 [https://fr.wikipedia.org/wiki/Breguet_Br.1050_Aliz%C3%A9]",
+  "SNEB 68 mm": "68 mm (2.68 in) rocket pods"
+ },
+ "Breguet Atlantique": {
+  "AM39 Exocet": "two AM.39 Exocet anti-ship missiles",
+  "GBU-12 Paveway II": "dropped a GBU-12",
+  "Grenades sous-marines": "or 12 depth charges",
+  "Mines navales": "torpedoes, depth charges, mines",
+  "Mk 46": "such as Mk 46 Torpedo"
+ },
+ "Britten-Norman Defender": {
+  "Mitrailleuse 7,62 mm": "7.62-mm (0.3-inch) machine-gun pods"
+ },
+ "C-123 Provider": {
+  "CBU-68/B": "An armament system designed to carry BLU-3/B or BLU-26/B bomblets, or CBU-68/B cluster bombs (NC/AC-123K, déployés en opérations). [https://en.wikipedia.org/wiki/Fairchild_C-123_Provider]"
+ },
+ "C-130 Hercules": {
+  "AGM-158 JASSM": "launching 12 JASSM-ERs",
+  "BLU-82": "BLU-82 \"Daisy Cutter\" bombs",
+  "GBU-43/B MOAB": "GBU-43/B Massive Ordnance Air Blast",
+  "M-121": "dropped a pair of M-121 10,000 lb bombs"
+ },
+ "CAC CA-27 Sabre": {
+  "1000 lb GP": "2 x 1,000 lb bombs",
+  "ADEN 30 mm": "2× 30 mm ADEN cannons",
+  "AIM-9 Sidewinder": "2× AIM-9 Sidewinder",
+  "SURA 80 mm": "24× Hispano SURA R80 80mm rockets"
+ },
+ "CAIG Wing Loong": {
+  "AKD-10": "***AKD-10",
+  "BRM-1": "***BRM1",
+  "FT-10": "***FT-10",
+  "FT-7": "***FT-7 ***GB7",
+  "FT-9": "***FT-9 ***FT-7",
+  "GB-4": "***GB4 **Missiles",
+  "GB-7": "***GB7 ***GB4"
+ },
+ "CASA 2.111": {
+  "Bombe lisse 250 kg": "8 x 250 kg",
+  "Breda-SAFAT 12,7 mm": "1 x 12.7mm Breda SAFAT",
+  "MG 15 7,92 mm": "2 x 7.92mm MG-15"
+ },
+ "CASA C-101 Aviojet": {
+  "AGM-65 Maverick": "2x AGM-65 Maverick",
+  "Bombe lisse 250 kg": "capable of carrying a 2,250kg payload, including LAU-10, BR-250 and BR-125 bombs [https://www.airforce-technology.com/projects/aviojet/]",
+  "DEFA 553": "four 19in x 2.75in rocket launchers and a 30mm DEFA553 cannon with 130 rounds [https://www.airforce-technology.com/projects/aviojet/]",
+  "M3 Browning 12,7 mm": "2 × 12.7 mm M3 machine guns",
+  "Shafrir 2": "Rafael Shafrir (A-36 \"Toqui\") air-to-air missiles"
+ },
+ "CASA/IPTN CN-235": {
+  "AGM-114 Hellfire": "to carry AGM-114 Hellfire missiles",
+  "AM39 Exocet": "carry AM-39 Exocet missiles or Mk.46 torpedoes",
+  "Canon de 30 mm": "side-mounted 30 mm cannon",
+  "Mk 46": "AM-39 Exocet missiles or Mk.46 torpedoes",
+  "Roquettes 70 mm": "Hellfire missiles and 70 mm rockets"
+ },
+ "CASC CH-4 Rainbow": {
+  "AKD-10": "AKD-10 air-to-surface anti-tank missile",
+  "AR-1": "air-sol **AR-1**",
+  "AR-2": "AR-2 missile (20 kg",
+  "BRM-1": "BRM-1 90mm guided rocket",
+  "FT-10": "FT-10/25 25 kg bomb",
+  "FT-7": "FT-7 130 kg glide bombs",
+  "FT-9": "FT-9/50 50 kg bomb",
+  "GB-4": "GB-4/100 PGM",
+  "GB-7": "GB-7/50 50 kg precision-guided munition"
+ },
+ "CASC CH-5 Rainbow": {
+  "AR-1": "comme le **AR-1** à guidage laser"
+ },
+ "Canadair CP-107 Argus": {
+  "Grenade Mk 54": "350 lb Mark 54 depth bombs",
+  "Mk 46": "**Mark 30, Mark 43 mod 0, Mark 44 and Mark 46 torpedoes.",
+  "Torpille Mk 30": "**Mark 30, Mark 43 mod 0, Mark 44 and Mark 46 torpedoes.",
+  "Torpille Mk 43": "**Mark 30, Mark 43 mod 0, Mark 44 and Mark 46 torpedoes.",
+  "Torpille Mk 44": "**Mark 30, Mark 43 mod 0, Mark 44 and Mark 46 torpedoes."
+ },
+ "Canadair Sabre": {
+  "1000 lb GP": "2 1000 lb bombs plus 2 drop tanks",
+  "AIM-9 Sidewinder": "2 x infrared AIM-9B Sidewinders",
+  "Bombes au napalm": "napalm bomb canisters",
+  "HVAR 127 mm": "16 5 in HVAR rockets",
+  "M3 Browning 12,7 mm": "6 x 0.50 in M3 Browning machine guns",
+  "SNEB 68 mm": "18 SNEB 68 mm rockets per pod"
+ },
+ "Cavalier Mustang": {
+  "Mitrailleuse 12,7 mm": "6 0.50 cal (12.7 mm) machine guns"
+ },
+ "Cessna AC-208 Combat Caravan": {
+  "AGM-114 Hellfire": "armed with Hellfire missiles"
+ },
+ "Cessna O-2 Skymaster": {
+  "FFAR Mighty Mouse": "LAU-59/A Rocket Launcher",
+  "M134 Minigun": "SUU-11/A Minigun Pod"
+ },
+ "Chengdu FC-1/JF-17": {
+  "C-705": "C-705KD",
+  "C-802A": "C-802AK",
+  "CM-102": "CM-102 — (Anti-radiation missile)",
+  "CM-400AKG": "CM-400AKG",
+  "GBU-10 Paveway II": "***GBU-10",
+  "GBU-12 Paveway II": "***GBU-12",
+  "GBU-16 Paveway II": "***GBU-16",
+  "GSh-23": "1 × 23 mm GSh-23 twin-barrel cannon",
+  "H-2 SOW": "H-2 SOW",
+  "H-4 SOW": "H-4 SOW",
+  "HAFR-1": "HAFR-1",
+  "HAFR-2": "HAFR-2",
+  "LD-10": "LD-10 — (Anti-radiation missile)",
+  "LS-6": "LS PGB LS-6/500",
+  "LT-2": "LT PGB LT-2",
+  "MAR-1": "MAR-1 — (Anti-radiation missile)",
+  "Matra Durandal": "Matra Durandal anti-runway munitions",
+  "Mk 20 Rockeye II": "Mk 20 Rockeye II",
+  "Mk 82": "Mk.82 or GBU-12",
+  "Mk 83": "des bombes Mk 83",
+  "Mk 84": "PK-84 — (General-Purpose Bomb)",
+  "PL-10": "PL-10E — (Infrared Homing",
+  "PL-12": "PL-12AE (SD-10A)",
+  "PL-15": "PL-15/PL-15E",
+  "PL-5": "PL-5EII",
+  "PL-9": "PL-9C Short range",
+  "RPB-1": "RPB-1 — (Anti-runway Bomb)",
+  "Ra'ad-II": "Ra'ad-II",
+  "Taimoor": "Taimoor — (Long range subsonic cruise missile)"
+ },
+ "Chengdu J-10": {
+  "Bombe lisse 250 kg": "Unguided bombs: 250 kg",
+  "Bombe lisse 500 kg": "500 kg (1,102 lbs)",
+  "FT-1": "(FT-1)",
+  "GBU-250": "GB3A, GB250",
+  "GSh-23": "1× Gryazev-Shipunov GSh-23",
+  "KD-88": "***KD-88 standoff land attack missile",
+  "LS-500J": "LS-500J",
+  "LS-6": "(LS-6, GB3, GB2A",
+  "LT-2": "LS-500J, LT-2",
+  "PL-10": "***PL-10 short-range air-to-air missile",
+  "PL-12": "***PL-12 BVR air-to-air missile",
+  "PL-15": "***PL-15 BVR air-to-air missile",
+  "PL-8": "***PL-8 short-range air-to-air missile",
+  "Roquettes 90 mm": "90 mm (3.5 in) unguided rocket pods",
+  "YJ-83": "***YJ-83K anti-ship cruise missile",
+  "YJ-91": "***YJ-91 anti-radiation missile"
+ },
+ "Chengdu J-20": {
+  "PL-10": "** PL-10 short-range AAM",
+  "PL-12": "** PL-12 medium-range AAM",
+  "PL-15": "** PL-15 long-range AAM"
+ },
+ "Chengdu J-7": {
+  "AIM-9 Sidewinder": "Magic R.550, AIM-9",
+  "Bombe lisse 250 kg": "2х 500(250-,100-,50) кг бомбы [http://www.airwar.ru/enc/fighter/j7.html]",
+  "Bombe lisse 50 kg": "|bombs= 50 kg to 500 kg unguided bombs [https://en.wikipedia.org/wiki/Chengdu_J-7]",
+  "Bombe lisse 500 kg": "2х 500(250-,100-,50) кг бомбы [http://www.airwar.ru/enc/fighter/j7.html]",
+  "Matra R550 Magic": "French R.550 Magic missiles",
+  "NR-30": "2× 30 mm Type 30-1 cannon",
+  "PL-2": "underwing PL-2 missiles",
+  "PL-5": "PL-2, PL-5, PL-7",
+  "PL-7": "Chinese PL-7A short-range infrared",
+  "PL-8": "PL-8/Python 3 missiles",
+  "PL-9": "PL-7, PL-8, PL-9",
+  "R-3S": "PL-9, K-13, Magic",
+  "Roquettes 55 mm": "55 mm rocket pod (12 rounds)",
+  "Roquettes 90 mm": "90 mm rocket pod (7 rounds)"
+ },
+ "Convair C-131 Samaritan": {
+  "M134 Minigun": "mitrailleuse rotative SUU-11A"
+ },
+ "Convair Model 48 Charger": {
+  "Mitrailleuse 7,62 mm": "Four 7.62 mm machine guns"
+ },
+ "Dassault MD 315 Flamant": {
+  "AS.11": "light attack with the Nord SS.11 and AS.11 anti-tank missiles",
+  "Mitrailleuse 12,7 mm": "2 × .50 in (12.7 mm) Browning machine guns",
+  "Roquettes 105 mm": "4 x 105 mm rockets",
+  "SNEB 68 mm": "4 x Matra launchers (7 x 68 mm rockets each)"
+ },
+ "EA-18G Growler": {
+  "AGM-88 HARM": "outboard pylon reserved for AGM-88 HARM missiles",
+  "AIM-120 AMRAAM": "carry the AIM-120 AMRAAM missiles for self-protection"
+ },
+ "EA-6B Prowler": {
+  "AGM-45 Shrike": "capability of firing Shrike missiles and AGM-88 HARM",
+  "AGM-88 HARM": "Up to four AGM-88 HARM Anti-radiation missiles"
+ },
+ "Elbit Hermes 450": {
+  "Mikholit": "4 × Spike (missile) or 4 × Mikholit missile",
+  "Spike": "option of carrying four Rafael Spike missiles"
+ },
+ "Embraer EMB 111 Bandeirulha": {
+  "Roquettes 70 mm": "quatro pontos sob as asas para lançadores de foguetes SBAT de 70mm [https://www.sociedademilitar.com.br/2026/10/guerra-malvinas-fab-emprestou-avioes-argentina-1982-fbnc.html]"
+ },
+ "Embraer EMB-312 Tucano": {
+  "Canon de 20 mm": "fitted with 20 mm autocannon gun pods",
+  "HVAR 127 mm": "127 mm HVAR ground rockets",
+  "M3 Browning 12,7 mm": "with a 12.7mm M3P",
+  "Mitrailleuse 7,62 mm": "7,62 mm machine gun (500 rounds)",
+  "Mk 81": "*** Mk 81",
+  "Mk 82": "loaded with four Mk.82 bombs",
+  "Roquettes 37 mm": "SBAT (7x) 37 mm",
+  "Roquettes 70 mm": "SBAT (7x) 70 mm"
+ },
+ "Embraer EMB-314 Super Tucano": {
+  "AGM-65 Maverick": "AGM-65 Maverick",
+  "AIM-9 Sidewinder": "AIM-9L Sidewinder",
+  "APKWS II": "Four pods for the 70 mm (2.75 in) APKWS",
+  "BINC-300": "BINC-300",
+  "BLG-252": "BLG-252 cluster bombs",
+  "Canon de 20 mm": "One 20 mm (0.79 in) M20A1 cannon below the fuselage",
+  "Cirit": "Roketsan Cirit",
+  "GBU-12 Paveway II": "the Lebanese A-29 can be equipped with MK82 and MK81 bombs; (…) laser-guided bombs: GBU-12 and GBU-58 [https://www.defensenews.com/?p=36098]",
+  "GBU-58 Paveway II": "deployed a GBU-58 Paveway II 250 lb",
+  "Griffin LGB": "Griffin – IAI laser guidance kit",
+  "Lizard": "Lizard – Elbit laser guidance kit",
+  "M117": "*** M117",
+  "M3 Browning 12,7 mm": "with 200 rounds per M3",
+  "MAA-1 Piranha": "MAA-1 Piranha air-to-air missiles",
+  "Mk 81": "Ten Mk 81",
+  "Mk 82": "computer-guided Mk 82 bombs",
+  "Python 3": "Python 3",
+  "Python 4": "Python 4",
+  "Roquettes 70 mm": "Four pods 70 mm (2.75 in) LM-70/19(SBAT-70)"
+ },
+ "Embraer EMB-326 Xavante": {
+  "AS.12": "2x Nord AS.12 missiles"
+ },
+ "English Electric Canberra": {
+  "1000 lb GP": "6 × 1,000 lb (454 kg) bombs",
+  "500 lb GP": "9 × 500 lb (227 kg) bombs",
+  "AS-30": "2 × AS-30 air-to-surface missiles",
+  "B28": "B28 (Mod 2, 70 kiloton yield)",
+  "B43": "B57 and B43",
+  "B57": "B57 and B43",
+  "Bombe nucléaire Mk 7": "including the Mk 7, B28",
+  "Hispano Mk V 20 mm": "4 × 20 mm Hispano Mk.V cannon",
+  "Mitrailleuse 7,62 mm": "2 × 0.30 in (7.62 mm) machine gun pods",
+  "Red Beard": "plus the Red Beard",
+  "Roquettes 51 mm": "37 2-inch (51 mm) rockets",
+  "SNEB 68 mm": "Matra rocket pods with 18 SNEB 68 mm rockets",
+  "WE.177": "WE.177A (Mod A, 10 kiloton yield)"
+ },
+ "English Electric Lightning": {
+  "1000 lb GP": "Lightnings of No 6 Squadron RSAF carrying out ground-attack missions using rockets and bombs [https://en.wikipedia.org/wiki/English_Electric_Lightning]",
+  "ADEN 30 mm": "2× 30 mm ADEN cannon",
+  "Firestreak": "2× de Havilland Firestreak",
+  "Red Top": "2 × Red Top (missile) on fuselage",
+  "SNEB 68 mm": "two 1000 lb bombs or four SNEB rocket pods each carrying eighteen 68 mm rockets [https://en.wikipedia.org/wiki/English_Electric_Lightning]"
+ },
+ "Eurofighter Typhoon Allemand": {
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
+  "GBU-16 Paveway II": "German aircraft can carry four GBU-48 1000 lb bombs. [https://en.wikipedia.org/wiki/Eurofighter_Typhoon]",
+  "IRIS-T": "IRIS-T",
+  "Mauser BK-27": "Der Eurofighter ist mit der einläufigen gasbetriebenen Fünfkammerrevolverkanone Mauser BK-27 im Kaliber 27 × 145 mm ausgestattet. [https://de.wikipedia.org/wiki/Eurofighter_Typhoon]",
+  "Meteor": "MBDA Meteor"
+ },
+ "Eurofighter Typhoon Anglais": {
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
+  "ASRAAM": "AIM-132 ASRAAM",
+  "Brimstone": "Brimstone",
+  "GBU-12 Paveway II": "the Tranche 1 version had used the GBU-12 Paveway II in combat over Libya [https://en.wikipedia.org/wiki/Eurofighter_Typhoon]",
+  "GBU-16 Paveway II": "The Typhoon dropped four Enhanced Paveway II bombs, the first time it has done that operationally. [https://www.gov.uk/government/news/raf-destroys-military-vehicle-depot-in-libya]",
+  "Mauser BK-27": "Mauser BK-27 autocannon (27mm): Germany, Spain, Italy, UK, Austria, Saudi Arabia, Oman [https://en.wikipedia.org/wiki/Eurofighter_Typhoon]",
+  "Meteor": "MBDA Meteor",
+  "Paveway IV": "500-lb Paveway IV",
+  "Storm Shadow": "Storm Shadow/Scalp EG"
+ },
+ "Eurofighter Typhoon Italien": {
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
+  "GBU-16 Paveway II": "4 × EGBU-16/Paveway-IV",
+  "IRIS-T": "IRIS-T",
+  "Mauser BK-27": "Mauser BK-27 autocannon (27mm): Germany, Spain, Italy, UK, Austria, Saudi Arabia, Oman [https://en.wikipedia.org/wiki/Eurofighter_Typhoon]",
+  "Meteor": "MBDA Meteor",
+  "Storm Shadow": "Storm Shadow/Scalp EG"
+ },
+ "F-100 Super Sabre": {
+  "AGM-12 Bullpup": "2× AGM-12 Bullpup",
+  "AGM-45 Shrike": "All Wild Weasel F-100Fs were eventually modified to fire the AGM-45 Shrike anti-radiation missile. [https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre]",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "B28": "Mark 7, Mk 28, Mk 38, or Mk 43",
+  "B43": "Mk 38, or Mk 43 nuclear bombs",
+  "Bombe nucléaire Mk 7": "Conventional bombs or Mark 7",
+  "Bombes au napalm": "30 million pounds of bombs and over 10 million pounds of napalm against their enemy. [https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre]",
+  "FFAR Mighty Mouse": "LAU-3/A 2.75\" (70 mm) unguided rocket dispenser",
+  "M39": "M39A1 revolver cannon",
+  "Mk 82": "4 × Mark 82 LDGP (241 kg / 500-lb-Freifallbombe) [https://de.wikipedia.org/wiki/North_American_F-100]",
+  "Zuni 127 mm": "4 × LAU-10/A für je 4 × ungelenkte Zuni-Luft-Boden-Raketen; Kaliber 127 mm [https://de.wikipedia.org/wiki/North_American_F-100]"
+ },
+ "F-101 Voodoo": {
+  "AIM-4 Falcon": "held its four AIM-4 Falcon missiles",
+  "AIR-2 Genie": "two AIR-2 Genie rockets",
+  "B28": "designed to carry a Mk 28 nuclear bomb",
+  "B43": "Other operational nuclear payloads included the Mk 7, Mk 43, and Mk 57 weapons. [https://en.wikipedia.org/wiki/McDonnell_F-101_Voodoo]",
+  "B57": "Other operational nuclear payloads included the Mk 7, Mk 43, and Mk 57 weapons. [https://en.wikipedia.org/wiki/McDonnell_F-101_Voodoo]",
+  "Bombe nucléaire Mk 7": "Other operational nuclear payloads included the Mk 7, Mk 43, and Mk 57 weapons. [https://en.wikipedia.org/wiki/McDonnell_F-101_Voodoo]",
+  "M39": "four 20 mm M39 cannon"
+ },
+ "F-102 Delta Dagger": {
+  "AIM-26 Falcon": "1 × AIM-26 Falcon with conventional or nuclear warhead",
+  "AIM-4 Falcon": "6 × AIM-4 Falcon air-to-air missiles",
+  "FFAR Mighty Mouse": "24 × 2.75 in (70 mm) FFAR"
+ },
+ "F-104 Starfighter": {
+  "AIM-9 Sidewinder": "4 × AIM-9 Sidewinder",
+  "B28": "the ability to carry one Mk 28 or Mk 43 nuclear weapon on the centerline pylon [https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter]",
+  "B43": "the ability to carry one Mk 28 or Mk 43 nuclear weapon on the centerline pylon [https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter]",
+  "Bombes au napalm": "BLU-1 napalm tanks [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]",
+  "FFAR Mighty Mouse": "LAU-3 rocket pods [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]",
+  "M117": "M117 750-pounds (340 kg) bombs [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]",
+  "M61 Vulcan": "M61A1 Vulcan",
+  "Mk 82": "Mark 82 500-pound (230 kg) bombs [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]"
+ },
+ "F-104 Starfighter Allemand": {
+  "AIM-9 Sidewinder": "4 × AIM-9 Sidewinder",
+  "AS.34 Kormoran": "Kormoran 1 on a German Navy F-104G in 1984 [https://en.wikipedia.org/wiki/AS.34_Kormoran]",
+  "B43": "West German F-104G with a ZELL-Verfahren rocket booster and a B-43 nuclear bomb at Gatow, Germany. [https://en.wikipedia.org/wiki/B43_nuclear_bomb]",
+  "B61": "Die Bomben stammten zunächst vom Typ B43, später vom Typ B61. [https://de.wikipedia.org/wiki/Nukleare_Teilhabe]",
+  "M61 Vulcan": "M61A1 Vulcan",
+  "Mk 82": "5 × Mark 82 LDGP (227-kg-/500-lb-Freifallbombe) [https://de.wikipedia.org/wiki/Lockheed_F-104]",
+  "SNEB 68 mm": "Matra F4 (Matra 155) für je 18 × ungelenkte SNEB-Luft-Boden-Raketen, Kaliber 68 mm [https://de.wikipedia.org/wiki/Lockheed_F-104]"
+ },
+ "F-104S Starfighter Italien": {
+  "500 lb GP": "could carry up to seven 227 kg or 340 kg bombs [https://en.wikipedia.org/wiki/Aeritalia_F-104S_Starfighter]",
+  "AIM-7 Sparrow": "AIM-7 Sparrow III radar-guided missiles",
+  "AIM-9 Sidewinder": "4x AIM-9L Sidewinder",
+  "Aspide": "missile **Aspide**",
+  "Bombes au napalm": "a variety of bombs or napalm [https://en.wikipedia.org/wiki/Aeritalia_F-104S_Starfighter]",
+  "M61 Vulcan": "M61A1 Vulcan autocannon"
+ },
+ "F-105 Thunderchief": {
+  "1000 lb GP": "up to five 1,000-lb bombs [https://aerospaceweb.org/aircraft/bomber/f105]",
+  "AGM-12 Bullpup": "AGM-12 Bullpup air-to-surface missiles",
+  "AGM-45 Shrike": "AGM-45 Shrike anti-radiation missiles",
+  "AGM-78 Standard ARM": "Thirty aircraft were fitted with pylons to carry the AGM-78 Standard anti-radiation missile. [https://en.wikipedia.org/wiki/Republic_F-105_Thunderchief]",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missiles",
+  "B28": "Nuclear weapons B28, B43",
+  "B43": "Nuclear weapons B28, B43",
+  "B57": "stored internally and B57, B61",
+  "B61": "stored internally and B57, B61",
+  "CBU-24": "including CBU-24",
+  "FFAR Mighty Mouse": "rocket pods with 7 × FFARs each",
+  "M117": "M117 and Mark 80 series",
+  "M118": "M118 demolition bombs",
+  "M61 Vulcan": "M61A1 Vulcan",
+  "Mk 82": "carrying 500-lb. Mark 82 bombs [https://theaviationist.com/2026/09/20/treetop-thunderchiefs/]"
+ },
+ "F-106 Delta Dart": {
+  "AIM-4 Falcon": "2 × AIM-4F Falcon",
+  "AIR-2 Genie": "1 × AIR-2A Genie nuclear-armed rocket",
+  "M61 Vulcan": "M61A1 Vulcan 6-barreled rotary cannon"
+ },
+ "F-111 Aardvark": {
+  "AGM-130": "AGM-130 stand-off bomb",
+  "AGM-69 SRAM": "AGM-69 SRAM thermonuclear",
+  "AIM-9 Sidewinder": "AIM-9 short range infrared air-to-air missile",
+  "B43": "B61 or B43 nuclear bombs",
+  "B61": "B61 or B43 nuclear bombs",
+  "BLU-109": "BLU-109 (2,000 lb/907 kg) hardened penetration bomb",
+  "CBU-87": "using 500- and 2,000-pound conventional bombs, and CBU-87/89 cluster bombs [https://www.defensemedianetwork.com/stories/gulf-war-the-20th-fighter-wing-in-operation-desert-storm/]",
+  "GBU-10 Paveway II": "2,000 lb (907 kg) GBU-10",
+  "GBU-12 Paveway II": "500 lb (227 kg) GBU-12",
+  "GBU-15": "GBU-15 electro-optical bomb",
+  "GBU-28": "GBU-28 penetration bomb",
+  "M117": "Mk 117 (750 lb/340 kg)",
+  "M61 Vulcan": "M61A1 Vulcan",
+  "Matra Durandal": "BLU-107 Durandal runway-cratering bomb",
+  "Mk 82": "Mk 82 (500 lb/227 kg)",
+  "Mk 83": "Mk 83 (1,000 lb/454 kg)",
+  "Mk 84": "Mk 84 (2,000 lb/907 kg)"
+ },
+ "F-111B": {
+  "AIM-54 Phoenix": "6 × AIM-54 Phoenix long range air-air missiles"
+ },
+ "F-117 Nighthawk": {
+  "B57": "including the B57 and B61",
+  "B61": "B61 nuclear bomb",
+  "BLU-109": "two BLU-109 penetration bombs",
+  "GBU-10 Paveway II": "GBU-10 Paveway II laser-guided bomb",
+  "GBU-12 Paveway II": "GBU-12 Paveway II laser-guided bomb",
+  "GBU-27 Paveway III": "GBU-27 Paveway III laser-guided bomb",
+  "GBU-31 JDAM": "GBU-31 JDAM INS/GPS guided munition"
+ },
+ "F-14 Tomcat": {
+  "AIM-54 Phoenix": "AIM-54 Phoenix",
+  "AIM-7 Sparrow": "AIM-7 Sparrow",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
+  "GBU-10 Paveway II": "followed by the GBU-12, GBU-16 and GBU-10 Paveway II laser-guided bombs. [https://theaviationist.com/2020/12/26/how-the-f-14-tomcat-evolved-and-became-the-bombcat/]",
+  "GBU-12 Paveway II": "followed by the GBU-12, GBU-16 and GBU-10 Paveway II laser-guided bombs. [https://theaviationist.com/2020/12/26/how-the-f-14-tomcat-evolved-and-became-the-bombcat/]",
+  "GBU-16 Paveway II": "followed by the GBU-12, GBU-16 and GBU-10 Paveway II laser-guided bombs. [https://theaviationist.com/2020/12/26/how-the-f-14-tomcat-evolved-and-became-the-bombcat/]",
+  "GBU-24 Paveway III": "4 GBU-24 MK-84 LGB [https://man.fas.org/dod-101/sys/ac/f-14.htm]",
+  "GBU-31 JDAM": "The GBU-31 became also one of the principal weapons employed by the Tomcat in Iraq in 2003 [https://theaviationist.com/2020/12/26/how-the-f-14-tomcat-evolved-and-became-the-bombcat/]",
+  "GBU-38 JDAM": "The LANTIRN/ROVER-equipped Tomcat were armed with a GBU-12 and a GBU-38 [https://theaviationist.com/2020/12/26/how-the-f-14-tomcat-evolved-and-became-the-bombcat/]",
+  "M61 Vulcan": "internal 20 mm M61 Vulcan rotary cannon",
+  "Mk 20 Rockeye II": "Mk 20 Rockeye II cluster munition",
+  "Mk 84": "support MK-80 - MK-84 GBUs",
+  "Zuni 127 mm": "7x LAU-10 rocket pods"
+ },
+ "F-15 Eagle": {
+  "AIM-120 AMRAAM": "8× AIM-120 AMRAAM",
+  "AIM-7 Sparrow": "4× AIM-7 Sparrow",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "GBU-15": "six F-15Ds attacking PLO Headquarters in Tunis with one GBU-15 guided bomb per aircraft [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle]",
+  "JDAM": "including JDAM GPS-guided bombs and Popeye missile. [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle]",
+  "M61 Vulcan": "M61A1 Vulcan",
+  "Mk 82": "two F-15Cs restriking the ruins with six Mk-82 unguided [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle]",
+  "Popeye": "including JDAM GPS-guided bombs and Popeye missile. [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle]",
+  "Python 3": "Python 3 missile under the wing of an Israeli F-15 Eagle. [https://en.wikipedia.org/wiki/Python_(missile)]",
+  "Python 4": "A Python 4 missile under the wing of F-15D Baz [https://en.wikipedia.org/wiki/Python_(missile)]"
+ },
+ "F-15E Strike Eagle": {
+  "AGM-130": "2x AGM-130",
+  "AGM-154 JSOW": "AGM-154 JSOW",
+  "AGM-158 JASSM": "AGM-158 JASSM",
+  "AGM-65 Maverick": "6× AGM-65 Maverick",
+  "AGM-84H/K SLAM-ER": "2× AGM-84H/K SLAM-ER",
+  "AIM-120 AMRAAM": "8× AIM-120 AMRAAM",
+  "AIM-7 Sparrow": "4× AIM-7 Sparrow",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "APKWS II": "(21) APKWS under each wing",
+  "B61": "able to carry up to five B61 Mod 12",
+  "CBU-105": "CBU-97 or CBU-105",
+  "CBU-107": "CBU-107 Passive Attack Weapon",
+  "CBU-87": "CBU-87 or CBU-103",
+  "CBU-89": "CBU-89 or CBU-104",
+  "CBU-97": "CBU-97 or CBU-105",
+  "GBU-10 Paveway II": "GBU-10 Paveway II",
+  "GBU-12 Paveway II": "GBU-12 Paveway II",
+  "GBU-15": "GBU-15",
+  "GBU-24 Paveway III": "GBU-24 Paveway III",
+  "GBU-27 Paveway III": "GBU-27 Paveway III",
+  "GBU-28": "GBU-28 (Bunker buster)",
+  "GBU-31 JDAM": "GBU-31 or GBU-38",
+  "GBU-38 JDAM": "GBU-31 or GBU-38",
+  "GBU-39 SDB": "GBU-39 Small Diameter Bomb",
+  "GBU-54 Laser JDAM": "GBU-54 Laser JDAM",
+  "IRIS-T": "IRIS-T (S variant of the Saudi Air Force)",
+  "M61 Vulcan": "M61A1 20 mm cannon",
+  "Matra Durandal": "BLU-107 Durandal",
+  "Mk 82": "Mark 82 bomb",
+  "Mk 84": "Mark 84 bomb"
+ },
+ "F-15EX Eagle II": {
+  "AGM-154 JSOW": "AGM-154 JSOW",
+  "AGM-158 JASSM": "AGM-158 JASSM",
+  "AGM-65 Maverick": "AGM-65 Maverick",
+  "AGM-88 HARM": "The AGM-88 HARM can also be carried",
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
+  "B61": "B61 nuclear bomb",
+  "CBU-105": "CBU-97 or CBU-105 SFW",
+  "CBU-107": "CBU-107 Passive Attack Weapon",
+  "CBU-87": "CBU-87 or CBU-103 CEM",
+  "CBU-89": "CBU-89 or CBU-104 GATOR",
+  "CBU-97": "CBU-97 or CBU-105 SFW",
+  "GBU-10 Paveway II": "(GBU-10, GBU-12, GBU-24, GBU-27)",
+  "GBU-12 Paveway II": "(GBU-10, GBU-12, GBU-24, GBU-27)",
+  "GBU-24 Paveway III": "(GBU-10, GBU-12, GBU-24, GBU-27)",
+  "GBU-27 Paveway III": "(GBU-10, GBU-12, GBU-24, GBU-27)",
+  "GBU-28": "GBU-28",
+  "GBU-31 JDAM": "GBU-31 or GBU-38 JDAM",
+  "GBU-38 JDAM": "GBU-31 or GBU-38 JDAM",
+  "GBU-39 SDB": "GBU-39 SDB",
+  "GBU-53/B StormBreaker": "GBU-53/B StormBreaker",
+  "GBU-54 Laser JDAM": "GBU-54 LJDAM",
+  "M61 Vulcan": "One internally mounted M61A1 20 mm six-barrel cannon (500 rd) [https://www.airandspaceforces.com/weapons-platforms/f-15ex]",
+  "Mk 82": "Mark 82 bomb",
+  "Mk 84": "Mark 84 bomb"
+ },
+ "F-15I Ra'am": {
+  "AIM-120 AMRAAM": "8× AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "GBU-31 JDAM": "GBU-31 or GBU-38",
+  "GBU-39 SDB": "petites bombes GBU-39",
+  "M61 Vulcan": "M61A1 20 mm cannon",
+  "Mk 84": "Mark 84 bomb",
+  "Popeye": "Popeye missiles were carried on F-15s [https://en.wikipedia.org/wiki/Popeye_(missile)]",
+  "Python 5": "the Python 4/5 air-to-air missiles [https://www.19fortyfive.com/2026/01/f-15i-raam-the-custom-american-fighter-jet-only-israel-can-fly/]",
+  "Spice": "bombes guidées **SPICE 1000**"
+ },
+ "F-16 Fighting Falcon": {
+  "AGM-119 Penguin": "4 × AGM-119 Penguin",
+  "AGM-154 JSOW": "AGM-154 Joint Standoff Weapon",
+  "AGM-158 JASSM": "AGM-158 JASSM",
+  "AGM-65 Maverick": "6 × AGM-65 Maverick",
+  "AGM-84 Harpoon": "2 × AGM-84 Harpoon",
+  "AGM-88 HARM": "2 × AGM-88 HARM",
+  "AIM-120 AMRAAM": "6 × AIM-120 AMRAAM",
+  "AIM-7 Sparrow": "2 × AIM-7 Sparrow",
+  "AIM-9 Sidewinder": "6 × AIM-9 Sidewinder",
+  "APKWS II": "Hydra 70 mm/APKWS rockets",
+  "B61": "B61 nuclear bomb",
+  "B83": "B83 nuclear bomb",
+  "CBU-87": "8 × CBU-87",
+  "CBU-89": "8 × CBU-89 Gator mine",
+  "CBU-97": "8 × CBU-97",
+  "CRV7": "19 × CRV7 70 mm rockets",
+  "GBU-10 Paveway II": "4 × GBU-10 Paveway II",
+  "GBU-12 Paveway II": "6 × GBU-12 Paveway II",
+  "GBU-24 Paveway III": "4 × GBU-24 Paveway III",
+  "GBU-27 Paveway III": "4 × GBU-27 Paveway III",
+  "GBU-39 SDB": "8 × GBU-39",
+  "Hydra 70": "Hydra 70 mm/APKWS rockets",
+  "IRIS-T": "6 × IRIS-T",
+  "JDAM": "Joint Direct Attack Munition (JDAM) series",
+  "M61 Vulcan": "M61A1 Vulcan",
+  "Mk 82": "12 × Mark 82",
+  "Mk 83": "8 × Mark 83",
+  "Mk 84": "4 × Mark 84",
+  "Python 4": "6 × Python-4",
+  "Python 5": "6 × Python-5",
+  "Zuni 127 mm": "4 × Zuni 127 mm rockets"
+ },
+ "F-16I Sufa": {
+  "AGM-65 Maverick": "6 × AGM-65 Maverick",
+  "AIM-120 AMRAAM": "6 × AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "6 × AIM-9 Sidewinder",
+  "Delilah": "stand-off loitering munitions [https://nationalsecurityjournal.org/storm-fighter-israels-f-16i-sufa-is-totally-custom-and-totally-not-flying-for-america/]",
+  "Derby": "Derby and AMRAAM cover BVR [https://nationalsecurityjournal.org/storm-fighter-israels-f-16i-sufa-is-totally-custom-and-totally-not-flying-for-america/]",
+  "GBU-12 Paveway II": "6 × GBU-12 Paveway II",
+  "GBU-31 JDAM": "bombes guidées GBU-31 et GBU-38",
+  "GBU-38 JDAM": "bombes guidées GBU-31 et GBU-38",
+  "GBU-39 SDB": "armés de bombes GBU-39",
+  "M61 Vulcan": "M61A1 Vulcan",
+  "Popeye": "the heavy battering ram for select targets [https://nationalsecurityjournal.org/storm-fighter-israels-f-16i-sufa-is-totally-custom-and-totally-not-flying-for-america/]",
+  "Python 5": "missile **Python 5** de Rafael",
+  "Rampage": "four RAMPAGE stand-off missiles [https://armyrecognition.com/news/aerospace-news/2026/israel-reveals-f-16i-jet-carrying-four-rampage-missiles-in-new-long-range-deep-strike-configuration]",
+  "Spice": "SPICE 1000"
+ },
+ "F-16XL": {
+  "AIM-9 Sidewinder": "two wingtip-mounted [[AIM-9 Sidewinder",
+  "M61 Vulcan": "M61 Vulcan rotary cannon",
+  "Mk 82": "12 Mark 82 500-pound bombs"
+ },
+ "F-20 Tigershark": {
+  "AGM-65 Maverick": "In air-to-ground testing, it fired the AGM-65 Maverick [https://en.wikipedia.org/wiki/Northrop_F-20_Tigershark]",
+  "AIM-7 Sparrow": "in February 1985 the AIM-7 Sparrow [https://en.wikipedia.org/wiki/Northrop_F-20_Tigershark]",
+  "AIM-9 Sidewinder": "the F-20 fired the AIM-9 Sidewinder [https://en.wikipedia.org/wiki/Northrop_F-20_Tigershark]",
+  "M39": "two internal 20 mm M39 cannon in the nose [https://en.wikipedia.org/wiki/Northrop_F-20_Tigershark]",
+  "Mk 82": "F-20 releasing Mk 82 bombs during a flight test [https://aerospaceweb.org/aircraft/fighter/f5/pics08.shtml]"
+ },
+ "F-22 Raptor": {
+  "AIM-120 AMRAAM": "6× AIM-120C/D AMRAAM",
+  "AIM-9 Sidewinder": "2× AIM-9M/X Sidewinder",
+  "GBU-32 JDAM": "2× 1000 lb JDAM",
+  "GBU-39 SDB": "8× 250 lb GBU-39 SDB",
+  "M61 Vulcan": "M61A2 Vulcan rotary cannon"
+ },
+ "F-35 Lightning II": {
+  "AGM-154 JSOW": "AGM-154 JSOW",
+  "AGM-158 JASSM": "AGM-158 JASSM",
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "AIM-9X Sidewinder",
+  "ASRAAM": "AIM-132 ASRAAM",
+  "B61": "B61 mod 12 nuclear bomb",
+  "GAU-22/A 25 mm": "1 × 25 mm GAU-22/A 4-barrel rotary cannon",
+  "GBU-12 Paveway II": "dropped the laser-guided GBU-12 Paveway bombs [https://www.military.com/dodbuzz/2016/03/01/air-force-combat-units-drop-bombs-from-f-35a]",
+  "GBU-31 JDAM": "F-35A (GBU31/32) [https://www.airandspaceforces.com/weapons-platforms/gbu-31-32-38-jdam/]",
+  "GBU-39 SDB": "GBU-39 Small Diameter Bomb",
+  "GBU-53/B StormBreaker": "GBU-53/B StormBreaker"
+ },
+ "F-35 Lightning II Italien": {
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "AIM-9X Sidewinder",
+  "GAU-22/A 25 mm": "1 × 25 mm GAU-22/A 4-barrel rotary cannon",
+  "GBU-12 Paveway II": "the Italian Air Force F-35A and F-35B carried out a simultaneous drop of GBU-12 LGBs [https://theaviationist.com/2021/01/29/italian-f-35a-and-b-carry-out-first-simultaneous-drop-of-gbu-12-laser-guided-bombs/]",
+  "GBU-39 SDB": "GBU-39 Small Diameter Bomb",
+  "JDAM": "Joint Direct Attack Munition"
+ },
+ "F-35B Lightning II Anglais": {
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "AIM-9X Sidewinder",
+  "ASRAAM": "AIM-132 ASRAAM",
+  "GAU-22/A 25 mm": "F-35B and F-35C have the cannon in an external pod",
+  "GBU-39 SDB": "GBU-39 Small Diameter Bomb",
+  "JDAM": "Joint Direct Attack Munition",
+  "Paveway IV": "F-35Bs already carry Paveway IVs externally in \"beast mode.\" [https://theaviationist.com/2025/06/26/british-f-35s-strike-weapons/]"
+ },
+ "F-35I Adir": {
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "AIM-9X Sidewinder",
+  "GAU-22/A 25 mm": "GAU-22/A 4-barrel rotary cannon",
+  "GBU-31 JDAM": "probablement avec deux bombes GBU-31 en soute",
+  "GBU-39 SDB": "GBU-39 Small Diameter Bomb"
+ },
+ "F-4 Phantom II": {
+  "AGM-45 Shrike": "4× AGM-45 Shrike, AGM-88 HARM, AGM-78 Standard ARM [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "AGM-62 Walleye": "4× AGM-62 Walleye [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "AGM-65 Maverick": "leurs premiers missiles Maverick",
+  "AGM-78 Standard ARM": "4× AGM-45 Shrike, AGM-88 HARM, AGM-78 Standard ARM [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "AGM-88 HARM": "4× AGM-45 Shrike, AGM-88 HARM, AGM-78 Standard ARM [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "AIM-4 Falcon": "He ordered his entire fighter wing to rewire the F-4Ds to carry more reliable AIM-9 Sidewinders. [https://en.wikipedia.org/wiki/AIM-4_Falcon]",
+  "AIM-7 Sparrow": "quatre missiles **Sparrow III**",
+  "AIM-9 Sidewinder": "Four AIM-7 Sparrow and four AIM-9M Sidewinder missiles [https://man.fas.org/dod-101/sys/ac/f-4.htm]",
+  "B28": "Nuclear weapons, including the B28EX, B61, B43 and B57 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "B43": "Nuclear weapons, including the B28EX, B61, B43 and B57 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "B57": "Nuclear weapons, including the B28EX, B61, B43 and B57 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "B61": "Nuclear weapons, including the B28EX, B61, B43 and B57 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "CBU-87": "18× CBU-87, CBU-89, CBU-58 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "GBU-10 Paveway II": "5× Mk.84, GBU-10 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "GBU-12 Paveway II": "18× Mk.82, GBU-12 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "GBU-15": "4× GBU-15, GBU-24 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "M61 Vulcan": "incorporated an internal M61 Vulcan",
+  "Mk 20 Rockeye II": "12x MK-20 Rockeye [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "Mk 82": "18× Mk.82, GBU-12 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "Mk 84": "loaded with Mark 84 2000lb bombs on the outboard wing stations [https://www.awm.gov.au/collection/C286821]"
+ },
+ "F-4 Phantom II Allemand": {
+  "AGM-65 Maverick": "Later on, the capability to use the AGM-65 Maverick was added [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]",
+  "AIM-120 AMRAAM": "four AIM-120 AMRAAM missiles under the fuselage [https://aerospaceweb.org/question/planes/q0056a.shtml]",
+  "AIM-9 Sidewinder": "Weapons used on the F-4F included the Mk 82 unguided bomb, BL755 cluster bomb unit and AIM-9 Sidewinders. [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]",
+  "BL755": "Weapons used on the F-4F included the Mk 82 unguided bomb, BL755 cluster bomb unit and AIM-9 Sidewinders. [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]",
+  "M61 Vulcan": "incorporated an internal M61 Vulcan",
+  "Mk 82": "Weapons used on the F-4F included the Mk 82 unguided bomb [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]"
+ },
+ "F-4E Kurnass": {
+  "AGM-45 Shrike": "antiradar AGM-78 et AGM-45",
+  "AGM-65 Maverick": "Israeli Phantoms first used the new AGM-65 Maverick missile [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]",
+  "AGM-78 Standard ARM": "antiradar AGM-78 et AGM-45",
+  "AIM-7 Sparrow": "downed one using an AIM-7 Sparrow [https://warhistory.org/2015/08/28/f-4e-kurnass-sledgehammer-i/]",
+  "AIM-9 Sidewinder": "a single AIM-9 Sidewinder under each inner underwing pylon [https://acig.org/artman/publish/article_363.shtml]",
+  "M61 Vulcan": "incorporated an internal M61 Vulcan",
+  "Mk 82": "two Mk.82s and a single AIM-9 Sidewinder under each inner underwing pylon [https://acig.org/artman/publish/article_363.shtml]",
+  "Popeye": "missile Popeye",
+  "Python 3": "Israeli F-4 Kurnass 2000 carried Python-3 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]"
+ },
+ "F-4EJ Kai": {
+  "AAM-3": "F-4EJ Kai [https://en.wikipedia.org/wiki/AAM-3]",
+  "AIM-7 Sparrow": "launch the AIM-7E/F Sparrow and the AIM-9L/P Sidewinder air-to-air missiles [https://aviationphotodigest.com/f-4-phantoms-of-the-japanese-air-self-defense-force]",
+  "AIM-9 Sidewinder": "launch the AIM-7E/F Sparrow and the AIM-9L/P Sidewinder air-to-air missiles [https://aviationphotodigest.com/f-4-phantoms-of-the-japanese-air-self-defense-force]",
+  "ASM-1": "antinavires **ASM-1** ou ASM-2",
+  "ASM-2": "antinavires **ASM-1** ou ASM-2",
+  "JM61A1": "画像は航空自衛隊のF-4EJのためにライセンス生産された「JM61A1」 [https://ja.wikipedia.org/wiki/F-4_(%E6%88%A6%E9%97%98%E6%A9%9F)]",
+  "Mk 82": "Mk 82 500 lb and JM117 750 lb bombs [https://www.joebaugher.com/usaf_fighters/f4_13.html]"
+ },
+ "F-5 Freedom Fighter": {
+  "AGM-65 Maverick": "Moroccan F-5s deployed general-purpose and cluster bombs, unguided rockets, and more rarely AGM-65 Maverick missiles. [https://en.wikipedia.org/wiki/Northrop_F-5]",
+  "AIM-9 Sidewinder": "2× AIM-9 Sidewinder air-to-air missile on wingtips",
+  "Bombes au napalm": "CBU-24/49/52/58 cluster bomb munitions, napalm bomb canisters [https://en.wikipedia.org/wiki/Northrop_F-5]",
+  "CBU-24": "CBU-24/49/52/58 cluster bomb munitions, napalm bomb canisters [https://en.wikipedia.org/wiki/Northrop_F-5]",
+  "CBU-52": "CBU-24/49/52/58 cluster bomb munitions, napalm bomb canisters [https://en.wikipedia.org/wiki/Northrop_F-5]",
+  "CBU-58": "CBU-24/49/52/58 cluster bomb munitions, napalm bomb canisters [https://en.wikipedia.org/wiki/Northrop_F-5]",
+  "CRV7": "LAU-5003 rocket pods (each with 19× CRV7 70 mm rockets) [https://en.wikipedia.org/wiki/Northrop_F-5]",
+  "Hydra 70": "Hydra 70 mm rockets",
+  "M117": "Venezuelan F-5s could also carry weaponry such as the AIM-9 Sidewinder missile, Mk.82 and M117 bombs, and 70mm rocket launchers. [https://en.wikipedia.org/wiki/Northrop_F-5]",
+  "M39": "Two nose-mounted 20-mm M39 guns [https://www.pearlharboraviationmuseum.org/?p=32249]",
+  "Mk 82": "rocket launchers, fuel tanks and Mk 82 500 lb. bombs [https://hangar47.com/northrop-f-5a/]",
+  "SNEB 68 mm": "Matra rocket pods (each with 18× SNEB 68 mm rockets) [https://en.wikipedia.org/wiki/Northrop_F-5]",
+  "Zuni 127 mm": "LAU-10 rocket pods (each with 4× Zuni 127 mm rockets) [https://en.wikipedia.org/wiki/Northrop_F-5]"
+ },
+ "F-5EM Tiger II": {
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder or 4× AIM-120 AMRAAM",
+  "Derby": "les missiles israéliens **Derby**",
+  "M39": "Pontiac M39A2 20mm-caliber cannon [https://www.twz.com/37151/brazils-upgraded-tiger-iis-might-be-the-most-capable-f-5s-in-the-world]",
+  "Python 4": "**Python 4** et **Python 5**",
+  "Python 5": "**Python 4** et **Python 5**",
+  "SMKB": "SMKB \"smart\" bombs"
+ },
+ "F-8 Crusader": {
+  "AGM-12 Bullpup": "AGM-12 Bullpup air-to-surface missiles",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "Colt Mk 12": "Colt Mk 12 cannons",
+  "FFAR Mighty Mouse": "Mighty Mouse FFARs",
+  "Mk 81": "Mark 81 bombs",
+  "Mk 82": "Mark 82 bombs",
+  "Mk 83": "Mark 83 bombs",
+  "Mk 84": "Mark 84 bombs",
+  "Zuni 127 mm": "5 inch (127mm) Zuni rockets"
+ },
+ "F-80 Shooting Star": {
+  "1000 lb GP": "2 × 1000 lb bombs",
+  "500 lb GP": "each armed with two 500-pound bombs [https://wavestojets.com/the-p-80-shooting-star/]",
+  "HVAR 127 mm": "127 mm HVAR unguided rockets",
+  "M3 Browning 12,7 mm": "M3 Browning machine guns"
+ },
+ "F-82 Twin Mustang": {
+  "1000 lb GP": "4 1000 lb bombs",
+  "HVAR 127 mm": "High-Velocity Air Rockets (HVAR)",
+  "M3 Browning 12,7 mm": "M3 Browning machine guns"
+ },
+ "F-84 Thunderjet": {
+  "1000 lb GP": "carrying two 1000-pound bombs each [https://en.wikipedia.org/wiki/Attack_on_the_Sui-ho_Dam]",
+  "Bombe nucléaire Mk 7": "the Mark 7 nuclear bomb",
+  "HVAR 127 mm": "High Velocity Aircraft Rockets (HVAR)",
+  "M3 Browning 12,7 mm": "M3 Browning machine guns"
+ },
+ "F-84F Thunderstreak": {
+  "1000 lb GP": "24 5-inch rockets and 6,000 pounds of bombs [https://www.airplanes-online.com/f84f-thunderstreak.htm]",
+  "500 lb GP": "24 5-inch rockets and 6,000 pounds of bombs [https://www.airplanes-online.com/f84f-thunderstreak.htm]",
+  "Bombe nucléaire Mk 7": "one Mark 7 nuclear bomb",
+  "HVAR 127 mm": "Six .50 Cal machine guns and 24 – 5 in rockets [https://afarmamentmuseum.com/artifact/f84f/]",
+  "M3 Browning 12,7 mm": "Browning M3 machine guns"
+ },
+ "F-86 Sabre": {
+  "1000 lb GP": "two 1,000 lb bombs",
+  "AIM-9 Sidewinder": "armés en secret de Sidewinder",
+  "HVAR 127 mm": "5 in rockets were later carried on combat operations",
+  "M3 Browning 12,7 mm": "use of the Browning .50 caliber",
+  "M39": "installed for combat testing on a number of F-86 Sabre aircraft ... used in action over Korea; F-86H fighter-bomber [https://en.wikipedia.org/wiki/M39_cannon]",
+  "SNEB 68 mm": "18 SNEB 68 mm rockets"
+ },
+ "F-86D Sabre": {
+  "FFAR Mighty Mouse": "Mighty Mouse FFAR rockets",
+  "M24A1 20 mm": "four 20mm M24A1 cannon"
+ },
+ "F-89 Scorpion": {
+  "AIM-4 Falcon": "each holding three Falcons (F-89H, entered service in 1956) [https://en.wikipedia.org/wiki/Northrop_F-89_Scorpion]",
+  "AIR-2 Genie": "AIR-2 Genie nuclear air-to-air rocket",
+  "FFAR Mighty Mouse": "\"Mighty Mouse\" FFAR rocket pods"
+ },
+ "F-8E (FN) Crusader": {
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "Colt Mk 12": "Colt Mk 12 cannons",
+  "Matra R530": "missile **Matra R530**",
+  "Matra R550 Magic": "Matra Magic (French Navy only)",
+  "Zuni 127 mm": "5 inch (127mm) Zuni rockets"
+ },
+ "F-94 Starfire": {
+  "1000 lb GP": "could be replaced by 1000 lb bombs",
+  "FFAR Mighty Mouse": "Mk 4/Mk 40 Folding-Fin Aerial Rockets",
+  "M3 Browning 12,7 mm": "M3 Browning machine guns"
+ },
+ "F/A-18 Hornet": {
+  "AGM-154 JSOW": "AGM-154 Joint Standoff Weapon",
+  "AGM-158 JASSM": "AGM-158 Joint Air-to-Surface Standoff Missile",
+  "AGM-65 Maverick": "4 × AGM-65 Maverick",
+  "AGM-84 Harpoon": "AGM-84 Harpoon",
+  "AGM-84H/K SLAM-ER": "Standoff Land Attack Missile Expanded Response (SLAM-ER)",
+  "AGM-88 HARM": "AGM-88 HARM Anti-radiation missile",
+  "AIM-120 AMRAAM": "8 × AIM-120 AMRAAM",
+  "AIM-7 Sparrow": "2× AIM-7 Sparrow",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder on wingtips",
+  "APKWS II": "2.75 in APKWS rockets",
+  "ASRAAM": "4 × AIM-132 ASRAAM",
+  "B43": "B43 nuclear bomb",
+  "B61": "B61 nuclear bomb",
+  "CBU-78 Gator": "CBU-78 Gator",
+  "CBU-87": "CBU-87 Combined Effects Munition",
+  "CBU-97": "CBU-97 Sensor Fuzed Weapon",
+  "GBU-12 Paveway II": "dropped from a very wide variety of aircraft, such as the F-111, B-52, A-10, F-15E, F/A-18 [https://en.wikipedia.org/wiki/GBU-12_Paveway_II]",
+  "Hydra 70": "Hydra 70 rockets",
+  "IRIS-T": "4 × IRIS-T (EF-18A/B)",
+  "JDAM": "Joint Direct Attack Munition JDAM",
+  "M61 Vulcan": "1× 20 mm M61A1 Vulcan nose mounted 6-barrel rotary cannon, 578 rounds [https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet]",
+  "Mk 20 Rockeye II": "Mk 20 Rockeye II",
+  "Mk 77": "Mk 77 Incendiary bomb",
+  "Mk 82": "Armamento según soporte : Mark 82/83 [https://es.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet]",
+  "Taurus KEPD 350": "Taurus KEPD 350 cruise missile",
+  "Zuni 127 mm": "5 in Zuni rockets"
+ },
+ "F/A-18E Super Hornet": {
+  "AGM-154 JSOW": "AGM-154 Joint Standoff Weapon",
+  "AGM-158 JASSM": "AGM-158 JASSM",
+  "AGM-158C LRASM": "AGM-158C LRASM",
+  "AGM-65 Maverick": "AGM-65E/F Maverick",
+  "AGM-84 Harpoon": "AGM-84 Harpoon",
+  "AGM-84H/K SLAM-ER": "AGM-84H/K SLAM-ER",
+  "AGM-88 HARM": "AGM-88 HARM",
+  "AIM-120 AMRAAM": "7× AIM-120 AMRAAM",
+  "AIM-174B": "4× AIM-174B",
+  "AIM-7 Sparrow": "4× AIM-7 Sparrow",
+  "AIM-9 Sidewinder": "2× AIM-9 Sidewinder",
+  "GBU-10 Paveway II": "table « Weapons Loads FA-18E » : GBU-10 [https://man.fas.org/dod-101/sys/ac/f-18.htm]",
+  "GBU-12 Paveway II": "GBU-12 and GBU-38 bombs",
+  "GBU-24 Paveway III": "table « Weapons Loads FA-18E » : GBU-24 [https://man.fas.org/dod-101/sys/ac/f-18.htm]",
+  "GBU-31 JDAM": "4× GBU-31",
+  "GBU-32 JDAM": "GBU-32/35/38/54",
+  "GBU-38 JDAM": "GBU-12 and GBU-38 bombs",
+  "GBU-54 Laser JDAM": "GBU-32/35/38/54",
+  "M61 Vulcan": "internal 20 mm M61A2 rotary cannon",
+  "Mines navales": "Mk-62/63/65 Quick Strike Naval mine",
+  "Mk 82": "table « Weapons Loads FA-18E » : MK82 [https://man.fas.org/dod-101/sys/ac/f-18.htm]",
+  "Mk 83": "4× Mark 83 bombs, 2× AIM-9, 2× drop tanks [https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet]"
+ },
+ "F11F Tiger": {
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
+  "Colt Mk 12": "Colt Mk 12 cannon",
+  "FFAR Mighty Mouse": "hardpoint rockets: Aero 6A or Aero 7A \"Rocket Package\" (paniers de roquettes de 2,75 pouces) [https://en.wikipedia.org/wiki/Grumman_F-11_Tiger]"
+ },
+ "F2H Banshee": {
+  "500 lb GP": "6 × 500 lb bombs",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder missiles",
+  "Bombe nucléaire Mk 7": "Mark 7 nuclear bomb",
+  "Bombe nucléaire Mk 8": "Mark 8 nuclear bomb",
+  "Colt Mk 12": "Colt Mk 12 cannon",
+  "HVAR 127 mm": "four 5 in unguided rockets"
+ },
+ "F3D Skyknight": {
+  "AIM-7 Sparrow": "Sparrow I air-to-air missiles",
+  "Hispano-Suiza HS.404": "20 mm Hispano-Suiza M2 cannon",
+  "Tiny Tim": "Tiny Tim unguided rockets"
+ },
+ "F3H Demon": {
+  "AIM-7 Sparrow": "4x AIM-7 Sparrow",
+  "AIM-9 Sidewinder": "4x AIM-9 Sidewinder",
+  "Colt Mk 12": "Colt Mk 12 cannon"
+ },
+ "F4D Skyray": {
+  "2000 lb GP": "2 × 2,000 lb (907 kg) bombs [https://en.wikipedia.org/wiki/Douglas_F4D_Skyray]",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missiles",
+  "Colt Mk 12": "Colt Mk 12 cannon",
+  "FFAR Mighty Mouse": "2.75 in (70 mm) unguided rockets"
+ },
+ "F4U Corsair": {
+  "1000 lb GP": "a 1000 lb bomb under each wing [https://en.wikipedia.org/wiki/Vought_F4U_Corsair]",
+  "Canon de 20 mm": "quatre canons de 20 mm",
+  "HVAR 127 mm": "high velocity aircraft rockets",
+  "Hispano-Suiza HS.404": "replaced by four 20 mm AN/M2 cannons [Hispano-Suiza HS.404] [https://en.wikipedia.org/wiki/Vought_F4U_Corsair]",
+  "M2 Browning 12,7 mm": "M2 Browning machine guns"
+ },
+ "F6U Pirate": {
+  "Hispano-Suiza HS.404": "20 mm (0.79 in) M3 cannon"
+ },
+ "F7F Tigercat": {
+  "1000 lb GP": "2 × 1,000 lb (454 kg) bombs",
+  "HVAR 127 mm": "8 × 127mm unguided rockets",
+  "Hispano-Suiza HS.404": "20 mm (0.79 in) AN/M3 cannon",
+  "M2 Browning 12,7 mm": "M2 Browning machine gun"
+ },
+ "F7U Cutlass": {
+  "AIM-7 Sparrow": "Sparrow I air-to-air missiles",
+  "AN/M3 20 mm": "4x 20mm M3 cannon, 180 rpg [https://en.wikipedia.org/wiki/Vought_F7U_Cutlass]",
+  "FFAR Mighty Mouse": "unguided air-to-air missiles Mighty Mouse"
+ },
+ "F8F Bearcat": {
+  "1000 lb GP": "1,000 lb (454 kg) bombs",
+  "HVAR 127 mm": "HVAR unguided rockets",
+  "Hispano-Suiza HS.404": "widely used Hispano-Suiza HS.404",
+  "M2 Browning 12,7 mm": "Browning AN/M2 machine guns"
+ },
+ "F9F Cougar": {
+  "1000 lb GP": "2 × 1,000 lb (454 kg) bombs",
+  "500 lb GP": "2 x 500 lb (227 kg) bombs",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missiles",
+  "AN/M3 20 mm": "4 × 20 mm (0.79 in) AN/M3 cannon [https://en.wikipedia.org/wiki/Grumman_F9F_Cougar]",
+  "HVAR 127 mm": "6 × 5 in (127 mm) rockets"
+ },
+ "F9F Panther": {
+  "1000 lb GP": "vier 20-mm-Kanonen und zwei 454-kg-Bomben [https://de.wikipedia.org/wiki/Grumman_F9F]",
+  "AN/M3 20 mm": "4 × 20 mm (0.79 in) AN/M3 cannon [https://en.wikipedia.org/wiki/Grumman_F9F_Panther]",
+  "HVAR 127 mm": "sechs 127-mm-HVAR-Raketen [https://de.wikipedia.org/wiki/Grumman_F9F]"
+ },
+ "FFA P-16": {
+  "Hispano-Suiza HS.825 30 mm": "30 mm Hispano-Suiza HS.825 cannon",
+  "SNEB 68 mm": "68 mm SNEB rocket"
+ },
+ "FH-1 Phantom": {
+  "HVAR 127 mm": "High Velocity Aircraft Rockets",
+  "Mitrailleuse 12,7 mm": "four .50-caliber (12.7 mm) machine guns"
+ },
+ "FJ-2/-3 Fury": {
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missiles",
+  "Colt Mk 12": "Colt Mk 12 cannon"
+ },
+ "FJ-4 Fury": {
+  "AGM-12 Bullpup": "5x AGM-12 Bullpup",
+  "AIM-9 Sidewinder": "4 × AIM-9 Sidewinder missiles",
+  "B28": "a single Mk 7, Mk 12, B28 or B43 nuclear bomb on inboard left wing station [https://en.wikipedia.org/wiki/North_American_FJ-4_Fury]",
+  "B43": "a single Mk 7, Mk 12, B28 or B43 nuclear bomb on inboard left wing station [https://en.wikipedia.org/wiki/North_American_FJ-4_Fury]",
+  "Bombe nucléaire Mk 12": "a single Mk 7, Mk 12, B28 or B43 nuclear bomb [https://en.wikipedia.org/wiki/North_American_FJ-4_Fury]",
+  "Bombe nucléaire Mk 7": "a single Mk 7, Mk 12, B28 or B43 nuclear bomb on inboard left wing station [https://en.wikipedia.org/wiki/North_American_FJ-4_Fury]",
+  "Colt Mk 12": "Colt Mk 12 cannon",
+  "FFAR Mighty Mouse": "70mm rocket pods",
+  "Zuni 127 mm": "LAU-10 Zuni rocket pods"
+ },
+ "FMA IA 58 Pucará": {
+  "ARM-657 Mamboretá": "ARM-657 Mamboretá pods",
+  "Bombe lisse 250 kg": "Bomba BR-250 (Expal) [https://es.wikipedia.org/wiki/FMA_IA_58_Pucar%C3%A1]",
+  "Bombes au napalm": "Napalm (FMA IA 58A Pucará) [https://en.wikipedia.org/wiki/Weapons_of_the_Falklands_War]",
+  "FFAR Mighty Mouse": "2.75 inch rocket pods",
+  "Hispano-Suiza HS.404": "Hispano 804 20 mm cannons",
+  "Mitrailleuse 7,62 mm": "four 7.62 mm Browning FN machine guns",
+  "SNEB 68 mm": "Cohete SNEB de 68mm (Matra, Thomson-CSF) [https://es.wikipedia.org/wiki/FMA_IA_58_Pucar%C3%A1]"
+ },
+ "FMA IA 63 Pampa": {
+  "ARM-657 Mamboretá": "ARM-657 Mamboretá pods",
+  "DEFA 554": "Defa-Giat 554",
+  "Mitrailleuse 7,62 mm": "4 × 7,62 mm Colibri Pods",
+  "Mk 81": "Mk81/ Mk82 bombs",
+  "Mk 82": "Mk81/ Mk82 bombs",
+  "Zuni 127 mm": "LAU-10 rocket pods"
+ },
+ "Fairchild AC-119": {
+  "M134 Minigun": "GAU-2/A 7.62 mm (0.30 in) miniguns",
+  "M61 Vulcan": "2× M61 Vulcan 20 mm"
+ },
+ "Fairey Firefly": {
+  "1000 lb GP": "maximum 2 × 1000 lb",
+  "500 lb GP": "could carry 500 lb bombs [https://warbirds-eaa.org/?p=4638]",
+  "Hispano Mk V 20 mm": "20 mm Hispano Mk.V cannon",
+  "RP-3": "RP-3 60 lb rockets"
+ },
+ "Fairey Gannet": {
+  "500 lb GP": "250lb (110kg) or 500lb (225kg) bombs, depth charges [https://jets-are-for-kids.ch/pdf/fairey_gannet_FlyPast_10-2019.pdf]",
+  "Grenades sous-marines": "could include depth charges",
+  "Mines navales": "homing torpedoes, bombs, markers, and mines"
+ },
+ "Fiat G.80": {
+  "500 lb GP": "2× 230 kg (500 lb)",
+  "HVAR 127 mm": "8× HVAR",
+  "M3 Browning 12,7 mm": "Colt-Browning M3 machine guns"
+ },
+ "Fiat G.91": {
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "AS-20": "4× Nord AS-20",
+  "Canon de 30 mm": "two 30 mm (1.18 in) DEFA cannon",
+  "M2 Browning 12,7 mm": "M2 Browning machine guns",
+  "M3 Browning 12,7 mm": "M3 Browning machine guns",
+  "SNEB 68 mm": "SNEB 68 mm rockets",
+  "SURA 80 mm": "Hispano SURA R80 80 mm rockets"
+ },
+ "Fletcher FD-25 Defender": {
+  "FFAR Mighty Mouse": "40 × 2.75 inch rockets",
+  "HVAR 127 mm": "4 × 5-inch rockets",
+  "Mitrailleuse 7,62 mm": ".30-in (7.62 mm) machine guns",
+  "Roquettes 80 mm": "20 × 8 cm rockets"
+ },
+ "Fokker F27 Maritime": {
+  "Mk 46": "torpilles Mk 46"
+ },
+ "Folland Gnat": {
+  "500 lb GP": "2 × 500 lb (227 kg) bombs",
+  "ADEN 30 mm": "30mm ADEN cannon",
+  "RP-3": "3 in (76 mm) rockets"
+ },
+ "Fouga CM.170 Magister": {
+  "AS.11": "Nord Aviation SS.11 anti-tank missiles",
+  "Mitrailleuse 7,5 mm": "pair of 7.5 mm guns",
+  "Mitrailleuse 7,62 mm": "nose-mounted 7.62 mm machine guns",
+  "SNEB 68 mm": "SNEB rockets pod"
+ },
+ "Fouga CM.175 Zéphyr": {
+  "Mitrailleuse 7,5 mm": "7.5 mm or 7.62 mm machine guns"
+ },
+ "Fuji T-1": {
+  "AIM-9 Sidewinder": "2 × AIM-9 Sidewinder air-to-air missiles",
+  "Mitrailleuse 12,7 mm": "12.7 mm Browning M53-2 machine gun"
+ },
+ "Gloster Javelin": {
+  "ADEN 30 mm": "30 mm ADEN cannon",
+  "Firestreak": "Firestreak air-to-air missiles"
+ },
+ "Gloster Meteor": {
+  "1000 lb GP": "two 1000 lb (450 kg) bombs",
+  "HVAR 127 mm": "5-inch HVAR rockets",
+  "Hispano Mk V 20 mm": "20 mm Hispano MkV cannon",
+  "RP-3": "RP-3 rockets"
+ },
+ "Guizhou JL-9": {
+  "Canon de 23 mm": "1 × 23 mm cannon",
+  "PL-8": "2 × PL-8 AAMs",
+  "PL-9": "2 × PL-9 AAMs"
+ },
+ "HAL Ajeet": {
+  "ADEN 30 mm": "30 mm ADEN Mk.4 cannon",
+  "Bombe lisse 250 kg": "2 × 250 kg bombs"
+ },
+ "HAL HF-24 Marut": {
+  "1000 lb GP": "up to four 500 lb. or 1,000 lb. unguided bombs [https://capssindia.org/?p=18166]",
+  "500 lb GP": "up to four 500 lb. or 1,000 lb. unguided bombs [https://capssindia.org/?p=18166]",
+  "ADEN 30 mm": "ADEN cannon with 120 rpg",
+  "Bombes au napalm": "up to two Napalm canisters or two SNEB Type-23 rocket pods (36 rockets total) [https://capssindia.org/?p=18166]",
+  "SNEB 68 mm": "2.68 in (68 mm) rockets"
+ },
+ "HAL HJT-16 Kiran": {
+  "500 lb GP": "two 500lb (227kg) bombs",
+  "Mitrailleuse 7,62 mm": "twin 7.62 mm machine guns",
+  "SNEB 68 mm": "two SNEB rocket pods"
+ },
+ "HAL Tejas Mk1": {
+  "1000 lb GP": "laser-guided 1000-lbs bombs and unguided bombs [https://www.livefistdefence.com/indias-tejas-completes-bombing-trials/]",
+  "AASM Hammer": "AASM-Hammer (SBU-38/54/64)",
+  "ASRAAM": "ASRAAM close combat missiles",
+  "Astra Mk1": "Astra beyond visual range",
+  "Bombe lisse 500 kg": "HSLD-100/250/450/500",
+  "Derby": "I-Derby ER",
+  "GBU-16 Paveway II": "GBU-16 Paveway II",
+  "GSh-23": "GSh-23 twin-barreled autocannon",
+  "Griffin LGB": "**** Griffin LGB",
+  "JDAM": "Joint Direct Attack Munition",
+  "Python 5": "Python-5",
+  "R-73": "****2 × R-73",
+  "Spice": "**** Spice"
+ },
+ "HAL Tejas Mk1A": {
+  "AASM Hammer": "AASM-Hammer (SBU-38/54/64)",
+  "ASRAAM": "ASRAAM close combat missiles",
+  "Astra Mk1": "des tirs d'Astra et d'ASRAAM",
+  "Bombe lisse 500 kg": "HSLD-100/250/450/500",
+  "Derby": "I-Derby ER",
+  "GBU-16 Paveway II": "GBU-16 Paveway II",
+  "GSh-23": "GSh-23 twin-barreled autocannon",
+  "Griffin LGB": "**** Griffin LGB",
+  "JDAM": "Joint Direct Attack Munition",
+  "Python 5": "Python-5",
+  "R-73": "****2 × R-73",
+  "Spice": "**** Spice"
+ },
+ "HESA Ababil": {
+  "Almas": "It can carry four guided anti-tank missiles (Almas series) ... or six Qaem-1 precision-guided bombs [https://en.wikipedia.org/wiki/HESA_Ababil]",
+  "Qaem": "It can carry four guided anti-tank missiles (Almas series) ... or six Qaem-1 precision-guided bombs [https://en.wikipedia.org/wiki/HESA_Ababil]"
+ },
+ "HESA Kowsar": {
+  "Bombe lisse 250 kg": "twelve 250 kg bombs",
+  "Canon de 20 mm": "also has a 20 mm cannon",
+  "Fatir": "air-to-air Fatir missiles"
+ },
+ "HESA Saeqeh": {
+  "AIM-9 Sidewinder": "4 missiles air-air tels que le PL-7, AIM-9 Sidewinder conçus par rétro-ingénierie [https://fr.wikipedia.org/wiki/HESA_Saeqeh]",
+  "M39": "It was armed with two 20mm cannon (canons M39 de la cellule F-5 ; modèle non nommé par la page) [https://www.strategypage.com/htmw/htairfo/articles/20060908.aspx]"
+ },
+ "HU-16 Albatross": {
+  "M2 Browning 12,7 mm": "12.7 mm M2 Browning machine guns"
+ },
+ "Handley Page Victor": {
+  "1000 lb GP": "35 1,000 lb bombs could be carried",
+  "Blue Danube": "Blue Danube nuclear weapon",
+  "Blue Steel": "Blue Steel stand-off nuclear missile",
+  "Bombe nucléaire Mk 5": "Mark 5 nuclear bombs",
+  "Mines navales": "2000 lb sea mines",
+  "Red Beard": "Red Beard tactical nuclear weapon",
+  "Yellow Sun": "Yellow Sun free-fall nuclear bomb"
+ },
+ "Harbin SH-5": {
+  "Grenades sous-marines": "depth charges",
+  "Mines navales": "depth charges; mines; bombs"
+ },
+ "Hawker Hunter": {
+  "1000 lb GP": "one 500lb or 1000lb bomb [https://www.historyofwar.org/articles/weapons_hawker_hunter_9.html]",
+  "ADEN 30 mm": "four 30 mm ADEN cannon",
+  "AGM-65 Maverick": "AGM-65 Maverick air-to-surface missile",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinder",
+  "BL755": "the Hunter 80 upgrade, adding chaff/flare dispensers, BL755 cluster bombs [https://en.wikipedia.org/wiki/Hawker_Hunter]",
+  "Bombes au napalm": "a number of compatible napalm bombs were also maintained for intended use by the Hunters [https://en.wikipedia.org/wiki/Hawker_Hunter]",
+  "RP-3": "predominantly using 3-inch high explosive rockets and 30 mm ADEN cannon, the Hunter proved an able ground-attack platform [https://en.wikipedia.org/wiki/Hawker_Hunter]",
+  "SNEB 68 mm": "SNEB 68 mm",
+  "SURA 80 mm": "Hispano SURA R80 80 mm"
+ },
+ "Hawker Sea Fury": {
+  "1000 lb GP": "500 lb or 1000 lb bombs",
+  "Hispano Mk V 20 mm": "20 mm Hispano Mk V autocannon",
+  "Mines navales": "1000 lb incendiary bombs, mines",
+  "RP-3": "Up to 16 × 3 inch rockets"
+ },
+ "Hawker Sea Hawk": {
+  "500 lb GP": "4 × 500 lb bombs",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder infrared-guided",
+  "Hispano Mk V 20 mm": "20 mm Hispano Mk.V cannon",
+  "Mines navales": "rockets, bombs, napalm, mines",
+  "RP-3": "20 × RP-3"
+ },
+ "Hawker Siddeley Harrier": {
+  "ADEN 30 mm": "30 mm (1.18 in) ADEN cannon pods",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinders Air-to-air",
+  "BL755": "BL755 cluster bombs",
+  "GBU-16 Paveway II": "1,000lb laser-guided bomb (GBU-16 Paveway II) on its outer pylons [https://laststandonzombieisland.com/2025/11/03/50-years-in-the-rearview-harrier-deployment/gr3-harriers-no-1-raf-sea-harrier-frs-1s-800-nas-sea-king-has-5-820-nas-hms-hermes-falklands/]",
+  "Mk 82": "Mk. 81, 82, and 83 free fall or retarded bombs [https://pacificcoastairmuseum.org/aircraft/av-8c-harrier/]",
+  "SNEB 68 mm": "SNEB 68 mm rockets"
+ },
+ "Hawker Siddeley Nimrod": {
+  "1000 lb GP": "1,000 pounds (450 kg) general-purpose bombs [https://en.wikipedia.org/wiki/Hawker_Siddeley_Nimrod]",
+  "AGM-65 Maverick": "AGM-65 Maverick",
+  "AGM-84 Harpoon": "AGM-84 Harpoon",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
+  "AS.12": "Nord AS.12",
+  "B57": "B57 nuclear depth bombs",
+  "Mines navales": "***Naval mines",
+  "Mk 46": "Air-dropped Mk.46 torpedoes",
+  "Sting Ray": "Sting Ray torpedoes",
+  "WE.177": "WE.177A nuclear depth charges"
+ },
+ "Hispano HA-1112 Buchón": {
+  "Breda-SAFAT 12,7 mm": "12.7mm Breda machine guns",
+  "Hispano-Suiza HS.404": "Hispano-Suiza HS.404/408 cannon",
+  "SURA 80 mm": "80 mm Oerlikon rockets"
+ },
+ "Hispano HA-200 Saeta": {
+  "FFAR Mighty Mouse": "2.75-inch FFARs",
+  "M3 Browning 12,7 mm": "Close-up of the pod containing the 12,7mm Browning M-3 machine-gun (HA-220) [https://aviadejavu.ru/Site/Crafts/Craft21856.htm]"
+ },
+ "Hongdu JL-8": {
+  "AIM-9 Sidewinder": "/AIM-9 P launchers",
+  "Bombe lisse 250 kg": "200 kg, 250 kg unguided bomb",
+  "Canon de 23 mm": "23 mm cannon pod",
+  "PL-5": "PL-5, PL-7",
+  "PL-7": "Air-to-air missiles: PL-5, PL-7",
+  "Roquettes 57 mm": "57 mm unguided rocket pods"
+ },
+ "Hongdu K-8 Karakorum": {
+  "AIM-9 Sidewinder": "/AIM-9 P launchers",
+  "Bombe lisse 250 kg": "200 kg, 250 kg unguided bomb",
+  "Canon de 23 mm": "23 mm cannon pod",
+  "PL-5": "PL-5, PL-7",
+  "PL-7": "Air-to-air missiles: PL-5, PL-7",
+  "Roquettes 57 mm": "57 mm unguided rocket pods"
+ },
+ "Hongdu L-15": {
+  "LS-6": "LS-6 family of precision-guided bombs",
+  "PL-5": "PL-5 short-range air-to-air missiles",
+  "PL-8": "PL-8 short-range air-to-air missiles"
+ },
+ "I.Ae. 24 Calquin": {
+  "Hispano-Suiza HS.804": "Hispano-Suiza 804 cannon",
+  "Mitrailleuse 12,7 mm": "four 12.7 mm machine guns",
+  "Roquettes 75 mm": "12 × 75 mm 60 lb"
+ },
+ "IA 35 Huanquero": {
+  "Mitrailleuse 12,7 mm": "2x 12.7 mm Browning machine guns"
+ },
+ "IAI Arava": {
+  "Mitrailleuse 12,7 mm": "Version 202 : 2 mitrailleuses de 12,7 mm [https://fr.wikipedia.org/wiki/IAI_Arava]",
+  "Roquettes 82 mm": "2 mitrailleuses de 12,7 mm plus paniers lance-roquettes de 82 mm [https://fr.wikipedia.org/wiki/IAI_Arava]"
+ },
+ "IAI Kfir": {
+  "AGM-65 Maverick": "can also deliver laser and GPS guided smart bombs as well as Maverick and anti-radiation missiles [https://www.strategypage.com/htmw/htproc/20080306.aspx]",
+  "AIM-9 Sidewinder": "4× AIM-9 Sidewinders",
+  "DEFA 553": "DEFA 553 cannon",
+  "Derby": "I-Derby-ER Active Air to Air Missile",
+  "FFAR Mighty Mouse": "FFAR and Zuni unguided",
+  "GBU-12 Paveway II": "GBU-12 Paveway II (rubrique « bombas » de l'armement) [https://es.wikipedia.org/wiki/IAI_Kfir]",
+  "Griffin LGB": "Griffin LGBs",
+  "Matra Durandal": "BLU-107 Matra Durandal",
+  "Mk 20 Rockeye II": "CBU-100 Rockeyes",
+  "Mk 82": "the Mark 80 series",
+  "Mk 83": "the Mark 80 series",
+  "Mk 84": "the Mark 80 series",
+  "Python 3": "Kfir CE de la FAE, montando un misil Python 3 bajo el ala izquierda [https://es.wikipedia.org/wiki/IAI_Kfir]",
+  "Python 5": "Python-5 Air to Air Infrared Missile",
+  "SMKB": "SMKBs,",
+  "Shafrir 2": "au missile Shafrir",
+  "Zuni 127 mm": "FFAR and Zuni unguided"
+ },
+ "IAI Nesher": {
+  "1000 lb GP": "misma fragata es atacada por dos M-V cada uno con una MK-17 [https://www.argentina.gob.ar/sites/default/files/2022/09/boletin-direccion-de-estudios-historicos-06.pdf]",
+  "AIM-9 Sidewinder": "2 x AIM-9D or Shafrir-2",
+  "Bombe lisse 250 kg": "250kg Expal BR/BRP General-Purpose Bomb (A-4B/C Skyhawk, IAI Dagger) [https://en.wikipedia.org/wiki/Weapons_of_the_Falklands_War]",
+  "DEFA 552": "IAI/DEFA 552 cannon",
+  "Shafrir 2": "AIM-9D or Shafrir-2"
+ },
+ "IAR-93 Vultur": {
+  "BE-100": "BE-100/BEF-100",
+  "BE-50": "BE-50 general-purpose bomb",
+  "Bombe lisse 250 kg": "BM-250/BEM-250",
+  "Bombe lisse 500 kg": "BA-500/BE-500/BM-500",
+  "GSh-23": "GSh-23L autocannons",
+  "PRND-122": "PRND-122 rockets",
+  "R-3S": "K-13 (license-built in Romania as A-91)",
+  "S-5": "pod for S-5 rockets"
+ },
+ "IAR-99 Șoim": {
+  "BE-100": "BE-100 GP bomb",
+  "BE-50": "BE-50 general-purpose bomb",
+  "Bombe lisse 250 kg": "BEM-250 GP bomb",
+  "GSh-23": "GSh-23L autocannon",
+  "Matra R550 Magic": "R.550 Magic AAM",
+  "Mk 81": "Mk 81 GP bomb",
+  "Mk 82": "Mk 82 GP bomb",
+  "Opher": "Elbit Opher infrared-guided bomb",
+  "R-60": "R-60 air-to-air missile",
+  "Roquettes 57 mm": "** LPR 57"
+ },
+ "IAe 33 Pulqui II": {
+  "Hispano Mk V 20 mm": "cañones = Hispano Suiza Mk. V de 20 mm [https://es.wikipedia.org/wiki/FMA_IAe_33_Pulqui_II]"
+ },
+ "Ikarus 451": {
+  "Hispano-Suiza HS.404": "two HS.404 cannon"
+ },
+ "Ikarus S-49": {
+  "HVAR 127 mm": "127 mm HVAR missiles",
+  "M2 Browning 12,7 mm": "12.7 mm Browning M2 machine guns",
+  "MG 151/20": "20 mm MG-151/20 cannon"
+ },
+ "Il-28": {
+  "FAB-1000": "до сброса боевой ФАБ-1000 оставались считанные секунды [http://www.airwar.ru/enc/bomber/il28.html]",
+  "FAB-250": "Варианты подвески бомб: 12 х ФАБ-100, 8 х ФАБ-250, 4 х ФАБ-500 [http://www.airwar.ru/enc/bomber/il28.html]",
+  "FAB-500": "8 х ФАБ-250, 4 х ФАБ-500, 1 х ФАБ-1500 [http://www.airwar.ru/enc/bomber/il28.html]",
+  "NR-23": "4 × Nudelman-Rikhter NR-23 cannons",
+  "NS-23": "Nudelman-Suranov NS-23 23 mm cannons"
+ },
+ "Iliouchine Il-102": {
+  "GSh-23": "GSh-23L cannon in remotely controlled tail turret",
+  "GSh-30-2": "30mm GSh-30-2 cannon"
+ },
+ "Iliouchine Il-38": {
+  "APR-3": "Данный комплекс позволяет применять ракеты Х-35 и торпеды АПР-3-Э [http://www.airwar.ru/enc/sea/il38n.html]",
+  "FAB-250": "carry missiles, torpedoes, FAB 250 free-fall bombs and depth charges [https://www.naval-technology.com/projects/ilyushinll-38/]",
+  "Grenades sous-marines": "depth charges, mines, torpedoes",
+  "Kh-35": "Kh-35E anti-ship missile",
+  "Mines navales": "depth charges, mines, torpedoes",
+  "Sea Eagle": "Sea Eagle anti-ship missile"
+ },
+ "Iliouchine Il-76": {
+  "Bombe lisse 500 kg": "capable of supporting 500 kg bombs",
+  "GSh-23": "кормовой установки с двумя пушками ГШ-23 [https://ru.wikipedia.org/wiki/%D0%98%D0%BB-76]"
+ },
+ "Jaguar": {
+  "1000 lb GP": "The Jaguar’s primary Granby weapon was the British 1,000lb bomb [https://www.key.aero/article/desert-storm-30-jaguars-over-gulf]",
+  "ADEN 30 mm": "British ADEN cannon",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder missiles",
+  "AN-52": "1× AN-52 nuclear bomb",
+  "AS-30": "Missiles like AS-30",
+  "AS-30L": "AS-30L (French Air and Space Force)",
+  "BAP 100": "BAP 100 bombs",
+  "BL755": "The detachment’s 22 pilots dropped 750 1,000lb general purpose (GP) bombs, eight BL755 [https://www.key.aero/article/desert-storm-30-jaguars-over-gulf]",
+  "Bombe lisse 250 kg": "Les avions étaient armés de BAP 100 ou de bombes de 250 kg. [https://amicale11.fr/menu-item/jaguar-a-e]",
+  "CBU-87": "CBU-87 cluster bombs",
+  "CRV7": "CRV7 high-velocity rockets",
+  "DEFA 553": "the French DEFA cannon",
+  "Martel AS-37": "Martel AS.37 anti-radar missiles",
+  "Matra R550 Magic": "2× R.550 Magic on outboard pylons",
+  "Mk 20 Rockeye II": "Rockeye cluster bombs",
+  "SNEB 68 mm": "SNEB 68 mm rockets",
+  "WE.177": "2× WE177A nuclear bombs"
+ },
+ "Jaguar IS": {
+  "1000 lb GP": "IAF Jaguar dropping two 1000 lb bombs [https://en.wikipedia.org/wiki/SEPECAT_Jaguar]",
+  "ADEN 30 mm": "British ADEN cannon",
+  "AGM-84 Harpoon": "Harpoon (Indian Air Force)",
+  "AIM-9 Sidewinder": "2× AIM-9 Sidewinder on overwing pylons",
+  "ASRAAM": "ASRAAM (Indian Air Force)",
+  "Astra Mk1": "Astra (Indian Air Force)",
+  "Rampage": "Rampage (Indian Air Force)",
+  "SNEB 68 mm": "SNEB 68 mm rockets",
+  "Sea Eagle": "Sea Eagle (Indian Air Force)"
+ },
+ "Jet Provost": {
+  "500 lb GP": "4× 540 lb (245 kg)",
+  "Mitrailleuse 7,7 mm": "7.7 mm) machine guns Mark 55",
+  "RP-3": "6× 60 lb (27 kg)",
+  "SNEB 68 mm": "28x 68 mm SNEB rockets"
+ },
+ "KAI FA-50": {
+  "AGM-65 Maverick": "AGM-65 Maverick",
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM (Block 70)",
+  "AIM-9 Sidewinder": "AIM-9L/M Sidewinder",
+  "CBU-58": "CBU-58",
+  "CBU-97": "CBU-97/105 Sensor Fuzed Weapon",
+  "GBU-12 Paveway II": "GBU-12 Paveway II",
+  "GBU-38 JDAM": "GBU-38 Joint Direct Attack Munition",
+  "Hydra 70": "Hydra 70 and LOGIR",
+  "KGGB": "** KGGB",
+  "M197 20 mm": "M197 20mm (0.787 in) 3-barrel",
+  "Mk 20 Rockeye II": "CBU-58 and Mk-20 cluster bombs",
+  "Mk 82": "Mk-82, −83, and −84",
+  "Mk 83": "Mk-82, −83, and −84",
+  "Mk 84": "Mk-82, −83, and −84",
+  "Spice": "SPICE multifunctional guidance kits"
+ },
+ "KAI KF-21 Boramae": {
+  "IRIS-T": "missiles like the Meteor and IRIS-T",
+  "M61 Vulcan": "The KF-21 fighter is armed with the M61A2 20mm Gatling gun system [https://www.gdots.com/armaments/aircraft-guns-gun-systems/kf-21/]",
+  "Meteor": "missiles like the Meteor and IRIS-T"
+ },
+ "KAI KT-1 Woongbi": {
+  "Hydra 70": "hard-points are fitted with LAU-131 seven-tube rocket launchers and HMP 12.7mm guns [https://www.airforce-technology.com/projects/kai-ka-1-light-attack-aircraft/]",
+  "Mitrailleuse 12,7 mm": "12.7 mm gun pod"
+ },
+ "KAI T-50 Golden Eagle": {
+  "AGM-65 Maverick": "AGM-65 Maverick",
+  "AIM-9 Sidewinder": "AIM-9L/M Sidewinder",
+  "CBU-58": "CBU-58",
+  "GBU-12 Paveway II": "GBU-12 Paveway II",
+  "GBU-38 JDAM": "GBU-38 Joint Direct Attack Munition",
+  "Hydra 70": "Hydra 70 and LOGIR",
+  "M197 20 mm": "M197 20mm (0.787 in) 3-barrel",
+  "Mk 20 Rockeye II": "CBU-58 and Mk-20 cluster bombs",
+  "Mk 82": "Mk-82, −83, and −84",
+  "Mk 83": "Mk-82, −83, and −84",
+  "Mk 84": "Mk-82, −83, and −84"
+ },
+ "Kawasaki P-1": {
+  "AGM-65 Maverick": "***AGM-65 Maverick",
+  "AGM-84 Harpoon": "***AGM-84 Harpoon",
+  "ASM-1": "ASM-1C",
+  "Grenades sous-marines": "torpedoes, mines, depth charges",
+  "Mines navales": "torpedoes, mines, depth charges",
+  "Mk 46": "***MK-46",
+  "Type 12": "Type 12 torpedo",
+  "Type 97": "Type 97 torpedo"
+ },
+ "Kawasaki P-2J": {
+  "Grenades sous-marines": "depth charges, and torpedoes",
+  "Roquettes 127 mm": "16 x 5 in rockets"
+ },
+ "Kronshtadt Orion": {
+  "S8000 Banderol": "S8000 Banderol cruise missile",
+  "Vikhr": "Vikhr-1V laser-guided antitank missile"
+ },
+ "L3Harris OA-1K Skyraider II": {
+  "AGM-114 Hellfire": "AGM-114 Hellfire",
+  "APKWS II": "AGR-20 APKWS",
+  "GBU-12 Paveway II": "GBU-12 Paveway II"
+ },
+ "La-11": {
+  "NS-23": "NS-23 cannon with 75 rpg"
+ },
+ "La-15": {
+  "NS-23": "3 × 23mm Nudelman-Suranov NS-23"
+ },
+ "La-9": {
+  "NS-23": "4 × 23 mm Nudelman-Suranov NS-23 cannon"
+ },
+ "Lazarov Laz-7": {
+  "vz. 30 7,92 mm": "2× 7.92 mm vz.30 machine guns"
+ },
+ "Lockheed CP-140 Aurora": {
+  "Mk 46": "Mk 46 Mod V torpedoes"
+ },
+ "Lockheed YF-12": {
+  "AIM-47 Falcon": "AIM-47 Falcon (GAR-9)"
+ },
+ "M-346 Master": {
+  "AGM-65 Maverick": "AGM-65 Maverick air-to-ground missile",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missiles",
+  "Derby": "I-Derby ER",
+  "IRIS-T": "including IRIS-T or AIM-9",
+  "M621 20 mm": "Nexter 20mm M621 cannon",
+  "Marte Mk2A": "Marte MK-2A anti-ship missiles",
+  "Mitrailleuse 12,7 mm": "FN Herstal HMP250 12.7mm machine gun",
+  "Mk 82": "Mark 82 500lb",
+  "Mk 83": "Mark-83 1,000lb"
+ },
+ "MC-130 Combat Talon": {
+  "AGM-114 Hellfire": "The weapons currently consist of 10 Griffin missiles and 4 Hellfires [https://www.strategypage.com/htmw/htairfo/20130923.aspx]",
+  "AGM-176 Griffin": "The weapons currently consist of 10 Griffin missiles and 4 Hellfires [https://www.strategypage.com/htmw/htairfo/20130923.aspx]",
+  "BLU-82": "Combat Talon crews also conducted five BLU-82B \"Daisy Cutter\" missions [https://en.wikipedia.org/wiki/Lockheed_MC-130]",
+  "GAU-23/A 30 mm": "Bushmaster II Mk44 30mm gun (GAU-23) [https://airforce.americanspecialops.com/aircraft/mc-130w-dragon-spear/]",
+  "GBU-44/B Viper Strike": "Gunslinger weapons system featuring a launch tube capable of deploying up to 10 GBU-44/B Viper Strike or Griffin [https://airforce.americanspecialops.com/aircraft/mc-130w-dragon-spear/]"
+ },
+ "MQ-1 Predator": {
+  "AGM-114 Hellfire": "2 × AGM-114 Hellfire (MQ-1B)",
+  "AGM-176 Griffin": "6 × AGM-176 Griffin air-to-surface missiles",
+  "AIM-92 Stinger": "4 × Air-to-Air Stinger (ATAS) (MQ-1B)"
+ },
+ "MQ-1C Gray Eagle": {
+  "AGM-114 Hellfire": "4 × AGM-114 Hellfire",
+  "AIM-92 Stinger": "8 × AIM-92 Stinger",
+  "GBU-44/B Viper Strike": "GBU-44/B Viper Strike guided bombs"
+ },
+ "MQ-28 Ghost Bat": {
+  "AIM-120 AMRAAM": "an AIM-120 AMRAAM missile destroyed"
+ },
+ "MQ-9 Reaper": {
+  "AGM-114 Hellfire": "the AGM-114 Hellfire II air-to-ground missiles",
+  "AIM-9 Sidewinder": "the AIM-9 Sidewinder, GBU-38",
+  "Brimstone": "air to ground Brimstone missile can be carried",
+  "GBU-12 Paveway II": "the GBU-12 Paveway II laser-guided bomb",
+  "GBU-38 JDAM": "GBU-38 Joint Direct Attack Munition",
+  "GBU-39 SDB": "the GBU-39 Small Diameter Bomb",
+  "Paveway IV": "500 lb Paveway IV laser-guided bombs"
+ },
+ "Macchi M.B.323": {
+  "Mitrailleuse 7,92 mm": "The aircraft could also carry bomb racks and a 7.9 mm machine gun for training [https://vintageaviationnews.com/warbird-articles/grounded-dreams/macchi-mb-323.html]"
+ },
+ "Martin AM Mauler": {
+  "HVAR 127 mm": "5 in High Velocity Aircraft Rockets",
+  "T-31 20 mm": "four 20 mm T-31 autocannon",
+  "Torpille Mk 13": "3 Mark 13 torpedoes"
+ },
+ "Martin B-57 Canberra": {
+  "500 lb GP": "The aircraft typically carried nine 500 lb (227 kg) bombs in the bomb bay [https://en.wikipedia.org/wiki/Martin_B-57_Canberra]",
+  "Bombe nucléaire Mk 7": "the B-57 Canberra bomber. [https://en.wikipedia.org/wiki/Mark_7_nuclear_bomb]",
+  "Bombes au napalm": "A B-57B of the 8th TBS carries two napalm bombs under each wing flying from Phan Rang in 1969. [https://mikesresearch.com/2026/02/27/us-australian-canberra-bombers-in-vietnam]",
+  "M117": "nine 500 lb (227 kg) bombs in the bomb bay and four 750 lb (340 kg) bombs under the wings. [https://en.wikipedia.org/wiki/Martin_B-57_Canberra]",
+  "M3 Browning 12,7 mm": "eight 0.50 cal (12.7 mm) Browning machine guns",
+  "M39": "four 20 mm M39 cannon"
+ },
+ "Martin P4M Mercator": {
+  "Canon de 20 mm": "4 × 20 mm cannon in nose and tail turrets",
+  "Grenades sous-marines": "mines, depth charges, or torpedoes",
+  "Mines navales": "bombs, mines, depth charges, or torpedoes",
+  "Mitrailleuse 12,7 mm": "2 × 0.50 in machine guns in dorsal turret"
+ },
+ "Martin P6M SeaMaster": {
+  "B28": "1 x MK28 (1,800 lb/ea",
+  "Bombe nucléaire Mk 91": "2 x MK91 (3,500 lb/ea",
+  "Canon de 20 mm": "2 × 20 mm cannon in rear remote operated turret",
+  "Mines navales": "Mines: 28 x MK36 Mod 1"
+ },
+ "Martin PBM Mariner": {
+  "Grenades sous-marines": "of bombs or depth charges",
+  "M2 Browning 12,7 mm": "(12.7 mm) M2 Browning machine guns",
+  "Torpille Mk 13": "2 × Mark 13 torpedoes"
+ },
+ "MiG I-250": {
+  "Berezin B-20": "three 20 mm Berezin B-20 cannon"
+ },
+ "MiG-15": {
+  "Bombe lisse 50 kg": "подвеска бомб калибра 100 и 50 кг на бомбодержателях [http://www.airwar.ru/enc/fighter/mig15bis.html]",
+  "FAB-100": "возможна подвеска бомб калибра 100 и 50 кг [http://www.airwar.ru/enc/fighter/mig15bis.html]",
+  "FAB-250": "under-wing hardpoints for unguided rocket launchers or 50–250 kg bombs [https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15]",
+  "N-37 37 mm": "37 mm Nudelman N-37 autocannon",
+  "NR-23": "23 mm Nudelman-Rikhter NR-23 autocannon",
+  "NS-23": "replacement of the NS-23 autocannons with the NR-23 [https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15]"
+ },
+ "MiG-17": {
+  "FAB-250": "2 × 250 kg bombs",
+  "N-37 37 mm": "37 mm Nudelman N-37 autocannon",
+  "NR-23": "23 mm Nudelman-Rikhter NR-23 autocannon",
+  "R-3S": "МиГ-17Ф со стандартным пушечным вооружением и двумя ракетами Р-3С [http://www.airwar.ru/enc/fighter/mig17f.html]",
+  "RS-2US": "first-generation Kaliningrad K-5",
+  "S-5": "rocket pods for S-5 rockets"
+ },
+ "MiG-19": {
+  "FAB-250": "2 × FAB-250",
+  "N-37 37 mm": "two Nudelman N-37 37-mm cannon",
+  "NR-23": "armed with three 23 mm [[NR-23]] cannons [https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19]",
+  "NR-30": "30 mm Nudelman-Rikhter NR-30 autocannon",
+  "R-3S": "APU-3S für je eine Wympel K-13R (R-3 oder AA-2 Atoll) [https://de.wikipedia.org/wiki/Mikojan-Gurewitsch_MiG-19]",
+  "RS-2US": "an armament of four K-5M air-to-air missiles",
+  "S-5": "ORO-57K rocket pods"
+ },
+ "MiG-21": {
+  "Bombes au napalm": "бомбы или зажигательный бак ЗБ-360 [http://www.airwar.ru/enc/fighter/mig21f13.html]",
+  "FAB-250": "2 × 250 kg bombs",
+  "FAB-500": "2 × 500 kg (1,100 lb)",
+  "GSh-23": "GSh-23L autocannon with 200 rounds",
+  "NR-30": "одна 30-мм пушка НР-30 две УР К-13 [http://www.airwar.ru/enc/fighter/mig21f13.html]",
+  "R-13M": "до 4 УР К-13М, К-13, Р-60, Р-60М [http://www.airwar.ru/enc/fighter/mig21mf.html]",
+  "R-3R": "Теперь истребитель мог нести одновременно по две ракеты Р-3С и Р-3Р [http://www.airwar.ru/enc/fighter/mig21s.html]",
+  "R-3S": "with two R-3S missiles",
+  "R-55": "::** R-55",
+  "R-60": "compatibility with the R-60 air-to-air missile",
+  "RS-2US": "четыре УР К-13 или Р-ЗС или РС-2УС [http://www.airwar.ru/enc/fighter/mig21s.html]",
+  "S-24": "4 × S-24",
+  "S-5": "UB-16-57 rocket pods"
+ },
+ "MiG-21 Allemand": {
+  "FAB-250": "2 × 250 kg bombs",
+  "FAB-500": "2 × 500 kg (1,100 lb)",
+  "GSh-23": "GSh-23L autocannon with 200 rounds",
+  "R-13M": "R-13M IR guided air-to-air missile APU-13MT ... SM, MF, SMT, bis [https://mig-21.de/english/technicaldataarmament.htm]",
+  "R-3S": "::** K-13",
+  "R-55": "::** R-55",
+  "R-60": "compatibility with the R-60 air-to-air missile",
+  "S-24": "4 × S-24",
+  "S-5": "UB-16-57 rocket pods"
+ },
+ "MiG-21 Bison": {
+  "FAB-250": "2 × 250 kg bombs",
+  "FAB-500": "2 × 500 kg (1,100 lb)",
+  "GSh-23": "GSh-23L autocannon with 200 rounds",
+  "R-60": "compatibility with the R-60 air-to-air missile",
+  "R-73": "Indian officials claimed that an IAF MiG-21 Bison had successfully engaged and shot down a Pakistani F-16 with an R-73E missile [https://en.wikipedia.org/wiki/R-73_(missile)]",
+  "R-77": "In October 2000, for the first time MiG-21UPG launched RVV-AE missiles simultaneously at two air targets [https://www.globalsecurity.org/military/world/india/mig-21-93-program.htm]",
+  "S-24": "4 × S-24",
+  "S-5": "UB-16-57 rocket pods"
+ },
+ "MiG-23": {
+  "FAB-100": "sixteen FAB-100 100 kg GP bombs",
+  "FAB-250": "four FAB-250 250 kg",
+  "FAB-500": "four FAB-500 500 kg",
+  "GSh-23": "Gryazev-Shipunov GSh-23L autocannon",
+  "Kh-23": "Kh-23 Grom",
+  "R-13M": "2 × R-13M or R-13M1",
+  "R-23R": "an R-23R on the starboard wing pylon",
+  "R-23T": "an R-23T on the port wing pylon",
+  "R-24R": "the improved Vympel R-24R/T missiles",
+  "R-24T": "the improved Vympel R-24R/T missiles",
+  "R-3R": "two SARH R-3Rs",
+  "R-3S": "4 × R-3S",
+  "R-60": "8 × R-60",
+  "R-73": "4 x R-73",
+  "RBK-500": "two RBK-500 cluster bombs",
+  "RN-24": "the 10-kiloton RN-24",
+  "RN-40": "the 30-kiloton RN-40",
+  "S-24": "S-24 rockets",
+  "S-5": "two to four UB-16 rocket pods with S-5 rockets",
+  "S-8": "pods firing S-8 rockets",
+  "ZAB-500": "ZAB-500 napalm bombs"
+ },
+ "MiG-23 Allemand": {
+  "FAB-250": "four FAB-250 250 kg",
+  "FAB-500": "four FAB-500 500 kg",
+  "GSh-23": "Gryazev-Shipunov GSh-23L autocannon",
+  "Kh-23": "Kh-23 Grom",
+  "R-13M": "2 × R-13M or R-13M1",
+  "R-23R": "an R-23R on the starboard wing pylon",
+  "R-23T": "an R-23T on the port wing pylon",
+  "R-24R": "the improved Vympel R-24R/T missiles",
+  "R-24T": "the improved Vympel R-24R/T missiles",
+  "R-3S": "4 × R-3S",
+  "R-60": "8 × R-60",
+  "S-24": "S-24 rockets",
+  "S-5": "two to four UB-16 rocket pods with S-5 rockets"
+ },
+ "MiG-25": {
+  "FAB-500": "a 500 kg bomb would have a range",
+  "Kh-58": "aircraft, armed with [[Kh-58]] or [[Kh-31]] air-to-surface missiles [https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25]",
+  "R-40R": "4 × R-40R air-to-air missiles",
+  "R-40T": "2 × R-40T air-to-air missiles",
+  "R-60": "4 × R-60/R-60M dogfight air-to-air missiles"
+ },
+ "MiG-27": {
+  "FAB-100": "****FAB-100",
+  "FAB-250": "****FAB-250",
+  "FAB-500": "****FAB-500",
+  "GSh-23": "It was armed with the GSh-23L cannon",
+  "GSh-6-30": "Gryazev-Shipunov GSh-6-30 rotary cannon",
+  "KAB-500Kr": "****KAB-500Kr",
+  "KAB-500L": "****KAB-500L",
+  "Kh-23": "****Kh-23M",
+  "Kh-25ML": "****Kh-25ML",
+  "Kh-27PS": "****Kh-27PS",
+  "Kh-29L": "Kh-29L/ML/T/D",
+  "Kh-29T": "Kh-29L/ML/T/D",
+  "Kh-31P": "Kh-31P (MiG-27K, evaluation only)",
+  "ODAB-500": "****ODAB-500S",
+  "OFAB-100-120": "OFAB-100-120",
+  "OFAB-250": "OFAB-250-270",
+  "R-60": "****R-60M",
+  "S-24": "***S-24",
+  "S-25": "***S-25",
+  "S-5": "***S-5",
+  "S-8": "firing 80 mm rockets",
+  "ZAB-250": "ZAB-250-200"
+ },
+ "MiG-29": {
+  "AGM-88 HARM": "AGM-88 HARM (Integration by Ukrainian Air Force",
+  "BetAB-500": "4 × BETAB-500",
+  "CM-400AKG": "2 × CM-400 (Serbian Air Force",
+  "FAB-250": "4 × FAB-250-M62",
+  "FAB-500": "4 × FAB-500-M62",
+  "GSh-30-1": "GSh-30-1 30 mm cannon",
+  "JDAM": "des bombes JDAM-ER",
+  "Kh-29T": "2 × Kh-29T/TE",
+  "LS-6": "LS-6 precision-guided bomb kit",
+  "R-27R": "2-4 × R-27R/ER/T/ET/P/EP",
+  "R-27T": "2-4 × R-27R/ER/T/ET/P/EP",
+  "R-60": "6 × R-60/R-60M AAMs",
+  "R-73": "6 × R-73 AAMs",
+  "R-77": "6 × R-77 (MiG-29S",
+  "RBK-500": "RBK-500-PTAB/255-PTAB",
+  "Rampage": "Rampage (Indian Air Force)",
+  "S-24": "*** S-24",
+  "S-5": "*** S-5",
+  "S-8": "*** S-8"
+ },
+ "MiG-29 Allemand": {
+  "FAB-250": "4 × FAB-250-M62",
+  "FAB-500": "4 × FAB-500-M62",
+  "GSh-30-1": "GSh-30-1 30 mm cannon",
+  "R-27R": "2-4 × R-27R/ER/T/ET/P/EP",
+  "R-27T": "2-4 × R-27R/ER/T/ET/P/EP",
+  "R-60": "6 × R-60/R-60M AAMs",
+  "R-73": "6 × R-73 AAMs",
+  "S-8": "*** S-8"
+ },
+ "MiG-29K": {
+  "GSh-30-1": "GSh-30-1 30 mm cannon",
+  "KAB-500Kr": "4 x KAB-500KR TV-guided bombs",
+  "KAB-500L": "4 x KAB-500L laser-guided bombs",
+  "Kh-25ML": "Kh-25ML/25MP, Kh-29T",
+  "Kh-29T": "Kh-25ML/25MP, Kh-29T",
+  "Kh-31A": "4 x Kh-31A/AD",
+  "Kh-31P": "4 x Kh-31P/PD",
+  "Kh-35U": "4 x Kh-35U/UE",
+  "R-27R": "R-27ER/ET and R-73E are fitted",
+  "R-27T": "R-27ER/ET and R-73E are fitted",
+  "R-73": "8 × R-73E",
+  "R-77": "6 x RVV-AE",
+  "Rampage": "Rampage (Indian Navy)",
+  "S-24": "***S-24",
+  "S-5": "***S-5",
+  "S-8": "***S-8"
+ },
+ "MiG-31": {
+  "GSh-6-23": "GSh-6-23 23 mm cannon",
+  "Kh-31P": "launch the Kh-31P (AS-17 'Krypton')",
+  "Kh-47M2 Kinzhal": "1 × Kh-47M2 Kinzhal",
+  "Kh-58": "4 × Kh-58UShKE anti-radiation missile",
+  "R-33": "four R-33 (AA-9 'Amos')",
+  "R-37": "Six R-37 long-range air-to-air missiles",
+  "R-40R": "2 × R-40RD/TD",
+  "R-40T": "2 × R-40RD/TD",
+  "R-60": "4 × R-60MK",
+  "R-73": "4 × R-73",
+  "R-77": "4 × R-77"
+ },
+ "MiG-35": {
+  "GSh-30-1": "Пушечное: 30 мм авиационная пушка ГШ-30-1 [https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-35]",
+  "KAB-500Kr": "A MiG-35 prototype carries four KAB-500Kr TV-guided bombs [https://www.twz.com/35500/why-russias-mig-35-is-starting-to-look-like-a-dead-duck]",
+  "R-73": "A MiG-35 prototype carries four KAB-500Kr TV-guided bombs and a pair of inert R-73 air-to-air missiles [https://www.twz.com/35500/why-russias-mig-35-is-starting-to-look-like-a-dead-duck]",
+  "R-77": "****R-77 [https://en.wikipedia.org/wiki/Mikoyan_MiG-35]"
+ },
+ "MiG-9": {
+  "N-37 37 mm": "37 mm Nudelman N-37 autocannon",
+  "N-57 57 mm": "Le canon de **57 mm** logé dans cette cloison",
+  "NS-23": "23 mm Nudelman-Suranov NS-23 autocannon"
+ },
+ "Mirage 2000": {
+  "AASM Hammer": "AASM Hammer smart air-to-surface",
+  "AM39 Exocet": "2 × AM.39 Exocet",
+  "AS-30L": "2 × AS-30L laser-guided missile",
+  "ASMP": "intended to carry the Air-Sol Moyenne Portée (ASMP)",
+  "ASMP-A": "1 × ASMP-A tactical nuclear cruise missile",
+  "DEFA 554": "DEFA 554 revolver cannon",
+  "GBU-12 Paveway II": "2 × GBU-12 laser-guided bombs",
+  "GBU-16 Paveway II": "1 × GBU-16 laser-guided bomb",
+  "GBU-24 Paveway III": "1 × GBU-24 laser-guided bomb",
+  "GBU-49": "2 × GBU-49 laser-guided bombs",
+  "MICA EM": "6 × MBDA MICA IR/RF",
+  "MICA IR": "6 × MBDA MICA IR/RF",
+  "Matra R550 Magic": "2 × Matra R550 Magic-II",
+  "Matra Super 530D": "2× Matra Super 530D",
+  "Mk 82": "*** Mk.82",
+  "PGM 2000": "PGM 500 and PGM 2000",
+  "PGM 500": "PGM 500 and PGM 2000",
+  "Popeye": "Crystal Maze",
+  "SCALP EG": "1 × SCALP EG",
+  "SNEB 68 mm": "Matra 68 mm unguided rocket pods",
+  "Spice": "1 × Spice 2000"
+ },
+ "Mirage 2000H Vajra": {
+  "1000 lb GP": "the 1000 lb bomb coupled with Paveway II laser-guided bomb kit [https://www.bharat-rakshak.com/IAF/?p=2841]",
+  "DEFA 554": "DEFA 554 revolver cannon",
+  "GBU-12 Paveway II": "2 × GBU-12 laser-guided bombs",
+  "MICA EM": "6 × MBDA MICA IR/RF",
+  "MICA IR": "6 × MBDA MICA IR/RF",
+  "Matra R550 Magic": "2 × Matra R550 Magic-II",
+  "Matra Super 530D": "2× Matra Super 530D (Mirage 2000 C, Mirage 2000 H)",
+  "Popeye": "Crystal Maze",
+  "SNEB 68 mm": "Matra 68 mm unguided rocket pods",
+  "Spice": "bombes guidées **Spice 2000**"
+ },
+ "Mirage 5": {
+  "AIM-9 Sidewinder": "2 × AIM-9 Sidewinder OR Matra R550 Magic",
+  "AM39 Exocet": "AM-39 Exocet missiles",
+  "AS-30": "1 AS.30 or AS.37 and EU3 450 kg bombs [https://man.fas.org/dod-101/sys/ac/row/mirage-5.htm]",
+  "Bombe lisse 400 kg": "hi-lo-hi profile with 2x 400 kg (882 lb) bombs [https://en.wikipedia.org/wiki/Dassault_Mirage_5]",
+  "DEFA 552": "DEFA 552 cannons with 125 rounds",
+  "Matra R550 Magic": "OR Matra R550 Magic",
+  "Mk 82": "Mk 82 Snakeyes",
+  "SNEB 68 mm": "18 × SNEB 68 mm rockets"
+ },
+ "Mirage F1": {
+  "AIM-9 Sidewinder": "2× AIM-9 Sidewinders",
+  "AM39 Exocet": "1× AM-39 Exocet",
+  "AS-30": "Mirage F1AZ (1 x under fuselage) [https://mail.saairforce.co.za/the-airforce/weapons/36/as-30-missile]",
+  "AS-30L": "2× AS-30L laser-guided missiles",
+  "Bombe lisse 250 kg": "two 250 kg unguided bombs",
+  "DEFA 553": "DEFA 553 cannons",
+  "Matra R530": "a single Matra R530 medium-range air-to-air missile",
+  "Matra R550 Magic": "Matra R550 Magics on wingtip pylons",
+  "Matra Super 530F": "Super 530Fs underwing",
+  "Python 3": "Python Mk.III air-to-air missiles",
+  "SNEB 68 mm": "18× SNEB 68 mm rockets"
+ },
+ "Mirage III": {
+  "AIM-26 Falcon": "AIM-4 Falcon air-to-air missile (Swiss designation of the SAAB Licence built Robot 27 (Rb27), which is similar to the Hughes AIM-26 \"Falcon\") [https://en.wikipedia.org/wiki/Dassault_Mirage_III]",
+  "AIM-9 Sidewinder": "2 × AIM-9B Sidewinder",
+  "AN-52": "the AN-52 nuclear bomb",
+  "AS-20": "Mirage IIIC for low-level ground attack operations, for which they were armed with the Nord Aviation AS-20 [https://en.wikipedia.org/wiki/Dassault_Mirage_III]",
+  "AS-30": "Nord AS 30 [https://www.traditions-air.fr/texte/documents_pdf/CP_MirageIIIE.pdf]",
+  "Bombe lisse 400 kg": "des bombes de 400 kg [https://fr.wikipedia.org/wiki/Dassault_Mirage_III]",
+  "DEFA 552": "30 mm DEFA 552 cannon",
+  "Martel AS-37": "Type Martel AS 37 [https://www.traditions-air.fr/texte/documents_pdf/CP_MirageIIIE.pdf]",
+  "Matra R530": "1× Matra R.530 AAM",
+  "Matra R550 Magic": "2 × Matra R.550 Magic AAMs",
+  "SNEB 68 mm": "19× 68 mm SNEB rockets"
+ },
+ "Mirage IIICJ Shahak": {
+  "AIM-9 Sidewinder": "2 x AIM-9D or Shafrir-2",
+  "Bombe lisse 500 kg": "Again, the aircraft dropped 500kg bombs on the runways [https://warhistory.org/2015/09/08/mirage-iiicj-no-768/]",
+  "DEFA 552": "IAI/DEFA 552 cannon",
+  "Matra R530": "It could carry both the French Matra 530 and the Israeli Shafrir I [https://www.jewishvirtuallibrary.org/dassault-mirage-iiicj-shahak]",
+  "Shafrir 2": "2 x AIM-9D or Shafrir-2"
+ },
+ "Mirage IV": {
+  "AN-11": "1 × AN-11 free-fall nuclear bomb",
+  "AN-22": "1 × AN-22 free-fall nuclear bomb",
+  "ASMP": "1 × Air-Sol Moyenne Portée nuclear missile"
+ },
+ "Mitsubishi F-1": {
+  "AAM-1": "Mitsubishi AAM-1",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missile",
+  "ASM-1": "The primary weapon of the F-1 is the ASM-1",
+  "ASM-2": "(and the newer ASM-2)",
+  "GCS-1": "the GCS-1",
+  "JM61A1": "20 mm JM61A1 Vulcan cannon",
+  "M117": "M117 750 lb bombs",
+  "Mk 82": "Mk-82 500 lb",
+  "Roquettes 70 mm": "JLAU-3A 70 mm rocket pods"
+ },
+ "Mitsubishi F-104J": {
+  "AIM-9 Sidewinder": "4 × AIM-9 Sidewinder",
+  "M61 Vulcan": "M61A1 Vulcan 6-barreled rotary cannon",
+  "Roquettes 70 mm": "空対空ミサイル「サイドワインダー」を最大4発、70mmロケット弾を最大38発搭載できました。 [https://trafficnews.jp/post/94580]"
+ },
+ "Mitsubishi F-15J": {
+  "AAM-3": "Mitsubishi AAM-3",
+  "AAM-4": "Mitsubishi AAM-4",
+  "AAM-5": "Mitsubishi AAM-5",
+  "AIM-7 Sparrow": "AIM-7 Sparrow",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
+  "CBU-87": "CBU-87 Cluster bomb",
+  "JM61A1": "20 mm M61 Vulcan 940 shells",
+  "Mk 82": "Mk 82 General-Purpose Bomb"
+ },
+ "Mitsubishi F-2": {
+  "AAM-3": "4 × Mitsubishi AAM-3",
+  "AAM-4": "4 × Mitsubishi AAM-4",
+  "AAM-5": "4 × Mitsubishi AAM-5",
+  "AIM-7 Sparrow": "4 × AIM-7M Sparrow",
+  "AIM-9 Sidewinder": "4 × AIM-9L Sidewinder",
+  "ASM-1": "4* × ASM-1",
+  "ASM-2": "4* × ASM-2",
+  "ASM-3": "4* × ASM-3",
+  "CBU-87": "6 × CBU-87/B",
+  "GCS-1": "18 × GCS-1 IIR guided bomb",
+  "JDAM": "8 × 500lb JDAM/LJDAMs",
+  "JM61A1": "JM61A2 6-barrel rotary cannon",
+  "Mk 82": "18 × Mk.82 bomb",
+  "Mk 84": "6 × Mk.84 bomb",
+  "Roquettes 70 mm": "4 × JLAU-3/A rocket pods"
+ },
+ "Mitsubishi T-2": {
+  "AIM-9 Sidewinder": "two AIM-9 Sidewinder air-to-air missile",
+  "JM61A1": "20 mm JM61A1 cannon"
+ },
+ "Morane-Saulnier MS.733 Alcyon": {
+  "MAC 34 7,5 mm": "7.5mm MAC 1934/M39 machine guns",
+  "T-10 105 mm": "SERAM 28 kg T10 heavy rockets"
+ },
+ "Morane-Saulnier MS.760 Paris": {
+  "Roquettes 90 mm": "Racks for 4× 90 mm rockets"
+ },
+ "Myasishchev M-4": {
+  "AM-23": "six AM-23 23 mm cannons",
+  "BRAB-6000": "6000 kg BRAB-6000",
+  "FAB-100": "100 kg FAB-100 general purpose bombs",
+  "FAB-250": "52 x 250 kg FAB-250",
+  "FAB-3000": "six 3000 kg FAB-3000",
+  "FAB-500": "28 x 500 kg FAB-500",
+  "FAB-5000": "5000 kg FAB-5000",
+  "FAB-9000": "two 9000 kg FAB-9000",
+  "NR-23": "9 × 23 mm NR-23 cannon"
+ },
+ "Mystère II": {
+  "Canon de 30 mm": "2× 30 mm DEFA cannon",
+  "Hispano-Suiza HS.404": "armed with four Hispano 20 mm cannon",
+  "SNEB 68 mm": "18× 68 mm SNEB rockets"
+ },
+ "Mystère IV": {
+  "Bombe lisse 250 kg": "2 bombes de 250/500 kg [https://fr.wikipedia.org/wiki/Dassault_Myst%C3%A8re_IV]",
+  "Bombe lisse 500 kg": "2 bombes de 250/500 kg [https://www.techno-science.net/fr/definitions/dassault-mystere-iv]",
+  "DEFA 552": "30 mm (1.18 in) DEFA cannons",
+  "Roquettes 105 mm": "12 roquettes de 105 mm, 2 bombes de 250/500 kg ou 4 de 70 kg [https://www.techno-science.net/fr/definitions/dassault-mystere-iv]",
+  "SNEB 68 mm": "55× 68 mm Matra rockets"
+ },
+ "Nanchang CJ-6": {
+  "Mitrailleuse 7,62 mm": "2 x 7.62 mm machine guns"
+ },
+ "Nanchang Q-5": {
+  "BL755": "BL755 cluster bombs",
+  "Bombe lisse 250 kg": "150 kg, 250 kg, 500 kg unguided bombs",
+  "Bombe lisse 500 kg": "250 kg, 500 kg unguided bombs",
+  "FAB-250": "up to four FAB-250 or two FAB-500 free-fall bombs in internal bay [https://aerospaceweb.org/aircraft/attack/q5]",
+  "FAB-500": "up to four FAB-250 or two FAB-500 free-fall bombs in internal bay [https://aerospaceweb.org/aircraft/attack/q5]",
+  "HF-16": "57 mm, 90 mm, 130 mm unguided rocket pods",
+  "Kuangbiao-1": "Kuangbiao-1 tactical nuclear bombs",
+  "Matra Durandal": "Matra Durandal anti-runway bombs",
+  "NR-23": "two Type 23-1 23 mm cannon",
+  "PL-2": "PL-2, PL-5, PL-7 air-to-air missiles",
+  "PL-5": "PL-2, PL-5, PL-7 air-to-air missiles",
+  "PL-7": "PL-5, PL-7 air-to-air missiles",
+  "Roquettes 130 mm": "90 mm, 130 mm unguided rocket pods",
+  "Type 90-1": "57 mm, 90 mm, 130 mm unguided rocket pods"
+ },
+ "Neiva T-25 Universal": {
+  "Mitrailleuse 7,62 mm": "7.62 mm machine gun pods on hardpoints"
+ },
+ "North American AJ Savage": {
+  "Bombe nucléaire Mk 4": "1 × Mark 4 nuclear bomb or Mark 5 nuclear bomb",
+  "Bombe nucléaire Mk 5": "Mark 4 nuclear bomb or Mark 5 nuclear bomb",
+  "Mines navales": "Mk.25 2,000-lb mine"
+ },
+ "North American F-107": {
+  "M39": "20 mm Pontiac M39 cannon"
+ },
+ "North American FJ-1 Fury": {
+  "M2 Browning 12,7 mm": "0.50 in (12.7 mm) M2 Browning machine guns"
+ },
+ "Northrop YA-9": {
+  "AGM-65 Maverick": "including bombs and AGM-65 Maverick",
+  "M61 Vulcan": "fitted with the smaller 20 mm M61 Vulcan"
+ },
+ "OKB-1 140": {
+  "Canon de 23 mm": "Defensive armament consisted of VDB-6 dorsal and NDB-1M ventral remotely controlled turrets [https://en.wikipedia.org/wiki/OKB-1_140]"
+ },
+ "OKB-1 150": {
+  "Sh-23 23 mm": "It was armed with three paired cannon turrets. [https://airpages.ru/eng/ru/150.shtml]"
+ },
+ "OV-1 Mohawk": {
+  "FFAR Mighty Mouse": "M159 unguided rocket pods",
+  "Mitrailleuse 12,7 mm": "(12.7 mm) caliber gun pods"
+ },
+ "OV-10 Bronco": {
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder on wings only",
+  "FFAR Mighty Mouse": "2.75 in (70 mm) FFARs/WAFARs",
+  "Hydra 70": "2.75 in (70 mm) FFARs/WAFARs",
+  "M197 20 mm": "20 mm M197 electric cannon",
+  "M60C 7,62 mm": "7.62 mm (.308 in) M60C machine guns",
+  "Mk 82": "bombes non guidées Mk 82",
+  "Zuni 127 mm": "5 in (127 mm) four-shot Zuni rocket pods"
+ },
+ "Ouragan": {
+  "1000 lb GP": "two 450 kilogram (1000lbs) pound bombs",
+  "500 lb GP": "2× 227 kg bombs",
+  "Bombes au napalm": "458 L napalm bombs",
+  "Hispano-Suiza HS.404": "20 mm Hispano-Suiza HS.404 cannon",
+  "SNEB 68 mm": "SNEB 68 mm rockets each",
+  "T-10 105 mm": "Brandt T-10 air-to-ground unguided rockets"
+ },
+ "P-2 Neptune": {
+  "500 lb GP": "sixteen 500lb bombs [https://www.historyofwar.org/articles/weapons_lockheed_P2V_Neptune.html]",
+  "FFAR Mighty Mouse": "2.75 in (70 mm) FFAR in removable wing-mounted pods",
+  "Grenades sous-marines": "free-fall bombs, depth charges, and torpedoes",
+  "HVAR 127 mm": "16 5in HVAR [https://www.historyofwar.org/articles/weapons_lockheed_P2V_Neptune.html]",
+  "Little Boy": "Little Boy nuclear bombs to be used in the smaller bomb bay",
+  "Mines navales": "two torpedoes, mines, depth charges",
+  "Mitrailleuse 12,7 mm": "two .50 in machine guns in nose, tail and dorsal turrets"
+ },
+ "P-3 Orion": {
+  "AGM-12 Bullpup": "AGM-12 Bullpup guided missile",
+  "AGM-65 Maverick": "4×AGM-65 Maverick",
+  "AGM-84 Harpoon": "6×AGM-84 Harpoon",
+  "AGM-84E SLAM": "AGM-84E SLAM",
+  "AGM-84H/K SLAM-ER": "AGM-84H/K SLAM-ER",
+  "B57": "B57 nuclear bomb",
+  "Grenades sous-marines": "Depth charges, Mk 101",
+  "MU90": "Mk 54 or MU90 Impact torpedoes",
+  "Mines navales": "Quickstrike naval mines",
+  "Mk 101 Lulu": "Mk 101 Lulu nuclear depth bomb",
+  "Mk 20 Rockeye II": "10×Mk 20 Rockeye",
+  "Mk 46": "8× Mk 46",
+  "Mk 82": "18×MK82, MK83, MK84",
+  "Mk 83": "18×MK82, MK83, MK84",
+  "Mk 84": "18×MK82, MK83, MK84",
+  "Torpille Mk 44": "Mk 44 (mostly retired from service)",
+  "Torpille Mk 50": "6× Mk 50",
+  "Torpille Mk 54": "7× Mk 54 or MU90",
+  "Zuni 127 mm": "127 mm Zuni rockets"
+ },
+ "P-8 Poseidon": {
+  "AGM-158C LRASM": "a RAAF Boeing P-8A Poseidon maritime patrol aircraft hit a target with LRASM [https://www.flightglobal.com/fixed-wing/2026/09/raaf-validates-long-range-strike-capabilities-for-f-a-18f-p-8a/]",
+  "AGM-84 Harpoon": "firing a live AGM-84 Harpoon",
+  "Grenades sous-marines": "naval mines, depth charges",
+  "Mines navales": "naval mines, depth charges",
+  "Mk 46": "Photo de galerie : a P-8A Poseidon dropping a Mark 46 [https://en.wikipedia.org/wiki/Mark_46_torpedo]",
+  "Mk 82": "The P-8I weapons fit comprises ... Mk-82 (depth charges) [https://www.flightglobal.com/fixed-wing/2015/07/india-to-buy-four-additional-p-8is/]",
+  "Sting Ray": "Sting Ray torpedo",
+  "Torpille Mk 54": "Mark 54 torpedo"
+ },
+ "P5M Marlin": {
+  "Bombe nucléaire Mk 90": "Mark 90 nuclear bomb",
+  "Canon de 20 mm": "tail turrets with twin 20 mm cannon",
+  "Grenades sous-marines": "16 × 330 lb (150 kg) depth charges",
+  "M2 Browning 12,7 mm": "0.5 in (12.7 mm) M2 Browning machine guns",
+  "Mines navales": "4 × 2,000 lb (907 kg) mines"
+ },
+ "PAC Super Mushshak": {
+  "Barq": "Barq laser-guided and anti-tank missiles",
+  "Mitrailleuse 7,62 mm": "2× 7.62 mm machine gun pods",
+  "Roquettes 68 mm": "68 mm unguided rocket pod",
+  "Roquettes 75 mm": "75 mm unguided rocket pod"
+ },
+ "PZL I-22 Iryda": {
+  "FAB-250": "FAB-250",
+  "FAB-500": "FAB-500",
+  "GSh-23": "23 mm GSh-23L cannon",
+  "R-60": "missiles R-60",
+  "S-5": "57 mm S-5"
+ },
+ "PZL TS-11 Iskra": {
+  "Bombe lisse 50 kg": "capability to carry 50 kg bombs [https://muzeumlotnictwa.pl/en/exhibits/ts-11-iskra-bis-b-2/]",
+  "Mitrailleuse 12,7 mm": "Zeus-1 (12,7mm) gun packs",
+  "NR-23": "Nudelman-Rikhter NR-23 cannon",
+  "NS-23": "NS-23 or NR-23 cannon",
+  "S-5": "S-5 rocket pods"
+ },
+ "PZL TS-8 Bies": {
+  "Mitrailleuse 12,7 mm": "which had one 12.7mm machine gun"
+ },
+ "Panavia Tornado": {
+  "AGM-88 HARM": "les ECR allemands tirent 236 missiles HARM",
+  "AIM-120 AMRAAM": "Skyflash and AIM-120 AMRAAM",
+  "AIM-9 Sidewinder": "2 × AIM-9 Sidewinder",
+  "ALARM": "9 × ALARM anti-radiation missile",
+  "ASRAAM": "AIM-132 ASRAAM air-to-air missiles",
+  "B61": "Up to 4 × B61 or WE.177",
+  "BL755": "BL755 cluster bombs",
+  "Brimstone": "12 × Brimstone",
+  "GBU-16 Paveway II": "GBU-16 [https://it.wikipedia.org/wiki/Panavia_Tornado]",
+  "GBU-24 Paveway III": "2000 lb Paveway III (GBU-24)",
+  "JDAM": "Joint Direct Attack Munition bombs",
+  "JP233": "Up to 2 × JP233 or MW-1",
+  "MW-1": "JP233 or MW-1 or Skyshark",
+  "Mauser BK-27": "27 mm Mauser BK-27 revolver cannon",
+  "Paveway IV": "500 lb Paveway IV",
+  "Skyflash": "Skyflash and AIM-120 AMRAAM",
+  "Storm Shadow": "2 × Storm Shadow cruise missile",
+  "Taurus KEPD 350": "Taurus and Storm Shadow missiles",
+  "WE.177": "B61 or WE.177 tactical nuclear weapons"
+ },
+ "Panavia Tornado Allemand": {
+  "AGM-88 HARM": "au missile **HARM**",
+  "AIM-9 Sidewinder": "Strike variants have a limited air-to-air capability with AIM-9 Sidewinder",
+  "AS.34 Kormoran": "missile antinavire **Kormoran**",
+  "B61": "la bombe américaine **B61**",
+  "GBU-24 Paveway III": "Laser-Zielbeleuchter LITENING III GBU-24 [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
+  "IRIS-T": "AIM-9L Sidewinder, IRIS-T [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
+  "MW-1": "JP233 or MW-1 or Skyshark",
+  "Mauser BK-27": "27 mm Mauser BK-27 revolver cannon",
+  "Mk 82": "Ballistische Bomben (gebremst und ungebremst) MK-82 [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
+  "Mk 83": "(ECR) Ballistische Bomben ... MK-82, MK-83, MK-84 [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
+  "Taurus KEPD 350": "le missile de croisière **Taurus**"
+ },
+ "Panavia Tornado Italien": {
+  "AGM-88 HARM": "115 missiles HARM",
+  "AIM-9 Sidewinder": "Strike variants have a limited air-to-air capability with AIM-9 Sidewinder",
+  "B61": "des bombes américaines B61",
+  "GBU-16 Paveway II": "GBU-16 [https://it.wikipedia.org/wiki/Panavia_Tornado]",
+  "Mauser BK-27": "27 mm Mauser BK-27 revolver cannon",
+  "Mk 82": "bombe Mk-83 e Mk-82 [https://it.wikipedia.org/wiki/Panavia_Tornado]",
+  "Mk 83": "bombe Mk-83 e Mk-82 [https://it.wikipedia.org/wiki/Panavia_Tornado]",
+  "Storm Shadow": "le missile de croisière **Storm Shadow**"
+ },
+ "Paramount Mwari": {
+  "GI-2 20 mm": "GI-2 20 mm cannon",
+  "Mk 81": "Mk 81 250 lb.",
+  "Mk 82": "Mk 82 500 lb. general-purpose bombs",
+  "Mokopa": "Mokopa anti-tank guided missiles"
+ },
+ "Percival Provost": {
+  "Mitrailleuse 7,62 mm": "2 × 7.62mm machine guns"
+ },
+ "Pilatus PC-6 Porter": {
+  "M197 20 mm": "20 mm XM-197 Gatling cannon"
+ },
+ "Pilatus PC-9": {
+  "Mk 82": "more than 1000 kg of ammo including Mk82 [https://theaviationist.com/2018/11/09/watch-slovenian-air-force-pilatus-pc-9m-turboprops-perform-mock-dogfights-fly-ultra-low-level-and-drop-bombs]",
+  "Roquettes 70 mm": "2 x Rocket Pods - Holding x 2.75” (70mm) FN LAU 7 Folding Fin Aerial Rockets [https://www.military.ie/en/who-we-are/air-corps/the-fleet/pilatus-pc-9m/]"
+ },
+ "Potez 75": {
+  "Mitrailleuse 12,7 mm": "12.7 mm DEFA machine gun",
+  "Mitrailleuse 7,5 mm": "7.5 mm fixed machine-guns",
+  "Nord SS.10": "Nord SS.10 wire-guided anti-tank missiles"
+ },
+ "Punisher": {
+  "Bombe FIST 75 mm": "Unguided bomb - FIST1 -75mm"
+ },
+ "RQ-5 Hunter": {
+  "GBU-44/B Viper Strike": "GBU-44/B Viper Strike weapon system"
+ },
+ "Rafale": {
+  "AASM Hammer": "AASM-Hammer (SBU-38/54/64)",
+  "AM39 Exocet": "AM39 Exocet sea skimming missile",
+  "AS-30L": "AS-30L",
+  "ASMP-A": "armed with ASMP-A missiles",
+  "Apache": "MBDA Apache",
+  "GBU-12 Paveway II": "GBU-12 Paveway II",
+  "GBU-16 Paveway II": "GBU-16 Paveway II",
+  "GBU-22 Paveway III": "GBU-22 Paveway III",
+  "GBU-24 Paveway III": "GBU-24 Paveway III",
+  "GBU-49": "GBU-49 Enhanced Paveway II",
+  "GIAT 30M791": "30 mm GIAT 30 revolver cannon",
+  "MICA EM": "MICA EM and IR (most widely used",
+  "MICA IR": "MICA EM and IR (most widely used",
+  "Matra R550 Magic": "Magic II",
+  "Meteor": "integration of the Meteor BVR missile",
+  "Mk 82": "**** Mark 82",
+  "SCALP EG": "SCALP EG cruise missiles"
+ },
+ "Rafale EH": {
+  "AASM Hammer": "la bombe propulsée **AASM Hammer**",
+  "GIAT 30M791": "30 mm GIAT 30 revolver cannon",
+  "MICA EM": "et le **MICA**",
+  "MICA IR": "et le **MICA**",
+  "Meteor": "missile air-air **Meteor**",
+  "SCALP EG": "missile de croisière **SCALP**"
+ },
+ "Ryan FR Fireball": {
+  "1000 lb GP": "1,000 lb (454 kg) bombs",
+  "M2 Browning 12,7 mm": ".50 in (12.7 mm) M2 Browning machine guns",
+  "Roquettes 127 mm": "Four 5-inch (127 mm) rockets"
+ },
+ "S-2 Tracker": {
+  "Grenades sous-marines": "Depth charges: Mk. 54",
+  "Mines navales": "or naval mines",
+  "Mk 46": "Mk. 44 or Mk. 46",
+  "Torpille Mk 34": "Mk. 41, Mk. 43, Mk. 34",
+  "Torpille Mk 41": "Torpedoes: Mk. 41",
+  "Torpille Mk 43": "Mk. 41, Mk. 43",
+  "Torpille Mk 44": "Mk. 44 or Mk. 46"
+ },
+ "S-3 Viking": {
+  "AGM-65 Maverick": "AGM-65E/F Maverick missiles",
+  "AGM-84 Harpoon": "AGM-84D Harpoon missiles",
+  "AGM-84E SLAM": "having fired AGM-84 SLAM missiles",
+  "AGM-84H/K SLAM-ER": "AGM-84H/K SLAM-ER missile",
+  "B57": "2 × B57 nuclear bombs",
+  "B61": "B57 and B61 nuclear weapons",
+  "Grenades sous-marines": "6 × mines or depth charges",
+  "Mines navales": "6 × mines or depth charges",
+  "Mk 20 Rockeye II": "6 × CBU-100 cluster bombs",
+  "Mk 46": "4 × Mark 46 torpedoes",
+  "Mk 82": "10 × 500 lb Mark 82 bombs",
+  "Mk 83": "1000 lb Mark 83 bombs",
+  "Mk 84": "2000 lb Mark 84 bombs",
+  "Torpille Mk 50": "2 × Mark 50 torpedoes"
+ },
+ "SF.260": {
+  "Mitrailleuse 12,7 mm": "2 × SNIA MTP-Behälter mit je 1 × 12,7-mm-Maschinengewehr mit 250 Schuss [https://de.wikipedia.org/wiki/Aermacchi_SF-260]"
+ },
+ "SIAI-Marchetti S.211": {
+  "M3 Browning 12,7 mm": "M3 .50 cal machine gun",
+  "SNEB 68 mm": "SNEB 68 mm rocket pods"
+ },
+ "Saab 105": {
+  "ADEN 30 mm": "2x 30mm Maschinenkanonen MATRA SA-10 ADEN Mk4 (in Kanonenbehältern mit je 150 Schuss) [https://www.doppeladler.com/oebh/luftfahrzeuge/saab105.htm]",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missiles can be employed",
+  "Bofors 135 mm": "135 mm, 127 mm, and 75 mm unguided rockets",
+  "M/71 120 kg": "bomber = 2 × 120 kg sprängbomb m/71 [https://sv.wikipedia.org/wiki/Saab_105]",
+  "Roquettes 127 mm": "135 mm, 127 mm, and 75 mm unguided rockets",
+  "Roquettes 75 mm": "135 mm, 127 mm, and 75 mm unguided rockets"
+ },
+ "Saab 21R": {
+  "Akan m/39 13,2 mm": "13,2 mm automatkanon m/45A ( 13,2 mm akan m/39A )",
+  "Bofors m/45 20 mm": "20 mm automatkanon m/45",
+  "Ksp m/22 8 mm": "8 mm kulspruta m/22",
+  "RP-3": "8 cm 25 lb AP Mk II RP-3 Armour Piercing rockets",
+  "Roquettes 145 mm": "14,5 cm pansarsprängraket m/49B",
+  "Roquettes 150 mm": "15 cm sprängraket m/51",
+  "Roquettes 180 mm": "18 cm halvpansarraket m/49B"
+ },
+ "Saab 29 Tunnan": {
+  "AIM-9 Sidewinder": "Rb 24 (AIM-9B Sidewinder) air-to-air missile",
+  "Bofors 135 mm": "Under en kort period användes den också i attackversion, då beväpnad också med 13.5 cm raketer [https://www.fht.nu/bilder/Flygvapnet/Flygvapennytt/fv_nytt_2_2002_j_29_gor_entre.pdf]",
+  "Bombe incendiaire m/51": "200 kg brandb m/51 incendiary bomb",
+  "Hispano Mk V 20 mm": "license produced Hispano Mark V",
+  "RP-3": "80 mm prak m/46C (RP-3 with sloped fins",
+  "Roquettes 145 mm": "145 mm psrak m/49",
+  "Roquettes 150 mm": "150 mm srak m/51",
+  "Roquettes 180 mm": "180 mm hprak m/49",
+  "Roquettes 75 mm": "75 mm srak m/55 (Bofors 75 mm rocket"
+ },
+ "Saab 32 Lansen": {
+  "ADEN 30 mm": "4 × 30 mm ADEN cannons",
+  "AIM-9 Sidewinder": "Rb 24 missiles (license-built AIM-9 Sidewinder)",
+  "Bofors 135 mm": "24 x 135, 150 mm blast rockets; [https://hina.lysator.liu.se/pub/aviation/saab/lansen]",
+  "Bofors m/49 20 mm": "20 mm Bofors m/49 cannon",
+  "Bombe lisse 250 kg": "bombs (12 of 100 kg, four of 250 or two of 500 kg each) [https://avrosys.nu/aircraft/Attack/176a32/176A32A.htm]",
+  "Bombe lisse 500 kg": "bombs (12 of 100 kg, four of 250 or two of 500 kg each) [https://www.avrosys.nu/aircraft/Attack/176a32/176A32A.htm]",
+  "Bombes au napalm": "240 kg, 500 kg bombs, 500 kg napalm [https://hina.lysator.liu.se/pub/aviation/saab/lansen]",
+  "Rb 04E": "could carry two SAAB RB 04 missiles",
+  "Roquettes 145 mm": "attack rockets (12 18 cm or 24 14,5 cm) [https://www.avrosys.nu/aircraft/Attack/176a32/176A32A.htm]",
+  "Roquettes 150 mm": "24 x 135, 150 mm blast rockets; [https://hina.lysator.liu.se/pub/aviation/saab/lansen]",
+  "Roquettes 180 mm": "attack rockets (12 18 cm or 24 14,5 cm) [https://www.avrosys.nu/aircraft/Attack/176a32/176A32A.htm]",
+  "Roquettes 75 mm": "75 mm unguided rocket pods"
+ },
+ "Saab 35 Draken": {
+  "1000 lb GP": "The Danish export version, (F-35), was modified according to NATO standards and was fitted with 1,000lb bomb hardpoints [https://en.wikipedia.org/wiki/Saab_35_Draken]",
+  "ADEN 30 mm": "30 mm akan m/55 ADEN cannon",
+  "AGM-12 Bullpup": "AGM-12 Bullpup air-to-ground missiles",
+  "AIM-4 Falcon": "230 J 35F armés de missiles Falcon",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder air-to-air missiles were carried",
+  "Bofors 135 mm": "12× 135 mm rockets",
+  "Roquettes 75 mm": "75 mm air-to-ground rocket pods"
+ },
+ "Saab 37 Viggen": {
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM air-to-air missile",
+  "AIM-9 Sidewinder": "6 x AIM-9 Sidewinder",
+  "Bofors 135 mm": "4 rocket pods (135 mm",
+  "M/71 120 kg": "bomber = 120 kg sb m/71 (4 per balkläge) [https://sv.wikipedia.org/wiki/Saab_37_Viggen]",
+  "Oerlikon KCA 30 mm": "30 mm Oerlikon KCA cannon",
+  "Rb 04E": "2 x RB 04",
+  "Rb 05A": "2 x Rb 05",
+  "Rb 15F": "2 x RBS 15",
+  "Skyflash": "RB71 Skyflash"
+ },
+ "Saab JAS 39 Gripen": {
+  "A-Darter": "or A-Darter",
+  "AGM-65 Maverick": "4 × AGM-65 Maverick",
+  "AIM-120 AMRAAM": "AIM-120 AMRAAM (Rb.99)",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder (Rb.74)",
+  "GBU-12 Paveway II": "4 × GBU-12 Paveway II",
+  "GBU-39 SDB": "16 × GBU-39 Small Diameter Bomb",
+  "GBU-49": "GBU-49 laser-guided bomb",
+  "IRIS-T": "6 × IRIS-T (Rb.98)",
+  "Mauser BK-27": "27 mm Mauser BK-27 revolver cannon",
+  "Meteor": "4 × MBDA Meteor",
+  "Mk 82": "8 × Mark 82 bombs",
+  "Rb 15F": "2 × RBS-15F anti-ship missile"
+ },
+ "Scaled Composites ARES": {
+  "GAU-12 Equalizer": "A GAU-12/U 25 mm rotary barreled cannon was mounted in the aircraft [https://en.wikipedia.org/wiki/Scaled_Composites_ARES]"
+ },
+ "Sea Vixen": {
+  "1000 lb GP": "two 1,000 lb (454 kg) conventional bombs",
+  "500 lb GP": "four 500 lb (227 kg) or two 1,000 lb (454 kg) conventional bombs [https://en.wikipedia.org/wiki/De_Havilland_Sea_Vixen]",
+  "AGM-12 Bullpup": "AGM-12 Bullpup air-to-ground missile",
+  "Firestreak": "four de Havilland Firestreak air-to-air missiles",
+  "RP-3": "24 3-inch RP-3 rockets",
+  "Red Beard": "1 × Red Beard freefall nuclear bomb",
+  "Red Top": "later, more capable Red Top missile",
+  "Roquettes 51 mm": "14 2-inch RP rockets",
+  "SNEB 68 mm": "18 SNEB 68 mm rockets"
+ },
+ "Selex ES Falco": {
+  "Cirit": "emporte deux missiles Roketsan Cirit de 70 mm"
+ },
+ "Shaanxi Y-8": {
+  "Canon de 23 mm": "2× 23 mm cannon in tail turret"
+ },
+ "Shenyang J-11": {
+  "GSh-30-1": "Gryazev-Shipunov GSh-30-1 cannon",
+  "PL-10": "PL-10 (Later B and D models)",
+  "PL-12": "may carry the PL-12 and PL-8B",
+  "PL-15": "PL-15 (Later B models and J-11D only)",
+  "PL-8": "may carry the PL-12 and PL-8B",
+  "PL-9": "***PL-9",
+  "R-27R": "Vympel R-27",
+  "R-27T": "Vympel R-27",
+  "R-73": "Vympel R-73",
+  "R-77": "employ the R-77E air-to-air missile"
+ },
+ "Shenyang J-15": {
+  "AKF-98": "AKF-98 standoff land attack missile",
+  "GSh-30-1": "30 mm GSh-30-1 cannon",
+  "KD-88": "KD-88 standoff land attack missile",
+  "PL-10": "PL-10 short-range air-to-air missile",
+  "PL-12": "PL-12 medium-range air-to-air missile",
+  "PL-15": "PL-15 long-range air-to-air missile",
+  "PL-8": "PL-8 short-range air-to-air missile",
+  "YJ-15": "YJ-15 anti-ship cruise missile",
+  "YJ-83": "YJ-83K anti-ship cruise missile",
+  "YJ-91": "YJ-91 anti-radiation missile"
+ },
+ "Shenyang J-16": {
+  "GSh-30-1": "30 mm GSh-30-1 cannon",
+  "KD-88": "Air-to-surface missile: AKF-98, KD-88 [https://en.wikipedia.org/wiki/Shenyang_J-16]",
+  "LS-6": "雷石6-滑翔炸弹 [https://zh.wikipedia.org/wiki/%E6%AD%BC-16]",
+  "PL-10": "missiles air-air **PL-10** et **PL-15**",
+  "PL-12": "Air-to-air missiles: PL-9, PL-10, PL-12, PL-15, PL-17 [https://en.wikipedia.org/wiki/Shenyang_J-16]",
+  "PL-15": "missiles air-air **PL-10** et **PL-15**",
+  "PL-17": "J-16 equipped with [[PL-17",
+  "YJ-12": "missiles antinavires YJ-83K et YJ-12",
+  "YJ-83": "missiles antinavires YJ-83K et YJ-12",
+  "YJ-91": "歼-16D挂载四个大型电子战吊舱，并可同时挂载多枚鹰击-91 [https://zh.wikipedia.org/wiki/%E6%AD%BC-16]"
+ },
+ "Shenyang J-35": {
+  "PL-10": "PL-10 short-range infrared homing [https://en.wikipedia.org/wiki/Shenyang_J-35]",
+  "PL-15": "PL-15 long range active radar homing [https://en.wikipedia.org/wiki/Shenyang_J-35]"
+ },
+ "Shenyang J-5": {
+  "Bombe lisse 250 kg": "2х 250- или 100 кг бомбы [http://www.airwar.ru/enc/fighter/j5.html]",
+  "N-37 37 mm": "одна 37-мм пушка Type 37-1 [http://www.airwar.ru/enc/fighter/j5.html]",
+  "NR-23": "Nudelman-Richter NR-23 23 mm cannon",
+  "Roquettes 55 mm": "2 ПУ 8(16)х55-мм НУР [http://www.airwar.ru/enc/fighter/j5.html]"
+ },
+ "Shenyang J-6": {
+  "AIM-9 Sidewinder": "AIM-9 (for Pakistani F-6s only)",
+  "Bombe lisse 250 kg": "2 Type 1 250 kg bombs [https://nuke.fas.org/guide/russia/airdef/mig-19.htm]",
+  "NR-30": "3x 30 mm NR-30 cannons",
+  "PL-2": "PL-2/PL-5 (Chinese versions",
+  "PL-5": "PL-2/PL-5 (Chinese versions",
+  "S-5": "55 mm rocket pods",
+  "SNEB 68 mm": "French]] 68mm [[SNEB]] rockets [https://en.wikipedia.org/wiki/Shenyang_J-6]"
+ },
+ "Shenyang J-8": {
+  "Bombe lisse 250 kg": "10 x 250 kg",
+  "Bombe lisse 500 kg": "5 x low drag 500 kg",
+  "GSh-23": "Type 23-III (Gryazev-Shipunov GSh-23L)",
+  "Kh-31A": "2 x Kh-31 anti-ship missiles",
+  "NR-30": "Each Type 30-1 cannon was replaced",
+  "PL-11": "armament was the PL-11 AAM",
+  "PL-2": "the PL-2B and PL-5 were used instead",
+  "PL-5": "the PL-2B and PL-5 were used instead",
+  "PL-9": "armed with the PL-9 AAM",
+  "R-27R": "2 x R-27R1 SARH AAM",
+  "Type 90-1": "4 x Type 90-1 FFAR pod"
+ },
+ "ShinMaywa PS-1": {
+  "Grenades sous-marines": "homing torpedoes, depth charges",
+  "Zuni 127 mm": "127mm Zuni rockets"
+ },
+ "Short Seamew": {
+  "Grenades sous-marines": "4 × depth charges"
+ },
+ "Soko 522": {
+  "HVAR 127 mm": "HVAR-5\" for air support",
+  "M3 Browning 12,7 mm": "2 x M3 Browning .50 (12.7 mm)",
+  "SCAR 57 mm": "SCAR 2.25\" for training"
+ },
+ "Soko G-2 Galeb": {
+  "M3 Browning 12,7 mm": "2 митраљеза Колт-Браунинг М3, 12,7 mm, са по 80 метака [https://sr.wikipedia.org/wiki/%D0%93-2_%D0%B3%D0%B0%D0%BB%D0%B5%D0%B1]"
+ },
+ "Soko G-4 Super Galeb": {
+  "BL755": "four BL755 cluster bombs",
+  "GSh-23": "GSh-23L cannon with up to 200 rounds",
+  "Mk 82": "with Mark 82 bombs",
+  "S-5": "S-5, przenoszonymi przez samoloty szkolno-bojowe SOKO G-4 Super Galeb [https://www.altair.com.pl/wiadomosci/pdf/38662]"
+ },
+ "Soko J-20 Kraguj": {
+  "Browning .303 7,7 mm": "7.7 mm Colt–Browning Mk II machine guns",
+  "HVAR 127 mm": "128 mm (HVAR-5) air-to-ground rocket launchers",
+  "Roquettes 57 mm": "twelve 57 mm air-to-ground rockets"
+ },
+ "Soko J-21 Jastreb": {
+  "Bombe lisse 250 kg": "2 × 250 kg general-purpose bombs",
+  "M3 Browning 12,7 mm": "Browning AN/M3 machine guns",
+  "Roquettes 127 mm": "VRZ-157 127 mm rockets",
+  "Roquettes 57 mm": "12× 55 mm rockets"
+ },
+ "Soko J-22 Orao": {
+  "AGM-65 Maverick": "AGM-65B Maverick TV guided AGM",
+  "BL755": "BL755 cluster bombs",
+  "Bombe lisse 250 kg": "50/100/250/500 kg general-purpose bombs",
+  "Bombe lisse 500 kg": "50/100/250/500 kg general-purpose bombs",
+  "FAB-250": "high-explosive FAB-250 bombs (Orao pilots) [https://www.vs.rs/en/news/05AB9811A5FE11EC8D050050568F5424/serbian-armed-forces-aircraft-firings-at-ground-targets]",
+  "GSh-23": "GSh-23L cannons in lower front fuselage",
+  "Grom-1": "Grom-1 AGM (based on Soviet Kh-23)",
+  "LVB-250F": "LVB-250F Laser-guided bomb",
+  "Matra Durandal": "Matra Durandal anti-runway bombs",
+  "Mines navales": "AM-500 sea mines",
+  "R-60": "R-60MK infrared homing AAM",
+  "Roquettes 127 mm": "BRZ-127 rockets",
+  "Roquettes 128 mm": "L-128-04 rocket pods",
+  "S-5": "L-57-16MD (UB-16) rocket pods"
+ },
+ "Su-11": {
+  "GSh-23": "могли нести два контейнера с 23-мм пушками УПК-23 [http://www.airwar.ru/enc/fighter/su11.html]",
+  "R-8": "deux missiles R-8 et rien",
+  "R-98": "a pair of R-98 (AA-3"
+ },
+ "Su-15": {
+  "FAB-250": "Допускается подвеска двух бомб ФАБ-250 [http://www.airwar.ru/enc/fighter/su15tm.html]",
+  "FAB-500": "FAB-500 general-purpose bomb",
+  "GSh-23": "GSh-23L autocannons each on fuselage pylons",
+  "R-60": "2 × R-60",
+  "R-8": "Primary armament of the Su-15 was the [[K-8 (missile)|R-8/K-8]] [https://en.wikipedia.org/wiki/Sukhoi_Su-15]",
+  "R-98": "later R-98) air-to-air missile",
+  "S-24": "две НАР большого калибра типа С-24 [http://www.airwar.ru/enc/fighter/su15tm.html]",
+  "S-5": "UB-16 rocket pods for S-5 rockets"
+ },
+ "Su-17": {
+  "FAB-250": "Су-20 ВВС ОАР с подвесными баками, четырьмя бомбами ФАБ-250 и блоками НУР [https://ru.wikipedia.org/wiki/%D0%A1%D1%83-17]",
+  "FAB-500": "свободнопадающие бомбы до 500 кг [http://www.airwar.ru/enc/fighter/su17m4.html]",
+  "GSh-23": "Gryazev-Shipunov GSh-23L autocannons",
+  "KAB-500Kr": "УАБ КАБ-500Кр и КАБ-500Т [http://www.airwar.ru/enc/fighter/su17m4.html]",
+  "Kh-23": "Kh-23 Grom",
+  "Kh-25ML": "****Kh-25ML",
+  "Kh-27PS": "****Kh-27PS",
+  "Kh-28": "****Kh-28",
+  "Kh-29L": "****Kh-29L/T/D",
+  "Kh-29T": "****Kh-29L/T/D",
+  "Kh-58": "****Kh-58",
+  "NR-30": "Nudelman-Rikhter NR-30 autocannons",
+  "R-3S": "****K-13",
+  "R-60": "****R-60",
+  "R-73": "****R-73",
+  "S-13": "S-5, S-8 & S-13",
+  "S-24": "АПУ-68У (УМ и УМЗ), приспособленные для Х-23 и С-24 [http://www.airwar.ru/enc/fighter/su17m.html]",
+  "S-25": "самыми мощными надкалиберными НАР С-25 [http://www.airwar.ru/enc/fighter/su17m.html]",
+  "S-5": "S-5, S-8 & S-13",
+  "S-8": "S-5, S-8 & S-13",
+  "ZB-500": "баки с зажигательной смесью ЗБ-500 и ЗБ-500Ш [http://www.airwar.ru/enc/fighter/su17m4.html]"
+ },
+ "Su-24": {
+  "BetAB-500": "2 × BETAB-500 bomb",
+  "FAB-500": "8 × 500 кг (КАБ-500Л/КР, ЗБ-500, ФАБ-500М-62) [https://ru.wikipedia.org/wiki/%D0%A1%D1%83-24]",
+  "GSh-6-23": "GSh-6-23M rotary cannon",
+  "KAB-1500Kr": "KAB-1500KR TV-guided bomb",
+  "KAB-1500L": "KAB-1500L laser-guided bomb",
+  "KAB-500Kr": "KAB-500KR TV-guided bomb",
+  "KAB-500L": "KAB-500L laser-guided bomb",
+  "KAB-500S-E": "KAB-500S-E satellite-guided bomb",
+  "Kh-23": "4 × Kh-23M",
+  "Kh-25ML": "4 × Kh-25ML",
+  "Kh-25MP": "**** Kh-25MP",
+  "Kh-27PS": "**** Kh-27PS",
+  "Kh-28": "2 × Kh-28",
+  "Kh-29L": "Kh-29L/T/D",
+  "Kh-29T": "Kh-29L/T/D",
+  "Kh-31A": "**** Kh-31A",
+  "Kh-31P": "2 × Kh-31P",
+  "Kh-58": "2 × Kh-58E",
+  "Kh-59": "Kh-59ME",
+  "ODAB-500": "ODAB-500PM bomb",
+  "R-60": "4 × R-60MK",
+  "R-73": "4 × R-73E",
+  "RBK-250": "RBK-250 cluster bomb",
+  "RBK-500": "RBK-500 cluster bomb",
+  "S-13": "*** S-13",
+  "S-24": "*** S-24B",
+  "S-25": "S-25-OFM/LD",
+  "S-5": "*** S-5",
+  "S-8": "*** S-8",
+  "Storm Shadow": "armés de **Storm Shadow**"
+ },
+ "Su-25": {
+  "BetAB-500": "BETAB-500 concrete-penetrating bomb",
+  "FAB-250": "FAB-250 general-purpose bomb",
+  "FAB-500": "***FAB-500 GP bomb",
+  "FAN-500": "FAN-500 bomb",
+  "GSh-23": "GSh-23 autocannons with 260 rounds",
+  "GSh-30-2": "GSh-30-2 autocannon",
+  "KAB-500Kr": "KAB-500KR TV-guided bomb",
+  "KAB-500L": "KAB-500L and KAB-500KR smart bombs",
+  "Kh-23": "****Kh-23",
+  "Kh-25ML": "****Kh-25ML",
+  "Kh-28": "****Kh-28",
+  "Kh-29L": "****Kh-29L",
+  "Kh-38": "Kh-38 (Su-25SM3)",
+  "R-3S": "****K-13A",
+  "R-60": "****R-60",
+  "R-73": "****R-73E",
+  "S-24": "***S-24",
+  "S-25": "***S-25",
+  "S-5": "UB-16 rocket pods for S-5 rockets",
+  "S-8": "B-8M1 rocket pods for S-8 rockets",
+  "Vikhr": "9K121 Vikhr",
+  "ZAB-500": "ZAB-500 incendiary bomb"
+ },
+ "Su-27": {
+  "AGM-88 HARM": "tirent des missiles HARM",
+  "BetAB-500": "BETAB-500 concrete piercing bomb",
+  "FAB-250": "***FAB-250 general purpose bomb",
+  "FAB-500": "***FAB-500 general purpose bomb",
+  "GSh-30-1": "GSh-30-1 autocannon",
+  "JDAM": "des bombes JDAM-ER",
+  "KAB-1500Kr": "KAB-500KR/KAB-1500KR smart bombs",
+  "KAB-500Kr": "KAB-500KR/KAB-1500KR smart bombs",
+  "Kh-29L": "Kh-29T/TE/L",
+  "Kh-29T": "Kh-29T/TE/L",
+  "Kh-31A": "Kh-31P/Kh-31A ASM",
+  "Kh-31P": "Kh-31P/Kh-31A ASM",
+  "R-27R": "R-27R/ER/T/ET",
+  "R-27T": "R-27R/ER/T/ET",
+  "R-73": "6 × R-73E AAMs",
+  "R-77": "6 × R-77 BVRAAMs",
+  "RBK-250": "RBK-250 cluster bomb",
+  "RBK-500": "RBK-500 cluster bomb",
+  "S-13": "***S-13T/OF",
+  "S-25": "***S-25OFM-PU",
+  "S-8": "***S-8KOM/BM/OM"
+ },
+ "Su-30": {
+  "BetAB-500": "BETAB-500SHP bomb",
+  "FAB-500": "FAB-500T GP bomb",
+  "GSh-30-1": "GSh-30-1 autocannon",
+  "KAB-1500Kr": "KAB-1500KR GP bomb",
+  "KAB-1500L": "KAB-1500L laser-guided bomb",
+  "KAB-500Kr": "KAB-500KR general-purpose bomb",
+  "Kh-29L": "Kh-29TE/L",
+  "Kh-29T": "Kh-29TE/L",
+  "Kh-31A": "****Kh-31A",
+  "Kh-31P": "****Kh-31P",
+  "Kh-59": "Kh-59M/ME",
+  "ODAB-500": "ODAB-500PM bomb",
+  "OFAB-100-120": "OFAB-100-120 bomb",
+  "OFAB-250": "OFAB-250-270 bomb",
+  "R-27R": "R-27R/ER/T/ET",
+  "R-27T": "R-27R/ER/T/ET",
+  "R-37": "R-37M (on the SM2 variant)",
+  "R-73": "****R-73E/M",
+  "R-77": "RVV-AE(R-77)",
+  "RBK-500": "RBK-500 cluster bombs",
+  "S-13": "***S-13T/OF",
+  "S-25": "***S-25OFM-PU",
+  "S-8": "***S-8KOM/BM/OM",
+  "Yasin": "Yasin precision guided glide bombs"
+ },
+ "Su-30MKI": {
+  "Astra Mk1": "10 × Astra Mk-1",
+  "BrahMos-A": "BrahMos-A missile",
+  "Derby": "10 × I-Derby ER",
+  "FAB-500": "8 × FAB-500T bombs",
+  "GSh-30-1": "The Su-30MKI is armed with a 30mm Gsh-30-1 cannon with 150 rounds of ammunition. [https://www.airforce-technology.com/projects/su-30mki-multirole-fighter-aircraft/]",
+  "KAB-1500L": "3 × KAB-1500L laser-guided bombs",
+  "KAB-500L": "8 × KAB-500L laser-guided bombs",
+  "Kh-29L": "6 × Kh-29T/L",
+  "Kh-29T": "6 × Kh-29T/L",
+  "Kh-31A": "6 × Kh-31A",
+  "Kh-31P": "6 × Kh-31P",
+  "Kh-35": "4 × Kh-35",
+  "Kh-59": "3 × Kh-59ME",
+  "OFAB-100-120": "32 × OFAB-100-120 bombs",
+  "OFAB-250": "28 × OFAB-250-270 bombs",
+  "Popeye": "Crystal Maze II",
+  "R-27R": "6 × R-27ER/ET",
+  "R-27T": "6 × R-27ER/ET",
+  "R-73": "6 × R-73",
+  "R-77": "10 × R-77",
+  "RBK-500": "8 × RBK-500 cluster bombs",
+  "Rampage": "4 × Rampage",
+  "Rudram-1": "6 × Rudram-1",
+  "S-13": "4 × S-13",
+  "S-8": "4 × S-8",
+  "SAAW": "20 × Smart Anti-Airfield Weapon",
+  "Spice": "Spice 2000 bombs",
+  "Sudarshan": "3 × Sudarshan laser-guided bombs"
+ },
+ "Su-33": {
+  "GSh-30-1": "GSh-30-1.",
+  "Kh-25MP": "****Kh-25MP",
+  "Kh-31A": "****Kh-31A",
+  "Kh-31P": "****Kh-31P",
+  "Kh-41": "****Kh-41",
+  "R-27R": "8 × R-27R/ER/T/ET/E",
+  "R-27T": "8 × R-27R/ER/T/ET/E",
+  "R-73": "4 × R-73E",
+  "RBK-500": "RBK-500 cluster bomb",
+  "S-13": "***S-13T/OF",
+  "S-25": "***S-25OFM-PU",
+  "S-8": "***S-8KOM/BM/OM"
+ },
+ "Su-34": {
+  "BetAB-500": "BETAB-500SHP",
+  "FAB-1500": "FAB-1500 UMPK gliding bomb",
+  "FAB-250": "FAB-250 UMPK gliding bomb",
+  "FAB-3000": "FAB-3000 UMPK gliding bomb",
+  "FAB-500": "FAB-500T general-purpose bomb",
+  "GSh-30-1": "GSh-30-1 autocannon",
+  "KAB-1500Kr": "KAB-1500Kr TV-guided bomb",
+  "KAB-1500L": "KAB-1500L laser-guided bomb",
+  "KAB-500Kr": "KAB-500Kr TV-guided bomb",
+  "KAB-500L": "KAB-500L laser-guided bomb",
+  "KAB-500S-E": "KAB-500S-E satellite-guided bomb",
+  "Kh-25ML": "Kh-25ML/MT",
+  "Kh-25MP": "****Kh-25MP",
+  "Kh-29L": "Kh-29L/T/D",
+  "Kh-29T": "Kh-29L/T/D",
+  "Kh-31A": "Kh-31A/AD",
+  "Kh-31P": "Kh-31P/PD",
+  "Kh-35U": "****Kh-35U",
+  "Kh-38": "Kh-38MAE/MKE/MLE/MTE",
+  "Kh-58": "****Kh-58",
+  "Kh-59": "Kh-59ME/MK/MK2",
+  "ODAB-500": "ODAB-500PM bomb",
+  "OFAB-100-120": "OFAB-100-120 bomb",
+  "OFAB-250": "OFAB-250-270 bomb",
+  "R-27R": "****R-27R/ER/T/ET",
+  "R-27T": "****R-27R/ER/T/ET",
+  "R-73": "****R-73",
+  "R-77": "****R-77",
+  "RBK-500": "RBK-500 cluster bomb",
+  "S-13": "5 × S-13T/OF",
+  "S-25": "1 × S-25OFM-PU",
+  "S-8": "20 × S-8KOM/OM/BM",
+  "UMPB D-30SN": "UMPB D-30SN glide bomb"
+ },
+ "Su-35": {
+  "GSh-30-1": "GSh-30-1 autocannon",
+  "KAB-1500Kr": "3 × KAB-1500KR TV-guided bombs",
+  "KAB-1500L": "3 × KAB-1500L laser-guided bombs",
+  "KAB-500Kr": "8 × KAB-500KR TV-guided bombs",
+  "KAB-500L": "8 × KAB-500L laser-guided bombs",
+  "KAB-500S-E": "8 × KAB-500S-E satellite-guided bombs",
+  "Kh-29L": "6 × Kh-29L/TE",
+  "Kh-29T": "6 × Kh-29L/TE",
+  "Kh-31A": "6 × Kh-31A/AD",
+  "Kh-31P": "6 × Kh-31P/PD",
+  "Kh-35U": "**** Kh-35U",
+  "Kh-58": "5 × Kh-58UShE",
+  "Kh-59": "5 × Kh-59MK",
+  "R-27R": "8 × R-27ER/ET",
+  "R-27T": "8 × R-27ER/ET",
+  "R-37": "2 x R-37",
+  "R-73": "6 × R-73E/M",
+  "R-74": "6 × R-74",
+  "R-77": "R-77M/P/T/-1",
+  "S-13": "S-13 air-ground rocket",
+  "S-25": "S-25 air-ground rocket"
+ },
+ "Su-57": {
+  "GSh-30-1": "GSh-30-1 autocannon",
+  "KAB-250": "** KAB-250 guided bomb",
+  "KAB-500L": "** KAB-500 guided bomb",
+  "Kh-31A": "2 × Kh-31",
+  "Kh-35U": "2 × Kh-35U",
+  "Kh-38": "4 × Kh-38M",
+  "Kh-58": "4 × Kh-58UShK",
+  "Kh-59": "probablement un Kh-59MK2",
+  "Kh-69": "missiles de croisière **Kh-69**",
+  "R-37": "R-37 (missile)",
+  "R-74": "*** R-74M2",
+  "R-77": "*** R-77M",
+  "S-71K": "S-71K Kovyor"
+ },
+ "Su-7": {
+  "8U69": "8U69 nuclear bomb",
+  "FAB-250": "***FAB-250 general-purpose bomb",
+  "FAB-500": "***FAB-500 GP bomb",
+  "GSh-23": "два контейнера УПК-23 с 23-мм двухствольной пушкой ГШ-23Л [http://www.airwar.ru/enc/fighter/su7bkl.html]",
+  "NR-30": "Nudelman-Rikhter NR-30 autocannons",
+  "RN-24": "спецавиабомбы: РН-24 (калибра 500 кг [http://www.airwar.ru/enc/fighter/su7bkl.html]",
+  "RN-28": "малогабаритную РН-28 калибра 250 кг со встроенной парашютной тормозной системой [http://www.airwar.ru/enc/fighter/su7bkl.html]",
+  "S-24": "НАР С-24 до шести [http://www.airwar.ru/enc/fighter/su7bkl.html]",
+  "S-5": "rocket pods for S-5 rockets"
+ },
+ "Su-9": {
+  "R-55": "K-55/R-55 IR homing",
+  "RS-2US": "4 × K-5 air-to-air missiles"
+ },
+ "Sukhoi S-70 Okhotnik": {
+  "UMPB D-30SN": "UMPB D-30SN glide bomb"
+ },
+ "Super Mystère B2": {
+  "Bombe lisse 250 kg": "one with napalm and the other with a pair of 250kg bombs. [https://www.jewishvirtuallibrary.org/dassault-super-mystere]",
+  "Bombes au napalm": "one with napalm and the other with a pair of 250kg bombs. [https://www.jewishvirtuallibrary.org/dassault-super-mystere]",
+  "DEFA 552": "DEFA 552 cannons",
+  "SNEB 68 mm": "18× SNEB 68 mm rockets",
+  "Shafrir 2": "2× Rafael Shafrir AAMs"
+ },
+ "Super Étendard": {
+  "AM39 Exocet": "1× AM-39 Exocet",
+  "AN-52": "il porte la bombe AN-52",
+  "AS-30L": "2× AS-30L",
+  "ASMP": "puis le missile **ASMP**",
+  "Bombe lisse 250 kg": "CBEMS 125 et 250 [https://www.meretmarine.com/fr/defense/le-super-etendard-n-a-rien-d-obsolete]",
+  "DEFA 552": "DEFA 552 cannons",
+  "GBU-12 Paveway II": "l'appareil peut embarquer des bombes GBU 12, Paveway, BLU 111, Mk 81SA, CBEMS 125 et 250 [https://www.meretmarine.com/fr/defense/le-super-etendard-n-a-rien-d-obsolete]",
+  "GBU-49": "tirant notamment les nouvelles bombes GBU 49 à guidage laser et GPS [https://www.meretmarine.com/fr/defense/marine-les-super-etendard-reviennent-d-afghanistan]",
+  "Matra R550 Magic": "2× Matra Magic Air-to-air missile",
+  "Mk 81": "BLU 111, Mk 81SA [https://www.meretmarine.com/fr/defense/le-super-etendard-n-a-rien-d-obsolete]",
+  "SNEB 68 mm": "18× SNEB 68 mm rockets"
+ },
+ "Supermarine Attacker": {
+  "1000 lb GP": "two 1,000 lb bombs",
+  "Hispano Mk V 20 mm": "Hispano No. 3 Mark 5 20mm Cannon",
+  "RP-3": "Bomb load: Eight 60lb rockets or two 1,000lb bombs below wings (FB.1 and FB.2 only) [https://www.historyofwar.org/articles/weapons_supermarine_attacker.html]"
+ },
+ "Supermarine Scimitar": {
+  "1000 lb GP": "Four × 1,000 lb (454 kg) bombs",
+  "ADEN 30 mm": "30 mm ADEN cannon",
+  "AGM-12 Bullpup": "AGM-12 Bullpup or AIM-9",
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder missiles",
+  "RP-3": "two or three inch (51 or 76 mm)",
+  "Red Beard": "one Red Beard freefall nuclear bomb",
+  "Roquettes 51 mm": "two or three inch (51 or 76 mm)"
+ },
+ "Supermarine Seafang": {
+  "1000 lb GP": "2 × 1000 lb bombs",
+  "Hispano Mk V 20 mm": "4 × 20 mm Hispano Mk V cannon",
+  "RP-3": "RP-3 rockets"
+ },
+ "Supermarine Swift": {
+  "ADEN 30 mm": "two 30 mm ADEN cannons"
+ },
+ "T-2 Buckeye": {
+  "FFAR Mighty Mouse": "the T2J-1 could accommodate a pair of .50-inch gun pods, 100 lb practice bombs, or 2.75-inch rockets beneath the wings [https://en.wikipedia.org/wiki/North_American_T-2_Buckeye]"
+ },
+ "T-28 Trojan": {
+  "M3 Browning 12,7 mm": "fitted with a single M3 .50 caliber machine gun [...] used on [...] the T-28 Trojan [https://en.wikipedia.org/wiki/List_of_U.S._aircraft_gun_pods]",
+  "Mk 82": "Quatre bombes de 227 kg MK 82 [https://fr.wikipedia.org/wiki/North_American_T-28_Trojan]"
+ },
+ "T-33 Shooting Star": {
+  "M3 Browning 12,7 mm": "Armament: Two 0.50in machine guns [https://www.historyofwar.org/articles/weapons_lockheed_T-33.html]"
+ },
+ "T-37 Tweet": {
+  "AIM-9 Sidewinder": "Sidewinder air-to-air missiles, could be carried",
+  "FFAR Mighty Mouse": "70 mm (2.75 in) folding-fin rocket pods",
+  "Mitrailleuse 12,7 mm": ".50 caliber (12.7 mm) machine gun"
+ },
+ "TAI Aksungur": {
+  "Cirit": "munitions **MAM-L**, roquettes **Cirit**",
+  "MAM-L": "munitions **MAM-L**, roquettes **Cirit**",
+  "Teber": "bombes guidées **Teber**"
+ },
+ "TAI Anka": {
+  "Bozok": "BOZOK] laser-guided bomb",
+  "Cirit": "Roketsan Cirit laser-guided missile system",
+  "MAM-C": "Roketsan MAM-C (smart micro munition",
+  "MAM-L": "Roketsan MAM-L (smart micro munition",
+  "UMTAS": "Roketsan L-UMTAS long range"
+ },
+ "TAI Hürkuş": {
+  "Bozok": "TUBITAK-SAGE BOZOK",
+  "Canon de 20 mm": "20 mm cannon pods",
+  "Cirit": "Roketsan Cirit",
+  "HGK": "Tübitak SAGE HGK-3 (82)",
+  "Hydra 70": "2.75-inch rockets",
+  "KGK-82": "Tübitak SAGE KGK-82",
+  "MAM-L": "MAM (Smart Micro Munition)",
+  "Mitrailleuse 12,7 mm": "12.7 mm gun pods",
+  "Mk 81": "Mk-81 with LGK-81",
+  "Mk 82": "Mk-82, Tübitak SAGE HGK-3",
+  "TOGAN": "TUBITAK-SAGE TOGAN",
+  "UMTAS": "Roketsan UMTAS"
+ },
+ "Temco T-35 Buckaroo": {
+  "Mitrailleuse 7,62 mm": "deux mitrailleuses de 7,62 mm dans les ailes",
+  "Roquettes 70 mm": "ten 2.75-inch rockets"
+ },
+ "Tengden TB-001": {
+  "AR-3": "AR-3 cruise missile",
+  "AR-4": "AR-4 air-to-surface missile",
+  "FT-10": "FT-10 air-to ground missiles",
+  "FT-7": "FT-7 glide bomb",
+  "FT-8D": "FT-8D, FT-10 air-to ground missiles",
+  "FT-9": "FT-9 guided bomb"
+ },
+ "Textron AirLand Scorpion": {
+  "AGM-114 Hellfire": "first weapons exercise : Hydra-70 rockets, APKWS and AGM-114F Hellfire missile [https://txtav.com/en/journey/articles/scorpion/news/2016/scorpion-jet-successfully-completes-first-weapons-capability-exercise]",
+  "APKWS II": "BAE Systems' Advanced Precision Kill Weapon System (APKWS) [https://txtav.com/en/journey/articles/scorpion/news/2016/scorpion-jet-successfully-completes-first-weapons-capability-exercise]",
+  "GBU-12 Paveway II": "Textron Scorpion carrying a 500 lb GBU-12 Paveway II during recent weapons trials [https://theaviationist.com/2017/09/06/up-close-and-personal-with-textrons-scorpion-light-attack-jet-during-weapons-separation-testing/]"
+ },
+ "Tu-128": {
+  "R-4": "4 × Bisnovat R-4 air-to-air missiles"
+ },
+ "Tu-14": {
+  "Mines navales": "bombs, mines or torpedoes",
+  "NR-23": "2 × 23 mm NR-23 cannon in tail turret"
+ },
+ "Tu-142": {
+  "APR-3": "Применение АПР-3 возможно с самолётов Ту-142М и Ил-38 [https://ru.wikipedia.org/wiki/%D0%90%D0%9F%D0%A0-3]",
+  "GSh-23": "кормовая установка с двумя пушками АМ-23 или ГШ-23Л [https://ru.wikipedia.org/wiki/%D0%A2%D1%83-142]",
+  "Mines navales": "anti-submarine mines and torpedoes"
+ },
+ "Tu-16": {
+  "AM-23": "23 mm Afanasev Makarov AM-23 cannons",
+  "FAB-1500": "6 ФАБ-1500М46 [https://ru.wikipedia.org/wiki/%D0%A2%D1%83-16]",
+  "FAB-250": "Ту-16 наносит удар бомбами ФАБ-250 [http://www.airwar.ru/enc/bomber/tu16.html]",
+  "FAB-3000": "2 ФАБ-3000М46 [https://ru.wikipedia.org/wiki/%D0%A2%D1%83-16]",
+  "FAB-500": "18 ФАБ-500М46 [https://ru.wikipedia.org/wiki/%D0%A2%D1%83-16]",
+  "FAB-5000": "на МБД6-16 — 1 ФАБ-5000М54 [https://ru.wikipedia.org/wiki/%D0%A2%D1%83-16]",
+  "FAB-9000": "a single massive FAB-9000 9000 kg bomb",
+  "K-10S": "Raduga K-10S (AS-2 Kipper)",
+  "KS-1 Komet": "Raduga KS-1 Komet (AS-1 Kennel) anti-ship missile",
+  "KSR-2": "Raduga KSR-2 (AS-5 Kelt)",
+  "KSR-5": "Raduga KSR-5 (AS-6 Kingfish)",
+  "Mines navales": "Вариант самолета Ту-16А, приспособленный под подвеску мин [http://www.airwar.ru/enc/bomber/tu16a.html]"
+ },
+ "Tu-160": {
+  "Kh-101": "Kh-55SM/101/102/555/BD cruise missiles",
+  "Kh-102": "Kh-55SM/101/102/555/BD cruise missiles",
+  "Kh-15": "12 × Raduga Kh-15 short-range nuclear missiles",
+  "Kh-55": "Kh-55SM/101/102/555/BD cruise missiles",
+  "Kh-555": "long-range Kh-555 conventional cruise missile"
+ },
+ "Tu-22": {
+  "BRAB-6000": "бомбы ФАБ-5000, БРАБ-6000 и ФАБ-9000. [http://www.airwar.ru/enc/bomber/tu22.html]",
+  "FAB-1500": "ФАБ-1500-2600ТС — три бомбы [https://ru.wikipedia.org/wiki/%D0%A2%D1%83-22]",
+  "FAB-250": "до 24 шт. ФАБ-250М-54 или ОФАБ-100 [http://www.airwar.ru/enc/bomber/tu22.html]",
+  "FAB-3000": "ФАБ-3000М-54 — две бомбы [https://ru.wikipedia.org/wiki/%D0%A2%D1%83-22]",
+  "FAB-500": "24 × FAB-500 bombs",
+  "FAB-5000": "являлись бомбы ФАБ-5000, БРАБ-6000 и ФАБ-9000 [http://www.airwar.ru/enc/bomber/tu22.html]",
+  "FAB-9000": "1 × FAB-9000 bomb",
+  "Kh-22": "1 × Kh-22 (AS-4 Kitchen ) cruise missile",
+  "Mines navales": "Для действий на море предусматривалась подвеска авиационных мин [http://www.airwar.ru/enc/bomber/tu22.html]",
+  "R-23 23 mm": "1 × R-23 23 mm cannon in tail turret"
+ },
+ "Tu-22M": {
+  "FAB-1500": "69 × FAB-250 or 8 × FAB-1500",
+  "FAB-250": "69 × FAB-250 or 8 × FAB-1500",
+  "FAB-3000": "3 × FAB-3000 (3.000-kg-Freifallbombe) [https://de.wikipedia.org/wiki/Tupolew_Tu-22M]",
+  "FAB-500": "18 × FAB-500 general-purpose bomb",
+  "FAB-5000": "2 × FAB-5000 (5.000-kg-Freifallbombe) [https://de.wikipedia.org/wiki/Tupolew_Tu-22M]",
+  "GSh-23": "1 × 23-mm GSh-23 cannon",
+  "Kh-15": "Up to 6 × Kh-15 missiles",
+  "Kh-22": "Kh-22/Kh-32 missiles in weapons bay",
+  "Kh-32": "Kh-22/Kh-32 missiles in weapons bay",
+  "Mines navales": "Various sea mines and freefall bombs"
+ },
+ "Tu-95": {
+  "FAB-3000": "wyrzutnik bomb MBD6-95 [...] do bomb wagomiarów: 9000, 5000, 3000, 1500, 500, 250 kg [https://pl.wikipedia.org/wiki/Tu-95]",
+  "GSh-23": "2 × 23 mm Gryazev-Shipunov GSh-23 autocannon",
+  "Kh-101": "Kh-101 stealth cruise missile",
+  "Kh-102": "8 Kh-101/102 cruise missiles",
+  "Kh-20": "including the Kh-20, Kh-22",
+  "Kh-22": "including the Kh-20, Kh-22",
+  "Kh-55": "Kh-55 nuclear-armed cruise missile",
+  "Kh-555": "compatible with the Kh-555 missile"
+ },
+ "Tupolev Tu-12": {
+  "Berezin UB 12,7 mm": "2 × 12.7 mm Berezin UBT machine-guns",
+  "NS-23": "1 × 23 mm NS-23 cannon"
+ },
+ "Tupolev Tu-4": {
+  "FAB-1000": "6 × 1000 kg bombs",
+  "FAB-3000": "доработка самолётов Б-4 для обеспечения подвески 4 укороченных авиабомб ФАБ-3000 [https://ru.wikipedia.org/wiki/%D0%A2%D1%83-4]",
+  "KS-1 Komet": "2 × KS-1 Komet standoff missiles",
+  "NS-23": "10 × 23 mm Nudelman-Suranov NS-23",
+  "RDS-1": "RDS-1, RDS-3 or RDS-5 nuclear fission bomb",
+  "RDS-3": "RDS-1, RDS-3 or RDS-5 nuclear fission bomb",
+  "RDS-5": "RDS-1, RDS-3 or RDS-5 nuclear fission bomb"
+ },
+ "UTVA 75": {
+  "Mitrailleuse 7,62 mm": "nacelles de mitrailleuses de 7,62 mm",
+  "Roquettes 128 mm": "2 × RL 128-02 128 mm (HVAR-5)",
+  "Roquettes 57 mm": "2 × 57 mm rocket launchers with 12 rockets"
+ },
+ "UTVA Lasta 95": {
+  "Mitrailleuse 12,7 mm": "equipped with 7.62×54mmR or 12.7 × 108 mm machine guns",
+  "Mitrailleuse 7,62 mm": "equipped with 7.62×54mmR or 12.7 × 108 mm machine guns",
+  "Roquettes 57 mm": "57 mm rocket launchers or bombs weighing up to 120 kg"
+ },
+ "UTVA Pegaz": {
+  "FT-8D": "2 × FT-8D laser guided rocket"
+ },
+ "V-22 Osprey": {
+  "AGM-176 Griffin": "shot [...] laser-guided folding-fin, Hyrda-70 Advanced Precision Kill Weapons System rockets and laser-guided Griffin B missiles [https://www.wearethemighty.com/articles/v-22-osprey-rockin-rockets-now/]",
+  "APKWS II": "shot [...] laser-guided folding-fin, Hyrda-70 Advanced Precision Kill Weapons System rockets and laser-guided Griffin B missiles [https://www.wearethemighty.com/articles/v-22-osprey-rockin-rockets-now/]",
+  "Hydra 70": "shot [...] laser-guided folding-fin, Hyrda-70 Advanced Precision Kill Weapons System rockets and laser-guided Griffin B missiles [https://www.wearethemighty.com/articles/v-22-osprey-rockin-rockets-now/]",
+  "M134 Minigun": "7.62 mm (.308 in) GAU-17 minigun, belly-mounted, retractable [https://en.wikipedia.org/wiki/Bell%E2%80%93Boeing_V-22_Osprey]",
+  "M2 Browning 12,7 mm": "or .50 in caliber (12.7 mm) M2 machine gun on the rear loading ramp [https://en.wikipedia.org/wiki/Bell%E2%80%93Boeing_V-22_Osprey]",
+  "M240 7,62 mm": "The V-22 can be armed with one M240 machine gun [...] on the rear loading ramp [https://en.wikipedia.org/wiki/Bell%E2%80%93Boeing_V-22_Osprey]"
+ },
+ "Valmet Vihuri": {
+  "Browning .303 7,7 mm": "2× 7.7 mm Browning machine guns"
+ },
+ "Vautour II": {
+  "1000 lb GP": "six 450 kg (1,000 lb) bombs",
+  "AN-11": "either one AN-11 or one AN-22 nuclear bomb",
+  "AN-22": "either one AN-11 or one AN-22 nuclear bomb",
+  "Bombes au napalm": "9,700 lb) of bombs, rockets, missiles or napalm tanks [https://en.wikipedia.org/wiki/Sud_Aviation_Vautour]",
+  "DEFA 552": "4 × 30 mm DEFA cannon",
+  "SNEB 68 mm": "pack of 116 × 68 mm (2.7 in) rockets"
+ },
+ "Vestel Karayel": {
+  "Bozok": "TUBITAK-SAGE Bozok Laser Guided Rockets",
+  "Cirit": "Roketsan Cirit (70 mm Missile System)",
+  "MAM-C": "MAM: MAM-C and MAM-L",
+  "MAM-L": "MAM: MAM-C and MAM-L precision-guided munitions",
+  "TOGAN": "TUBITAK-SAGE TOGAN",
+  "UMTAS": "L-UMTAS (Long Range Anti tank Missile System)"
+ },
+ "Vickers Valiant": {
+  "1000 lb GP": "21 × 1000 lb bombs",
+  "B28": "Each of the 24 Valiants was equipped with two of the more powerful Project E B28 nuclear bombs. [https://en.wikipedia.org/wiki/Project_E]",
+  "B43": "These were replaced by the newer B43 nuclear bombs, which were more suitable for laydown delivery, in early 1963. [https://en.wikipedia.org/wiki/Project_E]",
+  "Blue Danube": "10000 lb Blue Danube nuclear bomb",
+  "Blue Steel": "trials of the Blue Steel nuclear-armed standoff missile",
+  "Yellow Sun": "1 × Yellow Sun"
+ },
+ "Westland Wyvern": {
+  "1000 lb GP": "Up to 3,000 lb of bombs or mines [https://en.wikipedia.org/wiki/Westland_Wyvern]",
+  "Hispano Mk V 20 mm": "4 × 20mm Hispano Mk.V cannon",
+  "Mines navales": "Up to 3,000 lb of bombs or mines",
+  "RP-3": "16 × RP-3 underwing rockets",
+  "Torpille Mk 15": "1 × Mk.15 or Mk.17 torpedo",
+  "Torpille Mk 17": "1 × Mk.15 or Mk.17 torpedo"
+ },
+ "Wing Loong II": {
+  "AKD-10": "**AKD-10",
+  "BA-7": "Chinese Blue Arrow 7 missiles",
+  "BRM-1": "**BRM1",
+  "FT-10": "**FT-10",
+  "FT-7": "**FT-7",
+  "FT-9": "**FT-9",
+  "GB-4": "**GB7 **GB4",
+  "GB-7": "**GB7 **GB4"
+ },
+ "Xian H-6": {
+  "C-601": "Chinese-exported C-601 anti-ship missile",
+  "CJ-10": "6× CJ-10 (air launched land attack cruise missile)",
+  "CJ-20": "the H-6M two KD-20/CJ-10K/CJ-20 land attack cruise missiles [https://en.wikipedia.org/wiki/Xian_H-6]",
+  "CS/BBC5": "***CS/BBC5",
+  "FAB-500": "60枚FAB-250航空炸彈，或30枚FAB-500炸彈 [https://zh.wikipedia.org/wiki/%E8%BD%B0-6%E8%BD%B0%E7%82%B8%E6%9C%BA]",
+  "GB-2A": "***GB2A",
+  "GB-5": "***GB5",
+  "GB-6": "***GB6",
+  "JL-1": "JL-1 air-launched ballistic missile",
+  "KD-88": "This missile is not only equipped on the J-16, but also on the JH-7A, H-6K, and J-10C fighters. [https://www.globalsecurity.org/military/world/china/kd-88.htm]",
+  "NR-23": "2× NR-23 cannons in manned tail turret",
+  "YJ-12": "6× YJ-12 (anti-ship cruise missile)",
+  "YJ-21": "4× YJ-21 (anti ship ballistic missile)",
+  "YJ-63": "6× YJ-63 missile",
+  "YJ-83": "轰-6J [...] 能够携带 [...] 鹰击-83K [https://zh.wikipedia.org/wiki/%E8%BD%B0-6%E8%BD%B0%E7%82%B8%E6%9C%BA]"
+ },
+ "Xian JH-7": {
+  "AKF-088C": "*** AKF088C",
+  "AKF-98": "*** AKF-98",
+  "C-701": "YJ-7 (C-701)",
+  "C-704": "*** C-704",
+  "C-705": "*** C-705",
+  "CM-102": "*** CM-102",
+  "CM-802AKG": "*** CM-802AKG",
+  "GB-6": "GB6 500 kg guided submunition dispenser",
+  "GSh-23": "twin-barrel GSh-23L autocannon",
+  "KD-88": "*** KD-88",
+  "Kh-31P": "Kh-31P anti-radiation missiles",
+  "LD-10": "*** LD-10",
+  "LS-6": "LS series 500 kg/250 kg guided bombs",
+  "LT-2": "LT series 500 kg guided bombs",
+  "PL-12": "*** PL-12",
+  "PL-5": "*** PL-5",
+  "PL-8": "*** PL-8",
+  "PL-9": "*** PL-9",
+  "Roquettes 57 mm": "57mm/90mm unguided rocket pods",
+  "Roquettes 90 mm": "57mm/90mm unguided rocket pods",
+  "YJ-1000-1": "YJ-1000-1 1000 kg bunker penetrator",
+  "YJ-81": "*** YJ-81",
+  "YJ-83": "*** YJ-83K",
+  "YJ-91": "*** YJ-91"
+ },
+ "YF-17 Cobra": {
+  "AIM-9 Sidewinder": "YF-16 and YF-17 aircraft, side-by-side, armed with AIM-9 Sidewinder missiles [https://en.wikipedia.org/wiki/Northrop_YF-17]"
+ },
+ "YF-22": {
+  "AIM-120 AMRAAM": "fired AIM-9 Sidewinder and AIM-120 AMRAAM missiles",
+  "AIM-9 Sidewinder": "fired AIM-9 Sidewinder and AIM-120 AMRAAM missiles"
+ },
+ "Yak-11": {
+  "Berezin UB 12,7 mm": "either 12.7 mm UBS or 7.62 mm ShKAS",
+  "Mitrailleuse 7,7 mm": "two .303in guns in the wings",
+  "Roquettes Sakr 78 mm": "Sakr 78mm unguided rockets",
+  "ShKAS 7,62 mm": "either 12.7 mm UBS or 7.62 mm ShKAS"
+ },
+ "Yak-130": {
+  "FAB-120": "FAB-120 bombs",
+  "FAB-250": "2-4x FAB-250 M62 or FAB-500 M62 conventional high-explosive free-fall bombs [https://weaponsystems.net/system/178-Yakovlev%20Yak-130]",
+  "GSh-23": "GSh-23L guns or S-8 rocket pods",
+  "KAB-500Kr": "FAB-M62, ZB-500, KAB-500Kr",
+  "Kh-38": "Kh-38 air-to-surface missiles",
+  "R-73": "R-73 infrared-homing short-range air-to-air missiles",
+  "R-74": "R-74M short range air-to-air missiles",
+  "R-77": "R-77-1 long range air-to-air missiles",
+  "S-25": "80 mm S-8 rocket, S-25 rocket",
+  "S-8": "GSh-23L guns or S-8 rocket pods",
+  "ZB-500": "FAB-M62, ZB-500, KAB-500Kr"
+ },
+ "Yak-15": {
+  "NS-23": "2 × 23 mm Nudelman-Suranov NS-23 cannon"
+ },
+ "Yak-17": {
+  "NS-23": "2 × 23 mm Nudelman-Suranov NS-23K autocannon"
+ },
+ "Yak-23": {
+  "NR-23": "2 × 23 mm Nudelman-Rikhter NR-23 with 90 rpg"
+ },
+ "Yak-25": {
+  "NL-37": "two 37 mm NL-37L cannon",
+  "NR-23": "23 mm Nudelman-Rikhter NR-23 cannons replaced the N-37Ls",
+  "Roquettes 57 mm": "Rocket pods for 57 mm ARS-57"
+ },
+ "Yak-28": {
+  "FAB-1500": "бомбы калибра от 100 до 3000 кг во внутреннем бомбоотсеке [http://www.airwar.ru/enc/bomber/yak28.html]",
+  "FAB-3000": "максимальная до трёх тонн, включая одну бомбу ФАБ-3000 [https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-28]",
+  "FAB-500": "бомбы калибра от 100 до 3000 кг во внутреннем бомбоотсеке [http://www.airwar.ru/enc/bomber/yak28.html]",
+  "GSh-23": "в дальнейшем заменённая на [[ГШ-23]] [https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-28]",
+  "NR-23": "первоначально пушка НР-23 калибра 23 мм с боезапасом 50 патронов [http://www.airwar.ru/enc/bomber/yak28.html]",
+  "R-3S": "2 × K-13A (AA-2 'Atoll') short-range missiles",
+  "R-98": "2 × R-98M (AA-3 'Anab')"
+ },
+ "Yak-38": {
+  "FAB-100": "8 × FAB-100",
+  "FAB-250": "4 × FAB-250",
+  "FAB-500": "2 × FAB-500",
+  "GSh-23": "2 × 23 mm GSh-23L guns",
+  "Kh-23": "2 × Kh-23 (AS-7 Kerry)",
+  "R-60": "two R-60 or R-60M",
+  "RN-28": "one RN-28 nuclear bomb",
+  "S-24": "2 × 240 mm S-24s",
+  "S-5": "64 × 57 mm S-5s",
+  "S-8": "40 × 80 mm S-8s",
+  "ZB-500": "two ZB-500 incendiary bombs"
+ },
+ "Yak-52": {
+  "S-5": "deux paniers de roquettes **S-5**"
+ },
+ "Yakovlev Yak-27": {
+  "NR-23": "1x 23 mm Nudelman-Rikhter NR-23 cannon"
+ },
+ "de Havilland Hornet": {
+  "1000 lb GP": "2 × 1,000 lb (454 kg) bombs under wing",
+  "Hispano Mk V 20 mm": "4 × 20 mm (.79 in) Hispano Mk. V cannon",
+  "RP-3": "8 × 60 lb (27 kg) RP-3 unguided rockets"
+ },
+ "de Havilland Sea Venom": {
+  "1000 lb GP": "2 × 1000 lb bombs",
+  "Firestreak": "de Havilland Firestreak air-to-air missile",
+  "Hispano Mk V 20 mm": "4 × 20 mm Hispano Mk.V cannon",
+  "RP-3": "RP-3 unguided rockets"
+ },
+ "de Havilland Vampire": {
+  "500 lb GP": "2 × 500 lb (225 kg) bombs",
+  "Hispano Mk V 20 mm": "4 × 20 mm (0.79 in) Hispano Mk.V cannon",
+  "RP-3": "8 × 3-inch \"60 lb\" rockets"
+ },
+ "de Havilland Venom": {
+  "1000 lb GP": "2 × 1000 lb MC bombs",
+  "Hispano Mk V 20 mm": "4 × 20 mm (.79 in) Hispano Mk.V cannon",
+  "RP-3": "8 × RP-3 \"60 lb\" (27 kg) rockets"
+ },
+ "nEUROn": {
+  "Mk 82": "the UCAV dropped an inert 250-kg-class Mk. 82 bomb at Vidsel [https://aviationweek.com/defense/defense-spotlight-neuron-development-testing]"
+ },
+ "Étendard IV": {
+  "AIM-9 Sidewinder": "AIM-9 Sidewinder and Matra Magic air-to-air missiles",
+  "AS-20": "Nord AS.30 and AS.20 air-to-surface missiles",
+  "AS-30": "Nord AS.30 and AS.20 air-to-surface missiles",
+  "DEFA 552": "2 × 30 mm (1.18 in) DEFA 552 cannons",
+  "Matra R550 Magic": "AIM-9 Sidewinder and Matra Magic air-to-air missiles",
+  "SNEB 68 mm": "18× SNEB 68 mm rockets each"
+ }
+}

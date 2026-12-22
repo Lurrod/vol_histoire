@@ -35,7 +35,7 @@ info:
     - **415** : jeu de caractères ou encodage du corps non pris en charge.
     Les caractères de contrôle d'un paramètre `search` sont remplacés par une
     espace.
-  version: 4.40.3
+  version: 4.41.0
   contact:
     name: Vol d'Histoire
     url: https://vol-histoire.titouan-borde.com
@@ -159,6 +159,10 @@ components:
               type: string
             manufacturer_name:
               type: string
+            manufacturer_slug:
+              type: string
+              nullable: true
+              description: Page du constructeur (/constructeurs/{slug}) ; null s'il n'en a pas
             date_concept:
               type: string
               format: date
@@ -379,6 +383,14 @@ components:
           type: string
         description:
           type: string
+        slug:
+          type: string
+          nullable: true
+          description: Page de l'arme (/armement/{slug}) ; null si elle n'en a pas
+        category:
+          type: string
+          nullable: true
+          description: Famille de l'arme (canon, air-air, bombe-guidee…)
 
     Tech:
       type: object

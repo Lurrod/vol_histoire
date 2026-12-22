@@ -52,20 +52,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'JM61A1')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'AIM-7 Sparrow')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'AAM-3')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'AAM-4')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'ASM-1')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'ASM-2')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'JDAM')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM armement WHERE name = 'ASM-3'));
-
 -- Insertion des missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-2'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

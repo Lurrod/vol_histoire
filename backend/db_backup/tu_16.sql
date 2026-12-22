@@ -55,15 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM tech WHERE name = 'Radar Obzor-K')),
 ((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM tech WHERE name = 'Système de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM armement WHERE name = 'NR-23')),
-((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM armement WHERE name = 'Kh-20')),
-((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM armement WHERE name = 'Kh-22')),
-((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM armement WHERE name = 'FAB-500')),
-((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM armement WHERE name = 'FAB-1500')),
-((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM armement WHERE name = 'FAB-3000'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tu-16'), (SELECT id FROM missions WHERE name = 'Frappe stratégique')),

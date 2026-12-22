@@ -1,0 +1,24 @@
+{
+  "code": "REP",
+  "founded": 1931,
+  "ended": 1965,
+  "place": {
+    "fr": "Farmingdale (New York), États-Unis",
+    "en": "Farmingdale, New York, United States"
+  },
+  "fate": {
+    "fr": "Rachetée par Fairchild en juillet 1965, elle devient une division de Fairchild Hiller.",
+    "en": "Bought by Fairchild in July 1965, it became a division of Fairchild Hiller."
+  },
+  "history": {
+    "fr": "Republic Aviation est l'héritière de Seversky Aircraft, fondée en 1931 par le pilote et ingénieur d'origine russe Alexander de Seversky. En 1939, le conseil d'administration l'écarte à cause des pertes accumulées et la société prend le nom de Republic. À Farmingdale, près de New York, l'ingénieur Alexander Kartveli y dessine le P-47 Thunderbolt, chasseur lourd construit à plus de 15 000 exemplaires pendant la Seconde Guerre mondiale.\n\nAprès 1945, l'avion de reconnaissance Republic XF-12 Rainbow est abandonné et l'hydravion civil Seabee se vend à perte. Le F-84 Thunderjet, qui vole en février 1946, redresse les comptes. Ce chasseur-bombardier sert en Corée et dans les armées de l'OTAN ; sa version F-84G est le premier chasseur ravitaillable en vol et peut emporter une arme nucléaire. Le F-84F Thunderstreak lui donne ensuite des ailes en flèche.\n\nLe F-105 Thunderchief, qui vole en 1955, est la dernière création indépendante de la maison. Ce chasseur-bombardier supersonique mène une grande part des frappes contre le Nord-Vietnam : sur 833 exemplaires construits, 397 sont perdus pendant cette guerre. Faute de nouveau programme, Republic tente sans succès de se diversifier. Fairchild la rachète en juillet 1965 ; son nom survit un temps dans Fairchild Republic, constructeur de l'A-10 Thunderbolt II.",
+    "en": "Republic Aviation was the heir of Seversky Aircraft, founded in 1931 by the Russian-born pilot and engineer Alexander de Seversky. In 1939 the board removed him because of mounting losses, and the company was renamed Republic. At Farmingdale, near New York, the engineer Alexander Kartveli designed the P-47 Thunderbolt, a heavy fighter of which more than 15,000 were built during the Second World War.\n\nAfter 1945 the Republic XF-12 Rainbow reconnaissance aircraft was dropped and the civilian Seabee amphibian lost money. The F-84 Thunderjet, first flown in February 1946, put the company back on its feet. This fighter-bomber served in Korea and with NATO air forces; its F-84G version was the first fighter able to refuel in flight and could carry a nuclear weapon. The F-84F Thunderstreak then introduced swept wings.\n\nThe F-105 Thunderchief, first flown in 1955, was the company's last independent design. This supersonic fighter-bomber carried out a large share of the strikes against North Vietnam: of 833 built, 397 were lost during that war. With no new programme to follow, Republic tried to diversify, without success. Fairchild bought it in July 1965; its name lived on for a time in Fairchild Republic, builder of the A-10 Thunderbolt II."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Republic_Aviation",
+    "https://centennialofflight.net/essay/Aerospace/Republic/Aero43.htm",
+    "https://centennialofflight.net/essay/Aerospace/Fairchild/Aero25.htm",
+    "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II"
+  ],
+  "note": "founded = 1931, création de Seversky Aircraft, la même société rebaptisée Republic en 1939. Rachat par Fairchild : juillet 1965 (Wikipédia, essai Republic de Centennial of Flight) ; l'essai Fairchild du même site écrit septembre 1964. Le nombre de F-84 varie selon les sources (environ 4 285 ou 4 450 Thunderjet) : non repris. P-47 : 15 636 ou 15 660."
+}

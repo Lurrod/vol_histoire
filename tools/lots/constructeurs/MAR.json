@@ -1,0 +1,28 @@
+{
+  "code": "MAR",
+  "founded": 1912,
+  "ended": 1961,
+  "place": {
+    "fr": "Middle River (Maryland), États-Unis",
+    "en": "Middle River, Maryland, United States"
+  },
+  "fate": {
+    "fr": "Fusionnée en 1961 avec American-Marietta pour former Martin Marietta, intégrée à Lockheed Martin en 1995.",
+    "en": "Merged with American-Marietta in 1961 to form Martin Marietta, which became part of Lockheed Martin in 1995."
+  },
+  "history": {
+    "fr": "Glenn L. Martin fonde sa première entreprise en Californie en août 1912. Une fusion avec la société Wright, en 1916, tourne court : il repart dès 1917 avec une seconde Glenn L. Martin Company, à Cleveland. En 1929, il s'installe à Middle River, près de Baltimore. Bombardiers et hydravions y font sa réputation, du B-10 au B-26 Marauder et au Martin PBM Mariner.\n\nAprès 1945, Martin reste fidèle à ces deux spécialités. Son hydravion de patrouille P5M Marlin, qui vole en 1948, assure en novembre 1967 le dernier vol d'un hydravion à coque de l'US Navy. Du côté des bombardiers, le Martin XB-51 à trois réacteurs reste à l'état de prototype. L'US Air Force lui commande en revanche, en 1951, la version américaine du Canberra britannique : 403 Martin B-57 Canberra sont construits, et certains combattent au Viêt Nam. Le Martin P6M SeaMaster, hydravion de bombardement à réaction, perd ses deux prototypes dans des accidents. La Marine annule le programme en août 1959.\n\nL'entreprise cesse de produire des avions en 1960 et se consacre aux missiles et à l'espace, avec le Matador, le Titan et le Pershing. En octobre 1961, elle fusionne avec American-Marietta et devient Martin Marietta. C'est cette dernière qui construit le Martin Marietta X-24, planeur expérimental sans ailes de 1969, avant de s'unir à Lockheed en 1995.",
+    "en": "Glenn L. Martin founded his first company in California in August 1912. A merger with the Wright Company in 1916 soon failed, and in 1917 he started again with a second Glenn L. Martin Company in Cleveland. In 1929 he moved to Middle River, near Baltimore. Bombers and flying boats made the firm's name there, from the B-10 to the B-26 Marauder and the Martin PBM Mariner.\n\nAfter 1945 Martin kept to these two specialities. Its P5M Marlin patrol flying boat, first flown in 1948, made the US Navy's last flying boat flight in November 1967. Among the bombers, the three-jet Martin XB-51 never went beyond the prototype stage. In 1951, however, the US Air Force ordered from Martin the American version of the British Canberra. The company built 403 examples of the Martin B-57 Canberra, some of which fought in Vietnam. The Martin P6M SeaMaster, a jet-powered bomber flying boat, lost both its prototypes in accidents, and the Navy cancelled the programme in August 1959.\n\nThe company stopped building aircraft in 1960 and concentrated on missiles and space, with the Matador, Titan and Pershing. In October 1961 it merged with American-Marietta to become Martin Marietta. It was this successor that built the Martin Marietta X-24, a wingless experimental craft of 1969, before joining Lockheed in 1995."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Glenn_L._Martin_Company",
+    "https://en.wikipedia.org/wiki/Martin_Marietta",
+    "https://en.wikipedia.org/wiki/Martin_P5M_Marlin",
+    "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+    "https://en.wikipedia.org/wiki/Martin_P6M_SeaMaster",
+    "https://en.wikipedia.org/wiki/Martin_Marietta_X-24",
+    "https://snl.no/Martin_Marietta_Corporation",
+    "https://case.edu/ech/articles/g/glenn-l-martin-co"
+  ],
+  "note": "founded = première société (1912, Wikipédia) ; celle qui dure date de 1917, seule date donnée par l'encyclopédie norvégienne SNL. Dernier avion : le P6M selon Wikipédia, un P5M Marlin sorti en 1960 selon un extrait du site du musée Glenn L. Martin vu dans les résultats de recherche (page inaccessible) ; le texte ne dit que l'arrêt de la production en 1960 (SNL). Le X-24 (1969) est postérieur à la fusion : le texte l'attribue à Martin Marietta."
+}

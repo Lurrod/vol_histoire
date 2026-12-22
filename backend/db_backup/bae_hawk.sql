@@ -55,13 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'BAE Hawk'), (SELECT id FROM tech WHERE name = 'Réacteur Rolls-Royce/Turbomeca Adour')),
 ((SELECT id FROM airplanes WHERE name = 'BAE Hawk'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'BAE Hawk'), (SELECT id FROM armement WHERE name = 'ADEN 30 mm')),
-((SELECT id FROM airplanes WHERE name = 'BAE Hawk'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'BAE Hawk'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'BAE Hawk'), (SELECT id FROM armement WHERE name = 'CRV7'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'BAE Hawk'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

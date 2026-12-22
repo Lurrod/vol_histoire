@@ -1,0 +1,26 @@
+{
+  "code": "PZL",
+  "founded": 1938,
+  "ended": null,
+  "place": {
+    "fr": "Mielec, Pologne",
+    "en": "Mielec, Poland"
+  },
+  "fate": {
+    "fr": "Toujours en activité : filiale de Sikorsky depuis 2007, elle appartient au groupe Lockheed Martin depuis 2015.",
+    "en": "Still in business: a Sikorsky subsidiary since 2007, it has belonged to the Lockheed Martin group since 2015."
+  },
+  "history": {
+    "fr": "L'usine de Mielec, dans le sud-est de la Pologne, naît en 1938 comme deuxième usine de cellules des Państwowe Zakłady Lotnicze (PZL), les ateliers aéronautiques d'État. Elle assemble des bombardiers PZL.37 Łoś à partir de mars 1939. Occupée dès septembre, elle travaille ensuite pour Heinkel, avant de revenir à la Pologne en juillet 1945.\n\nRebaptisée WSK en 1949, elle devient le plus grand constructeur d'avions du pays. Elle produit sous licence les chasseurs soviétiques MiG-15 et MiG-17, appelés Lim en Pologne, puis plus de 11 000 biplans An-2. Elle fournit aussi à l'armée polonaise ses avions d'école : le PZL TS-8 Bies à hélice, puis le PZL TS-11 Iskra, premier avion à réaction de conception polonaise, construit à plus de 420 exemplaires jusqu'en 1987 et exporté en Inde. Son successeur désigné, le PZL I-22 Iryda, n'a pas la même fortune : 17 appareils seulement sont construits, et l'armée y renonce après un accident mortel survenu en 1996.\n\nFragilisée par la chute des commandes de l'Est, l'usine est confiée en 1998 à une nouvelle société d'État. L'américain Sikorsky la rachète en 2007, puis passe lui-même chez Lockheed Martin en 2015. Mielec assemble aujourd'hui des hélicoptères S-70i Black Hawk, fabrique des éléments de F-16 et conserve le PZL M28 Skytruck, bimoteur de transport issu de l'An-28 soviétique.",
+    "en": "The Mielec factory in south-eastern Poland was set up in 1938 as the second airframe plant of Państwowe Zakłady Lotnicze (PZL), the state aviation works. It began assembling PZL.37 Łoś bombers in March 1939. Occupied that September, it then worked for Heinkel before returning to Polish control in July 1945.\n\nRenamed WSK in 1949, it became the country's largest aircraft producer. It built the Soviet MiG-15 and MiG-17 fighters under licence as the Lim series, and later more than 11,000 An-2 biplanes. It also supplied the Polish forces with trainers: the propeller-driven PZL TS-8 Bies, then the PZL TS-11 Iskra, the first jet designed in Poland, of which more than 420 were built up to 1987, some of them for India. Its intended successor, the PZL I-22 Iryda, fared less well. Only 17 were completed, and the air force gave it up after a fatal accident in 1996.\n\nWeakened by the fall in Eastern orders, the factory passed to a new state-owned company in 1998. Sikorsky of the United States bought it in 2007 and was itself acquired by Lockheed Martin in 2015. Mielec now assembles S-70i Black Hawk helicopters, makes F-16 components and still offers the PZL M28 Skytruck, a twin-engined transport developed from the Soviet An-28."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/PZL_Mielec",
+    "https://pzlmielec.pl/en/company/company-profile-and-history",
+    "https://pl.wikipedia.org/wiki/Polskie_Zak%C5%82ady_Lotnicze",
+    "https://en.wikipedia.org/wiki/PZL_I-22_Iryda",
+    "https://en.wikipedia.org/wiki/PZL_TS-11_Iskra",
+    "https://flightglobal.com/sikorsky-breathes-new-life-into-pzl-mielec/93841.article"
+  ],
+  "note": "L'ancienne WSK PZL-Mielec S.A. aurait été déclarée en faillite en 1999 (résumé d'un moteur de recherche), mais aucune page ouverte ne le confirme : le texte ne parle que de la nouvelle société de 1998. Iskra : 423 (site officiel) ou 424 (Wikipédia). An-2 : « plus de 11 000 » ou « près de 12 000 » sur le même site officiel. Les dix premiers TS-8 Bies d'essai ont été construits par WSK-Okęcie (Varsovie), la série par Mielec : le rattachement au constructeur du premier vol serait à vérifier."
+}

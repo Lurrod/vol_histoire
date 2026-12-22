@@ -54,13 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'OV-10 Bronco'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'OV-10 Bronco'), (SELECT id FROM tech WHERE name = 'Système de caméra intégré'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'OV-10 Bronco'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'OV-10 Bronco'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'OV-10 Bronco'), (SELECT id FROM armement WHERE name = 'Hydra 70')),
-((SELECT id FROM airplanes WHERE name = 'OV-10 Bronco'), (SELECT id FROM armement WHERE name = 'Zuni 127 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'OV-10 Bronco'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

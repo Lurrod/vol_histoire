@@ -1,0 +1,29 @@
+{
+  "code": "IAR",
+  "founded": 1925,
+  "ended": null,
+  "place": {
+    "fr": "Ghimbav, près de Brașov, Roumanie",
+    "en": "Ghimbav, near Brașov, Romania"
+  },
+  "fate": {
+    "fr": "Recréée en 1968 après vingt ans d'interruption, elle entretient et modernise surtout des hélicoptères à Ghimbav.",
+    "en": "Re-established in 1968 after a twenty-year break, it now mainly overhauls and upgrades helicopters at Ghimbav."
+  },
+  "history": {
+    "fr": "Industria Aeronautică Română est créée à Brașov le 1er novembre 1925 par l'État roumain, les firmes françaises Blériot-SPAD et Lorraine-Dietrich et la société Astra d'Arad. Devenue entièrement publique en 1938, elle construit pendant la guerre le chasseur IAR 80, qui a volé en 1939. Les bombardements de 1944 puis les conditions imposées à la Roumanie mettent fin à la production d'avions : l'usine passe aux tracteurs et devient Uzina Tractorul Brașov en 1948.\n\nL'ingénieur Radu Manicatide maintient pourtant une activité de conception à Brașov. Le biplace d'école IAR-811 vole en 1949 et mène à l'IAR-813, construit à 80 exemplaires, dont 50 pour l'armée de l'air. En 1968, une nouvelle entreprise, ICA, est établie à Ghimbav à partir d'un fabricant de planeurs ; elle reprendra plus tard le nom d'IAR. Elle réalise l'avion d'entraînement IAR-823 et surtout des hélicoptères français sous licence, l'Alouette III et le Puma.\n\nLe sigle IAR désigne aussi des avions produits ailleurs. L'avion d'attaque IAR-93 Vultur, étudié avec la Yougoslavie, et l'avion d'école à réaction IAR-99 Șoim sont sortis de l'usine de Craiova, aujourd'hui Avioane Craiova, une entreprise distincte fondée en 1972. IAR, elle, se consacre à la révision et à la modernisation d'hélicoptères et d'avions légers.",
+    "en": "Industria Aeronautică Română was created in Brașov on 1 November 1925 by the Romanian state, the French firms Blériot-SPAD and Lorraine-Dietrich, and the Astra works of Arad. Fully state-owned from 1938, it spent the war building the IAR 80 fighter, first flown in 1939. The bombing of 1944 and the terms then imposed on Romania ended aircraft production. The factory switched to tractors and became Uzina Tractorul Brașov in 1948.\n\nThe engineer Radu Manicatide nevertheless kept design work alive in Brașov. The two-seat IAR-811 trainer flew in 1949 and led to the IAR-813, of which 80 were built, 50 of them for the air force. In 1968 a new company, ICA, was set up at Ghimbav out of a glider manufacturer, and it later took back the IAR name. It produced the IAR-823 trainer and, above all, French helicopters under licence: the Alouette III and the Puma.\n\nThe IAR prefix also covers aircraft built elsewhere. The IAR-93 Vultur attack aircraft, developed with Yugoslavia, and the IAR-99 Șoim jet trainer came from the Craiova plant, now Avioane Craiova, a separate company founded in 1972. IAR itself concentrates on overhauling and upgrading helicopters and light aircraft."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Industria_Aeronautic%C4%83_Rom%C3%A2n%C4%83",
+    "https://ro.wikipedia.org/wiki/Industria_Aeronautic%C4%83_Rom%C3%A2n%C4%83",
+    "https://en.wikipedia.org/wiki/Avioane_Craiova",
+    "https://en.wikipedia.org/wiki/IAR-93_Vultur",
+    "https://en.wikipedia.org/wiki/IAR_99",
+    "https://en.wikipedia.org/wiki/IAR_813",
+    "https://en.wikipedia.org/wiki/IAR_823",
+    "https://en.wikipedia.org/wiki/IAR_80",
+    "https://www.bzi.ro/activitatea-de-conceptie-aeronautica-a-lui-radu-manicatide-769677"
+  ],
+  "note": "IAR-93 et IAR-99 : construits à Craiova (I.R.Av. Craiova, aujourd'hui Avioane Craiova) et non par IAR Brașov ; le catalogue les range sous IAR, le texte l'explique. Deux ruptures : arrêt des avions en 1944-1945, usine de tracteurs en 1948, puis société nouvelle en 1968 ; 1925 est retenue comme ancêtre direct du nom. IAR-813 : construit à l'URMV-3 selon bzi.ro, à l'usine Sovromtractor selon Wikipédia (toutes deux à Brașov ou rattachées à Manicatide). IAR-814 : bzi.ro le date de 1953 (année absente de liste.txt)."
+}

@@ -1,0 +1,28 @@
+{
+  "code": "YAK",
+  "founded": 1934,
+  "ended": null,
+  "place": {
+    "fr": "Moscou, Russie",
+    "en": "Moscow, Russia"
+  },
+  "fate": {
+    "fr": "Bureau intégré à Irkut en 2004 ; Irkut, filiale du groupe OAK, a pris le nom de Yakovlev en 2023.",
+    "en": "Bureau taken over by Irkut in 2004; Irkut, a subsidiary of the UAC group, adopted the Yakovlev name in 2023."
+  },
+  "history": {
+    "fr": "Alexandre Yakovlev fait voler son premier avion léger, l'AIR-1, le 12 mai 1927. Son équipe devient en janvier 1934 un bureau d'études, plus tard désigné OKB-115. Pendant la Seconde Guerre mondiale, elle fournit à l'armée de l'air une grande partie de ses chasseurs à hélice, dont le Yak-1, le Yak-3 et le Yak-9.\n\nLe Yak-15, tiré du Yak-3 et doté d'un réacteur d'origine allemande, vole le 24 avril 1946, le même jour que le MiG-9. Yakovlev se distingue ensuite par le décollage vertical. Après le Yak-36, le Yak-38 entre en service en 1976 sur les porte-aéronefs de la classe Kiev ; il reste le seul avion d'attaque à décollage vertical opérationnel de l'aviation navale soviétique. Son successeur supersonique, le Yak-141, est abandonné faute d'argent. L'autre spécialité de la maison est l'avion-école, du Yak-18 au Yak-130. Ce dernier est étudié à partir de 1993 avec l'italien Aermacchi, qui en tire son propre M-346 après la rupture de 2000.\n\nEn 2004, Yakovlev passe sous le contrôle d'Irkut, la société de l'usine d'Irkoutsk, qui entre deux ans plus tard dans le groupe public OAK. En août 2023, Irkut prend à son tour le nom de Yakovlev. L'entreprise produit des avions militaires et prépare l'avion de ligne MC-21.",
+    "en": "Alexander Yakovlev's first light aircraft, the AIR-1, flew on 12 May 1927. In January 1934 his team became a design bureau, later known as OKB-115. During the Second World War it supplied a large share of the air force's piston-engined fighters, among them the Yak-1, Yak-3 and Yak-9.\n\nThe Yak-15, adapted from the Yak-3 and fitted with a jet engine of German origin, flew on 24 April 1946, the same day as the MiG-9. Yakovlev then made its mark in vertical take-off. After the Yak-36, the Yak-38 entered service in 1976 aboard the Kiev-class carriers and remained the only operational vertical take-off strike aircraft of Soviet naval aviation. Its supersonic successor, the Yak-141, was abandoned for lack of money. The firm's other speciality is the trainer, from the Yak-18 to the Yak-130. The latter was developed from 1993 with Italy's Aermacchi, which turned it into its own M-346 after the partners split in 2000.\n\nIn 2004 Yakovlev came under the control of Irkut, the company behind the Irkutsk factory, which joined the state-controlled group UAC two years later. In August 2023 Irkut itself took the Yakovlev name. It builds military aircraft and is preparing the MC-21 airliner."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yakovlev",
+    "https://vintageaviationnews.com/aviation-history/forgotten-factories-the-companies-behind-aviations-icons/yakovlev-design-bureau.html",
+    "https://www.vedomosti.ru/business/news/2023/07/26/987076-korporatsiya-irkut-smenit-nazvanie",
+    "https://en.wikipedia.org/wiki/Irkut_(company)",
+    "https://en.wikipedia.org/wiki/Yakovlev_Yak-15",
+    "https://en.wikipedia.org/wiki/Yakovlev_Yak-38",
+    "https://en.wikipedia.org/wiki/Yakovlev_Yak-141",
+    "https://en.wikipedia.org/wiki/Yakovlev_Yak-130"
+  ],
+  "note": "founded : 1934 (bureau d'études, 15 janvier) ; le bureau se réclame aussi du 12 mai 1927, vol de l'AIR-1. ended = null : le nom survit par Irkut, rebaptisé Yakovlev en 2023, mais l'équipe d'origine n'est plus qu'un centre d'ingénierie de cette société. Arrêt du Yak-141 : août ou octobre 1991 selon les passages de Wikipédia EN ; aucune date donnée."
+}

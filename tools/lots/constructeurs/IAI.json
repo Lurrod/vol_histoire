@@ -1,0 +1,23 @@
+{
+  "code": "IAI",
+  "founded": 1953,
+  "ended": null,
+  "place": {
+    "fr": "Lod, Israël",
+    "en": "Lod, Israel"
+  },
+  "fate": {
+    "fr": "Toujours en activité, entreprise publique détenue par l'État d'Israël.",
+    "en": "Still active, a company owned by the State of Israel."
+  },
+  "history": {
+    "fr": "L'entreprise naît en 1953 sous le nom de Bedek Aviation Company, un atelier d'environ 70 personnes créé pour entretenir les avions de l'armée israélienne. Son premier président est l'Américain Al Schwimmer, soutenu par Shimon Peres, alors directeur général du ministère de la Défense. En 1959, elle passe à la fabrication avec un avion d'entraînement français, le Fouga Magister. L'IAI Arava, qui vole en 1969, est le premier appareil entièrement conçu par ses équipes.\n\nL'embargo français décrété après la guerre des Six Jours la pousse vers les avions de combat. L'IAI Nesher, dérivé du Mirage 5, entre en service en 1971, puis l'IAI Kfir en 1975. Le programme suivant, l'IAI Lavi, vole en décembre 1986 ; le gouvernement l'abandonne en août 1987, à une voix près, pour des raisons de coût. L'entreprise supprime 5 500 emplois l'année suivante.\n\nElle se tourne alors vers l'exportation, la modernisation d'avions existants, les radars, les missiles et les satellites. Les drones, commencés dans les années 1970 avec l'IAI Scout, deviennent l'une de ses spécialités : l'IAI Heron vole en 1994. Israel Aircraft Industries prend en novembre 2006 le nom d'Israel Aerospace Industries, qui reflète mieux ces activités.",
+    "en": "The company began in 1953 as Bedek Aviation Company, a workshop of about 70 people set up to maintain the aircraft of the Israeli military. Its first president was the American Al Schwimmer, backed by Shimon Peres, then director general of the Ministry of Defense. In 1959 it moved into manufacturing with a French trainer, the Fouga Magister. The IAI Arava, which flew in 1969, was the first aircraft designed entirely by its own teams.\n\nThe French embargo that followed the Six-Day War pushed it towards combat aircraft. The IAI Nesher, derived from the Mirage 5, entered service in 1971, followed by the IAI Kfir in 1975. The next programme, the IAI Lavi, flew in December 1986, but the government cancelled it on cost grounds in August 1987, by a single vote. The company cut 5,500 jobs the following year.\n\nIt then turned to exports, upgrades of existing aircraft, radars, missiles and satellites. Unmanned aircraft, begun in the 1970s with the IAI Scout, became one of its specialities, and the IAI Heron flew in 1994. In November 2006 Israel Aircraft Industries became Israel Aerospace Industries, a name that better matched this range of work."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Israel_Aerospace_Industries",
+    "https://www.iai.co.il/about/history/",
+    "https://www.fundinguniverse.com/company-histories/israel-aircraft-industries-ltd-history/"
+  ],
+  "note": "Nesher : premier vol en 1970 selon le site d'IAI, 1969 dans le catalogue ; seule l'entrée en service (1971) est citée. Eitan : premier vol en 2006 selon IAI, 2004 dans le catalogue ; non cité. Fondateur : Schwimmer ou Peres selon les sources, les deux sont nommés. La date du passage de Bedek à Israel Aircraft Industries n'a pas été trouvée dans les sources ouvertes."
+}

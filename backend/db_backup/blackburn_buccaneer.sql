@@ -51,16 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM tech WHERE name = 'Système navalisé')),
 ((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM tech WHERE name = 'Système de navigation et d''attaque intégré'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM armement WHERE name = 'Martel AJ-168')),
-((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM armement WHERE name = 'Sea Eagle')),
-((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM armement WHERE name = 'WE.177')),
-((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM armement WHERE name = 'BL755')),
-((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM armement WHERE name = '1000 lb GP')),
-((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'), (SELECT id FROM wars WHERE name = 'Guerre du Golfe')),

@@ -55,13 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Aero L-159 ALCA'), (SELECT id FROM tech WHERE name = 'Radar multi-mode')),
 ((SELECT id FROM airplanes WHERE name = 'Aero L-159 ALCA'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Aero L-159 ALCA'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Aero L-159 ALCA'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'Aero L-159 ALCA'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'Aero L-159 ALCA'), (SELECT id FROM armement WHERE name = 'Hydra 70'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Aero L-159 ALCA'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

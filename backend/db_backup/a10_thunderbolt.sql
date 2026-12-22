@@ -50,14 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'A-10 Thunderbolt II'), (SELECT id FROM tech WHERE name = 'Moteurs à turbofan')),
 ((SELECT id FROM airplanes WHERE name = 'A-10 Thunderbolt II'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'A-10 Thunderbolt II'), (SELECT id FROM armement WHERE name = 'GAU-8 Avenger')),
-((SELECT id FROM airplanes WHERE name = 'A-10 Thunderbolt II'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'A-10 Thunderbolt II'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'A-10 Thunderbolt II'), (SELECT id FROM armement WHERE name = 'Hydra 70')),
-((SELECT id FROM airplanes WHERE name = 'A-10 Thunderbolt II'), (SELECT id FROM armement WHERE name = 'CBU-97'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'A-10 Thunderbolt II'), (SELECT id FROM wars WHERE name = 'Guerre du Golfe')),

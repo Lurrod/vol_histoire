@@ -1,0 +1,27 @@
+{
+  "code": "SHO",
+  "founded": 1908,
+  "ended": null,
+  "place": {
+    "fr": "Belfast, Royaume-Uni",
+    "en": "Belfast, United Kingdom"
+  },
+  "fate": {
+    "fr": "Toujours en activité à Belfast, filiale de Boeing depuis décembre 2025, spécialisée dans les structures d'avions.",
+    "en": "Still active in Belfast as a Boeing subsidiary since December 2025, making aircraft structures."
+  },
+  "history": {
+    "fr": "Les frères Eustace et Oswald Short fabriquent des ballons avant de s'associer à leur frère Horace, en novembre 1908, pour construire des avions. Short Brothers, installée plus tard à Rochester, se spécialise dans les hydravions, jusqu'au Sunderland de la Seconde Guerre mondiale. Une société commune avec les chantiers navals Harland and Wolff ouvre une usine à Belfast en 1936. L'État nationalise l'entreprise en 1943 et regroupe ses activités à Belfast en 1948.\n\nDès lors, Shorts alterne recherche et avions de transport. Le Short SC.1, essayé en 1957, est le premier avion à réaction britannique à décollage vertical ; ses résultats profitent au futur Harrier. Le Short Belfast, gros cargo de 1964, n'est construit qu'à dix exemplaires, tous pour la Royal Air Force. Le Short SC.7 Skyvan, plus modeste, ouvre une lignée dont descend le Short C-23 Sherpa, acheté par l'armée de l'air puis par l'armée de terre des États-Unis. Le Shorts Tucano, adaptation d'un avion brésilien d'Embraer, succède au Jet Provost dans les écoles britanniques et y reste jusqu'en 2019.\n\nPrivatisée en 1989, l'entreprise est vendue au canadien Bombardier, puis à l'américain Spirit AeroSystems en 2020. Le partage de Spirit entre Boeing et Airbus, en décembre 2025, divise le site de Belfast : la part de Boeing garde le nom de Short Brothers et fabrique des éléments d'avions.",
+    "en": "Brothers Eustace and Oswald Short made balloons before their brother Horace joined them in November 1908 to build aeroplanes. Short Brothers, later based at Rochester, specialised in seaplanes and flying boats, up to the Sunderland of the Second World War. A joint company with the shipbuilders Harland and Wolff brought a factory to Belfast in 1936. The government nationalised the firm in 1943, and operations were concentrated in Belfast in 1948.\n\nFrom then on Shorts alternated between research and transport aircraft. The Short SC.1, first flown in 1957, was the first British vertical take-off jet aeroplane, and its results helped the future Harrier. Only ten examples of the Short Belfast, a heavy freighter of 1964, were built, all for the Royal Air Force. The smaller Short SC.7 Skyvan began a line that led to the Short C-23 Sherpa, bought by the US Air Force and then the US Army. The Shorts Tucano, adapted from a Brazilian Embraer design, followed the Jet Provost in British training schools and stayed until 2019.\n\nPrivatised in 1989, the company was sold to Canada's Bombardier, then to the American firm Spirit AeroSystems in 2020. When Spirit was divided between Boeing and Airbus in December 2025, the Belfast site was split: Boeing's share keeps the Short Brothers name and makes aircraft structures."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Short_Brothers",
+    "https://www.boeing.co.uk/news-releases/2025/boeing-expands-uk-footprint-following-completion-of-spirit-aeros",
+    "https://www.flightglobal.com/aerospace/spirit-carve-up-complete-as-boeing-and-airbus-take-on-key-sites/165616.article",
+    "https://en.wikipedia.org/wiki/Short_SC.1",
+    "https://en.wikipedia.org/wiki/Short_Belfast",
+    "https://en.wikipedia.org/wiki/Short_C-23_Sherpa",
+    "https://en.wikipedia.org/wiki/Short_Tucano"
+  ],
+  "note": "Partage de Belfast en décembre 2025 : selon FlightGlobal, Airbus reprend la plus grande part ; selon Wikipédia, Boeing garde environ 2 400 des 3 500 salariés. Le texte dit seulement que le site est divisé. Le prototype du Shorts Tucano a volé au Brésil (14 février 1986)."
+}

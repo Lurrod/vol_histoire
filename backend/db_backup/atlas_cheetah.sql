@@ -56,13 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Atlas Cheetah'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle')),
 ((SELECT id FROM airplanes WHERE name = 'Atlas Cheetah'), (SELECT id FROM tech WHERE name = 'Perche de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Atlas Cheetah'), (SELECT id FROM armement WHERE name = 'DEFA 552')),
-((SELECT id FROM airplanes WHERE name = 'Atlas Cheetah'), (SELECT id FROM armement WHERE name = 'Python 3')),
-((SELECT id FROM airplanes WHERE name = 'Atlas Cheetah'), (SELECT id FROM armement WHERE name = 'Matra R550 Magic')),
-((SELECT id FROM airplanes WHERE name = 'Atlas Cheetah'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Atlas Cheetah'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

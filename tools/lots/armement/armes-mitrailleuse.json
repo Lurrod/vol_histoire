@@ -1,0 +1,438 @@
+[
+ {
+  "name": "Akan m/39 13,2 mm",
+  "name_en": "Akan m/39 13.2 mm",
+  "country": "BEL",
+  "maker": "FN Herstal",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 13.2,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mitrailleuse d'avion de 13,2 mm d'origine belge, version suédoise de la FN Browning",
+   "en": "Belgian-designed 13.2 mm aircraft machine gun, Swedish version of the FN Browning"
+  },
+  "history": {
+   "fr": "L'akan m/39 est la désignation suédoise de la mitrailleuse d'avion lourde de 13,2 mm issue de la FN Browning modèle 1939, conçue en Belgique. La Suède a reçu des armes produites en Belgique et acquis une licence, exploitée par LM Ericsson. La documentation insuffisante a obligé à modifier l'arme, d'où la variante m/39A.\n\nElle est devenue la principale arme de bord de l'aviation suédoise pendant la Seconde Guerre mondiale. À partir de 1947, la Suède a converti ces armes au calibre 12,7 mm par un simple changement de canon. Le bombardier Saab T 18B fut le dernier à les employer ainsi, jusqu'à son retrait en 1959.",
+   "en": "The akan m/39 is the Swedish designation for the 13.2 mm heavy aircraft machine gun derived from the Belgian-designed FN Browning Model 1939. Sweden received weapons built in Belgium and bought a licence, used by LM Ericsson. Insufficient documentation forced changes to the design, which produced the m/39A variant.\n\nIt became the main gun of the Swedish Air Force during the Second World War. From 1947 Sweden converted these weapons to 12.7 mm, which only required a new barrel. The Saab T 18B bomber was the last to use them in that form, until it was withdrawn in 1959."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mitrailleuse_d%27Avion_Browning_-_F.N._Calibre_13,2_mm"
+  ],
+  "note": "Sources secondaires (lues via résultats de recherche) ; War Thunder donne la m/39 comme construite sous licence en Suède, Wikipédia réserve la licence à la m/39A."
+ },
+ {
+  "name": "Berezin UB 12,7 mm",
+  "name_en": "Berezin UB 12.7 mm",
+  "country": "RUS",
+  "maker": "Berezin",
+  "service_year": 1941,
+  "mass_kg": 21.4,
+  "range_km": null,
+  "caliber_mm": 12.7,
+  "fire_rate": 1050,
+  "description": {
+   "fr": "Mitrailleuse d'avion soviétique de 12,7 mm",
+   "en": "Soviet 12.7 mm aircraft machine gun"
+  },
+  "history": {
+   "fr": "Mikhaïl Berezine entreprit en 1937 de concevoir une mitrailleuse d'avion de gros calibre utilisant la cartouche de 12,7 mm de l'infanterie. Un premier modèle, difficile à armer, fut suivi de l'UB, adopté en avril 1941, deux mois avant l'invasion allemande. Fonctionnant par emprunt de gaz et alimentée par bande, l'arme existait en trois versions : pour les ailes, pour le tir à travers l'hélice et pour les tourelles.\n\nElle équipa la grande majorité des avions militaires soviétiques de la Seconde Guerre mondiale et servit de base à des canons de 20 et 23 mm.",
+   "en": "In 1937 Mikhail Berezin set out to design a heavy aircraft machine gun using the 12.7 mm infantry round. An early model that was hard to charge was followed by the UB, accepted in April 1941, two months before the German invasion. Gas operated and belt fed, it came in three versions: wing mounted, synchronised to fire through the propeller, and turret mounted.\n\nIt armed the great majority of Soviet military aircraft of the Second World War and served as the basis for 20 and 23 mm cannon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Berezin_UB"
+  ],
+  "note": "Cadence 800-1 050 c/min (700-800 synchronisée)."
+ },
+ {
+  "name": "Breda-SAFAT 12,7 mm",
+  "name_en": null,
+  "country": "ITA",
+  "maker": "Breda",
+  "service_year": null,
+  "mass_kg": 28.9,
+  "range_km": null,
+  "caliber_mm": 12.7,
+  "fire_rate": 700,
+  "description": {
+   "fr": "Mitrailleuse d'avion italienne de 12,7 mm des années 1930 et 1940",
+   "en": "Italian 12.7 mm aircraft machine gun of the 1930s and 1940s"
+  },
+  "history": {
+   "fr": "Au début des années 1930, l'aviation italienne réclame une mitrailleuse lourde : Breda répond en agrandissant son arme de 7,7 mm issue d'un brevet de la SAFAT, filiale de Fiat. Cette arme à court recul tire environ 700 coups par minute, moins lorsqu'elle est synchronisée avec l'hélice. Lourde et de vitesse initiale modeste, elle était dépassée en 1940, mais les équipages appréciaient sa fiabilité. Elle a armé presque tous les chasseurs et bombardiers italiens, et servi en Espagne puis pendant la Seconde Guerre mondiale.",
+   "en": "In the early 1930s the Italian air force asked for a heavy machine gun, and Breda answered by enlarging its 7.7 mm weapon, based on a patent from SAFAT, a Fiat subsidiary. This short-recoil gun fires about 700 rounds per minute, fewer when synchronised with the propeller. Heavy and with a modest muzzle velocity, it was outclassed by 1940, but crews valued its reliability. It armed nearly all Italian fighters and bombers and saw action in Spain and in the Second World War."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Breda-SAFAT_machine_gun"
+  ],
+  "note": "Année d'entrée en service du 12,7 mm non donnée."
+ },
+ {
+  "name": "Browning .303 7,7 mm",
+  "name_en": "Browning .303 7.7 mm",
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 7.7,
+  "fire_rate": 1150,
+  "description": {
+   "fr": "Mitrailleuse d'aviation Browning au calibre britannique .303",
+   "en": "Browning aircraft machine gun in the British .303 calibre"
+  },
+  "history": {
+   "fr": "La Browning .303 Mk II est la version britannique d'une mitrailleuse conçue par l'Américain John Browning. La Royal Air Force l'adopta pour remplacer la mitrailleuse Vickers, et Vickers Armstrong et BSA la fabriquèrent sous licence. Elle tirait à culasse ouverte, une modification destinée à éviter que la poudre des cartouches britanniques ne s'enflamme dans une arme chaude.\n\nMontée dans les ailes, dans le nez ou en tourelle, elle arma les chasseurs Hurricane et Spitfire ainsi que de nombreux bombardiers pendant la Seconde Guerre mondiale. Même après l'arrivée des canons de 20 mm, elle resta en place comme arme d'appoint.",
+   "en": "The Browning .303 Mk II was the British version of a machine gun designed by the American John Browning. The Royal Air Force adopted it to replace the Vickers gun, and Vickers Armstrong and BSA built it under licence. It fired from an open bolt, a change meant to stop the propellant in British rounds from igniting in a hot gun.\n\nMounted in wings, noses or turrets, it armed Hurricane and Spitfire fighters as well as many bombers during the Second World War. Even after 20 mm cannon arrived, it stayed on as a supplementary weapon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M1919_Browning_machine_gun"
+  ],
+  "note": "Cadence 1 150 coups/min (section Mk II) ; l'article donne 1 200 à 1 500 pour l'AN/M2 américaine."
+ },
+ {
+  "name": "Ksp m/22 8 mm",
+  "name_en": "Ksp m/22 8 mm",
+  "country": "USA",
+  "maker": "Colt",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 8,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version suédoise de la mitrailleuse d'aviation Browning AN/M2",
+   "en": "Swedish version of the Browning AN/M2 aircraft machine gun"
+  },
+  "history": {
+   "fr": "La ksp m/22, abréviation suédoise signifiant mitrailleuse d'avion modèle 22, est une variante de la mitrailleuse d'aviation américaine Browning AN/M2. Les premiers exemplaires furent construits par Colt, puis la Suède obtint une licence pour la produire elle-même. Employée d'abord par l'aviation de l'armée de terre, elle passa à l'armée de l'air à la création de celle-ci en 1926.\n\nPrévue à l'origine pour la cartouche de 6,5 mm, presque toutes les armes furent converties au calibre 8 mm à partir de 1932. Elle resta en service jusqu'en 1957, à la fin seulement dans une nacelle pour le mitraillage au sol.",
+   "en": "The ksp m/22, Swedish shorthand for aircraft machine gun model 22, is a variant of the American Browning AN/M2 aircraft gun. The first examples were built by Colt, and Sweden later obtained a licence to produce it at home. It was first used by the army's aviation branch, then moved to the air force when that service was formed in 1926.\n\nOriginally chambered for a 6.5 mm cartridge, almost all guns were converted to 8 mm from 1932. It stayed in service until 1957, by the end only in a gun pod for strafing ground targets."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M1919_Browning_machine_gun"
+  ],
+  "note": ""
+ },
+ {
+  "name": "M134 Minigun",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Electric",
+  "service_year": 1963,
+  "mass_kg": 39,
+  "range_km": null,
+  "caliber_mm": 7.62,
+  "fire_rate": 6000,
+  "description": {
+   "fr": "Mitrailleuse rotative à six canons de 7,62 mm entraînée électriquement",
+   "en": "Electrically driven six-barrel 7.62 mm rotary machine gun"
+  },
+  "history": {
+   "fr": "Au début des années 1960, les hélicoptères engagés au Vietnam avaient besoin d'un feu plus dense que celui des mitrailleuses à canon unique, qui chauffaient et s'enrayaient. General Electric réduisit son canon rotatif M61 Vulcan à la cartouche de 7,62 mm. Un moteur électrique fait tourner six canons, pour une cadence réglable de 2 000 à 6 000 coups par minute.\n\nLa Minigun arma des hélicoptères, des avions d'attaque et les avions canonnières AC-47, AC-119 et AC-130. L'US Air Force la désigne GAU-2/A. Modernisée par Dillon Aero, elle reste en service.",
+   "en": "In the early 1960s, helicopters in Vietnam needed denser fire than single-barrel machine guns, which overheated and jammed, could provide. General Electric scaled down its M61 Vulcan rotary cannon to the 7.62 mm round. An electric motor turns six barrels, for a selectable rate of 2,000 to 6,000 rounds per minute.\n\nThe Minigun armed helicopters, attack aircraft and the AC-47, AC-119 and AC-130 gunships. The US Air Force calls it GAU-2/A. Improved by Dillon Aero, it remains in service."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M134_Minigun"
+  ],
+  "note": "Version allégée : environ 19 kg."
+ },
+ {
+  "name": "M2 Browning 12,7 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Colt",
+  "service_year": 1933,
+  "mass_kg": 28,
+  "range_km": null,
+  "caliber_mm": 12.7,
+  "fire_rate": 800,
+  "description": {
+   "fr": "Mitrailleuse lourde de 12,7 mm, ici dans sa version d'avion AN/M2",
+   "en": "12.7 mm heavy machine gun, here in its AN/M2 aircraft version"
+  },
+  "history": {
+   "fr": "Dessinée par John Browning à la fin de la Première Guerre mondiale, cette mitrailleuse à court recul tire la munition de calibre .50. Une version allégée pour l'aviation, l'AN/M2, refroidie par le vent relatif, pèse environ 28 kg et tire de 750 à 850 coups par minute. Montée dans les ailes, le nez ou les tourelles, elle a armé presque tous les chasseurs et bombardiers américains de la Seconde Guerre mondiale, souvent par batteries de quatre à huit. La version terrestre à canon lourd reste en service.",
+   "en": "Designed by John Browning at the end of the First World War, this short-recoil machine gun fires the .50 calibre round. A lightened aircraft version, the AN/M2, cooled by the slipstream, weighs about 28 kg and fires 750 to 850 rounds per minute. Mounted in wings, noses or turrets, it armed almost every American fighter and bomber of the Second World War, often in batteries of four to eight. The heavy-barrelled ground version is still in service."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M2_Browning"
+  ],
+  "note": "Chiffres de la version d'avion AN/M2 (M2HB : 38 kg, 450-600 coups/min). Service 1933 : M2 de la famille."
+ },
+ {
+  "name": "M240 7,62 mm",
+  "name_en": null,
+  "country": "BEL",
+  "maker": "FN Herstal",
+  "service_year": 1977,
+  "mass_kg": 12.5,
+  "range_km": null,
+  "caliber_mm": 7.62,
+  "fire_rate": 750,
+  "description": {
+   "fr": "Version américaine de la mitrailleuse belge FN MAG",
+   "en": "American version of the Belgian FN MAG machine gun"
+  },
+  "history": {
+   "fr": "La M240 est le nom américain de la FN MAG, une mitrailleuse moyenne belge de 7,62 mm conçue dans les années 1950 par Ernest Vervier. Alimentée par bande, elle fonctionne grâce à l'emprunt d'une partie des gaz du tir.\n\nAdoptée par les forces américaines à la fin des années 1970, elle équipe l'infanterie, des véhicules, des embarcations et des aéronefs. Plus lourde que certaines concurrentes, elle est appréciée pour sa fiabilité, et sa munition est commune aux pays de l'OTAN. La cadence se règle par l'admission des gaz, d'environ 650 à 950 coups par minute selon les versions.",
+   "en": "M240 is the American designation of the FN MAG, a Belgian 7.62 mm medium machine gun designed in the 1950s by Ernest Vervier. Belt-fed, it works by tapping part of the propellant gas.\n\nAdopted by American forces in the late 1970s, it equips infantry, vehicles, boats and aircraft. Heavier than some rivals, it is valued for its reliability, and its ammunition is shared among NATO countries. The rate of fire is adjusted through the gas regulator, from about 650 to 950 rounds per minute depending on the version."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M240_machine_gun"
+  ],
+  "note": "Masse : M240B (infanterie). Pays : conception belge, fabrication aux États-Unis."
+ },
+ {
+  "name": "M3 Browning 12,7 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 12.7,
+  "fire_rate": 1200,
+  "description": {
+   "fr": "Version d'avion à cadence accélérée de la mitrailleuse Browning de 12,7 mm",
+   "en": "Faster-firing aircraft version of the 12.7 mm Browning machine gun"
+  },
+  "history": {
+   "fr": "L'AN/M3 est une évolution de la mitrailleuse Browning d'aviation mise au point pendant la Seconde Guerre mondiale. Elle tire la même munition de 12,7 mm, pour une masse et un encombrement presque inchangés, mais sa cadence passe à environ 1 200 coups par minute. Environ 2 400 exemplaires avaient été produits en septembre 1945. Elle a ensuite armé les premiers chasseurs à réaction américains engagés en Corée, comme le F-80, le F-84 et le F-86, et a servi de défense de queue au B-52 jusqu'en 1980 au moins.",
+   "en": "The AN/M3 is a development of the Browning aircraft machine gun produced during the Second World War. It fires the same 12.7 mm round with almost the same weight and size, but its rate of fire rises to about 1,200 rounds per minute. About 2,400 had been made by September 1945. It went on to arm early American jet fighters in Korea, such as the F-80, F-84 and F-86, and served as tail defence on the B-52 until at least 1980."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M2_Browning"
+  ],
+  "note": "Cadence 1 200 à 1 300 coups/min."
+ },
+ {
+  "name": "M60C 7,62 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Saco Defense",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 7.62,
+  "fire_rate": 600,
+  "description": {
+   "fr": "Version pour aéronefs de la mitrailleuse américaine M60",
+   "en": "Aircraft version of the American M60 machine gun"
+  },
+  "history": {
+   "fr": "La M60C est la variante pour aéronefs de la M60, mitrailleuse polyvalente américaine de 7,62 mm adoptée en 1960. Destinée à un montage fixe, elle perd le bipied, la poignée pistolet et les organes de visée : une commande électrique actionne la détente et un système hydraulique arme le mécanisme, si bien que le pilote ou le copilote la tire depuis le poste de pilotage. Elle a été employée surtout dans les années 1960 et 1970, en particulier dans les systèmes d'armement des hélicoptères américains.",
+   "en": "The M60C is the aircraft variant of the M60, the American 7.62 mm general-purpose machine gun adopted in 1960. Meant for fixed mounting, it has no bipod, pistol grip or sights: an electric control works the trigger and a hydraulic system charges the action, so the pilot or co-pilot fires it from the cockpit. It was used mainly in the 1960s and 1970s, notably in American helicopter armament systems."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M60_machine_gun"
+  ],
+  "note": "Cadence 550 à 650 coups/min (famille M60), 600 retenu. Masse de la M60C non donnée."
+ },
+ {
+  "name": "MAC 34 7,5 mm",
+  "name_en": "MAC 34 7.5 mm",
+  "country": "FRA",
+  "maker": "Manufacture d'armes de Châtellerault",
+  "service_year": 1935,
+  "mass_kg": 10.7,
+  "range_km": null,
+  "caliber_mm": 7.5,
+  "fire_rate": 1200,
+  "description": {
+   "fr": "Mitrailleuse d'aviation française de 7,5 mm",
+   "en": "French 7.5 mm aircraft machine gun"
+  },
+  "history": {
+   "fr": "La MAC 1934 a été mise au point par la Manufacture d'armes de Châtellerault pour remplacer la mitrailleuse Darne sur les avions français. Version à tir plus rapide de la mitrailleuse de 1931, elle fonctionne par emprunt des gaz. Elle existait en modèle de tourelle et en modèle d'aile, alimentée par chargeur puis par bande à partir de 1939.\n\nCompacte et fiable, elle gelait toutefois à haute altitude et s'est révélée trop légère pour les combats de la Seconde Guerre mondiale. Elle a encore servi en Algérie vers 1957 sur des avions légers.",
+   "en": "The MAC 1934 was developed by the Châtellerault arms factory to replace the Darne machine gun on French aircraft. A faster-firing version of the 1931 machine gun, it is gas-operated. It came in turret and wing models, fed by magazine and, from 1939, also by belt.\n\nCompact and reliable, it nevertheless tended to freeze at high altitude and proved too light for Second World War combat. It was still used in Algeria around 1957 on light aircraft."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MAC_1934"
+  ],
+  "note": "Cadence 1 200 à 1 450 coups/min ; article en partie non sourcé."
+ },
+ {
+  "name": "MG 131 13 mm",
+  "name_en": "13 mm MG 131",
+  "country": "DEU",
+  "maker": "Rheinmetall-Borsig",
+  "service_year": 1940,
+  "mass_kg": 16.6,
+  "range_km": null,
+  "caliber_mm": 13,
+  "fire_rate": 900,
+  "description": {
+   "fr": "Mitrailleuse d'avion allemande de 13 mm",
+   "en": "German 13 mm aircraft machine gun"
+  },
+  "history": {
+   "fr": "La MG 131 est une mitrailleuse lourde d'aviation développée par Rheinmetall-Borsig en 1938 et produite de 1940 à 1945. Très légère pour son calibre, 16,6 kg, elle tient dans le nez de chasseurs prévus pour des armes de 7,92 mm, devenues insuffisantes face aux avions mieux blindés et aux bombardiers lourds.\n\nSon amorçage électrique permet de garder une cadence élevée lors du tir à travers l'hélice. Montée sur Bf 109, Fw 190 et plusieurs bombardiers, en poste fixe ou en tourelle, elle a aussi été fabriquée sous licence au Japon.",
+   "en": "The MG 131 is a heavy aircraft machine gun developed by Rheinmetall-Borsig in 1938 and produced from 1940 to 1945. Very light for its calibre at 16.6 kg, it fitted into fighter noses designed for 7.92 mm guns, which had become inadequate against better-armoured aircraft and heavy bombers.\n\nElectric priming kept its rate of fire high when shooting through the propeller. Fitted to the Bf 109, Fw 190 and several bombers, in fixed or turret mounts, it was also built under licence in Japan."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MG_131_machine_gun"
+  ],
+  "note": "Source unique (bandeau « one source ») ; 900 à 930 coups/min."
+ },
+ {
+  "name": "MG 15 7,92 mm",
+  "name_en": null,
+  "country": "DEU",
+  "maker": "Rheinmetall",
+  "service_year": 1933,
+  "mass_kg": 8.1,
+  "range_km": null,
+  "caliber_mm": 7.92,
+  "fire_rate": 1000,
+  "description": {
+   "fr": "Mitrailleuse allemande de défense montée sur affût mobile d'avion",
+   "en": "German flexible-mount defensive aircraft machine gun"
+  },
+  "history": {
+   "fr": "La MG 15 est une mitrailleuse allemande de 7,92 mm conçue au début des années 1930 pour être maniée à la main par un membre d'équipage en défense d'un avion. Dérivée de la MG 30 de Rheinmetall, elle est alimentée par des chargeurs à double tambour de 75 cartouches.\n\nElle a équipé presque tous les postes défensifs mobiles de la Luftwaffe avant d'être remplacée à partir de la fin de 1940 par des armes comme la MG 81 ; beaucoup furent alors converties pour l'infanterie. Produite sous licence au Japon sous le nom de Type 98, elle a encore servi pendant la guerre de Corée.",
+   "en": "The MG 15 is a German 7.92 mm machine gun designed in the early 1930s to be handled by a crew member for an aircraft's defence. Derived from Rheinmetall's MG 30, it is fed by 75-round double-drum magazines.\n\nIt armed almost all the Luftwaffe's flexible defensive positions before being replaced from late 1940 by weapons such as the MG 81, after which many were converted for infantry use. Licence-built in Japan as the Type 98, it was still in use during the Korean War."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MG_15"
+  ],
+  "note": "L'encadré nomme Theodor Bergmann comme concepteur, contredit par le texte (mécanisme Rheinmetall / MG 30)."
+ },
+ {
+  "name": "Mitrailleuse 12,7 mm",
+  "name_en": "12.7 mm machine gun",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 12.7,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mitrailleuse de 12,7 mm, modèle non précisé",
+   "en": "12.7 mm machine gun, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Mitrailleuse 7,5 mm",
+  "name_en": "7.5 mm machine gun",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 7.5,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mitrailleuse de 7,5 mm, modèle non précisé",
+   "en": "7.5 mm machine gun, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Mitrailleuse 7,62 mm",
+  "name_en": "7.62 mm machine gun",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 7.62,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mitrailleuse de 7,62 mm, modèle non précisé",
+   "en": "7.62 mm machine gun, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Mitrailleuse 7,7 mm",
+  "name_en": "7.7 mm machine gun",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 7.7,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mitrailleuse de 7,7 mm, modèle non précisé",
+   "en": "7.7 mm machine gun, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Mitrailleuse 7,92 mm",
+  "name_en": "7.92 mm machine gun",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 7.92,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mitrailleuse de 7,92 mm, modèle non précisé",
+   "en": "7.92 mm machine gun, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "ShKAS 7,62 mm",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1934,
+  "mass_kg": 9.8,
+  "range_km": null,
+  "caliber_mm": 7.62,
+  "fire_rate": 1800,
+  "description": {
+   "fr": "Mitrailleuse d'avion soviétique à cadence très élevée",
+   "en": "Soviet aircraft machine gun with a very high rate of fire"
+  },
+  "history": {
+   "fr": "Conçue en 1932 par Boris Chpitalny et Irinarkh Komaritsky, la ShKAS entre en production en 1934 et arme la plupart des chasseurs et bombardiers soviétiques des années 1930 et de la Seconde Guerre mondiale. Elle existe en versions d'aile, de tourelle et synchronisée avec l'hélice.\n\nSa particularité est un tambour rotatif qui extrait progressivement les cartouches de la bande, ce qui autorise environ 1 800 coups par minute, un record pour une arme de ce calibre en service courant pendant la guerre. Elle était aussi légère mais sujette à de nombreux enrayages. Environ 150 000 exemplaires ont été produits, et elle a servi de base au canon ShVAK.",
+   "en": "Designed in 1932 by Boris Shpitalny and Irinarkh Komaritsky, the ShKAS went into production in 1934 and armed most Soviet fighters and bombers of the 1930s and the Second World War. It existed in wing, turret and propeller-synchronised versions.\n\nIts distinctive feature is a rotating drum that gradually draws cartridges from the belt, allowing about 1,800 rounds per minute, unmatched for a rifle-calibre aircraft gun in general service during the war. It was also light but prone to many kinds of jam. About 150,000 were built, and it served as the basis for the ShVAK cannon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/ShKAS_machine_gun"
+  ],
+  "note": ""
+ },
+ {
+  "name": "vz. 30 7,92 mm",
+  "name_en": "vz. 30 7.92 mm",
+  "country": "CSK",
+  "maker": "Česká zbrojovka",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 7.92,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mitrailleuse d'avion tchécoslovaque de 7,92 mm",
+   "en": "Czechoslovak 7.92 mm aircraft machine gun"
+  },
+  "history": {
+   "fr": "La mitrailleuse d'avion vz. 30 a été mise au point à l'usine de Strakonice de la Česká zbrojovka et tire la cartouche Mauser de 7,92 mm. Il ne faut pas la confondre avec le fusil-mitrailleur d'infanterie ZB vz. 30, qui est une autre arme.\n\nElle existait en version fixe, destinée au pilote et alimentée par bande, et en version pour observateur à tambour. Environ 6 500 exemplaires furent fabriqués entre 1931 et 1941, dont plusieurs centaines exportés, notamment vers la Grèce, l'Estonie et l'Iran.",
+   "en": "The vz. 30 aircraft machine gun was developed at the Strakonice works of Česká zbrojovka and fires the 7.92 mm Mauser round. It should not be confused with the ZB vz. 30 infantry light machine gun, a different weapon.\n\nIt existed as a belt-fed version for the pilot and a drum-fed version for the observer. About 6,500 were made between 1931 and 1941, several hundred of them exported, notably to Greece, Estonia and Iran."
+  },
+  "sources": [
+   "https://www.vhu.cz/en/exhibit/01-cs-letecky-kulomet-vzor-30-raze-792-mm-mauser",
+   "https://www.czfirearms.com/news/czechoslovak-lk-vz-30-machine-gun-and-the-beginnings-of-czub"
+  ],
+  "note": "L'article fourni (ZB vz. 30) traite d'une autre arme ; source trouvée par recherche."
+ }
+]

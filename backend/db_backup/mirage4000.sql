@@ -55,12 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage 4000'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)')),
 ((SELECT id FROM airplanes WHERE name = 'Mirage 4000'), (SELECT id FROM tech WHERE name = 'Radar RDM/RDI'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mirage 4000'), (SELECT id FROM armement WHERE name = 'DEFA 554')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 4000'), (SELECT id FROM armement WHERE name = 'Matra Super 530F')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 4000'), (SELECT id FROM armement WHERE name = 'Matra R550 Magic'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage 4000'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

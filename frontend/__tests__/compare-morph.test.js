@@ -78,7 +78,12 @@ function load({ withStore = false, viewMorph = true } = {}) {
   baseVH();
   if (viewMorph) require('../js/shared/view-morph');
   cm = require('../js/shared/compare-morph');
-  if (withStore) compare = require('../js/shared/compare');
+  if (withStore) {
+    require('../js/shared/aircraft-figures');
+    require('../js/shared/capability-profile');
+    require('../js/shared/compare-view');
+    compare = require('../js/shared/compare');
+  }
 }
 
 beforeEach(() => {

@@ -53,10 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MQ-1 Predator'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MQ-1 Predator'), (SELECT id FROM armement WHERE name = 'AGM-114 Hellfire'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MQ-1 Predator'), (SELECT id FROM missions WHERE name = 'Reconnaissance tactique')),

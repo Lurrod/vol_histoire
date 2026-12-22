@@ -23,16 +23,23 @@ Les outils lisent les données de travail dans `.lots/` à la racine du dépôt
 |---|---|---|
 | `backend/db_backup/zz_conflits.sql` | `conflits_build.py` | `tools/lots/conflits/*.json` |
 | `backend/db_backup/zz_specs_strate7.sql` | `specs7_build.py` | `.lots/specs7/` (hors git) |
+| `backend/db_backup/zz_constructeurs.sql` | `constructeurs_build.py` | `tools/lots/constructeurs/*.json` |
+| `backend/db_backup/zz_armement.sql` | `armement_build.py` | `tools/lots/armement/*.json` |
 | `backend/db_backup/<fiche>.sql` | `gen_fiche.py` | `.lots/json/<slug>.json` (hors git) |
 
 Ne jamais éditer ces fichiers à la main : corriger la source puis régénérer.
-La CI régénère `zz_conflits.sql` et échoue s'il diffère de la version committée.
+La CI régénère `zz_conflits.sql`, `zz_constructeurs.sql` et `zz_armement.sql`, et échoue s'ils diffèrent des versions committées.
+
+Les armes d'un avion ne sont **jamais** dans sa fiche : `gen_fiche.py` les range dans
+`tools/lots/armement/liaisons.json`, puis `armement_build.py` régénère `zz_armement.sql`.
 
 ## Commandes courantes
 
 ```bash
 python -X utf8 tools/lots/conflits_build.py --check   # valide les JSON sans écrire
 python -X utf8 tools/lots/conflits_build.py           # régénère zz_conflits.sql
+python -X utf8 tools/lots/constructeurs_build.py      # régénère zz_constructeurs.sql (--check : valide seulement)
+python -X utf8 tools/lots/armement_build.py          # régénère zz_armement.sql (--check : valide seulement)
 python -X utf8 tools/lots/conflits_retirer.py <spec.json>
 python -X utf8 tools/lots/conflits_completer.py <fix.json> <lot> "<raison>"
 python -I tools/lots/gen_fiche.py --check <slug>

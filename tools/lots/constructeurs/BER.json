@@ -1,0 +1,28 @@
+{
+  "code": "BER",
+  "founded": 1934,
+  "ended": null,
+  "place": {
+    "fr": "Taganrog, Russie",
+    "en": "Taganrog, Russia"
+  },
+  "fate": {
+    "fr": "Toujours en activité à Taganrog, au sein du groupe public russe OAK.",
+    "en": "Still active in Taganrog, within the Russian state-controlled group UAC."
+  },
+  "history": {
+    "fr": "En octobre 1934, l'ingénieur Gueorgui Beriev prend à Taganrog, au bord de la mer d'Azov, la tête d'un bureau central chargé de concevoir des hydravions. L'avance allemande arrête la production en octobre 1941 ; l'équipe est repliée à Krasnoïarsk, en Sibérie, en 1942, puis revient à Taganrog en 1945.\n\nLa spécialité de la maison reste rare après la guerre : l'avion militaire qui se pose sur l'eau. L'hydravion à coque Beriev Be-6 vole en 1949. Le Beriev Be-12 Chaïka, amphibie de lutte anti-sous-marine, suit en 1960. Gueorgui Beriev quitte la direction en 1968. Le bureau collabore ensuite avec Robert Bartini au Bartini-Beriev VVA-14, engin expérimental prévu pour décoller à la verticale et voler au ras de l'eau ; faute de moteurs de sustentation, le décollage vertical n'est jamais essayé. Le grand amphibie à réaction Beriev A-40 Albatros, essayé en 1986, n'est jamais produit en série : le programme est suspendu après la chute de l'URSS.\n\nTaganrog a aussi un second métier : transformer des avions existants en appareils spécialisés. Le Beriev A-50, avion radar installé sur une cellule d'Iliouchine Il-76, vole en 1978. Son successeur prévu, le Beriev A-100, a volé en 2017. L'entreprise, qui construit aussi l'amphibie Beriev Be-200, appartient au groupe public OAK.",
+    "en": "In October 1934 the engineer Georgy Beriev took charge of a central bureau in Taganrog, on the Sea of Azov, set up to design seaplanes. The German advance halted production in October 1941; the team was moved to Krasnoyarsk in Siberia in 1942 and returned to Taganrog in 1945.\n\nIts speciality remained an unusual one after the war: military aircraft that land on water. The Beriev Be-6 flying boat flew in 1949. The Beriev Be-12 Chaika, an anti-submarine amphibian, followed in 1960. Georgy Beriev stepped down in 1968. The bureau then worked with Robert Bartini on the Bartini-Beriev VVA-14, an experimental machine meant to take off vertically and skim the water; its lift engines were never delivered, so vertical take-off was never tested. The large jet amphibian Beriev A-40 Albatros, first flown in 1986, never reached series production: the programme was suspended after the Soviet collapse.\n\nTaganrog also has a second trade: turning existing aircraft into specialised ones. The Beriev A-50, a radar aircraft based on the Ilyushin Il-76 airframe, flew in 1978. Its intended successor, the Beriev A-100, flew in 2017. The company, which also builds the Beriev Be-200 amphibian, belongs to the state-controlled group UAC."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Beriev",
+    "https://nuke.fas.org/guide/russia/industry/tantk.htm",
+    "https://en.wikipedia.org/wiki/Georgy_Beriev",
+    "https://en.wikipedia.org/wiki/Beriev_Be-12",
+    "https://en.wikipedia.org/wiki/Bartini_Beriev_VVA-14",
+    "https://en.wikipedia.org/wiki/Beriev_A-40",
+    "https://en.wikipedia.org/wiki/Beriev_A-50",
+    "https://en.wikipedia.org/wiki/Beriev_A-100"
+  ],
+  "note": "founded : 1934 (FAS, biographie de Beriev) ; une phrase de Wikipédia EN donne 1932, sans source. Situation de l'A-100 incertaine : l'Ukraine dit avoir détruit l'avion laboratoire A-100LL en novembre 2025."
+}

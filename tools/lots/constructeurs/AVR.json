@@ -1,0 +1,25 @@
+{
+  "code": "AVR",
+  "founded": 1910,
+  "ended": 1963,
+  "place": {
+    "fr": "Manchester, Royaume-Uni",
+    "en": "Manchester, United Kingdom"
+  },
+  "fate": {
+    "fr": "Absorbée par Hawker Siddeley Aviation en 1963 ; le nom Avro cesse alors d'être utilisé.",
+    "en": "Absorbed into Hawker Siddeley Aviation in 1963, when the Avro name was dropped."
+  },
+  "history": {
+    "fr": "Alliott Verdon Roe et son frère Humphrey fondent A.V. Roe and Company à Manchester le 1er janvier 1910. L'entreprise se fait connaître avec le biplan Avro 504 de la Première Guerre mondiale. Son fondateur la quitte en 1928, année où elle passe sous le contrôle d'Armstrong Siddeley, puis elle entre en 1935 dans le groupe Hawker Siddeley. Elle garde néanmoins son nom et son bureau d'études, dirigé par Roy Chadwick jusqu'à sa mort dans un accident d'essai en août 1947.\n\nAprès la guerre, Avro reste un spécialiste des gros avions militaires. L'Avro Shackleton, dérivé du Lancaster et essayé à Woodford en mars 1949, surveille les mers pour la Royal Air Force ; sa version de détection aérienne avancée sert jusqu'en 1991. L'Avro Vulcan, bombardier à aile delta, vole en août 1952 après des essais menés sur un modèle réduit piloté, l'Avro 707. Il est l'élément principal de la dissuasion aérienne britannique, puis mène en 1982 des raids à très long rayon d'action contre les Malouines, avant son retrait en 1984.\n\nEn juillet 1963, Hawker Siddeley fond ses filiales en une seule marque et le nom Avro disparaît. Les usines de Chadderton et de Woodford passent ensuite à British Aerospace, en 1977. Celle-ci ressort le nom dans les années 1990 pour un avion de ligne régional, l'Avro RJ.",
+    "en": "Alliott Verdon Roe and his brother Humphrey founded A.V. Roe and Company in Manchester on 1 January 1910. The firm made its name with the Avro 504 biplane of the First World War. Its founder left in 1928, the year it came under Armstrong Siddeley's control, and in 1935 it became part of the Hawker Siddeley group. It nevertheless kept its own name and design office, led by Roy Chadwick until he died in a test-flight accident in August 1947.\n\nAfter the war Avro remained a specialist in large military aircraft. The Avro Shackleton, derived from the Lancaster and first flown at Woodford in March 1949, patrolled the seas for the Royal Air Force; its airborne early warning version served until 1991. The Avro Vulcan, a delta-wing bomber, flew in August 1952, with the smaller Avro 707 built to test the wing. It was the key part of Britain's airborne nuclear deterrent, then flew very long-range raids on the Falklands in 1982 before being retired in 1984.\n\nIn July 1963 Hawker Siddeley merged its subsidiaries into a single brand and the Avro name disappeared. The Chadderton and Woodford factories later passed to British Aerospace, in 1977. That company revived the name in the 1990s for a regional airliner, the Avro RJ."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Avro",
+    "https://www.baesystems.com/heritage/page/av-roe-and-company-avro",
+    "https://www.baesystems.com/heritage/page/avro-shackleton",
+    "https://www.baesystems.com/heritage/page/avro-vulcan",
+    "https://en.wikipedia.org/wiki/Avro_Vulcan"
+  ],
+  "note": "Fin du nom : juillet 1963 (Wikipédia, frise de BAE Systems), mais le texte de la page BAE Systems écrit « juillet 1962 » ; 1963 retenu."
+}

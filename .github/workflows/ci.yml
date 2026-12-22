@@ -76,6 +76,28 @@ jobs:
           fi
           echo "✓ zz_conflits.sql conforme à ses sources"
 
+      # Même règle pour les pages constructeurs.
+      - name: Pages constructeurs conformes à leurs sources
+        run: |
+          python3 -X utf8 tools/lots/constructeurs_build.py > /dev/null
+          if ! git diff --quiet -- backend/db_backup/zz_constructeurs.sql; then
+            echo "::error::zz_constructeurs.sql ne correspond pas à tools/lots/constructeurs/*.json : lancer « python tools/lots/constructeurs_build.py » et committer le résultat."
+            git --no-pager diff --stat -- backend/db_backup/zz_constructeurs.sql
+            exit 1
+          fi
+          echo "✓ zz_constructeurs.sql conforme à ses sources"
+
+      # Et pour les armes et leurs liaisons aux appareils.
+      - name: Pages armement conformes à leurs sources
+        run: |
+          python3 -X utf8 tools/lots/armement_build.py > /dev/null
+          if ! git diff --quiet -- backend/db_backup/zz_armement.sql; then
+            echo "::error::zz_armement.sql ne correspond pas à tools/lots/armement/*.json : lancer « python tools/lots/armement_build.py » et committer le résultat."
+            git --no-pager diff --stat -- backend/db_backup/zz_armement.sql
+            exit 1
+          fi
+          echo "✓ zz_armement.sql conforme à ses sources"
+
       # La version de package.json doit se retrouver partout où elle est
       # recopiée (backend, e2e, verrou, service worker, OpenAPI, badge) et
       # avoir son entrée datée dans CHANGELOG.md.
@@ -269,6 +291,16 @@ jobs:
       - name: Seed timeline events (54 événements éditoriaux)
         run: |
           PGPASSWORD=testpassword psql -h localhost -U vol_user -d vol_histoire_test -f backend/db_backup/timeline_events.sql
+
+      # Histoire des constructeurs : sans elle, aucune page /constructeurs/<slug>.
+      - name: Load manufacturer pages
+        run: |
+          PGPASSWORD=testpassword psql -h localhost -U vol_user -d vol_histoire_test -v ON_ERROR_STOP=1 -f backend/db_backup/zz_constructeurs.sql
+
+      # Armes : sans elles, aucune page /armement/<slug>.
+      - name: Load weapon pages
+        run: |
+          PGPASSWORD=testpassword psql -h localhost -U vol_user -d vol_histoire_test -v ON_ERROR_STOP=1 -f backend/db_backup/zz_armement.sql
 
       - name: Install E2E dependencies
         run: cd e2e && npm ci

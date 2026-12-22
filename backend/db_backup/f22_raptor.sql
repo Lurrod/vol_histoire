@@ -49,13 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM tech WHERE name = 'Système de fusion de capteurs')),
 ((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM tech WHERE name = 'Moteurs à poussée vectorielle'));
 
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM armement WHERE name = 'GBU-32 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM armement WHERE name = 'GBU-39 SDB'));
-
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),
 ((SELECT id FROM airplanes WHERE name = 'F-22 Raptor'), (SELECT id FROM missions WHERE name = 'Interception')),

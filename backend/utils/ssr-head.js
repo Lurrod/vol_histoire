@@ -117,6 +117,16 @@ function applyHeadMeta(html, meta) {
     out = replaceTag(out, /<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${img}">`);
     out = replaceTag(out, /<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${img}">`);
   }
+  // Dimensions du visuel par défaut écrites dans le gabarit : fausses pour une photo.
+  if (meta.image && meta.image !== DEFAULT_OG_IMAGE) {
+    out = out.replace(/\s*<meta property="og:image:(?:width|height)" content="[^"]*">/g, '');
+  }
+  // Dimensions connues : le réseau réserve la grande carte dès le premier partage.
+  if (meta.imageSize) {
+    const { width, height } = meta.imageSize;
+    out = replaceTag(out, /<meta property="og:image:type" content="[^"]*">/,
+      `<meta property="og:image:type" content="image/jpeg">\n  <meta property="og:image:width" content="${width}">\n  <meta property="og:image:height" content="${height}">`);
+  }
   if (meta.imageAlt) {
     const alt = escapeHtml(meta.imageAlt);
     out = replaceTag(out, /<meta property="og:image:alt" content="[^"]*">/, `<meta property="og:image:alt" content="${alt}">`);

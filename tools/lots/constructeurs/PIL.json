@@ -1,0 +1,25 @@
+{
+  "code": "PIL",
+  "founded": 1939,
+  "ended": null,
+  "place": {
+    "fr": "Stans, Suisse",
+    "en": "Stans, Switzerland"
+  },
+  "fate": {
+    "fr": "Toujours en activité à Stans ; vendue à des investisseurs suisses en décembre 2000, elle produit avions d'école et d'affaires.",
+    "en": "Still in business in Stans; sold to Swiss investors in December 2000, it builds training and business aircraft."
+  },
+  "history": {
+    "fr": "Pilatus est fondée le 16 décembre 1939 à Stans, en Suisse centrale, par l'industriel Emil Georg Bührle et le marchand d'armes autrichien Antoine Gazda, avec l'appui du groupe Elektrobank. Il s'agit alors de servir l'aviation militaire suisse, d'abord par des travaux de réparation et de modification. Bührle en prend seul le contrôle en 1942.\n\nL'avion d'entraînement devient sa spécialité. Le Pilatus P-2 vole en avril 1945, suivi du Pilatus P-3, tous deux livrés à l'armée suisse. Le Pilatus PC-6 Porter, avion de transport capable de se poser sur des terrains très courts, ouvre en 1959 un second domaine. Dérivé du P-3, le Pilatus PC-7 à turbopropulseur se vend à plus de vingt forces aériennes, et le Pilatus PC-9 prolonge ce succès. Certains PC-7 sont armés par leurs utilisateurs : en 1978, la presse révèle leur emploi dans des missions de guerre, ce qui déclenche en Suisse l'« affaire Pilatus ».\n\nEn décembre 2000, le groupe Oerlikon-Bührle, devenu Unaxis, vend l'entreprise à des investisseurs suisses. Le Pilatus PC-21 vole en 2002 et équipe notamment la Suisse, la France, l'Espagne et l'Australie. L'US Air Force emploie de son côté le monomoteur PC-12 sous le nom d'U-28A. Pilatus construit aussi le jet d'affaires PC-24.",
+    "en": "Pilatus was founded on 16 December 1939 in Stans, central Switzerland, by the industrialist Emil Georg Bührle and the Austrian arms dealer Antoine Gazda, with backing from the Elektrobank group. Its purpose was to serve Swiss military aviation, at first through repair and modification work. Bührle took sole control in 1942.\n\nTraining aircraft became its speciality. The Pilatus P-2 flew in April 1945 and was followed by the Pilatus P-3; both were delivered to the Swiss forces. In 1959 the Pilatus PC-6 Porter, a transport able to use very short airstrips, opened a second line of business. The turboprop Pilatus PC-7, derived from the P-3, went on to serve more than twenty air forces, and the Pilatus PC-9 built on that success. Some operators armed their PC-7s. In 1978 the press revealed their use on combat missions, which set off the \"Pilatus affair\" in Switzerland.\n\nIn December 2000 the Oerlikon-Bührle group, by then renamed Unaxis, sold the company to Swiss investors. The Pilatus PC-21 flew in 2002 and now serves in Switzerland, France, Spain and Australia, among others. The US Air Force, for its part, flies the single-engined PC-12 as the U-28A. Pilatus also builds the PC-24 business jet."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pilatus_Aircraft",
+    "https://hls-dhs-dss.ch/fr/articles/041935/2023-05-23/",
+    "https://pilatus-aircraft.com/en/pilatus/heritage",
+    "https://en.wikipedia.org/wiki/Pilatus_PC-7",
+    "https://en.wikipedia.org/wiki/Pilatus_PC-21"
+  ],
+  "note": "Premier vol de série du PC-7 : 12 août 1978 (article Pilatus Aircraft) ou 18 août 1978 (article PC-7) ; un prototype à turbine avait volé dès avril 1966. Le site de Pilatus ne cite que Bührle comme fondateur, le Dictionnaire historique de la Suisse y ajoute Gazda et Elektrobank. Le DHS date de 1978 la révélation de l'emploi armé des PC-7, l'année même du premier vol de série : la date est reprise telle quelle."
+}

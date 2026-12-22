@@ -1,0 +1,26 @@
+{
+  "code": "CASA",
+  "founded": 1923,
+  "ended": 2000,
+  "place": {
+    "fr": "Getafe, Espagne",
+    "en": "Getafe, Spain"
+  },
+  "fate": {
+    "fr": "Fondue en 2000 dans le groupe européen EADS ; ses activités sont aujourd'hui celles d'Airbus Defence and Space en Espagne.",
+    "en": "Merged into the European group EADS in 2000; its business is now part of Airbus Defence and Space in Spain."
+  },
+  "history": {
+    "fr": "Construcciones Aeronáuticas SA est fondée en mars 1923 par José Ortiz Echagüe. Son usine de Getafe, près de Madrid, commence par assembler des Breguet 19 sous licence, puis une seconde usine ouvre à Cadix pour les hydravions Dornier Wal. L'État espagnol entre au capital en 1943 et finit par détenir la quasi-totalité des actions.\n\nAprès la guerre, CASA continue d'abord à produire des modèles allemands. Le CASA 2.111, version espagnole du bombardier Heinkel He 111, sort d'usine jusqu'en 1956 à 236 exemplaires. Un bureau d'études rouvert en 1946 conçoit ensuite des avions maison, dont le bimoteur de transport CASA C-207 Azor. En 1971, CASA absorbe Hispano Aviación ; la même année vole le CASA C-212 Aviocar, petit transport à décollage court également produit sous licence en Indonésie. L'avion d'entraînement à réaction CASA C-101 Aviojet suit en 1977, avec l'aide de l'allemand MBB et de l'américain Northrop.\n\nL'entreprise s'est surtout distinguée dans le transport militaire léger et moyen. Avec l'indonésien IPTN, elle développe le CN-235, dont elle tire seule une version agrandie qui vole en 1997 : l'actuel Airbus C295. Membre d'Airbus depuis 1972, CASA s'unit en 2000 à Aerospatiale Matra et à l'allemand DASA pour former EADS. Getafe assemble depuis lors les Eurofighter espagnols.",
+    "en": "Construcciones Aeronáuticas SA was founded in March 1923 by José Ortiz Echagüe. Its factory at Getafe, near Madrid, began by building Breguet 19s under licence, and a second plant opened in Cádiz to produce Dornier Wal flying boats. The Spanish state took a stake in 1943 and eventually held almost all the shares.\n\nAfter the war CASA at first kept building German types. The CASA 2.111, a Spanish version of the Heinkel He 111 bomber, stayed in production until 1956, with 236 completed. A design office reopened in 1946 then produced home-grown aircraft, among them the CASA C-207 Azor twin-engined transport. In 1971 CASA absorbed Hispano Aviación. That same year saw the first flight of the CASA C-212 Aviocar, a small short-take-off transport also built under licence in Indonesia. The CASA C-101 Aviojet jet trainer followed in 1977, with help from MBB of Germany and Northrop of the United States.\n\nLight and medium military transports became the company's speciality. With Indonesia's IPTN it developed the CN-235, then stretched the design on its own into an aircraft that flew in 1997 and is now the Airbus C295. An Airbus partner since 1972, CASA joined Aerospatiale Matra and Germany's DASA in 2000 to form EADS. Spain's Eurofighters have since been assembled at Getafe."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Construcciones_Aeron%C3%A1uticas_SA",
+    "https://es.wikipedia.org/wiki/Construcciones_Aeron%C3%A1uticas_S.A.",
+    "https://snl.no/CASA",
+    "https://en.wikipedia.org/wiki/CASA_2.111",
+    "https://en.wikipedia.org/wiki/CASA_C-212_Aviocar",
+    "https://en.wikipedia.org/wiki/CASA_C-101_Aviojet"
+  ],
+  "note": "Fin : 2000 retenue (création d'EADS) ; Wikipédia donne aussi 1999 pour l'entrée dans EADS, 2009 pour l'intégration à Airbus Military et 2014 pour le changement de nom en Airbus Defence and Space S.A.U. (la société juridique espagnole existe toujours). Premier vol du C295 : 1997 (SNL, catalogue) contre 1998 (Wikipédia ES). Début du CASA 2.111 : licence de 1940, premier vol en mai 1945. Nombre de C-101 : 151 (Airbus) ou 166 (Wikipédia), non cité dans le texte."
+}

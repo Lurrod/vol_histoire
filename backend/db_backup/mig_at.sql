@@ -54,12 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mikoyan MiG-AT'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)')),
 ((SELECT id FROM airplanes WHERE name = 'Mikoyan MiG-AT'), (SELECT id FROM tech WHERE name = 'Réacteur Larzac 04'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mikoyan MiG-AT'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Mikoyan MiG-AT'), (SELECT id FROM armement WHERE name = 'S-8')),
-((SELECT id FROM airplanes WHERE name = 'Mikoyan MiG-AT'), (SELECT id FROM armement WHERE name = 'R-73'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mikoyan MiG-AT'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

@@ -48,6 +48,12 @@
   /* Ancien nom (palette « HUD » d'origine, rien de cyan) : alias déprécié,
      ne plus l'employer (CSS-009). */
   --hud-cyan:   var(--gold);
+  /* Profils superposés du comparateur : trois teintes distinguables entre
+     elles sur fond sombre, daltonisme compris ; toujours doublées d'un motif
+     de trait et d'une légende. */
+  --profile-1:  #B8923F;
+  --profile-2:  #4F8FD6;
+  --profile-3:  #C9617A;
   --hud-green:  #5A8A6A;   /* vert militaire désaturé */
   --hud-amber:  #B8956A;   /* ambre secondaire */
   --accent:     #C0392B;   /* rouge danger — fonds, bordures, icônes */

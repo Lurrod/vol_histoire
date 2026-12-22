@@ -1,0 +1,382 @@
+[
+ {
+  "name": "APR-3",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Tactical Missiles Corporation",
+  "service_year": null,
+  "mass_kg": 525,
+  "range_km": 3,
+  "caliber_mm": 350,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille légère russe aéroportée anti-sous-marine à guidage acoustique",
+   "en": "Russian air-dropped lightweight anti-submarine homing torpedo"
+  },
+  "history": {
+   "fr": "L'APR-3E est une torpille légère russe larguée par avion ou hélicoptère pour chasser les sous-marins, qui succède à l'APR-2. Une fois dans l'eau, elle descend d'abord en spirale, moteur arrêté, pendant que son sonar cherche une cible. Lorsqu'elle l'a trouvée, un moteur-fusée à propergol solide entraîne un hydrojet et la propulse à plus de 56 nœuds, laissant au sous-marin très peu de temps pour réagir. Son rayon d'attaque dépasse 3 km. La Russie en a acquis un petit nombre ; la Chine est citée comme premier client à l'exportation.",
+   "en": "The APR-3E is a Russian lightweight torpedo dropped by aircraft or helicopters to hunt submarines, succeeding the APR-2. Once in the water, it first spirals downwards with its motor off while its sonar searches for a target. When it finds one, a solid-fuel rocket motor drives a water jet that propels it at more than 56 knots, leaving the submarine very little time to react. Its attack range exceeds 3 km. Russia bought a small number, and China is reported as the first export customer."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/APR-3_torpedo"
+  ],
+  "note": "Profondeur : 800 m (texte) contre 540 m (infobox). Article peu sourcé."
+ },
+ {
+  "name": "AT-1",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille anti-sous-marine soviétique larguée par avion",
+   "en": "Soviet air-dropped anti-submarine torpedo"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Une seule source, trop brève pour une page."
+ },
+ {
+  "name": "MU90",
+  "name_en": null,
+  "country": null,
+  "maker": "EuroTorp",
+  "service_year": null,
+  "mass_kg": 304,
+  "range_km": 23,
+  "caliber_mm": 324,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille légère franco-italienne de lutte anti-sous-marine",
+   "en": "Franco-Italian lightweight anti-submarine torpedo"
+  },
+  "history": {
+   "fr": "La MU90 est une torpille légère anti-sous-marine franco-italienne, née de la fusion en 1993 de deux projets nationaux, la Murène française et l'A290 italienne, au sein du consortium EuroTorp.\n\nLancée d'un navire ou d'un aéronef, elle se propulse à l'électricité par une pompe-hélice et cherche sa cible au sonar, actif ou passif. Elle peut avancer lentement et discrètement ou filer à plus de 50 nœuds, et plonger au-delà de 1 000 mètres. Elle est conçue pour distinguer un sous-marin des leurres.",
+   "en": "The MU90 is a Franco-Italian lightweight anti-submarine torpedo, born of the 1993 merger of two national projects, the French Murène and the Italian A290, within the EuroTorp consortium.\n\nLaunched from a ship or an aircraft, it has an electric pump-jet and hunts its target with active or passive sonar. It can creep along quietly or dash at more than 50 knots, and dive beyond 1,000 metres. It is designed to tell a submarine apart from decoys."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MU90_Impact"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Mk 46",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Aerojet",
+  "service_year": 1963,
+  "mass_kg": 230,
+  "range_km": 11,
+  "caliber_mm": 324,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille légère anti-sous-marine américaine à autoguidage acoustique",
+   "en": "American lightweight anti-submarine torpedo with acoustic homing"
+  },
+  "history": {
+   "fr": "La Mk 46 est une torpille légère conçue pour détruire des sous-marins performants. Issue des recommandations d'une étude de 1956 sur la guerre sous-marine, elle entre en production en 1963. Elle peut être larguée par des avions et des hélicoptères, tirée par des navires ou portée par le missile ASROC.\n\nElle cherche sa cible au sonar, en émettant ou en écoutant. La version Mod 5 ajoute un moteur à deux vitesses, lent pour la recherche et rapide pour l'attaque, et des évolutions ultérieures améliorent son emploi par faibles fonds. Devenue un standard de l'OTAN, elle a été adoptée par de nombreuses marines.",
+   "en": "The Mk 46 is a lightweight torpedo designed to destroy high-performance submarines. It arose from the recommendations of a 1956 study on submarine warfare and went into production in 1963. It can be dropped by aircraft and helicopters, fired by ships or carried by the ASROC missile.\n\nIt searches for its target by sonar, either transmitting or listening. The Mod 5 version added a two-speed engine, slow for searching and fast for attacking, and later changes improved its use in shallow water. A NATO standard, it has been adopted by many navies."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_46_torpedo"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Sting Ray",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "GEC-Marconi",
+  "service_year": 1983,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille légère anti-sous-marine britannique à autoguidage acoustique",
+   "en": "British lightweight acoustic-homing anti-submarine torpedo"
+  },
+  "history": {
+   "fr": "La Sting Ray est une torpille légère britannique destinée à la lutte contre les sous-marins. Autoguidée, elle se dirige vers sa cible grâce à l'acoustique. Ses études remontent à 1964, le Royaume-Uni voulant cesser de dépendre des torpilles américaines, et le projet a été largement revu en 1976.\n\nConstruite par GEC-Marconi, elle est entrée en service en 1983. BAE Systems a repris l'activité et livré la version Mod 1, plus efficace par petits fonds, à partir de 2001. La Norvège l'emploie aussi, et une version Mod 2 est à l'étude.",
+   "en": "The Sting Ray is a British lightweight torpedo designed to hunt submarines. It homes on its target by itself using acoustics. Its studies date back to 1964, when Britain wanted to stop depending on American torpedoes, and the design was substantially revised in 1976.\n\nBuilt by GEC-Marconi, it entered service in 1983. BAE Systems took over the work and delivered the Mod 1 version, with better shallow-water performance, from 2001. Norway also uses it, and a Mod 2 upgrade is being studied."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sting_Ray_(torpedo)",
+   "https://www.naval-technology.com/projects/sting-ray-mod-1-lightweight-torpedo-uk/"
+  ],
+  "note": "L'article fourni traitait des raies ; sources lues via résultats de recherche."
+ },
+ {
+  "name": "Torpille Mk 13",
+  "name_en": "Mk 13 torpedo",
+  "country": "USA",
+  "maker": "Bureau of Ordnance",
+  "service_year": 1936,
+  "mass_kg": 1005,
+  "range_km": 5.8,
+  "caliber_mm": 572,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille aérienne américaine de la Seconde Guerre mondiale",
+   "en": "American air-dropped torpedo of the Second World War"
+  },
+  "history": {
+   "fr": "La Mk 13 est la torpille aérienne la plus répandue de l'US Navy pendant la Seconde Guerre mondiale, la première américaine conçue uniquement pour être lancée d'un avion. Courte et trapue, guidée par gyroscope, elle filait 33,5 nœuds.\n\nSes débuts furent mauvais : elle nageait en surface ou ne démarrait pas. Des essais menés avec Caltech ont conduit à ajouter des anneaux et un empennage en bois qui stabilisent sa chute et amortissent l'entrée dans l'eau. Fin 1944, elle pouvait être larguée de bien plus haut et plus vite. Environ 17 000 exemplaires ont été produits, et elle a encore servi en Corée.",
+   "en": "The Mk 13 was the US Navy's most common air-dropped torpedo of the Second World War, the first American design intended for aircraft only. Short and stubby, steered by gyroscope, it ran at 33.5 knots.\n\nIts early record was poor: it often ran on the surface or failed to run at all. Trials with Caltech led to the addition of rings and a wooden tail that steadied its fall and cushioned its entry into the water. By late 1944 it could be dropped from much higher and faster. About 17,000 were produced, and it was still used in Korea."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_13_torpedo"
+  ],
+  "note": "17 000 dans le texte, 16 600 dans l'infobox. En Corée, emploi limité au barrage de Hwacheon."
+ },
+ {
+  "name": "Torpille Mk 15",
+  "name_en": "Mk 15 torpedo",
+  "country": "USA",
+  "maker": "Naval Torpedo Station",
+  "service_year": 1938,
+  "mass_kg": 1559,
+  "range_km": 13.7,
+  "caliber_mm": 533,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille américaine de 533 mm pour destroyers",
+   "en": "American 533 mm destroyer torpedo"
+  },
+  "history": {
+   "fr": "La Mk 15 est la torpille standard des destroyers américains pendant la Seconde Guerre mondiale. Développée à Newport en même temps que la Mk 14 des sous-marins, elle s'en distingue par une longueur, une masse, une portée et une charge supérieures. Un gyroscope maintient son cap et une turbine à vapeur la propulse.\n\nElle partage les défauts de la Mk 14 : détonateur souvent défaillant et immersion plus profonde que prévu, qui ne sont pleinement corrigés qu'en novembre 1943. Environ 9 700 exemplaires sont produits, et l'arme reste en service jusqu'en 1956.",
+   "en": "The Mk 15 was the standard American destroyer torpedo of the Second World War. Developed at Newport alongside the submarine Mk 14, it was longer and heavier, with greater range and a larger warhead. A gyroscope held its course and a steam turbine drove it.\n\nIt shared the faults of the Mk 14, an unreliable exploder and a tendency to run too deep, which were not fully cured until November 1943. About 9,700 were made, and it stayed in service until 1956."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_15_torpedo"
+  ],
+  "note": "Chiffres du Mod 0 (13,7 km à petite vitesse) ; Mod 3 : 1 742 kg, 12,8 km. Destinée aux navires ; porteur aérien (Wyvern) non confirmé par l'article."
+ },
+ {
+  "name": "Torpille Mk 17",
+  "name_en": "Mk 17 torpedo",
+  "country": "GBR",
+  "maker": null,
+  "service_year": 1944,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 450,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille aérienne britannique de 18 pouces",
+   "en": "British 18-inch aerial torpedo"
+  },
+  "history": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/British_18-inch_torpedo"
+  ],
+  "note": "L'article fourni traite de la Mark 17 américaine de destroyer, autre arme. Identification avec la Mk XVII britannique (Wyvern : Mk 15 ou Mk 17) probable mais non confirmée ; pas de texte."
+ },
+ {
+  "name": "Torpille Mk 30",
+  "name_en": "Mk 30 torpedo",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille anti-sous-marine à tête chercheuse larguée par avion",
+   "en": "Air-dropped anti-submarine homing torpedo"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Article fourni = mine-torpille américaine Mk 30 jamais mise en service, donc autre arme. La recherche signale une Mk 30 britannique (Shackleton, Nimrod) sans lien établi avec l'Argus : pas de texte, pays et chiffres vides. Liaison à vérifier."
+ },
+ {
+  "name": "Torpille Mk 34",
+  "name_en": "Mk 34 torpedo",
+  "country": "USA",
+  "maker": "American Machine and Foundry",
+  "service_year": 1948,
+  "mass_kg": 522,
+  "range_km": 11,
+  "caliber_mm": 483,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille acoustique anti-sous-marine larguée par avion",
+   "en": "Air-dropped acoustic anti-submarine torpedo"
+  },
+  "history": {
+   "fr": "La Mk 34 est une torpille acoustique américaine lancée par avion contre les sous-marins, entrée en service en 1948. Elle améliorait la Mk 24 FIDO de la Seconde Guerre mondiale, qui se guidait sur le bruit de sa cible.\n\nSes deux batteries travaillaient en parallèle pendant la recherche, pour durer plus longtemps, puis en série pendant l'attaque, pour aller plus vite. Environ 4 050 exemplaires furent produits jusqu'en 1954. La Mk 43 la remplaça vers 1958.",
+   "en": "The Mk 34 is an American air-launched acoustic torpedo for use against submarines, which entered service in 1948. It improved on the wartime Mk 24 FIDO, which homed on the noise of its target.\n\nIts two batteries worked in parallel while searching, to last longer, then in series during the attack, to go faster. About 4,050 were built up to 1954. The Mk 43 replaced it around 1958."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_34_torpedo"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Torpille Mk 41",
+  "name_en": "Mk 41 torpedo",
+  "country": "USA",
+  "maker": "General Electric",
+  "service_year": null,
+  "mass_kg": 602,
+  "range_km": 7.3,
+  "caliber_mm": 533,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille anti-sous-marine américaine larguée par avion",
+   "en": "American air-launched anti-submarine torpedo"
+  },
+  "history": {
+   "fr": "La Mk 41 est une version simplifiée et allégée de la torpille Mk 35 de General Electric, destinée au lancement aérien. Tout l'équipement inutile pour cet emploi fut supprimé, la charge réduite, et le nez prit une forme nettement aplatie. Elle pesait environ 600 kg.\n\nPropulsée par un moteur électrique, elle avançait à environ 25 nœuds et pouvait parcourir un peu plus de 7 km, en décrivant une hélice pour rechercher le sous-marin. Elle remplaça la Mk 35, jugée trop lourde, comme charge du missile anti-sous-marin Grebe et servit aussi sur le missile Petrel.",
+   "en": "The Mk 41 was a simplified, lighter version of General Electric's Mk 35 torpedo, intended for air launch. All equipment unnecessary for that use was removed, the warhead was reduced and the nose became distinctly flat. It weighed about 600 kg.\n\nDriven by an electric motor, it ran at about 25 knots and could cover a little over 7 km, following a helical path to search for the submarine. It replaced the Mk 35, judged too heavy, as the payload of the Grebe anti-submarine missile and also served on the Petrel missile."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_35_torpedo"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Torpille Mk 43",
+  "name_en": "Mk 43 torpedo",
+  "country": "USA",
+  "maker": "Brush Electronics",
+  "service_year": 1951,
+  "mass_kg": 120,
+  "range_km": 4.1,
+  "caliber_mm": 254,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première torpille anti-sous-marine légère de l'US Navy, à propulsion électrique",
+   "en": "First US Navy lightweight anti-submarine torpedo, electrically driven"
+  },
+  "history": {
+   "fr": "La Mk 43 est la première et la plus petite des torpilles anti-sous-marines légères de l'US Navy. Propulsée à l'électricité et capable de plonger profondément, elle cherchait sa cible en décrivant une hélice. Elle pouvait être lancée par des hélicoptères, des avions ou des navires, mais sa portée restait courte, environ 4 km.\n\nEn service à partir de 1951, produite à quelque 5 000 exemplaires et achetée en petit nombre par la Royal Navy, elle a été déclarée périmée dans les années 1960.",
+   "en": "The Mk 43 was the first and smallest of the US Navy's lightweight anti-submarine torpedoes. Electrically driven and able to dive deep, it searched for its target in a helical pattern. Helicopters, aeroplanes or ships could launch it, but its range was short, about 4 km.\n\nIn service from 1951, built to the number of some 5,000 and bought in small quantity by the Royal Navy, it was classed as obsolete in the 1960s."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_43_torpedo"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Torpille Mk 44",
+  "name_en": "Mk 44 torpedo",
+  "country": "USA",
+  "maker": "General Electric",
+  "service_year": 1956,
+  "mass_kg": 196,
+  "range_km": 5.5,
+  "caliber_mm": 324,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille légère anti-sous-marine américaine des années 1950",
+   "en": "American lightweight anti-submarine torpedo of the 1950s"
+  },
+  "history": {
+   "fr": "La Mk 44 est une torpille légère américaine anti-sous-marine, larguée par avion ou lancée de navire. Son moteur électrique, alimenté par une pile activée à l'eau de mer, et son sonar actif lui permettent de chercher seule un sous-marin en suivant une trajectoire en hélice. En service dès 1956, produite à 10 500 exemplaires pour les États-Unis et construite sous licence dans plusieurs pays, elle a vite été dépassée par des sous-marins plus rapides et plongeant plus profond. La Mk 46 l'a remplacée à partir des années 1960.",
+   "en": "The Mk 44 is an American lightweight anti-submarine torpedo, dropped by aircraft or launched from ships. Its electric motor, fed by a seawater-activated battery, and its active sonar let it search for a submarine on its own along a helical path. In service from 1956, with 10,500 produced for the United States and licence production in several countries, it was soon outpaced by faster and deeper-diving submarines. The Mk 46 replaced it from the 1960s."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_44_torpedo"
+  ],
+  "note": "Service 1956 (texte) ou 1957 (infobox)."
+ },
+ {
+  "name": "Torpille Mk 50",
+  "name_en": "Mk 50 torpedo",
+  "country": "USA",
+  "maker": "Alliant Techsystems",
+  "service_year": null,
+  "mass_kg": 363,
+  "range_km": 15,
+  "caliber_mm": 324,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille légère américaine contre les sous-marins rapides et profonds",
+   "en": "American lightweight torpedo for use against fast, deep-diving submarines"
+  },
+  "history": {
+   "fr": "La Mk 50 est une torpille légère de l'US Navy conçue pour atteindre des sous-marins rapides capables de plonger très profond. Elle peut être larguée par les avions de lutte anti-sous-marine ou tirée depuis les tubes des navires de surface, et se dirige au son, en écoute passive ou en mode actif.\n\nSon système de propulsion chimique produit des résidus qui n'ont pas à être rejetés à la mer, ce qui préserve ses performances en grande profondeur. Produite à partir de 1991, elle devait remplacer la Mk 46, rôle finalement confié à la Mk 54.",
+   "en": "The Mk 50 is a US Navy lightweight torpedo designed to reach fast submarines able to dive very deep. It can be dropped by anti-submarine aircraft or fired from the tubes of surface ships, and homes on sound, either passively or actively.\n\nIts chemical propulsion system produces residues that do not need to be expelled into the sea, which preserves its performance at great depth. Produced from 1991, it was meant to replace the Mk 46, a role eventually given to the Mk 54."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_50_torpedo"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Torpille Mk 54",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Raytheon",
+  "service_year": 2004,
+  "mass_kg": 276,
+  "range_km": 9.1,
+  "caliber_mm": 324,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille légère américaine de lutte anti-sous-marine",
+   "en": "American lightweight anti-submarine torpedo"
+  },
+  "history": {
+   "fr": "La Mk 54 est une torpille légère conçue par Raytheon avec la marine américaine. Elle combine l'autodirecteur de la Mk 50, jugée trop coûteuse contre des sous-marins classiques, avec la propulsion et la charge de la Mk 46, peu à l'aise près des côtes. Des composants du commerce réduisent son coût.\n\nProduite en série à partir de 2004, elle se guide au sonar actif ou passif. Elle est lancée par des navires, des missiles ou des avions ; le P-8 Poseidon peut la larguer de haute altitude grâce à un kit planant. Des évaluations officielles ont critiqué ses performances.",
+   "en": "The Mk 54 is a lightweight torpedo designed by Raytheon with the US Navy. It combines the homing section of the Mk 50, considered too expensive to use against conventional submarines, with the propulsion and warhead of the Mk 46, which struggled in coastal waters. Commercial components lower its cost.\n\nIn full production from 2004, it homes by active or passive sonar. It is launched by ships, missiles or aircraft; the P-8 Poseidon can release it from high altitude using a glide kit. Official evaluations have criticised its performance."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_54_lightweight_torpedo"
+  ],
+  "note": "Portée : 10 000 yards."
+ },
+ {
+  "name": "Type 12",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Heavy Industries",
+  "service_year": 2012,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 324,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille légère japonaise anti-sous-marine à autoguidage",
+   "en": "Japanese lightweight homing anti-submarine torpedo"
+  },
+  "history": {
+   "fr": "La Type 12 est une torpille légère anti-sous-marine à autoguidage, de 324 mm de diamètre. Sa désignation de développement était G-RX5. Elle a été étudiée entre 2005 et 2012 par l'Institut de recherche et de développement technique, un service du ministère japonais de la Défense, puis construite par Mitsubishi Heavy Industries.\n\nElle est en service depuis 2012 dans la Force maritime d'autodéfense japonaise. Sa portée et sa vitesse ne sont pas documentées ici.",
+   "en": "The Type 12 is a lightweight homing anti-submarine torpedo, 324 mm in diameter. Its development designation was G-RX5. It was designed between 2005 and 2012 by the Technical Research and Development Institute, a department of the Japanese Ministry of Defense, and then built by Mitsubishi Heavy Industries.\n\nIt has been in service with the Japan Maritime Self-Defense Force since 2012. Its range and speed are not documented here."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_12_torpedo"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Type 97",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Heavy Industries",
+  "service_year": 1997,
+  "mass_kg": 320,
+  "range_km": null,
+  "caliber_mm": 324,
+  "fire_rate": null,
+  "description": {
+   "fr": "Torpille anti-sous-marine légère japonaise",
+   "en": "Japanese lightweight anti-submarine torpedo"
+  },
+  "history": {
+   "fr": "La Type 97 est une torpille légère japonaise de 324 mm destinée à la lutte contre les sous-marins. Développée à partir de 1989 sous la désignation G-RX4 par Mitsubishi pour succéder à la Mk 46 américaine, elle entre en service en 1997. Elle pèse 320 kg.\n\nElle se guide par le son et utilise une turbine à circuit fermé. Elle est optimisée contre les sous-marins plongeant profondément en haute mer, la Type 12 la complétant pour les eaux peu profondes. Elle n'est pas exportée.",
+   "en": "The Type 97 is a Japanese 324 mm lightweight torpedo for anti-submarine warfare. Developed from 1989 as the G-RX4 by Mitsubishi to succeed the American Mk 46, it entered service in 1997. It weighs 320 kg.\n\nIt homes acoustically and is powered by a closed-cycle turbine. It is optimised against deep-diving submarines in open water, with the Type 12 complementing it in shallow water. It is not exported."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_97_light_weight_torpedo_(G-RX4)",
+   "https://weaponsystems.net/system/1423-Type%2097"
+  ],
+  "note": ""
+ }
+]

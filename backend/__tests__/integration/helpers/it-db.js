@@ -93,7 +93,7 @@ function readSql(file) {
 
 /**
  * Crée un pool limité au schéma `it_<suite>`, recrée ce schéma et y charge
- * db.sql, les fiches, la frise, zz_backfill_relations.sql, zz_conflits.sql, zz_specs_strate7.sql
+ * db.sql, les fiches, la frise, zz_backfill_relations.sql, zz_conflits.sql, zz_specs_strate7.sql, zz_constructeurs.sql, zz_armement.sql
  * et les comptes.
  * @param {string} suite identifiant court ([a-z_]+)
  * @returns {Promise<import('pg').Pool>}
@@ -127,6 +127,8 @@ async function setupItDatabase(suite) {
   await pool.query(readSql('zz_conflits.sql'));
   // Strate 7 : les UPDATE visant une fiche absente du jeu ne font rien.
   await pool.query(readSql('zz_specs_strate7.sql'));
+  await pool.query(readSql('zz_constructeurs.sql'));
+  await pool.query(readSql('zz_armement.sql'));
 
   const hash = await bcrypt.hash(IT_PASSWORD, 4);
   for (const u of IT_USERS) {

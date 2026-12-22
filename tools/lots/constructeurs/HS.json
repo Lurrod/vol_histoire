@@ -1,0 +1,26 @@
+{
+  "code": "HS",
+  "founded": 1935,
+  "ended": 1977,
+  "place": {
+    "fr": "Kingston upon Thames, Royaume-Uni",
+    "en": "Kingston upon Thames, United Kingdom"
+  },
+  "fate": {
+    "fr": "Activités aéronautiques nationalisées et fondues dans British Aerospace en 1977.",
+    "en": "Aviation businesses nationalised and merged into British Aerospace in 1977."
+  },
+  "history": {
+    "fr": "Hawker Siddeley naît en 1935, quand Hawker Aircraft rachète les sociétés de J. D. Siddeley et réunit dans un même groupe Armstrong Whitworth, Avro et Gloster. Hawker descend elle-même de l'atelier fondé en 1920 par Harry Hawker et Thomas Sopwith. Pendant près de trente ans, chaque maison continue de signer ses avions : le Hawker Sea Hawk de 1947 et le Hawker Hunter de 1951 portent donc le nom de Hawker.\n\nLe groupe acquiert Folland en 1959, puis de Havilland et Blackburn en 1960, au moment où l'État réserve ses commandes aux grands ensembles. En 1963, les anciennes marques disparaissent au profit de la seule Hawker Siddeley. Son avion le plus marquant est le Hawker Siddeley Harrier, premier avion de combat à décollage vertical opérationnel. Issu du Hawker P.1127 de 1960, il entre dans la Royal Air Force en avril 1969, puis chez les Marines américains en 1971. Le Hawker Siddeley Nimrod transforme l'avion de ligne Comet en patrouilleur maritime, et le Hawk, avion d'entraînement essayé en 1974, dépassera les mille exemplaires vendus sous ses constructeurs successifs.\n\nLe 29 avril 1977, la loi nationalise les branches avions et missiles, réunies à British Aircraft Corporation et à Scottish Aviation dans British Aerospace. Les autres activités du groupe, dont le matériel ferroviaire, restent privées jusqu'à leur rachat par BTR en 1992.",
+    "en": "Hawker Siddeley was formed in 1935, when Hawker Aircraft bought J. D. Siddeley's companies and brought Armstrong Whitworth, Avro and Gloster into one group. Hawker itself descended from the firm set up in 1920 by Harry Hawker and Thomas Sopwith. For nearly thirty years each house went on signing its own aircraft, which is why the Hawker Sea Hawk of 1947 and the Hawker Hunter of 1951 bear the Hawker name.\n\nThe group acquired Folland in 1959, then de Havilland and Blackburn in 1960, as the government began reserving contracts for larger organisations. In 1963 the old brands gave way to the single name Hawker Siddeley. Its most significant aircraft was the Hawker Siddeley Harrier, the first operational vertical take-off combat jet. Developed from the Hawker P.1127 of 1960, it joined the Royal Air Force in April 1969 and the US Marine Corps in 1971. The Hawker Siddeley Nimrod turned the Comet airliner into a maritime patrol aircraft, while the Hawk trainer, first flown in 1974, went on to sell more than a thousand under successive manufacturers.\n\nOn 29 April 1977 the aircraft and missile divisions were nationalised and joined with the British Aircraft Corporation and Scottish Aviation to form British Aerospace. The group's other businesses, including railway equipment, stayed private until BTR bought them in 1992."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hawker_Siddeley",
+    "https://www.baesystems.com/heritage/page/hawker-siddeley",
+    "https://en.wikipedia.org/wiki/Hawker_Aircraft",
+    "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier",
+    "https://en.wikipedia.org/wiki/Hawker_Siddeley_Nimrod",
+    "https://en.wikipedia.org/wiki/BAE_Systems_Hawk"
+  ],
+  "note": "Fondation : 1935 dans les textes (11 juillet 1935 selon BAE Systems), 1934 dans l'encadré de Wikipédia. Le catalogue range ici des avions de la marque Hawker (Sea Hawk, Hunter, P.1127), dont la maison remonte à 1920 : l'histoire l'explique. Fin retenue : 1977 (aviation) ; la société de portefeuille Hawker Siddeley Group a survécu jusqu'en 1992."
+}

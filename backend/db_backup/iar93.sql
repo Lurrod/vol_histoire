@@ -55,14 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'IAR-93 Vultur'), (SELECT id FROM tech WHERE name = 'Réacteur Rolls-Royce Viper')),
 ((SELECT id FROM airplanes WHERE name = 'IAR-93 Vultur'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'IAR-93 Vultur'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'IAR-93 Vultur'), (SELECT id FROM armement WHERE name = 'S-5')),
-((SELECT id FROM airplanes WHERE name = 'IAR-93 Vultur'), (SELECT id FROM armement WHERE name = 'R-3S')),
-((SELECT id FROM airplanes WHERE name = 'IAR-93 Vultur'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'IAR-93 Vultur'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'IAR-93 Vultur'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

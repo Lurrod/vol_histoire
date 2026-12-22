@@ -198,9 +198,19 @@ app.use('/js', express.static(path.join(frontendRoot, 'js'), STATIC_OPTS));
 // AVANT les pages statiques (sinon /details serait servi en HTML brut).
 const createDetailsSsrRouter = require('./routes/details-ssr');
 app.use('/', createDetailsSsrRouter(getPool));
+// Image de partage des fiches (og:image), composée à la demande.
+const createShareImageRouter = require('./routes/share-image');
+app.use('/', createShareImageRouter(getPool, { limiter: limiters.shareImage }));
 // Idem pour /conflits et /conflits/:slug (titre et description par conflit).
 const createConflictsSsrRouter = require('./routes/conflicts-ssr');
 app.use('/', createConflictsSsrRouter(getPool));
+
+// Pages constructeurs, rendues entièrement par le serveur.
+const createManufacturersSsrRouter = require('./routes/manufacturers-ssr');
+app.use('/', createManufacturersSsrRouter(getPool));
+// Pages armement, sur le même principe.
+const createWeaponsSsrRouter = require('./routes/weapons-ssr');
+app.use('/', createWeaponsSsrRouter(getPool));
 
 // Accueil et frise rendues côté serveur, pages statiques, anciennes pages
 // d'authentification (routes/pages.js).

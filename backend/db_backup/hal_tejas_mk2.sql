@@ -53,18 +53,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'Meteor')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'Derby')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'Python 5')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'AGM-84 Harpoon')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'SCALP EG')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'Astra Mk1')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM armement WHERE name = 'BrahMos-A'));
-
 -- Insertion des missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk2'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

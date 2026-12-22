@@ -58,10 +58,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-111B'), (SELECT id FROM tech WHERE name = 'Poste de pilotage côte à côte')),
 ((SELECT id FROM airplanes WHERE name = 'F-111B'), (SELECT id FROM tech WHERE name = 'Système navalisé'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-111B'), (SELECT id FROM armement WHERE name = 'AIM-54 Phoenix'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-111B'), (SELECT id FROM missions WHERE name = 'Interception')),

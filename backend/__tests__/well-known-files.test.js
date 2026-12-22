@@ -32,10 +32,13 @@ const WARS = [
   { id: 5, name: 'Conflit non daté', date_start: null, date_end: null, count: 2 },
 ];
 
-/** Pool simulé : fiches pour la requête sur airplanes, conflits sinon. */
+const MANUFACTURERS = [{ name: 'Mikoyan (MiG)', count: 21 }];
+const WEAPONS = [{ name: 'GAU-8 Avenger', count: 1 }, { name: 'AIM-9 Sidewinder', count: 102 }];
+
+/** Pool simulé : constructeurs, fiches pour la requête sur airplanes, conflits sinon. */
 function fakePool({ airplanes = AIRPLANES, wars = WARS } = {}) {
   return {
-    query: jest.fn((sql) => Promise.resolve({ rows: /FROM airplanes a/.test(sql) && !/FROM wars/.test(sql) ? airplanes : wars })),
+    query: jest.fn((sql) => Promise.resolve({ rows: /FROM manufacturer m/.test(sql) ? MANUFACTURERS : /FROM armement r/.test(sql) ? WEAPONS : /FROM airplanes a/.test(sql) && !/FROM wars/.test(sql) ? airplanes : wars })),
   };
 }
 
@@ -67,6 +70,8 @@ describe('llms.txt — contenu', () => {
     expect(txt).toContain(`- [Guerre de Corée](${SITE}/conflits/guerre-de-coree): 1950-1953, 12 appareils`);
     expect(txt).toContain(`- [Guerre du Golfe](${SITE}/conflits/guerre-du-golfe): 1991, 1 appareil`);
     expect(txt).not.toContain('Conflit sans appareil');
+    expect(txt).toContain(`\n## Constructeurs\n\n- [Mikoyan (MiG)](${SITE}/constructeurs/mikoyan-mig): 21 appareils\n`);
+    expect(txt).toContain(`\n## Armement\n\n- [GAU-8 Avenger](${SITE}/armement/gau-8-avenger): 1 appareil porteur\n- [AIM-9 Sidewinder](${SITE}/armement/aim-9-sidewinder): 102 appareils porteurs\n`);
     expect(txt).toContain(`- [Conflit en cours](${SITE}/conflits/conflit-en-cours): depuis 1948, 30 appareils`);
     expect(txt).toContain(`- [Conflit non daté](${SITE}/conflits/conflit-non-date): 2 appareils`);
   });

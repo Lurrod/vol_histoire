@@ -54,15 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM armement WHERE name = 'GSh-30-1')),
-((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM armement WHERE name = 'Meteor')),
-((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM armement WHERE name = 'Python 5')),
-((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM armement WHERE name = 'GBU-39 SDB')),
-((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM armement WHERE name = 'SCALP EG')),
-((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM armement WHERE name = 'Astra Mk1'));
-
 -- Insertion des missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL AMCA'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

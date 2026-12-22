@@ -1,0 +1,606 @@
+[
+ {
+  "name": "AGM-158 JASSM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Lockheed Martin",
+  "service_year": 2009,
+  "mass_kg": 1021,
+  "range_km": 370,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière furtif américain tiré à distance de sécurité",
+   "en": "American stealthy stand-off air-launched cruise missile"
+  },
+  "history": {
+   "fr": "Le JASSM est né en 1995 après l'abandon d'un programme furtif trop coûteux, le TSSAM. Ce missile de Lockheed Martin, à turboréacteur et ailes repliables, permet de frapper des objectifs défendus sans approcher leurs défenses. Il navigue par inertie et GPS, puis reconnaît sa cible grâce à une caméra infrarouge. Après une mise au point difficile, il est admis en service en 2009. La version de base porte à environ 370 km, la version ER à plus de 900 km. Son premier emploi date d'avril 2018, contre des sites syriens liés aux armes chimiques.",
+   "en": "JASSM began in 1995 after a costly stealth programme, TSSAM, was cancelled. This Lockheed Martin missile, with a turbojet and folding wings, lets aircraft strike defended targets without approaching their defences. It navigates by inertia and GPS, then recognises its target with an infrared imager. After a troubled development, it was cleared for service in 2009. The basic version reaches about 370 km and the ER version more than 900 km. It was first used in April 2018, against Syrian sites linked to chemical weapons."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-158_JASSM"
+  ],
+  "note": "Service : 2003 (infobox) ou 2009 (texte)."
+ },
+ {
+  "name": "AGM-28 Hound Dog",
+  "name_en": null,
+  "country": "USA",
+  "maker": "North American Aviation",
+  "service_year": 1960,
+  "mass_kg": 4603,
+  "range_km": 1263,
+  "caliber_mm": 711,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière nucléaire supersonique du B-52",
+   "en": "Supersonic nuclear cruise missile of the B-52"
+  },
+  "history": {
+   "fr": "Le Hound Dog devait ouvrir la route aux B-52 : tiré à distance, il visait d'abord les sites de missiles antiaériens soviétiques. Dérivé des travaux de North American sur le missile Navaho, il vole à plus de Mach 2 grâce à un turboréacteur et porte une charge thermonucléaire. Chaque bombardier en emportait deux, un sous chaque aile.\n\nEntré en service en septembre 1960, il ne devait assurer que l'intérim avant le missile balistique Skybolt. Celui-ci fut annulé, et le Hound Dog resta déployé quinze ans, jusqu'à l'arrivée de l'AGM-69 SRAM. North American en a construit 722.",
+   "en": "The Hound Dog was meant to clear the way for the B-52: launched from a distance, it was aimed first at Soviet anti-aircraft missile sites. Derived from North American's work on the Navaho missile, it flew at more than Mach 2 on a turbojet and carried a thermonuclear warhead. Each bomber carried two, one under each wing.\n\nIt entered service in September 1960 as a stopgap until the Skybolt ballistic missile was ready. Skybolt was cancelled, and the Hound Dog remained deployed for fifteen years, until the AGM-69 SRAM arrived. North American built 722 of them."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-28_Hound_Dog"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AGM-86 ALCM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Boeing",
+  "service_year": 1982,
+  "mass_kg": 1458,
+  "range_km": 2400,
+  "caliber_mm": 622,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière subsonique américain lancé par le B-52",
+   "en": "American subsonic cruise missile launched from the B-52"
+  },
+  "history": {
+   "fr": "L'ALCM est issu d'un projet de leurre destiné à tromper les défenses soviétiques, qui a évolué vers un missile armé capable de les saturer. Entré en service en 1982, ce missile subsonique de Boeing permet au B-52 de tirer en restant hors de l'espace aérien adverse. La version AGM-86B, à charge nucléaire, suit le relief pour se recaler et porte à plus de 2 400 km. Des versions à charge classique, les AGM-86C et D, guidées par GPS, ont ensuite été produites, puis retirées en 2019.",
+   "en": "The ALCM grew out of a decoy project meant to mislead Soviet defences, which evolved into an armed missile able to saturate them. In service from 1982, this subsonic Boeing missile lets the B-52 fire while staying outside enemy airspace. The nuclear-armed AGM-86B follows the terrain to correct its course and has a range of more than 2,400 km. Conventional versions, the GPS-guided AGM-86C and D, were later produced and then retired in 2019."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-86_ALCM"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AKF-98",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 1000,
+  "range_km": 1000,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière chinois à longue portée contre des objectifs terrestres",
+   "en": "Chinese long-range stand-off land-attack cruise missile"
+  },
+  "history": {
+   "fr": "L'AKF-98 est un missile de croisière chinois conçu pour frapper des objectifs au sol en restant hors de portée de leurs défenses. Présenté au salon de Zhuhai en 2022, il est propulsé par un réacteur et sa forme est étudiée pour réduire sa visibilité au radar. Son guidage associerait navigation inertielle et par satellite, suivi du terrain et autodirecteur infrarouge à imagerie.\n\nIl est comparé au JASSM américain et au Storm Shadow européen. Ses caractéristiques restent estimées par des analystes : environ une tonne et de 500 à 1 000 km de portée. Une version d'exportation porte le nom de CM-98.",
+   "en": "The AKF-98 is a Chinese cruise missile designed to strike ground targets while staying out of reach of their defences. Shown at the 2022 Zhuhai air show, it is jet-powered and shaped to reduce its radar signature. Its guidance is thought to combine inertial and satellite navigation, terrain following and an imaging infrared seeker.\n\nIt has been compared with the American JASSM and the European Storm Shadow. Its figures remain analysts' estimates: about one tonne and a range of 500 to 1,000 km. An export version is called CM-98."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AKF-98"
+  ],
+  "note": "Masse et portée estimées (Janes, IISS). La source cite J-16 et JH-7A2 comme porteurs, pas le J-15."
+ },
+ {
+  "name": "AR-3",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 100,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Munition rôdeuse antiradar chinoise à microréacteur, emportée par drone",
+   "en": "Chinese micro-turbojet anti-radiation loitering munition carried by drones"
+  },
+  "history": {
+   "fr": "L'AR-3 est une munition chinoise propulsée par un microréacteur et présentée comme une arme rôdeuse antiradar : elle peut patrouiller au-dessus d'une zone avant de fondre sur un radar. Elle appartient à la famille AR de missiles air-sol destinés aux drones, liée à la société Aerospace CH UAV.\n\nLa publication spécialisée Janes lui attribue une portée maximale de 100 km et une autonomie d'environ 30 minutes. Elle figure parmi les armes annoncées pour le drone TB-001. Aucun emploi au combat n'est documenté.",
+   "en": "The AR-3 is a Chinese munition powered by a micro-turbojet and presented as an anti-radiation loitering weapon: it can orbit an area before diving on a radar. It belongs to the AR family of air-to-surface missiles for drones, linked to the company Aerospace CH UAV.\n\nThe specialist publication Janes credits it with a maximum range of 100 km and an endurance of about 30 minutes. It is listed among the weapons of the TB-001 drone. No combat use is documented."
+  },
+  "sources": [
+   "https://www.janes.com/defence-news/defence/latest/china-developing-long-range-loitering-munition",
+   "https://en.wikipedia.org/wiki/Tengden_TB-001"
+  ],
+  "note": "Peu documentée ; lue via résultats de recherche. Janes parle de munition rôdeuse, Global Military de missile de croisière."
+ },
+ {
+  "name": "Apache",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "MBDA",
+  "service_year": 2003,
+  "mass_kg": null,
+  "range_km": 140,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière français anti-piste à sous-munitions",
+   "en": "French anti-runway cruise missile carrying submunitions"
+  },
+  "history": {
+   "fr": "L'Apache est un missile de croisière français tiré d'avion pour mettre les pistes d'aérodrome hors d'usage à distance, sans que le lanceur ait à les survoler. Construit par MBDA, il disperse au-dessus de l'objectif dix sous-munitions anti-piste KRISS. Sa portée est d'environ 140 km.\n\nPrévu pour le Mirage 2000 et le Rafale, il entre en service au début des années 2000. Sa cellule a servi de base au missile de croisière SCALP EG, ou Storm Shadow.",
+   "en": "The Apache is a French air-launched cruise missile designed to put airfield runways out of action from a distance, without the launch aircraft having to overfly them. Built by MBDA, it scatters ten KRISS anti-runway submunitions over the target. Its range is about 140 km.\n\nIntended for the Mirage 2000 and the Rafale, it entered service in the early 2000s. Its airframe formed the basis of the SCALP EG, or Storm Shadow, cruise missile."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Apache_(missile)",
+   "https://missilethreat.csis.org/missile/apache-ap/"
+  ],
+  "note": "Wikitexte fourni = peuple apache. Mise en service 2001 à 2004 selon les sources ; portée 140 km (CSIS) contre 200 km (GlobalSecurity)."
+ },
+ {
+  "name": "BrahMos-A",
+  "name_en": null,
+  "country": null,
+  "maker": "BrahMos Aerospace",
+  "service_year": 2020,
+  "mass_kg": 2500,
+  "range_km": 450,
+  "caliber_mm": 600,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version aéroportée du missile de croisière supersonique indo-russe BrahMos",
+   "en": "Air-launched version of the Indo-Russian BrahMos supersonic cruise missile"
+  },
+  "history": {
+   "fr": "Le BrahMos-A est la version aérienne du BrahMos, développé en commun par l'organisme de recherche de défense indien DRDO et le russe NPO Mashinostroïenia à partir du missile P-800 Oniks. Propulsé par un statoréacteur, il atteint environ Mach 3 et attaque des navires comme des objectifs terrestres.\n\nAllégé, doté d'un accélérateur plus petit et d'ailettes supplémentaires, il a demandé une adaptation du Su-30MKI. Le premier escadron a été formé en janvier 2020. L'Inde l'aurait employé contre des bases aériennes pakistanaises en mai 2025.",
+   "en": "BrahMos-A is the air-launched version of BrahMos, developed jointly by India's Defence Research and Development Organisation and Russia's NPO Mashinostroyeniya from the P-800 Oniks. Ramjet powered, it reaches about Mach 3 and attacks ships as well as land targets.\n\nLighter, with a smaller booster and extra fins, it required changes to the Su-30MKI. The first squadron was formed in January 2020. India reportedly used it against Pakistani air bases in May 2025."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/BrahMos"
+  ],
+  "note": "Portée 450 à 500 km pour la version aérienne."
+ },
+ {
+  "name": "CJ-10",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 1500,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière chinois d'attaque au sol dérivé du Kh-55 soviétique",
+   "en": "Chinese land-attack cruise missile derived from the Soviet Kh-55"
+  },
+  "history": {
+   "fr": "Le CJ-10, d'abord désigné DH-10 par les analystes occidentaux, est un missile de croisière subsonique destiné à frapper des objectifs terrestres à grande distance. Il dérive du Kh-55 soviétique, et son développement aurait aussi profité de l'étude de missiles Tomahawk américains. Il aurait été essayé en 2004.\n\nPour se guider, il combine navigation inertielle, satellites et reconnaissance du relief. Il peut recevoir une charge conventionnelle ou nucléaire et se lancer depuis un camion, un navire, un sous-marin ou un avion.",
+   "en": "The CJ-10, first called DH-10 by Western analysts, is a subsonic cruise missile designed to strike land targets at long range. It derives from the Soviet Kh-55, and its development may also have benefited from the study of American Tomahawk missiles. It was reportedly tested in 2004.\n\nIts guidance combines inertial navigation, satellites and terrain matching. It can carry a conventional or nuclear warhead and be launched from a truck, a ship, a submarine or an aircraft."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CJ-10_(missile)"
+  ],
+  "note": "Portée « plus de 1 500 km »."
+ },
+ {
+  "name": "CJ-20",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 2000,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version aéroportée à longue portée du missile de croisière CJ-10",
+   "en": "Long-range air-launched version of the CJ-10 cruise missile"
+  },
+  "history": {
+   "fr": "Le CJ-20 est la version lancée par avion du CJ-10, missile de croisière chinois d'attaque au sol dérivé du Kh-55 soviétique. Sa portée est estimée à plus de 2 000 km, ce qui permet au bombardier de tirer loin des défenses adverses.\n\nSes essais ont été signalés sur le bombardier H-6, capable d'en emporter quatre sous ses ailes. Une version modernisée, le CJ-20A, existe également. Les informations publiques sur cette arme restent limitées et reposent en grande partie sur des estimations.",
+   "en": "The CJ-20 is the air-launched version of the CJ-10, a Chinese land-attack cruise missile derived from the Soviet Kh-55. Its range is estimated at more than 2,000 km, allowing the bomber to fire well away from enemy defences.\n\nIt has reportedly been tested on the H-6 bomber, which can carry four of them externally. An updated version, the CJ-20A, also exists. Public information about this weapon remains limited and relies largely on estimates."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CJ-10_(missile)"
+  ],
+  "note": "L'ancienne description le disait « furtif » : non confirmé par la source."
+ },
+ {
+  "name": "Delilah",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Israel Military Industries",
+  "service_year": 1994,
+  "mass_kg": 185,
+  "range_km": 250,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière léger israélien contre cibles terrestres et navales",
+   "en": "Light Israeli cruise missile for land and naval targets"
+  },
+  "history": {
+   "fr": "Le Delilah vient d'un programme israélien de la fin des années 1970 portant sur un leurre aéroporté, destiné à tromper les défenses adverses et à recueillir du renseignement. Israel Military Industries, racheté par Elbit Systems en 2018, en a tiré un missile de croisière de petite taille, lancé à distance de sécurité contre des objectifs terrestres.\n\nEn service dans l'armée de l'air israélienne depuis 1994, il a connu son premier emploi au combat au Liban en 2006, tiré par des F-16D. Des versions pour hélicoptère, navire et lanceur terrestre ont été proposées.",
+   "en": "The Delilah grew out of a late 1970s Israeli programme for an air-launched decoy meant to deceive enemy defences and gather intelligence. Israel Military Industries, bought by Elbit Systems in 2018, turned it into a small cruise missile launched from a safe distance against land targets.\n\nIn Israeli Air Force service since 1994, it was first used in combat over Lebanon in 2006, fired by F-16D fighters. Helicopter, ship and ground-launched versions have been offered."
+  },
+  "sources": [
+   "https://missilethreat.csis.org/missile/delilah/",
+   "https://en.wikipedia.org/wiki/Delilah_(missile)",
+   "https://en.wikipedia.org/wiki/IMI_Systems"
+  ],
+  "note": "Article fourni hors sujet (personnage biblique) ; source trouvée par recherche. Portée 250 à 300 km selon les sources ; plus de 400 km en configuration leurre. Aucun porteur au catalogue."
+ },
+ {
+  "name": "Kemankeş 1",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Baykar",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mini missile de croisière turc pour drones",
+   "en": "Turkish miniature cruise missile for drones"
+  },
+  "history": {
+   "fr": "Kemankeş 1 est un mini missile de croisière développé par le constructeur turc de drones Baykar. Propulsé par un petit réacteur, il est destiné à être emporté par des drones armés comme le Bayraktar TB2 et l'Akıncı.\n\nPrésenté au public en 2023 au salon Teknofest, il a achevé en mars 2025 un essai de vol à longue distance suivi d'un piqué : deux exemplaires ont parcouru plus de 100 km avant d'être récupérés par parachute. Le constructeur annonce une autonomie d'environ une heure et un rayon de mission de plus de 200 km, des valeurs supérieures à celles données par la presse spécialisée.",
+   "en": "Kemankeş 1 is a miniature cruise missile developed by the Turkish drone maker Baykar. Driven by a small jet engine, it is meant to be carried by armed drones such as the Bayraktar TB2 and the Akıncı.\n\nShown to the public at the Teknofest show in 2023, it completed a maximum flight and dive test in March 2025, when two missiles flew more than 100 km before being recovered by parachute. The maker quotes an endurance of about one hour and a mission range of more than 200 km, figures higher than those given by the specialist press."
+  },
+  "sources": [
+   "https://baykartech.com/en/press/kemankes-1-successfully-completes-maximum-flight-and-dive-test",
+   "https://www.airforce-technology.com/projects/bayraktar-kemankes-1-mini-cruise-missile-turkiye/"
+  ],
+  "note": "Portée 100 à 200 km et masse 30 à 40 kg selon les médias ; valeurs Baykar retenues."
+ },
+ {
+  "name": "Kh-101",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": 2012,
+  "mass_kg": 2400,
+  "range_km": 3500,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière russe furtif à longue portée, à charge conventionnelle",
+   "en": "Russian long-range stealthy cruise missile with a conventional warhead"
+  },
+  "history": {
+   "fr": "Le Kh-101, AS-23 « Kodiak » pour l'OTAN, a été conçu par le bureau Raduga pour succéder au Kh-55 avec une meilleure discrétion et une précision suffisante pour frapper des infrastructures sans charge nucléaire. Son nez et l'avant du fuselage sont profilés pour créer de la portance.\n\nPropulsé par un turboréacteur à double flux, il vole à basse altitude, à vitesse subsonique, et recale sa navigation grâce au relief et aux satellites. Accepté en service en 2012, il a connu son premier emploi au combat en Syrie en novembre 2015, tiré par des Tu-160, puis a été utilisé contre l'Ukraine.",
+   "en": "The Kh-101, AS-23 \"Kodiak\" to NATO, was designed by the Raduga bureau to succeed the Kh-55 with greater stealth and enough accuracy to strike infrastructure without a nuclear warhead. Its nose and forward fuselage are shaped to produce lift.\n\nPowered by a turbofan, it flies low at subsonic speed and corrects its navigation using terrain maps and satellites. Accepted for service in 2012, it saw its first combat use in Syria in November 2015, launched by Tu-160 bombers, and has since been used against Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-101"
+  ],
+  "note": "Portée : environ 3 500 km (l'ancienne description disait 4 500 à 5 500). La source cite des essais dès 1995 et un premier vol en 1998."
+ },
+ {
+  "name": "Kh-102",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 3500,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version nucléaire du missile de croisière furtif Kh-101",
+   "en": "Nuclear version of the Kh-101 stealthy cruise missile"
+  },
+  "history": {
+   "fr": "Le Kh-102 est la version stratégique du Kh-101, dotée d'une tête nucléaire. Les deux missiles sont issus d'un même programme, lancé à la fin des années 1980 au bureau Raduga sous la direction d'Igor Seleznyev, pour remplacer le Kh-55 par une arme plus difficile à détecter.\n\nTiré d'un bombardier, il vole à basse altitude et à vitesse subsonique, avec une navigation inertielle recalée en cours de route. Il donne aux bombardiers Tu-95MS et Tu-160 la possibilité d'atteindre des objectifs très éloignés sans entrer dans les défenses adverses.",
+   "en": "The Kh-102 is the strategic version of the Kh-101, fitted with a nuclear warhead. Both missiles come from a single programme, begun in the late 1980s at the Raduga bureau under Igor Seleznyev, to replace the Kh-55 with a weapon that is harder to detect.\n\nLaunched from a bomber, it flies low at subsonic speed, with inertial navigation corrected along the way. It gives Tu-95MS and Tu-160 bombers the ability to reach very distant targets without entering enemy defences."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-101"
+  ],
+  "note": "Portée reprise de la famille (environ 3 500 km, ancienne description 4 500 à 5 500). Année de service non donnée pour le Kh-102."
+ },
+ {
+  "name": "Kh-20",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": 1960,
+  "mass_kg": 12000,
+  "range_km": 600,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Grand missile de croisière nucléaire soviétique du Tu-95",
+   "en": "Large Soviet nuclear cruise missile carried by the Tu-95"
+  },
+  "history": {
+   "fr": "Le Kh-20, AS-3 Kangaroo pour l'OTAN, est un missile de croisière à charge thermonucléaire conçu à partir de 1954 par Mikhaïl Gourevitch pour le bombardier Tu-95. Long de près de 15 m, il ressemble à un avion de chasse sans pilote, propulsé par un turboréacteur à Mach 2 sur 380 à 600 km.\n\nPensé pour frapper les États-Unis, il demandait d'abord 22 heures de préparation et fut relégué aux frappes de seconde vague et aux groupes de porte-avions. Son guidage, sensible au brouillage, restait son point faible. Le Kh-22 l'a remplacé.",
+   "en": "The Kh-20, AS-3 Kangaroo to NATO, is a cruise missile with a thermonuclear warhead designed from 1954 by Mikhail Gurevich for the Tu-95 bomber. Nearly 15 m long, it resembles a pilotless fighter, with a turbojet taking it at Mach 2 over 380 to 600 km.\n\nMeant to strike the United States, it first needed 22 hours of preparation and was relegated to follow-up strikes and attacks on carrier groups. Its jam-prone guidance remained the weak point. The Kh-22 replaced it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-20"
+  ],
+  "note": "Diamètre 1,81 m hors bornes, laissé vide. Puissance 0,3-3 Mt ou 0,8-3 Mt."
+ },
+ {
+  "name": "Kh-32",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": 2016,
+  "mass_kg": null,
+  "range_km": 1000,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière supersonique russe à longue portée",
+   "en": "Russian long-range supersonic cruise missile"
+  },
+  "history": {
+   "fr": "Le Kh-32 est un missile de croisière supersonique développé par le bureau Raduga à partir du Kh-22, dont le radar à fréquences fixes était vulnérable au brouillage. Il en conserve la cellule, avec un moteur plus puissant et une charge réduite à 500 kg pour gagner en portée.\n\nLancés à la fin des années 1980, les travaux ont été plusieurs fois interrompus faute de financement avant de reprendre en 2008. Le missile est entré en service en 2016 sur le bombardier Tu-22M3M. Sa portée est donnée entre 600 et 1 000 km, avec un guidage inertiel puis radar actif.",
+   "en": "The Kh-32 is a supersonic cruise missile developed by the Raduga bureau from the Kh-22, whose fixed-frequency radar was vulnerable to jamming. It keeps that airframe, with a more powerful engine and a warhead reduced to 500 kg to gain range.\n\nWork began in the late 1980s, was halted several times for lack of funds and resumed in 2008. The missile entered service in 2016 on the Tu-22M3M bomber. Its range is given as 600 to 1,000 km, with inertial guidance followed by active radar homing."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-32"
+  ],
+  "note": "Ancienne description : antinavire ; l'article le présente comme missile de croisière air-sol. Plusieurs dates marquées « citation needed »."
+ },
+ {
+  "name": "Kh-55",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "MKB Raduga",
+  "service_year": 1983,
+  "mass_kg": null,
+  "range_km": 2500,
+  "caliber_mm": 514,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière subsonique à longue portée lancé par bombardier",
+   "en": "Long-range subsonic cruise missile launched from bombers"
+  },
+  "history": {
+   "fr": "Le Kh-55 est un missile de croisière lancé par bombardier, conçu à partir de 1971 par le bureau Raduga et capable d'emporter une charge nucléaire. Les Soviétiques misaient sur de nombreux petits missiles subsoniques, moins coûteux que les grands engins supersoniques. Après le largage, les ailes, les gouvernes et le turboréacteur se déploient. Le missile vole très bas et se recale en comparant le relief survolé à des cartes en mémoire.\n\nEntré en service fin 1983, il a été tiré en Syrie en 2015. La Russie en a aussi lancé contre l'Ukraine, parfois avec un lest inerte à la place de la charge nucléaire pour saturer la défense aérienne.",
+   "en": "The Kh-55 is a bomber-launched cruise missile designed from 1971 by the Raduga bureau and able to carry a nuclear warhead. Soviet planners preferred many small subsonic missiles to costlier large supersonic weapons. After release, the wings, tail surfaces and turbofan unfold. The missile flies very low and corrects its course by comparing the terrain below with maps held in its memory.\n\nIt entered service at the end of 1983 and was fired into Syria in 2015. Russia has also launched it against Ukraine, sometimes with inert ballast in place of the nuclear warhead to overwhelm air defences."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-55"
+  ],
+  "note": "Portée 2 500 km (Kh-55) ; 3 000 km pour le Kh-55SM. Masse du Kh-55 non donnée."
+ },
+ {
+  "name": "Kh-555",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "MKB Raduga",
+  "service_year": 2004,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 514,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version à charge classique du missile de croisière Kh-55",
+   "en": "Conventionally armed version of the Kh-55 cruise missile"
+  },
+  "history": {
+   "fr": "Le Kh-555 est la version à charge classique du Kh-55. Après la guerre froide, et avec les traités limitant les missiles nucléaires à longue portée, la Russie a cherché à tirer de ce missile des armes tactiques. Plusieurs projets ont été annoncés, mais seul le Kh-555 paraît avoir été mis en service.\n\nIl reçoit un guidage amélioré et une nouvelle charge militaire. Sa mise en service est située vers 2004. L'agence russe TASS a rapporté en 2016 des frappes menées en Syrie par des bombardiers Tu-95MS modernisés, armés de Kh-555 et de Kh-101.",
+   "en": "The Kh-555 is the conventionally armed version of the Kh-55. After the Cold War, and with treaties restricting long-range nuclear missiles, Russia sought to derive tactical weapons from the older missile. Several projects were announced, but only the Kh-555 appears to have entered service.\n\nIt has an improved guidance system and a new warhead, and is thought to have entered service around 2004. In 2016 the Russian agency TASS reported strikes in Syria by modernised Tu-95MS bombers carrying Kh-555 and Kh-101 missiles."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-55"
+  ],
+  "note": "La source dit à la fois opérationnel en 2000 et en service en 2004. Portée propre au Kh-555 non donnée (ancienne description : 2 500 km, non sourcé). Diamètre repris du Kh-55."
+ },
+ {
+  "name": "Kh-69",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "MKB Raduga",
+  "service_year": 2023,
+  "mass_kg": 800,
+  "range_km": 400,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière russe furtif à longue distance de tir",
+   "en": "Russian stealthy stand-off cruise missile"
+  },
+  "history": {
+   "fr": "Le Kh-69 est un missile de croisière subsonique russe du bureau Raduga, dérivé du Kh-59 et dévoilé en 2022. Sa forme réduit sa signature radar, et il peut voler très bas, jusqu'à une vingtaine de mètres du sol, ce qui le rend plus difficile à détecter. Il se guide par satellite et centrale inertielle, et un capteur optique a été annoncé.\n\nSa compacité lui permet de tenir dans les soutes du Su-57. Son emploi contre l'Ukraine a été signalé en 2024, notamment lors de l'attaque de la centrale électrique de Trypilska, mise hors service d'après des sources ukrainiennes.",
+   "en": "The Kh-69 is a Russian subsonic cruise missile from the Raduga bureau, derived from the Kh-59 and unveiled in 2022. Its shape reduces its radar signature, and it can fly as low as about twenty metres above the ground, which makes it harder to detect. It uses satellite and inertial guidance, and an optical seeker has been reported.\n\nIt is compact enough to fit in the internal bays of the Su-57. Its use against Ukraine was reported in 2024, notably in the attack that, according to Ukrainian sources, disabled the Trypilska power plant."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-69"
+  ],
+  "note": "Mise en service 2023 selon l'infobox, mais l'IISS le disait encore en essais en septembre 2023. Masse « moins de 800 kg »."
+ },
+ {
+  "name": "Ra'ad-II",
+  "name_en": null,
+  "country": "PAK",
+  "maker": "Air Weapons Complex",
+  "service_year": 2020,
+  "mass_kg": 1100,
+  "range_km": 600,
+  "caliber_mm": 500,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière pakistanais tiré d'avion, à capacité nucléaire",
+   "en": "Pakistani air-launched cruise missile with nuclear capability"
+  },
+  "history": {
+   "fr": "Le Ra'ad-II est un missile de croisière pakistanais tiré d'avion, dérivé du Ra'ad. Présenté au défilé du 23 mars 2017 et essayé en tir depuis un Mirage III en février 2020, il se distingue par son empennage en X, une portée accrue et un guidage amélioré. Il vole en suivant le relief, à vitesse subsonique.\n\nSon empennage et ses gouvernes ont été revus pour qu'il puisse être intégré au JF-17. Il peut recevoir une charge classique ou nucléaire et constitue un élément de la dissuasion aéroportée du Pakistan face à l'Inde.",
+   "en": "The Ra'ad-II is a Pakistani air-launched cruise missile derived from the Ra'ad. Shown at the 23 March 2017 parade and test-fired from a Mirage III in February 2020, it is distinguished by its X-shaped tail, longer range and improved guidance. It flies at subsonic speed, following the terrain.\n\nIts tail and control surfaces were redesigned so it could be integrated on the JF-17. It can carry a conventional or a nuclear warhead and forms part of Pakistan's air-delivered deterrent against India."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ra'ad-II"
+  ],
+  "note": "Portée : 600 km (communiqué), « max_range » 650 km dans l'encadré. Masse annoncée « au plus » 1 100 kg."
+ },
+ {
+  "name": "S-71K",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "OAK",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 300,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière russe discret conçu pour le Su-57",
+   "en": "Russian low-observable cruise missile designed for the Su-57"
+  },
+  "history": {
+   "fr": "Le S-71K Kovyor est un missile de croisière russe à faible signature radar, développé par le groupe aéronautique unifié OAK pour le chasseur Su-57, qui l'a emporté lors d'essais à Joukovski en avril 2024.\n\nPropulsé par un turboréacteur et guidé par une centrale inertielle, il associe une cellule discrète à une charge formée d'une bombe d'environ 250 kg. Le renseignement militaire ukrainien estime sa portée à 300 km au maximum et affirme qu'il a été employé au combat à partir de la fin de 2025.",
+   "en": "The S-71K Kovyor is a low-observable Russian cruise missile developed by the United Aircraft Corporation for the Su-57 fighter, which carried it in trials at Zhukovsky in April 2024.\n\nPowered by a turbojet and guided by an inertial system, it combines a stealthy airframe with a warhead built around a bomb of about 250 kg. Ukrainian military intelligence puts its range at up to 300 km and says it was first used in combat in late 2025."
+  },
+  "sources": [
+   "https://www.kyivpost.com/post/74831",
+   "https://www.twz.com/air/russias-stealthy-s-71k-air-launched-missile-seen-in-unprecedented-detail"
+  ],
+  "note": "Sources surtout ukrainiennes ; emploi au combat non vérifié."
+ },
+ {
+  "name": "S8000 Banderol",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Kronshtadt",
+  "service_year": 2025,
+  "mass_kg": null,
+  "range_km": 500,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petit missile de croisière russe à turboréacteur, lancé par drone",
+   "en": "Small Russian jet-powered cruise missile launched from drones"
+  },
+  "history": {
+   "fr": "Le S8000 Banderol est un missile de croisière russe à turboréacteur développé par le groupe Kronshtadt, lancé notamment par le drone Orion. Conçu pour coûter peu et se fabriquer facilement, il emploie de nombreux composants importés selon le renseignement ukrainien, qui a révélé son emploi en mai 2025. Il vole à environ 700 km/h, porte une charge pouvant atteindre 150 kg et a une portée annoncée de 500 km. Sa manœuvrabilité l'aiderait à déjouer la défense aérienne. L'Ukraine lui oppose chasseurs, canons et drones intercepteurs.",
+   "en": "The S8000 Banderol is a Russian jet-powered cruise missile developed by the Kronshtadt group, launched notably from the Orion drone. Designed to be cheap and easy to build, it uses many imported components according to Ukrainian intelligence, which revealed its use in May 2025. It flies at about 700 km/h, carries a warhead of up to 150 kg and has a quoted range of 500 km. Its agility is said to help it evade air defences. Ukraine counters it with fighters, guns and interceptor drones."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/S8000_Banderol"
+  ],
+  "note": "Production de série : annoncée en juillet 2026 par le renseignement ukrainien."
+ },
+ {
+  "name": "SCALP EG",
+  "name_en": null,
+  "country": null,
+  "maker": "MBDA",
+  "service_year": 2003,
+  "mass_kg": 1300,
+  "range_km": 550,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière furtif franco-britannique, nom français du Storm Shadow",
+   "en": "Franco-British low-observable cruise missile, French name of the Storm Shadow"
+  },
+  "history": {
+   "fr": "SCALP EG est le nom français du Storm Shadow, missile de croisière développé à partir de 1994 par la France et le Royaume-Uni, d'après le missile anti-piste Apache. Peu visible au radar, il suit un itinéraire programmé à basse altitude, recalé par GPS et par le relief, puis reconnaît sa cible à l'imagerie infrarouge. Une fois tiré, il ne peut plus être dérouté.\n\nLa France l'a employé en Libye en 2011 et contre l'organisation État islamique en Syrie à partir de 2015. Elle en a aussi fourni à l'Ukraine à partir de 2023.",
+   "en": "SCALP EG is the French name of the Storm Shadow, a cruise missile developed from 1994 by France and the United Kingdom, based on the Apache anti-runway missile. Hard to detect on radar, it follows a programmed low-level route, corrected by GPS and terrain mapping, then recognises its target with infrared imaging. Once fired, it cannot be redirected.\n\nFrance used it over Libya in 2011 and against the Islamic State group in Syria from 2015. It has also supplied it to Ukraine since 2023."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Storm_Shadow"
+  ],
+  "note": "Programme franco-britannique. Portée : 550 km (infobox) contre environ 250 km dans le texte (version export probable)."
+ },
+ {
+  "name": "Storm Shadow",
+  "name_en": null,
+  "country": null,
+  "maker": "MBDA",
+  "service_year": 2003,
+  "mass_kg": 1300,
+  "range_km": 550,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière furtif franco-britannique à longue portée",
+   "en": "Long-range Franco-British low-observable cruise missile"
+  },
+  "history": {
+   "fr": "Développé à partir de 1994 par Matra et British Aerospace, aujourd'hui produit par MBDA, le Storm Shadow est un missile de croisière peu visible au radar, destiné aux postes de commandement, aéroports, ports, ponts et dépôts. Il vole bas, puis reconnaît sa cible à l'imagerie infrarouge. Sa charge perforante traverse un abri avant d'exploser.\n\nLa RAF l'a tiré dès 2003 en Irak, puis en Libye, en Irak et en Syrie. Depuis 2023, l'Ukraine l'emploie contre la Russie, notamment à Sébastopol contre des navires et le quartier général de la flotte.",
+   "en": "Developed from 1994 by Matra and British Aerospace and now produced by MBDA, the Storm Shadow is a low-observable cruise missile aimed at command posts, airfields, ports, bridges and depots. It flies low, then recognises its target with infrared imaging. Its penetrating warhead breaks into a shelter before exploding.\n\nThe RAF first fired it in Iraq in 2003, then over Libya, Iraq and Syria. Since 2023 Ukraine has used it against Russia, notably at Sevastopol against ships and the fleet headquarters."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Storm_Shadow"
+  ],
+  "note": "Programme franco-britannique. Portée : 550 km (infobox) contre environ 250 km dans le texte."
+ },
+ {
+  "name": "Taimoor",
+  "name_en": null,
+  "country": "PAK",
+  "maker": "Air Weapons Complex",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 600,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière pakistanais discret lancé par avion",
+   "en": "Pakistani low-observable air-launched cruise missile"
+  },
+  "history": {
+   "fr": "Le Taimoor est un missile de croisière conventionnel à turboréacteur, dérivé du Ra'ad-II et développé par l'Air Weapons Complex pakistanais. Sa forme vise à réduire sa signature radar, et il peut suivre le relief ou voler au ras de la mer. L'armée de l'air annonce 600 km de portée, contre 290 km pour la version d'exportation.\n\nDévoilé en novembre 2022, il a réussi un premier tir d'essai contre une cible terrestre en janvier 2026, puis un tir antinavire en avril.",
+   "en": "The Taimoor is a turbojet conventional cruise missile derived from the Ra'ad-II and developed by Pakistan's Air Weapons Complex. It is shaped to reduce its radar signature and can follow terrain or skim the sea. The air force quotes a range of 600 km, against 290 km for the export version.\n\nUnveiled in November 2022, it passed a first test against a land target in January 2026, followed by an anti-ship firing in April."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taimoor"
+  ],
+  "note": "Masse « moins de 1 200 kg » non retenue ; mise en service non donnée."
+ },
+ {
+  "name": "Taurus KEPD 350",
+  "name_en": null,
+  "country": null,
+  "maker": "Taurus Systems",
+  "service_year": 2006,
+  "mass_kg": 1400,
+  "range_km": 500,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière furtif germano-suédois à longue portée",
+   "en": "German-Swedish long-range stealthy cruise missile"
+  },
+  "history": {
+   "fr": "Le Taurus KEPD 350 est un missile de croisière germano-suédois, conçu par une société associant la branche allemande de MBDA et Saab Bofors Dynamics. Il vise les abris enterrés, les postes de commandement, les ports, les navires et les ponts, avec une charge à deux étages qui perce avant d'exploser.\n\nPropulsé par un réacteur à environ Mach 0,95, il suit le relief à basse altitude et peut naviguer longtemps sans GPS. Sa portée officielle dépasse 500 km. En service depuis 2006, il a été acheté par l'Allemagne, l'Espagne et la Corée du Sud.",
+   "en": "The Taurus KEPD 350 is a German-Swedish cruise missile designed by a partnership between MBDA's German arm and Saab Bofors Dynamics. It targets buried shelters, command posts, ports, ships and bridges, with a two-stage warhead that penetrates before exploding.\n\nPowered by a turbofan at about Mach 0.95, it hugs the terrain at low altitude and can navigate long distances without GPS. Its official range exceeds 500 km. In service since 2006, it has been bought by Germany, Spain and South Korea."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taurus_KEPD_350"
+  ],
+  "note": "Programme germano-suédois."
+ },
+ {
+  "name": "Wan Chien",
+  "name_en": null,
+  "country": "TWN",
+  "maker": "NCSIST",
+  "service_year": 2011,
+  "mass_kg": 650,
+  "range_km": 240,
+  "caliber_mm": 610,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière taïwanais à sous-munitions",
+   "en": "Taiwanese air-launched cruise missile carrying submunitions"
+  },
+  "history": {
+   "fr": "Le Wan Chien, dont le nom signifie « dix mille épées », est un missile de croisière air-sol taïwanais mis au point par l'institut national Chung-Shan. Il permet de frapper à distance, sans approcher l'objectif, des cibles terrestres et navales.\n\nSubsonique et propulsé par un turboréacteur, il se guide par GPS et centrale inertielle et emporte des sous-munitions. Il ressemble en partie aux armes américaine AGM-154 et franco-britannique Storm Shadow. Sa pleine capacité opérationnelle a été déclarée en 2018. L'institut a ensuite travaillé sur une version portant à 400 kilomètres.",
+   "en": "The Wan Chien, whose name means ten thousand swords, is a Taiwanese air-to-ground cruise missile developed by the National Chung-Shan Institute of Science and Technology. It allows targets on land and at sea to be struck from a distance.\n\nSubsonic and turbine powered, it is guided by GPS and inertial navigation and carries submunitions. It partly resembles the American AGM-154 and the Franco-British Storm Shadow. Full operational capability was declared in 2018. The institute then worked on a version with a range of 400 kilometres."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wan_Chien"
+  ],
+  "note": "Service 2011 (opérationnel complet 2018). Portée 200 ou 240 km."
+ }
+]

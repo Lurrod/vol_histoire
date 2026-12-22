@@ -53,12 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tupolev Tu-4'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Tupolev Tu-4'), (SELECT id FROM armement WHERE name = 'NR-23')),
-((SELECT id FROM airplanes WHERE name = 'Tupolev Tu-4'), (SELECT id FROM armement WHERE name = 'FAB-1000')),
-((SELECT id FROM airplanes WHERE name = 'Tupolev Tu-4'), (SELECT id FROM armement WHERE name = 'FAB-3000'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tupolev Tu-4'), (SELECT id FROM missions WHERE name = 'Frappe stratégique')),

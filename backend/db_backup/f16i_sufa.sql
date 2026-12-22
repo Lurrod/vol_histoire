@@ -52,21 +52,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques')),
 ((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'Python 5')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'Derby')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'Popeye')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'Spice')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'Rampage')),
-((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM armement WHERE name = 'Delilah'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-16I Sufa'), (SELECT id FROM wars WHERE name = 'Conflit israélo-arabe')),

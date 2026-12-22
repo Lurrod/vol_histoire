@@ -1,0 +1,30 @@
+{
+  "code": "BOE",
+  "founded": 1916,
+  "ended": null,
+  "place": {
+    "fr": "Arlington (Virginie), États-Unis",
+    "en": "Arlington, Virginia, United States"
+  },
+  "fate": {
+    "fr": "Toujours en activité ; sa branche militaire a de nouveau son siège à Saint-Louis depuis 2026.",
+    "en": "Still in business; its defence division has been headquartered in St. Louis again since 2026."
+  },
+  "history": {
+    "fr": "William Boeing crée Pacific Aero Products à Seattle en juillet 1916 ; l'entreprise devient Boeing Airplane Company l'année suivante. Intégrée en 1929 à un groupe qui réunit avionneurs, motoristes et compagnies aériennes, elle retrouve son indépendance en 1934, quand la loi américaine sépare la construction des avions du transport aérien.\n\nAprès les B-17 et B-29 de la guerre, Boeing fournit à l'US Air Force ses grands bombardiers à réaction. Le B-47 Stratojet vole en 1947, le B-52 Stratofortress en 1952 ; 744 B-52 sont construits jusqu'en 1962 et les derniers doivent servir jusque dans les années 2050. Un même prototype conduit au ravitailleur KC-135 Stratotanker et à l'avion de ligne 707. Cette parenté avec les avions civils se retrouve plus tard sur le P-8 Poseidon et le KC-46 Pegasus.\n\nBoeing change de dimension avec le rachat des activités aérospatiales et de défense de Rockwell, en décembre 1996, puis la fusion avec McDonnell Douglas, en août 1997. Il hérite ainsi d'avions nés ailleurs : le B-1 Lancer, le C-17 Globemaster III et le F/A-18E Super Hornet. Battu en 2001 par Lockheed Martin pour le futur F-35, il est choisi en 2025 pour le chasseur F-47 de l'US Air Force, puis en septembre 2026 pour le F/A-XX de l'US Navy.",
+    "en": "William Boeing founded Pacific Aero Products in Seattle in July 1916, and the firm became the Boeing Airplane Company the following year. In 1929 it joined a group that combined aircraft makers, engine builders and airlines. It became independent again in 1934, when US law separated aircraft manufacturing from air transport.\n\nAfter its wartime B-17s and B-29s, Boeing supplied the US Air Force with its large jet bombers. The B-47 Stratojet flew in 1947 and the B-52 Stratofortress in 1952; 744 B-52s were built up to 1962, and the last of them are expected to serve into the 2050s. A single prototype led to both the KC-135 Stratotanker and the 707 airliner. The same kinship with civil aircraft later reappeared in the P-8 Poseidon and the KC-46 Pegasus.\n\nBoeing grew sharply when it bought Rockwell's aerospace and defence businesses in December 1996 and merged with McDonnell Douglas in August 1997. It thereby inherited aircraft born elsewhere: the B-1 Lancer, the C-17 Globemaster III and the F/A-18E Super Hornet. Beaten by Lockheed Martin in 2001 for what became the F-35, it was chosen in 2025 to build the Air Force's F-47 fighter, then in September 2026 the Navy's F/A-XX."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Boeing",
+    "https://en.wikipedia.org/wiki/History_of_Boeing",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/boeing-company",
+    "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+    "https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer",
+    "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+    "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+    "https://investors.boeing.com/investors/news/press-release-details/2025/Boeing-Completes-Acquisition-of-Spirit-AeroSystems/default.aspx",
+    "https://www.boeing.com/features/2026/02/boeing-defense-space-and-security-headquarters-returns-to-st-louis",
+    "https://investors.boeing.com/investors/news/press-release-details/2026/U-S--Navy-Selects-Boeing-for-FA-XX-Program/default.aspx"
+  ],
+  "note": "Fusion avec McDonnell Douglas : 1er ou 4 août 1997 selon les sources, le texte s'en tient au mois. Création : 15 juillet 1916 (Wikipédia), juin 1916 selon encyclopedia.com. Attribution à vérifier dans le catalogue : B-1 (1974, Rockwell), C-17 (1991) et F/A-18E (1995), tous deux McDonnell Douglas, n'étaient pas des Boeing à leur premier vol ; le texte dit que Boeing en a hérité."
+}

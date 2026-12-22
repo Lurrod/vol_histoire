@@ -1,0 +1,23 @@
+{
+  "code": "SOKO",
+  "founded": 1950,
+  "ended": 1992,
+  "place": {
+    "fr": "Mostar, Bosnie-Herzégovine",
+    "en": "Mostar, Bosnia and Herzegovina"
+  },
+  "fate": {
+    "fr": "Production arrêtée en 1992 par la guerre ; l'usine de Mostar a été dévastée et une partie de l'outillage emportée en Serbie.",
+    "en": "Production ended with the war in 1992; the Mostar plant was wrecked and some of its equipment taken to Serbia."
+  },
+  "history": {
+    "fr": "Soko, « faucon » en serbo-croate, naît à Mostar en 1950. À la fin des années 1940, la Yougoslavie veut éloigner une partie de son industrie de la Serbie et transfère en Herzégovine la section aéronautique d'Ikarus, installée jusque-là à Zemun, près de Belgrade. Le premier avion de la maison, le Soko 522, est d'ailleurs dû à une équipe d'ingénieurs d'Ikarus. Il vole en 1955 et sera produit à 110 exemplaires environ.\n\nL'entreprise passe vite au réacteur. Conçu avec l'Institut technique de l'aéronautique, le Soko G-2 Galeb vole en 1961 et devient le premier avion à réaction yougoslave construit en grande série. Le Soko J-21 Jastreb en est la version d'attaque ; tous deux sont exportés en Libye et en Zambie. Un accord signé en 1971 avec la Roumanie donne naissance au Soko J-22 Orao, dont le jumeau roumain est l'IAR-93 Vultur. Le Soko G-4 Super Galeb suit en 1978. Soko construit aussi des hélicoptères Gazelle sous licence et emploie environ 8 000 personnes, sites secondaires compris.\n\nUn chasseur supersonique, le Novi Avion, est en préparation quand la Yougoslavie se disloque. En 1992, l'usine se trouve en pleine zone de combat : la production cesse, les machines sont détruites, volées ou transportées chez Utva, à Pančevo. Elle ne reprendra pas la construction d'avions.",
+    "en": "Soko, meaning \"falcon\", was formed in Mostar in 1950. In the late 1940s Yugoslavia wanted to move part of its industry out of Serbia, and it transferred to Herzegovina the aircraft section of Ikarus, until then based at Zemun near Belgrade. The firm's first aeroplane, the Soko 522, was in fact the work of a team of Ikarus engineers. It flew in 1955 and about 110 were built.\n\nThe company soon turned to jets. Designed with the Aeronautical Technical Institute, the Soko G-2 Galeb flew in 1961 and became the first Yugoslav jet to be built in quantity. The Soko J-21 Jastreb was its attack version, and both were exported to Libya and Zambia. An agreement signed with Romania in 1971 led to the Soko J-22 Orao, whose Romanian twin is the IAR-93 Vultur. The Soko G-4 Super Galeb followed in 1978. Soko also built Gazelle helicopters under licence and employed about 8,000 people, counting its smaller plants.\n\nA supersonic fighter, the Novi Avion, was in preparation when Yugoslavia broke apart. In 1992 the factory lay in the middle of the fighting: production stopped, and the machinery was destroyed, stolen or moved to Utva in Pančevo. It never built aircraft again."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/SOKO",
+    "https://reference-global.com/download/article/10.2478/tar-2025-0004.pdf",
+    "https://en.wikipedia.org/wiki/Soko_J-22_Orao"
+  ],
+  "note": "Fin : 1992 est l'arrêt de la production, aucune source ouverte ne donne la date de dissolution juridique ni d'éventuelle société héritière à Mostar. Soko 522 : conçu et mis au point par Ikarus à Zemun, qui aurait produit les deux prototypes avant de transmettre les plans à Mostar (revue de 2025) ; le rattachement au constructeur du premier vol serait à vérifier. Série du Galeb : 1963 (revue) ou 1964 (Wikipédia). Production du J-22 : chiffres contradictoires, non cités."
+}

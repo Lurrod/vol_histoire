@@ -54,10 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'RQ-5 Hunter'), (SELECT id FROM tech WHERE name = 'Système de caméra intégré')),
 ((SELECT id FROM airplanes WHERE name = 'RQ-5 Hunter'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'RQ-5 Hunter'), (SELECT id FROM armement WHERE name = 'GBU-44/B Viper Strike'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'RQ-5 Hunter'), (SELECT id FROM missions WHERE name = 'Reconnaissance tactique')),

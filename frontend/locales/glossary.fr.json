@@ -1,0 +1,509 @@
+[
+  {
+    "id": "afterburner",
+    "term": "Post-combustion",
+    "match": [
+      "post-combustion",
+      "postcombustion"
+    ],
+    "definition": "Carburant brûlé dans la tuyère, derrière la turbine, pour un surcroît de poussée. La consommation s’envole : elle ne sert que quelques minutes, au décollage ou en combat."
+  },
+  {
+    "id": "supercruise",
+    "term": "Supercroisière",
+    "match": [
+      "supercroisière"
+    ],
+    "definition": "Vol supersonique prolongé sans post-combustion. L’avion va vite et loin sans vider ses réservoirs."
+  },
+  {
+    "id": "delta",
+    "term": "Aile delta",
+    "match": [
+      "ailes delta",
+      "aile delta",
+      "voilure delta",
+      "aile en delta"
+    ],
+    "definition": "Aile en triangle. Mince et rigide, elle convient aux grandes vitesses et loge beaucoup de carburant, mais demande une forte incidence, donc de la vitesse, à l’atterrissage."
+  },
+  {
+    "id": "swept",
+    "term": "Aile en flèche",
+    "match": [
+      "ailes en flèche",
+      "aile en flèche",
+      "voilure en flèche"
+    ],
+    "definition": "Aile inclinée vers l’arrière. Elle retarde l’apparition des ondes de choc et permet d’approcher la vitesse du son avec moins de traînée."
+  },
+  {
+    "id": "variable",
+    "term": "Aile à géométrie variable",
+    "match": [
+      "géométrie variable",
+      "flèche variable"
+    ],
+    "definition": "Aile dont la flèche se règle en vol : déployée pour décoller, se poser et patrouiller, repliée pour foncer."
+  },
+  {
+    "id": "canard",
+    "term": "Plan canard",
+    "match": [
+      "plans canards",
+      "plan canard",
+      "empennage canard",
+      "canards"
+    ],
+    "definition": "Petite surface portante placée devant l’aile principale. Elle améliore la maniabilité et raccourcit les distances de piste."
+  },
+  {
+    "id": "flyingwing",
+    "term": "Aile volante",
+    "match": [
+      "ailes volantes",
+      "aile volante"
+    ],
+    "definition": "Avion sans fuselage distinct ni empennage : l’aile porte à elle seule l’équipage, les moteurs et la charge. Peu de traînée et faible écho radar, mais une stabilité délicate."
+  },
+  {
+    "id": "arearule",
+    "term": "Loi des aires",
+    "match": [
+      "loi des aires"
+    ],
+    "definition": "Près de la vitesse du son, la traînée dépend de la section totale de l’avion. On creuse donc le fuselage au droit des ailes, en « taille de guêpe »."
+  },
+  {
+    "id": "tail",
+    "term": "Empennage",
+    "match": [
+      "empennages",
+      "empennage"
+    ],
+    "definition": "Surfaces fixes et mobiles de la queue, horizontales et verticales, qui stabilisent l’avion et le font cabrer ou virer."
+  },
+  {
+    "id": "slats",
+    "term": "Becs de bord d’attaque",
+    "match": [
+      "becs de bord d'attaque"
+    ],
+    "definition": "Volets placés à l’avant de l’aile. Sortis, ils retardent le décrochage et permettent de voler plus lentement."
+  },
+  {
+    "id": "stall",
+    "term": "Décrochage",
+    "match": [
+      "décrochage",
+      "décrochages"
+    ],
+    "definition": "Perte brutale de portance quand l’aile est trop cabrée par rapport à l’air qu’elle rencontre. L’avion s’enfonce, quelle que soit sa puissance."
+  },
+  {
+    "id": "turbojet",
+    "term": "Turboréacteur",
+    "match": [
+      "turboréacteurs",
+      "turboréacteur"
+    ],
+    "definition": "Moteur à réaction dont tout l’air traverse la chambre de combustion. Efficace à grande vitesse, gourmand et bruyant à basse vitesse."
+  },
+  {
+    "id": "turbofan",
+    "term": "Double flux",
+    "match": [
+      "double flux",
+      "turbofans",
+      "turbofan"
+    ],
+    "definition": "Réacteur dont une partie de l’air contourne le cœur chaud. Plus sobre et plus discret qu’un turboréacteur simple."
+  },
+  {
+    "id": "turboprop",
+    "term": "Turbopropulseur",
+    "match": [
+      "turbopropulseurs",
+      "turbopropulseur"
+    ],
+    "definition": "Turbine à gaz qui entraîne une hélice. Sobre à vitesse modérée et à l’aise sur piste courte : le choix des avions de transport et de patrouille."
+  },
+  {
+    "id": "ramjet",
+    "term": "Statoréacteur",
+    "match": [
+      "statoréacteurs",
+      "statoréacteur"
+    ],
+    "definition": "Réacteur sans pièce tournante, qui comprime l’air par la seule vitesse de l’avion. Il ne pousse pas à l’arrêt : il faut un autre moyen pour décoller."
+  },
+  {
+    "id": "rocket",
+    "term": "Moteur-fusée",
+    "match": [
+      "moteurs-fusées",
+      "moteur-fusée"
+    ],
+    "definition": "Moteur qui emporte son comburant avec son carburant : il pousse très fort et fonctionne là où l’air manque, mais quelques minutes seulement."
+  },
+  {
+    "id": "radial",
+    "term": "Moteur en étoile",
+    "match": [
+      "moteurs en étoile",
+      "moteur en étoile"
+    ],
+    "definition": "Moteur à pistons dont les cylindres rayonnent autour du vilebrequin. Refroidi par air, robuste, il encaisse bien les dommages."
+  },
+  {
+    "id": "nozzle",
+    "term": "Tuyère",
+    "match": [
+      "tuyères",
+      "tuyère"
+    ],
+    "definition": "Conduit de sortie du réacteur, où les gaz s’accélèrent et créent la poussée. Sa section est souvent réglable."
+  },
+  {
+    "id": "nacelle",
+    "term": "Nacelle",
+    "match": [
+      "nacelles",
+      "nacelle"
+    ],
+    "definition": "Carénage profilé, sous ou sur l’aile, qui loge un moteur ou un équipement."
+  },
+  {
+    "id": "vectoring",
+    "term": "Poussée vectorielle",
+    "match": [
+      "poussée vectorielle"
+    ],
+    "definition": "Orientation du jet des réacteurs en vol. Elle aide à manœuvrer à très basse vitesse ou, tournée vers le bas, à décoller verticalement."
+  },
+  {
+    "id": "vtol",
+    "term": "Décollage vertical",
+    "match": [
+      "décollage vertical"
+    ],
+    "definition": "Décollage sans course au sol, par une poussée dirigée vers le bas. L’avion se passe de piste, au prix d’une charge et d’une autonomie réduites."
+  },
+  {
+    "id": "flybywire",
+    "term": "Commandes de vol électriques",
+    "match": [
+      "commandes de vol électriques",
+      "commande de vol électrique"
+    ],
+    "definition": "Le manche n’actionne plus de câbles : il envoie un signal à des calculateurs, qui commandent les gouvernes et gardent l’avion dans ses limites."
+  },
+  {
+    "id": "hotas",
+    "term": "HOTAS",
+    "match": [
+      "hotas"
+    ],
+    "definition": "« Hands On Throttle And Stick » : les commandes du combat sont regroupées sur la manette des gaz et le manche. Le pilote n’a pas à lâcher les commandes."
+  },
+  {
+    "id": "hmd",
+    "term": "Viseur de casque",
+    "match": [
+      "viseurs de casque",
+      "viseur de casque"
+    ],
+    "definition": "Dispositif qui affiche les informations de tir dans le champ de vision du pilote et permet de désigner une cible en la regardant."
+  },
+  {
+    "id": "avionics",
+    "term": "Avionique",
+    "match": [
+      "avionique"
+    ],
+    "definition": "Ensemble de l’électronique de bord : navigation, communications, radar, affichage, conduite de tir."
+  },
+  {
+    "id": "ejection",
+    "term": "Siège éjectable",
+    "match": [
+      "sièges éjectables",
+      "siège éjectable"
+    ],
+    "definition": "Siège propulsé hors de l’avion par une charge ou une fusée, puis freiné par un parachute, pour évacuer à grande vitesse."
+  },
+  {
+    "id": "stealth",
+    "term": "Furtivité",
+    "match": [
+      "furtivité",
+      "furtives",
+      "furtive",
+      "furtifs",
+      "furtif"
+    ],
+    "definition": "Formes et matériaux qui renvoient peu d’ondes vers le radar adverse. L’avion n’est pas invisible : il est détecté plus tard, et de plus près."
+  },
+  {
+    "id": "rcs",
+    "term": "Signature radar",
+    "match": [
+      "surface équivalente radar",
+      "signature radar"
+    ],
+    "definition": "Taille apparente d’un appareil pour un radar. Elle dépend de sa forme et de ses matériaux bien plus que de ses dimensions."
+  },
+  {
+    "id": "aesa",
+    "term": "Radar à antenne active (AESA)",
+    "match": [
+      "antenne active",
+      "aesa"
+    ],
+    "definition": "Radar dont l’antenne fixe réunit des centaines de petits émetteurs. Le faisceau se déplace sans mouvement mécanique et suit plusieurs cibles à la fois."
+  },
+  {
+    "id": "radome",
+    "term": "Radôme",
+    "match": [
+      "radômes",
+      "radôme"
+    ],
+    "definition": "Capot perméable aux ondes qui protège une antenne radar, souvent le nez de l’avion."
+  },
+  {
+    "id": "rotodome",
+    "term": "Radar de guet aérien",
+    "match": [
+      "awacs"
+    ],
+    "definition": "AWACS : avion porteur d’un grand radar, souvent dans un disque tournant, qui surveille le ciel à des centaines de kilomètres et guide les chasseurs."
+  },
+  {
+    "id": "infrared",
+    "term": "Infrarouge",
+    "match": [
+      "infrarouges",
+      "infrarouge"
+    ],
+    "definition": "Rayonnement émis par tout corps chaud. Il permet de voir de nuit et guide des missiles vers la chaleur des réacteurs."
+  },
+  {
+    "id": "ew",
+    "term": "Guerre électronique",
+    "match": [
+      "guerre électronique"
+    ],
+    "definition": "Écoute, brouillage et tromperie des radars et des communications adverses, et protection des siens."
+  },
+  {
+    "id": "jamming",
+    "term": "Brouillage",
+    "match": [
+      "brouillage",
+      "brouilleurs",
+      "brouilleur"
+    ],
+    "definition": "Émission d’ondes parasites pour aveugler un radar ou couper une liaison radio."
+  },
+  {
+    "id": "decoys",
+    "term": "Leurres",
+    "match": [
+      "leurres",
+      "leurre"
+    ],
+    "definition": "Objets largués ou lancés pour tromper radars et missiles : cartouches chaudes, paillettes métalliques, parfois un petit drone."
+  },
+  {
+    "id": "datalink",
+    "term": "Liaison de données",
+    "match": [
+      "liaisons de données",
+      "liaison de données"
+    ],
+    "definition": "Échange automatique d’informations entre avions, navires et sol. Chacun voit ce que les autres détectent."
+  },
+  {
+    "id": "fusion",
+    "term": "Fusion de capteurs",
+    "match": [
+      "fusion de capteurs",
+      "fusion des capteurs"
+    ],
+    "definition": "Un calculateur réunit radar, infrarouge et écoute électronique en une seule image, au lieu d’un écran par capteur."
+  },
+  {
+    "id": "inertial",
+    "term": "Navigation inertielle",
+    "match": [
+      "navigation inertielle",
+      "centrale inertielle"
+    ],
+    "definition": "Calcul de la position à partir des seules accélérations mesurées à bord, sans signal extérieur à recevoir ni à brouiller."
+  },
+  {
+    "id": "terrain",
+    "term": "Suivi de terrain",
+    "match": [
+      "suivi de terrain"
+    ],
+    "definition": "Vol automatique à très basse altitude, en épousant le relief grâce au radar, pour passer sous la détection adverse."
+  },
+  {
+    "id": "mad",
+    "term": "Détecteur d’anomalie magnétique",
+    "match": [
+      "détecteur d'anomalie magnétique",
+      "détecteur d'anomalies magnétiques"
+    ],
+    "definition": "Capteur, souvent logé dans une perche de queue, qui repère la perturbation du champ magnétique terrestre causée par un sous-marin."
+  },
+  {
+    "id": "refuel",
+    "term": "Ravitaillement en vol",
+    "match": [
+      "ravitaillement en vol",
+      "perche de ravitaillement"
+    ],
+    "definition": "Transfert de carburant d’un avion à un autre, par un tuyau souple et une perche ou par un tube rigide. L’autonomie n’a plus d’autre limite que l’équipage."
+  },
+  {
+    "id": "hardpoint",
+    "term": "Point d’emport",
+    "match": [
+      "points d'emport",
+      "point d'emport"
+    ],
+    "definition": "Fixation sous l’aile ou le fuselage qui reçoit une bombe, un missile, un réservoir ou un équipement."
+  },
+  {
+    "id": "droptank",
+    "term": "Réservoir largable",
+    "match": [
+      "réservoirs largables",
+      "réservoir largable",
+      "réservoirs supplémentaires"
+    ],
+    "definition": "Réservoir accroché sous l’avion pour allonger sa portée, et abandonné une fois vide ou au moment du combat."
+  },
+  {
+    "id": "bay",
+    "term": "Soute",
+    "match": [
+      "soute à bombes",
+      "soutes à bombes",
+      "soute à armement",
+      "soute interne",
+      "soutes internes"
+    ],
+    "definition": "Compartiment fermé du fuselage où voyagent bombes et missiles. Il évite la traînée et l’écho radar d’armes accrochées sous l’aile."
+  },
+  {
+    "id": "pod",
+    "term": "Pod",
+    "match": [
+      "pods",
+      "pod"
+    ],
+    "definition": "Conteneur profilé accroché sous l’avion, avec un équipement à l’intérieur : caméra, désignateur laser, brouilleur, canon."
+  },
+  {
+    "id": "cruise",
+    "term": "Missile de croisière",
+    "match": [
+      "missiles de croisière",
+      "missile de croisière"
+    ],
+    "definition": "Missile à réaction qui vole comme un avion, longtemps et bas, jusqu’à une cible fixée à l’avance."
+  },
+  {
+    "id": "cas",
+    "term": "Appui aérien rapproché",
+    "match": [
+      "appui aérien rapproché",
+      "appui rapproché"
+    ],
+    "definition": "Attaque de cibles au sol tout près des troupes amies, en liaison avec elles."
+  },
+  {
+    "id": "hook",
+    "term": "Crosse d’appontage",
+    "match": [
+      "crosses d'appontage",
+      "crosse d'appontage"
+    ],
+    "definition": "Crochet abaissé sous la queue pour saisir l’un des câbles tendus en travers du pont d’un porte-avions."
+  },
+  {
+    "id": "catapult",
+    "term": "Catapulte",
+    "match": [
+      "catapultes",
+      "catapulte",
+      "catapultage"
+    ],
+    "definition": "Rail à vapeur ou électromagnétique qui lance l’avion depuis le pont d’un porte-avions en quelques secondes."
+  },
+  {
+    "id": "soundbarrier",
+    "term": "Mur du son",
+    "match": [
+      "mur du son"
+    ],
+    "definition": "Hausse brutale de la traînée à l’approche de la vitesse du son. On l’a crue infranchissable jusqu’au vol du Bell X-1, en 1947."
+  },
+  {
+    "id": "mach",
+    "term": "Mach",
+    "match": [
+      "mach"
+    ],
+    "definition": "Rapport entre la vitesse de l’avion et celle du son. Mach 1 vaut environ 1 225 km/h au niveau de la mer et 1 060 km/h en altitude, où l’air est plus froid."
+  },
+  {
+    "id": "transonic",
+    "term": "Transsonique",
+    "match": [
+      "transsoniques",
+      "transsonique"
+    ],
+    "definition": "Autour de la vitesse du son, entre Mach 0,8 et 1,2 environ : une partie de l’air dépasse déjà la vitesse du son le long de l’avion, l’autre non."
+  },
+  {
+    "id": "gload",
+    "term": "Facteur de charge",
+    "match": [
+      "facteurs de charge",
+      "facteur de charge"
+    ],
+    "definition": "Poids apparent en manœuvre, compté en « g ». À 9 g, un pilote de 80 kg en pèse 720."
+  },
+  {
+    "id": "radius",
+    "term": "Rayon d’action",
+    "match": [
+      "rayon d'action"
+    ],
+    "definition": "Distance à laquelle l’avion peut remplir sa mission et revenir. C’est bien moins que la moitié de la distance franchissable, à cause de la charge et du combat."
+  },
+  {
+    "id": "composite",
+    "term": "Matériaux composites",
+    "match": [
+      "matériaux composites",
+      "composites",
+      "composite"
+    ],
+    "definition": "Fibres de carbone, de verre ou de kevlar prises dans une résine : plus légères que l’aluminium à résistance égale."
+  },
+  {
+    "id": "demonstrator",
+    "term": "Démonstrateur",
+    "match": [
+      "démonstrateurs",
+      "démonstrateur"
+    ],
+    "definition": "Appareil construit pour prouver qu’une technique fonctionne, sans intention de le produire tel quel."
+  }
+]

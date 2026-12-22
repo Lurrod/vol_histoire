@@ -52,6 +52,16 @@
    * transformait une fiche valide en page introuvable (SEO-005). */
   const NOT_FOUND_STATUSES = [400, 404];
 
+  /* Résout quand la langue est chargée, ou après `timeoutMs` : rendue avant,
+   * la fiche afficherait les clés de traduction. */
+  function whenLanguageReady(timeoutMs = 3000) {
+    if (!window.i18n || window.i18n.isLoaded !== false) return Promise.resolve();
+    return new Promise((resolve) => {
+      const timer = setTimeout(resolve, timeoutMs);
+      window.addEventListener('i18nReady', () => { clearTimeout(timer); resolve(); }, { once: true });
+    });
+  }
+
   async function loadAircraftDetails(state) {
     clearLoadError();
     mountDetailsSkeletons();
@@ -69,6 +79,7 @@
     try {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       state.aircraftData = await response.json();
+      await whenLanguageReady();
       VH.details.render.renderAircraftDetails(state);
       // « Dernière fiche consultée » des réglages (shared/last-viewed.js).
       if (VH.lastViewed) VH.lastViewed.save(state.aircraftData);
@@ -219,14 +230,17 @@
     if (!metaDesc) { metaDesc = document.createElement('meta'); metaDesc.setAttribute('name', 'description'); document.head.appendChild(metaDesc); }
     metaDesc.content = desc;
 
-    // Open Graph + Twitter
-    const ogProps = { 'og:title': fullTitle, 'og:description': desc, 'og:url': pageUrl, 'og:image': imageUrl };
+    // Open Graph + Twitter. L'image de partage composée par le serveur
+    // (/partage/…) est gardée ; sans elle, la photo de l'appareil.
+    const served = document.querySelector('meta[property="og:image"]');
+    const shareUrl = served && /\/partage\//.test(served.content) ? served.content : imageUrl;
+    const ogProps = { 'og:title': fullTitle, 'og:description': desc, 'og:url': pageUrl, 'og:image': shareUrl };
     Object.entries(ogProps).forEach(([prop, val]) => {
       let el = document.querySelector(`meta[property="${prop}"]`);
       if (!el) { el = document.createElement('meta'); el.setAttribute('property', prop); document.head.appendChild(el); }
       el.content = val;
     });
-    const twitterProps = { 'twitter:title': fullTitle, 'twitter:description': desc, 'twitter:image': imageUrl };
+    const twitterProps = { 'twitter:title': fullTitle, 'twitter:description': desc, 'twitter:image': shareUrl };
     Object.entries(twitterProps).forEach(([n, val]) => {
       let el = document.querySelector(`meta[name="${n}"]`);
       if (!el) { el = document.createElement('meta'); el.setAttribute('name', n); document.head.appendChild(el); }

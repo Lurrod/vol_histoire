@@ -56,10 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'nEUROn'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)')),
 ((SELECT id FROM airplanes WHERE name = 'nEUROn'), (SELECT id FROM tech WHERE name = 'Matériaux composites'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'nEUROn'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'nEUROn'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

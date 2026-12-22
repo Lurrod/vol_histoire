@@ -1,0 +1,26 @@
+{
+  "code": "EMB",
+  "founded": 1969,
+  "ended": null,
+  "place": {
+    "fr": "São José dos Campos, Brésil",
+    "en": "São José dos Campos, Brazil"
+  },
+  "fate": {
+    "fr": "Toujours en activité, société cotée, privatisée en 1994 ; l'État brésilien garde un droit de veto.",
+    "en": "Still active, a listed company privatised in 1994; the Brazilian state keeps a veto right."
+  },
+  "history": {
+    "fr": "Embraer est créée le 19 août 1969 par le gouvernement militaire brésilien, qui veut réduire sa dépendance envers les fournisseurs étrangers. Son premier président est Ozires Silva. L'entreprise s'installe à São José dos Campos, où se trouve déjà l'institut national de technologie aéronautique. Elle doit d'abord produire un avion qui la précède : l'Embraer EMB-110 Bandeirante, dessiné par le Français Max Holste, a volé dès octobre 1968.\n\nLa fabrication sous licence d'un avion à réaction italien d'Aermacchi, l'Embraer EMB-326 Xavante, l'initie aux avions militaires. L'Embraer EMB-312 Tucano, avion d'entraînement à turbopropulseur qui vole en 1980, est l'un de ses premiers succès à l'étranger : 637 exemplaires sont construits, dont 160 au Royaume-Uni par Short. Avec les Italiens Aeritalia et Aermacchi, elle participe aussi à l'avion d'attaque AMX.\n\nProche de la faillite, Embraer est privatisée en décembre 1994. Elle se développe ensuite grâce aux avions de ligne régionaux et aux jets d'affaires, sans quitter le domaine militaire. L'Embraer EMB-314 Super Tucano reprend la formule du Tucano pour l'attaque légère. L'Embraer KC-390 Millennium, avion de transport biréacteur qui vole en 2015, est commandé par plusieurs pays européens, dont le Portugal et les Pays-Bas. En 2020, Boeing renonce au rachat de sa branche d'avions de ligne.",
+    "en": "Embraer was created on 19 August 1969 by Brazil's military government, which wanted to depend less on foreign suppliers. Its first president was Ozires Silva. The company settled in São José dos Campos, already home to the national institute of aeronautical technology. Its first task was to produce an aircraft older than itself: the Embraer EMB-110 Bandeirante, designed by the Frenchman Max Holste, had flown in October 1968.\n\nLicensed production of an Italian jet from Aermacchi, the Embraer EMB-326 Xavante, introduced it to military aircraft. The Embraer EMB-312 Tucano, a turboprop trainer that flew in 1980, was one of its first successes abroad: 637 were built, 160 of them in the United Kingdom by Short. It also took part in the AMX attack aircraft with the Italian firms Aeritalia and Aermacchi.\n\nClose to bankruptcy, Embraer was privatised in December 1994. It then grew through regional airliners and business jets, without leaving the military field. The Embraer EMB-314 Super Tucano adapted the Tucano formula to light attack. The Embraer KC-390 Millennium, a twin-jet transport that flew in 2015, has been ordered by several European countries, including Portugal and the Netherlands. In 2020 Boeing dropped its plan to buy the airliner business."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Embraer",
+    "https://revistapesquisa.fapesp.br/wp-content/revista_embeds/embraer_en/index.html",
+    "https://en.wikipedia.org/wiki/Embraer_EMB_110_Bandeirante",
+    "https://en.wikipedia.org/wiki/Embraer_EMB_312_Tucano",
+    "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+    "https://en.wikipedia.org/wiki/AMX_International_AMX"
+  ],
+  "note": "Bandeirante : premier vol en octobre 1968 (Wikipédia, catalogue), la revue Pesquisa FAPESP le place en 1972, sans doute pour la version de série. Super Tucano : 1999 dans le catalogue, prototypes dès 1991-1993 selon Wikipédia ; date non citée. Site historique d'Embraer inaccessible pendant la recherche (erreur 403)."
+}

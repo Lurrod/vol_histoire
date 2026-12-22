@@ -52,15 +52,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-15'), (SELECT id FROM tech WHERE name = 'Système navalisé')),
 ((SELECT id FROM airplanes WHERE name = 'Shenyang J-15'), (SELECT id FROM tech WHERE name = 'Système de fusion de capteurs'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-15'), (SELECT id FROM armement WHERE name = 'GSh-30-1')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-15'), (SELECT id FROM armement WHERE name = 'PL-8')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-15'), (SELECT id FROM armement WHERE name = 'PL-12')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-15'), (SELECT id FROM armement WHERE name = 'R-73')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-15'), (SELECT id FROM armement WHERE name = 'YJ-83')),
-((SELECT id FROM airplanes WHERE name = 'Shenyang J-15'), (SELECT id FROM armement WHERE name = 'LS-6'));
-
 -- Insertion des guerres
 -- Le J-15 n'a pas été engagé dans des conflits majeurs à ce jour, donc pas d'entrée dans airplane_wars
 

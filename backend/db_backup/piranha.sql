@@ -49,10 +49,6 @@ INSERT INTO airplanes (
     'Cancelled'
 );
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'American Electric Piranha'), (SELECT id FROM armement WHERE name = 'Zuni 127 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'American Electric Piranha'), (SELECT id FROM missions WHERE name = 'Essais en vol'));

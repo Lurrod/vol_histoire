@@ -1,0 +1,1573 @@
+[
+ {
+  "name": "1000 lb GP",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 454,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe non guidée de 1 000 livres (454 kg)",
+   "en": "1,000 lb (454 kg) unguided general-purpose bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "2000 lb GP",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 907,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe non guidée de 2 000 livres (907 kg)",
+   "en": "2,000 lb (907 kg) unguided general-purpose bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "500 lb GP",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 227,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe non guidée de 500 livres (227 kg)",
+   "en": "500 lb (227 kg) unguided general-purpose bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "BAP 100",
+  "name_en": null,
+  "country": "FRA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Arme française anti-piste larguée à basse altitude",
+   "en": "French anti-runway weapon for low-level delivery"
+  },
+  "history": {
+   "fr": "La BAP 100, pour bombe anti-piste de 100 mm, est une arme française conçue au milieu des années 1970 pour rendre une piste d'aérodrome inutilisable en un seul passage. Elle est entrée en service dans l'armée de l'air au début des années 1980. Les engins sont freinés par parachute puis accélérés par leur propre propulsion vers le sol, ce qui leur donne la vitesse nécessaire pour pénétrer le revêtement.\n\nQuarante d'entre eux ont été employés par l'armée de l'air française lors du raid sur la base de Ouadi Doum en 1986.",
+   "en": "The BAP 100, for 100 mm anti-runway bomb, is a French weapon designed in the mid-1970s to put an airfield runway out of use in a single pass. It entered service with the French Air Force in the early 1980s. The projectiles are braked by parachute and then driven into the ground by their own propulsion, which gives them the speed needed to penetrate the surface.\n\nForty of them were used by the French Air Force in the 1986 raid on the Ouadi Doum air base."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/BAP_100"
+  ],
+  "note": "La source la décrit comme une « cluster bomb » de dix-huit sous-munitions, puis parle de quarante « munitions » à Ouadi Doum : formulation ambiguë."
+ },
+ {
+  "name": "BE-100",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe d'aviation emportée par des avions d'attaque roumains",
+   "en": "Aircraft bomb carried by Romanian attack aircraft"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source descriptive trouvée (seule une liste d'emports de l'IAR-93) : pas de texte, pays non renseigné."
+ },
+ {
+  "name": "BE-50",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 50,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse de 50 kg employée par les avions roumains",
+   "en": "50 kg unguided bomb used by Romanian aircraft"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Seules des mentions d'emport (IAR-93, IAR-99) trouvées : pas de page."
+ },
+ {
+  "name": "BINC-300",
+  "name_en": null,
+  "country": "BRA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 209,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe incendiaire brésilienne au napalm, classe 200 kg",
+   "en": "Brazilian napalm incendiary bomb, 200 kg class"
+  },
+  "history": {
+   "fr": "La BINC-300 est une bombe incendiaire brésilienne au napalm. Elle est destinée à des objectifs qui prennent facilement feu : dépôts de munitions ou de carburant, parcs de véhicules, avions au sol et raffineries.\n\nSon corps est un réservoir en acier hermétiquement fermé, renforcé là où il subit les efforts du vol sous un avion. Elle mesure un peu moins de trois mètres de long pour 40 centimètres de diamètre et pèse environ 209 kg.",
+   "en": "The BINC-300 is a Brazilian incendiary bomb filled with napalm. It is intended for targets that catch fire easily: ammunition or fuel depots, vehicle parks, aircraft on the ground and refineries.\n\nIts body is a hermetically sealed steel tank, reinforced where it has to withstand the loads of flight under an aircraft. It is just under three metres long, 40 centimetres in diameter and weighs about 209 kg."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/BINC-300"
+  ],
+  "note": ""
+ },
+ {
+  "name": "BL755",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Hunting Engineering",
+  "service_year": 1973,
+  "mass_kg": 264,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe britannique à sous-munitions antichars",
+   "en": "British anti-armour cluster bomb"
+  },
+  "history": {
+   "fr": "La BL755 est une bombe à sous-munitions destinée à attaquer les colonnes blindées soviétiques. Son corps contient 147 petites charges antichars, dispersées après le largage. Elle permettait à l'avion de survoler l'objectif à très basse altitude, sans remonter face aux canons antiaériens.\n\nEn service dans la RAF en 1973, elle a connu le feu aux Malouines, où ses parachutes s'ouvraient souvent trop tard, puis dans le Golfe avec une version larguée de plus haut. Le Royaume-Uni l'a retirée dans le cadre des négociations sur l'interdiction des armes à sous-munitions.",
+   "en": "The BL755 is a cluster bomb meant to attack Soviet armoured columns. Its body holds 147 small anti-tank charges, scattered after release. It let the aircraft fly over the target at very low level without climbing into the sights of anti-aircraft guns.\n\nIn RAF service from 1973, it saw combat in the Falklands, where its parachutes often opened too late, and then in the Gulf with a version released from higher up. Britain withdrew it in connection with the negotiations to ban cluster munitions."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/BL755"
+  ],
+  "note": "Infobox : usages Yémen, Croatie, Bosnie non détaillés."
+ },
+ {
+  "name": "BLG-252",
+  "name_en": null,
+  "country": "BRA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions brésilienne contenant 248 sous-munitions",
+   "en": "Brazilian cluster bomb holding 248 submunitions"
+  },
+  "history": {
+   "fr": "La BLG-252 est une bombe à sous-munitions de conception brésilienne, qui en contient 248. Leur effet s'apparente en partie à celui d'une munition antichar et en partie à celui d'une mine. Après le largage, l'enveloppe s'ouvre sous la commande de fusées à retardement mécanique. La rotation prise par la bombe pendant sa chute disperse alors les sous-munitions et détermine l'étendue de la zone couverte. Les informations publiques sur cette arme restent très limitées.",
+   "en": "The BLG-252 is a Brazilian-designed cluster bomb holding 248 submunitions. Their effect is partly that of an anti-tank munition and partly that of a mine. After release, the casing opens under the control of mechanical time fuzes. The spin acquired by the bomb as it falls then scatters the submunitions and determines the size of the area covered. Public information about this weapon remains very limited."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/BLG-252"
+  ],
+  "note": ""
+ },
+ {
+  "name": "BLU-109",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1985,
+  "mass_kg": 907,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe de pénétration de 900 kg contre les abris bétonnés",
+   "en": "900 kg penetration bomb used against concrete shelters"
+  },
+  "history": {
+   "fr": "La BLU-109 est une bombe conçue pour traverser le béton des abris et d'autres ouvrages durcis avant d'exploser. Elle doit cette capacité à une enveloppe d'acier épaisse et à une fusée à retard placée à l'arrière. Elle est entrée en service en 1985.\n\nEmployée lisse ou équipée d'un guidage, elle sert de charge militaire à plusieurs armes, dont les bombes guidées par laser Paveway, les JDAM guidées par satellite et la GBU-15. Elle a été utilisée en Afghanistan et en Irak, et par Israël, notamment à Beyrouth en 2024.",
+   "en": "The BLU-109 is a bomb designed to pass through the concrete of shelters and other hardened structures before exploding. It owes this to a thick steel casing and a delayed-action fuze in the tail. It entered service in 1985.\n\nUsed unguided or fitted with a guidance kit, it serves as the warhead of several weapons, including Paveway laser-guided bombs, satellite-guided JDAMs and the GBU-15. It has been used in Afghanistan and Iraq, and by Israel, notably in Beirut in 2024."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/BLU-109_bomb"
+  ],
+  "note": "Masse : 2 000 lb."
+ },
+ {
+  "name": "BLU-82",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1970,
+  "mass_kg": 6804,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Très grosse bombe américaine larguée depuis un avion-cargo",
+   "en": "Very large American bomb dropped from a cargo aircraft"
+  },
+  "history": {
+   "fr": "Surnommée « Daisy Cutter » au Vietnam, la BLU-82 devait d'abord ouvrir d'un seul coup dans la jungle des zones d'atterrissage pour hélicoptères. D'environ 6,8 tonnes, elle est larguée par un avion de transport C-130 et explose juste au-dessus du sol, ce qui évite de creuser un cratère.\n\nUtilisée à partir de 1970, elle a servi pendant la guerre du Golfe en 1991, puis en Afghanistan en 2001, autant pour son effet psychologique que pour ses dégâts. Sur 225 exemplaires construits, le dernier a été largué en 2008. La GBU-43/B lui a succédé.",
+   "en": "Nicknamed \"Daisy Cutter\" in Vietnam, the BLU-82 was first meant to blast helicopter landing zones out of the jungle in one go. Weighing about 6.8 tonnes, it was dropped from a C-130 transport and exploded just above the ground, which avoided digging a crater.\n\nFirst used in 1970, it saw action in the 1991 Gulf War and in Afghanistan in 2001, as much for its psychological effect as for the damage it caused. Of the 225 built, the last was dropped in 2008. The GBU-43/B succeeded it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/BLU-82"
+  ],
+  "note": ""
+ },
+ {
+  "name": "BRAB-6000",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe perforante soviétique de la série BrAB",
+   "en": "Soviet armour-piercing bomb of the BrAB series"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source trouvée sur ce modèle précis ; seule la signification de la série BrAB est attestée."
+ },
+ {
+  "name": "BetAB-500",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 473,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe perforante russe contre le béton et les pistes, classe 500 kg",
+   "en": "Russian concrete-piercing bomb for hardened targets and runways, 500 kg class"
+  },
+  "history": {
+   "fr": "La BetAB-500 est une bombe perforante d'origine soviétique, faite pour traverser le béton. Elle vise les ouvrages en béton armé et surtout les pistes d'aérodrome. La version produite par le fabricant bulgare Dunarit pèse 473 kg sans sa fusée.\n\nUne variante, la BetAB-500ShP, de 380 kg, est freinée par un parachute puis accélérée par un moteur-fusée. Elle peut ainsi être larguée à basse altitude contre des pistes, tout en acquérant la vitesse nécessaire à la pénétration.",
+   "en": "The BetAB-500 is a penetration bomb of Soviet origin, made to go through concrete. It is aimed at reinforced concrete structures and above all at airfield runways. The version produced by the Bulgarian maker Dunarit weighs 473 kg without its fuze.\n\nOne variant, the 380 kg BetAB-500ShP, is slowed by a parachute and then accelerated by a rocket motor. It can thus be dropped from low altitude against runways while still gaining the speed it needs to penetrate."
+  },
+  "sources": [
+   "https://www.dunarit.com/products/betab-500-concrete-piercing-bomb/?lang=en",
+   "https://metis.fenixinsight.com/munition/bomb/betab-500",
+   "https://www.weaponsystems.net/system/1343-BetAB-500ShP"
+  ],
+  "note": "Masse 473 à 477 kg selon les sources ; ShP donnée à 380 kg par une source peu fiable."
+ },
+ {
+  "name": "Bombe FIST 75 mm",
+  "name_en": "75 mm FIST bomb",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe de 75 mm emportée par le drone Punisher",
+   "en": "Small 75 mm bomb carried by the Punisher drone"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source trouvée."
+ },
+ {
+  "name": "Bombe incendiaire m/51",
+  "name_en": "m/51 incendiary bomb",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 200,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe incendiaire de 200 kg emportée par le Saab 29 Tunnan",
+   "en": "200 kg incendiary bomb carried by the Saab 29 Tunnan"
+  },
+  "history": null,
+  "sources": [
+   "https://www.globalmilitary.net/aircrafts/j29-tunnan"
+  ],
+  "note": "Une seule source faible (globalmilitary.net) nomme la m/51 ; pas de texte."
+ },
+ {
+  "name": "Bombe lisse 250 kg",
+  "name_en": "250 kg unguided bomb",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 250,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe non guidée de 250 kg",
+   "en": "250 kg unguided bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Bombe lisse 400 kg",
+  "name_en": "400 kg unguided bomb",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 400,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe non guidée de 400 kg",
+   "en": "400 kg unguided bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Bombe lisse 50 kg",
+  "name_en": "50 kg unguided bomb",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 50,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe non guidée de 50 kg",
+   "en": "50 kg unguided bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Bombe lisse 500 kg",
+  "name_en": "500 kg unguided bomb",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 500,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe non guidée de 500 kg",
+   "en": "500 kg unguided bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Bombes au napalm",
+  "name_en": "Napalm bombs",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bidons incendiaires au napalm",
+   "en": "Napalm incendiary canisters"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "CBU-105",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Textron",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "CBU-97 équipée d'un kit de guidage corrigeant l'effet du vent",
+   "en": "CBU-97 fitted with a wind-correcting guidance tail kit"
+  },
+  "history": {
+   "fr": "La CBU-105 est la version guidée de la CBU-97 de Textron : le kit de queue WCMD y corrige la dérive due au vent. La bombe libère dix sous-munitions freinées par parachute, qui projettent au total quarante têtes à capteurs. Celles-ci balaient le sol en infrarouge et au laser, et ne frappent que si elles reconnaissent un véhicule. À défaut, elles s'autodétruisent, afin de limiter les engins non explosés. Ces armes ont connu le feu pour la première fois en Irak en 2003. Leur emploi saoudien au Yémen a été critiqué par Human Rights Watch en 2015.",
+   "en": "The CBU-105 is the guided version of Textron's CBU-97: the WCMD tail kit corrects for wind drift. The bomb releases ten parachute-retarded submunitions, which between them throw out forty sensor-fused projectiles. These scan the ground with infrared and laser sensors and fire only when they recognise a vehicle. Otherwise they self-destruct, to limit unexploded ordnance. Sensor-fused weapons were first used in combat in Iraq in 2003. Saudi use of the CBU-105 in Yemen was criticised by Human Rights Watch in 2015."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CBU-97_Sensor_Fuzed_Weapon"
+  ],
+  "note": "En service depuis le début des années 2010 selon l'infobox : année laissée null."
+ },
+ {
+  "name": "CBU-107",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 2003,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée non explosive qui disperse des barres métalliques pénétrantes",
+   "en": "Guided non-explosive bomb that scatters metal penetrator rods"
+  },
+  "history": {
+   "fr": "La CBU-107 Passive Attack Weapon est une bombe guidée américaine sans explosif. Elle disperse au-dessus de l'objectif des milliers de tiges d'acier et de tungstène, qui agissent par la seule énergie de leur chute. Le but est de neutraliser une cible, comme un réservoir de carburant ou des antennes, là où une explosion serait indésirable.\n\nDéveloppée en urgence en 98 jours, elle a été employée pour la première fois le 28 mars 2003 à Bagdad, contre deux réseaux d'antennes du ministère irakien de l'Information, détruits avec peu de dégâts au bâtiment et à son voisinage.",
+   "en": "The CBU-107 Passive Attack Weapon is an American guided bomb with no explosive. It scatters thousands of steel and tungsten rods over the target, which act through the energy of their fall alone. The aim is to disable targets such as fuel tanks or antennas where an explosion would be undesirable.\n\nDeveloped urgently in 98 days, it was first used on 28 March 2003 in Baghdad against two antenna arrays on the Iraqi Ministry of Information, which were destroyed with little damage to the building and its surroundings."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CBU-107_Passive_Attack_Weapon"
+  ],
+  "note": ""
+ },
+ {
+  "name": "CBU-12",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions fumigènes américaine",
+   "en": "American smoke cluster bomb"
+  },
+  "history": {
+   "fr": "La CBU-12 est une bombe à sous-munitions américaine de type fumigène, voisine des CBU-11 et CBU-13. Elle n'emporte pas de charges à fragmentation ou antichars, mais de petites bombes fumigènes BLU-17 au phosphore blanc, pesant environ 500 grammes chacune.\n\nDans la version CBU-12/A, le conteneur SUU-7 renferme 261 de ces sous-munitions, qui sont dispersées depuis l'avion au-dessus de la zone visée.",
+   "en": "The CBU-12 is an American cluster bomb of the smoke type, related to the CBU-11 and CBU-13. It does not carry fragmentation or anti-tank charges, but small BLU-17 white phosphorus smoke bomblets, each weighing about 500 grams.\n\nIn the CBU-12/A version, the SUU-7 dispenser holds 261 of these bomblets, which are scattered from the aircraft over the target area."
+  },
+  "sources": [
+   "https://designation-systems.net/usmilav/asetds/u-c.html",
+   "https://www.designation-systems.net/usmilav/asetds/u-b.html"
+  ],
+  "note": "Nombre de BLU-17 : 261 (designation-systems) contre 213 (GlobalSecurity)."
+ },
+ {
+  "name": "CBU-22",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 113,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions fumigènes américaine de 250 livres",
+   "en": "American 250 lb class smoke cluster bomb"
+  },
+  "history": {
+   "fr": "La CBU-22 est une bombe à sous-munitions fumigène américaine de la classe des 250 livres, soit environ 113 kg. Son conteneur SUU-14 renferme 72 petites bombes fumigènes BLU-17, libérées au-dessus de la zone visée.\n\nElle appartient à la même famille d'armes que la CBU-12, qui emploie les mêmes sous-munitions dans un conteneur différent et en plus grand nombre.",
+   "en": "The CBU-22 is an American smoke cluster bomb in the 250 lb class, about 113 kg. Its SUU-14 dispenser holds 72 small BLU-17 smoke bomblets, which are released over the target area.\n\nIt belongs to the same family of stores as the CBU-12, which uses the same bomblets in a different dispenser and in greater numbers."
+  },
+  "sources": [
+   "https://designation-systems.net/usmilav/asetds/u-c.html"
+  ],
+  "note": "Masse = classe nominale 250 lb."
+ },
+ {
+  "name": "CBU-24",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions américaine contre le personnel",
+   "en": "American anti-personnel cluster bomb"
+  },
+  "history": {
+   "fr": "La CBU-24 est une bombe à sous-munitions américaine : un conteneur SUU-30 qui s'ouvre en vol après le largage et disperse 665 petites charges à fragmentation, de la taille d'une balle de tennis, sur une large surface. Elle vise d'abord le personnel, mais peut aussi endommager des véhicules légers et des bâtiments.\n\nSelon le type de sous-munition, l'explosion intervient à l'impact, en l'air ou après un délai. Ce retard sert à interdire la zone pendant un certain temps et à gêner le déblaiement et les secours, ce qui fait durer le danger bien après l'attaque.",
+   "en": "The CBU-24 is an American cluster bomb: a SUU-30 dispenser that opens in flight after release and scatters 665 fragmentation bomblets, each about the size of a tennis ball, over a wide area. It is meant mainly for use against personnel but can also damage soft vehicles and structures.\n\nDepending on the type of bomblet, detonation occurs on impact, in the air or after a delay. The delay is intended to deny the area to the enemy for a time and to hamper clearance and casualty recovery, so the danger lasts well after the attack."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CBU-24"
+  ],
+  "note": ""
+ },
+ {
+  "name": "CBU-52",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions américaine à fragmentation",
+   "en": "American fragmentation cluster bomb"
+  },
+  "history": {
+   "fr": "La CBU-52 est une bombe à sous-munitions américaine. Son conteneur, le SUU-30, emporte 217 petites bombes BLU-61 d'environ 1,2 kg chacune, à effets de fragmentation et incendiaires, destinées à attaquer du matériel. La dispersion de ces projectiles permet de couvrir une surface plutôt qu'un point précis.\n\nLe même conteneur sert aux CBU-58 et CBU-71, qui emportent chacune 650 sous-munitions plus petites, de la famille BLU-63 et BLU-86.",
+   "en": "The CBU-52 is an American cluster bomb. Its dispenser, the SUU-30, holds 217 small BLU-61 bomblets weighing about 1.2 kg each, with fragmentation and incendiary effects, intended for use against materiel. Spreading these projectiles covers an area instead of a single point.\n\nThe same dispenser is used by the CBU-58 and CBU-71, which each carry 650 smaller bomblets of the BLU-63 and BLU-86 family."
+  },
+  "sources": [
+   "https://designation-systems.net/usmilav/asetds/u-b.html"
+  ],
+  "note": ""
+ },
+ {
+  "name": "CBU-58",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions américaine à fragmentation",
+   "en": "American fragmentation cluster bomb"
+  },
+  "history": {
+   "fr": "La CBU-58 est une bombe à sous-munitions américaine en chute libre. Son conteneur SUU-30 s'ouvre en vol et disperse environ 650 petites bombes à fragmentation BLU-63, d'un peu moins de 500 grammes chacune, sur une large surface.\n\nElle a été exportée : selon des registres américains cités par les observateurs des armes à sous-munitions, environ 1 000 exemplaires ont été transférés à l'Arabie saoudite entre 1970 et 1995.",
+   "en": "The CBU-58 is an American free-fall cluster bomb. Its SUU-30 dispenser opens in flight and scatters about 650 small BLU-63 fragmentation bomblets, each weighing a little under 500 grams, over a wide area.\n\nIt was exported: according to US records cited by cluster munition monitors, about 1,000 were transferred to Saudi Arabia between 1970 and 1995."
+  },
+  "sources": [
+   "https://archives2.the-monitor.org/en-gb/reports/2022/saudi-arabia/cluster-munition-ban-policy.aspx",
+   "https://www.designation-systems.net/usmilav/asetds/u-b.html",
+   "https://www.militaryperiscope.com/weapons/munitions/bombs/cbu-58b-cluster-bomb/overview/"
+  ],
+  "note": ""
+ },
+ {
+  "name": "CBU-59 APAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions antipersonnel et antimatériel",
+   "en": "Anti-personnel and anti-materiel cluster bomb"
+  },
+  "history": {
+   "fr": "La CBU-59 APAM est une bombe à sous-munitions américaine développée pour succéder à la Rockeye. Elle reprend le conteneur de cette dernière, mais emporte 717 petites bombes BLU-77, bien plus nombreuses.\n\nSon sigle anglais signifie antipersonnel et antimatériel : chaque sous-munition associe des effets perforants, à fragmentation et incendiaires, afin de traiter avec une même arme des cibles de natures différentes.",
+   "en": "The CBU-59 APAM is an American cluster bomb developed to succeed the Rockeye. It reuses the Rockeye dispenser but carries 717 BLU-77 bomblets, a far larger number of smaller charges.\n\nIts initials stand for anti-personnel and anti-materiel: each bomblet combines armour-piercing, fragmentation and incendiary effects, so that a single weapon can deal with targets of different kinds."
+  },
+  "sources": [
+   "https://www.militaryperiscope.com/weapons/munitions/bombs/cbu-59b-apam-cluster-bomb/overview/"
+  ],
+  "note": "Sources secondaires (base payante et forum)."
+ },
+ {
+  "name": "CBU-68/B",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Conteneur américain de sous-munitions",
+   "en": "American cluster munition dispenser"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Une seule source, trop brève pour une page."
+ },
+ {
+  "name": "CBU-71",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions à fragmentation à effet retardé",
+   "en": "Fragmentation cluster bomb with delayed-action bomblets"
+  },
+  "history": {
+   "fr": "La CBU-71 est une bombe à sous-munitions américaine qui répand environ 650 petites bombes à partir d'un conteneur ouvert en vol. Ses sous-munitions, extérieurement identiques à celles de la CBU-58, s'en distinguent par une mise à feu retardée : elles n'éclatent pas toutes à l'impact.\n\nL'arme a été exportée, notamment vers l'Arabie saoudite, qui en a reçu environ 350 entre 1970 et 1995.",
+   "en": "The CBU-71 is an American cluster bomb that scatters about 650 bomblets from a dispenser that opens in flight. Its bomblets look identical to those of the CBU-58 but differ in having a delayed action: they do not all detonate on impact.\n\nThe weapon was exported, notably to Saudi Arabia, which received about 350 between 1970 and 1995."
+  },
+  "sources": [
+   "https://www.designation-systems.net/usmilav/asetds/u-b.html",
+   "https://archives2.the-monitor.org/en-gb/reports/2022/saudi-arabia/cluster-munition-ban-policy.aspx"
+  ],
+  "note": "Type de sous-munition : BLU-86 (GlobalSecurity) contre variantes BLU-63 (autre source)."
+ },
+ {
+  "name": "CBU-72",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 250,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions américaine à effet de souffle aérien",
+   "en": "American fuel-air explosive cluster bomb"
+  },
+  "history": {
+   "fr": "La CBU-72 est une bombe américaine dite à effet combustible-air, d'environ 250 kg. Elle libère trois sous-munitions qui répandent chacune un nuage de carburant au-dessus du sol avant de l'enflammer. L'onde de choc, très étendue, visait les champs de mines, les soldats dans leurs trous, les abris et les avions au parking.\n\nEmployée au Viêt Nam avec la génération précédente d'armes de ce type, elle est larguée à 254 exemplaires pendant l'opération Tempête du désert, surtout par les A-6E des Marines, avec un effet jugé avant tout psychologique. Elle est retirée en 1996.",
+   "en": "The CBU-72 is an American fuel-air explosive bomb of about 250 kg. It releases three submunitions, each spreading a cloud of fuel over the ground before igniting it. The wide blast wave was meant for minefields, troops in foxholes, bunkers and parked aircraft.\n\nWeapons of this first generation were used in Vietnam. During Operation Desert Storm, 254 CBU-72s were dropped, mostly by US Marine Corps A-6Es, with an effect judged chiefly psychological. The type was withdrawn by 1996."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CBU-72"
+  ],
+  "note": ""
+ },
+ {
+  "name": "CBU-87",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Honeywell",
+  "service_year": 1986,
+  "mass_kg": 430,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions à effets combinés de l'US Air Force",
+   "en": "US Air Force combined-effects cluster bomb"
+  },
+  "history": {
+   "fr": "Introduite en 1986 pour remplacer les bombes à sous-munitions de l'époque du Vietnam, la CBU-87 est un conteneur qui disperse 202 petites bombes BLU-97 destinées à frapper blindés, véhicules et personnel. La zone couverte dépend de l'altitude d'ouverture et de la rotation du conteneur. Un empennage de correction du vent donne la version guidée CBU-103.\n\nLes États-Unis en larguèrent plus de 10 000 pendant la guerre du Golfe. Une partie des sous-munitions n'explose pas à l'impact, ce qui menace durablement les civils ; en 1999, à Niš, une frappe fit de nombreuses victimes civiles.",
+   "en": "Introduced in 1986 to replace Vietnam-era cluster bombs, the CBU-87 is a canister that scatters 202 small BLU-97 bombs intended to hit armour, vehicles and personnel. The area covered depends on the opening altitude and the spin of the canister. A wind-correcting tail kit turns it into the guided CBU-103.\n\nThe United States dropped more than 10,000 during the Gulf War. Some submunitions fail to explode on impact, leaving a lasting danger to civilians; in 1999 a strike on Niš caused many civilian deaths."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CBU-87_Combined_Effects_Munition"
+  ],
+  "note": "Concepteur : Aerojet General/Honeywell."
+ },
+ {
+  "name": "CBU-89",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe dispersant des mines antichars et antipersonnel",
+   "en": "Bomb that scatters anti-tank and anti-personnel mines"
+  },
+  "history": {
+   "fr": "La CBU-89 Gator est une bombe américaine qui ne frappe pas directement sa cible : elle sème un champ de mines depuis les airs. Son conteneur de la classe des 1 000 livres répand 72 mines antichars BLU-91 et 22 mines antipersonnel BLU-92, pour barrer un passage ou gêner les mouvements adverses.\n\nPendant la guerre du Golfe de 1991, l'US Air Force en a employé 1 105, notamment pour entraver les déplacements des lanceurs de missiles Scud irakiens.",
+   "en": "The CBU-89 Gator is an American bomb that does not strike its target directly: it lays a minefield from the air. Its 1,000 lb class dispenser scatters 72 BLU-91 anti-tank mines and 22 BLU-92 anti-personnel mines, to block a passage or hamper enemy movement.\n\nDuring the 1991 Gulf War the US Air Force used 1,105 of them, notably to hinder the movement of Iraqi Scud missile launchers."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GATOR_mine_system",
+   "https://www.pbs.org/wgbh/pages/frontline/gulf/appendix/tmunitions.html"
+  ],
+  "note": ""
+ },
+ {
+  "name": "CBU-97",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Textron",
+  "service_year": 1993,
+  "mass_kg": 427,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions à capteurs, conçue contre les blindés",
+   "en": "Sensor-fused cluster bomb designed to attack armoured vehicles"
+  },
+  "history": {
+   "fr": "Conçue par Textron pendant la guerre froide pour permettre à un avion volant bas de détruire des colonnes de chars soviétiques, la CBU-97 est une bombe d'environ 430 kg. Son conteneur disperse dix sous-munitions freinées par parachute, qui libèrent chacune quatre têtes dotées de capteurs. Chacune cherche un véhicule à la chaleur et à la forme, puis le frappe par le dessus, là où le blindage est le plus mince. Déployée sans être tirée au Kosovo, elle a été employée pour la première fois en Irak en 2003. Textron a annoncé l'arrêt de sa production en 2016.",
+   "en": "Designed by Textron during the Cold War so that a low-flying aircraft could destroy columns of Soviet tanks, the CBU-97 is a bomb of about 430 kg. Its dispenser scatters ten parachute-retarded submunitions, each releasing four sensor-equipped projectiles. Each one looks for a vehicle by heat and shape, then strikes it from above, where armour is thinnest. It was deployed but not used over Kosovo and first fired in combat in Iraq in 2003. Textron announced the end of production in 2016."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CBU-97_Sensor_Fuzed_Weapon"
+  ],
+  "note": "Poids : 427 kg (infobox) contre 420 kg (927 lb, globalsecurity)."
+ },
+ {
+  "name": "FAB-100",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 100,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse soviétique d'emploi général, classe 100 kg",
+   "en": "Soviet unguided general-purpose bomb, 100 kg class"
+  },
+  "history": {
+   "fr": "La FAB-100 appartient à la famille soviétique des bombes d'emploi général. Le sigle russe FAB désigne une bombe aérienne explosive, et le nombre qui suit indique son poids nominal en kilogrammes. Une bombe de ce type cherche un compromis entre souffle, pénétration et éclats, pour agir contre des troupes, des véhicules ou des bâtiments.\n\nElle compte parmi les modèles les plus courants de la famille, avec les FAB-250, FAB-500 et FAB-1500. Ces bombes ont été largement employées en Russie, dans les pays du pacte de Varsovie et dans de nombreux pays clients.",
+   "en": "The FAB-100 belongs to the Soviet family of general-purpose bombs. The Russian abbreviation FAB stands for a high-explosive aerial bomb, and the number that follows gives its nominal weight in kilograms. A bomb of this kind is a compromise between blast, penetration and fragmentation, meant to work against troops, vehicles and buildings.\n\nIt is one of the most common members of the family, along with the FAB-250, FAB-500 and FAB-1500. These bombs have seen widespread service in Russia, in Warsaw Pact countries and with many export customers."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/General-purpose_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "FAB-1000",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 1000,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse soviétique d'emploi général, classe 1 000 kg",
+   "en": "Soviet unguided general-purpose bomb, 1,000 kg class"
+  },
+  "history": {
+   "fr": "La FAB-1000 est une bombe explosive soviétique de la famille FAB, dont le nombre indique le poids nominal en kilogrammes. Son nom est plus ancien que la guerre froide : un musée finlandais de la défense antiaérienne en conserve un modèle de la Seconde Guerre mondiale, d'environ 1 042 kg, que pouvaient emporter des bombardiers comme l'Il-4 ou le Pe-8.\n\nComme les autres bombes lisses, elle ne possède ni guidage ni propulsion : sa trajectoire dépend entièrement des conditions du largage. La documentation consultée détaille peu les versions d'après-guerre de ce calibre.",
+   "en": "The FAB-1000 is a Soviet high-explosive bomb of the FAB family, in which the number gives the nominal weight in kilograms. The name is older than the Cold War: a Finnish anti-aircraft museum holds a Second World War model weighing about 1,042 kg, which bombers such as the Il-4 or the Pe-8 could carry.\n\nLike other iron bombs, it has neither guidance nor propulsion: its path depends entirely on the conditions of release. The sources consulted say little about the postwar versions in this weight class."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/General-purpose_bomb",
+   "https://ilmatorjuntamuseo.fi/ilmatorjuntamuseo/kokoelman_helmet/fab1000/"
+  ],
+  "note": "Le modèle du musée est de la Seconde Guerre mondiale ; la série soviétique de 1954 décrite par Wikipédia ne cite pas de taille 1 000 kg."
+ },
+ {
+  "name": "FAB-120",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse d'usage général de la classe des 120 kg",
+   "en": "General-purpose unguided bomb in the 120 kg class"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source sur une FAB-120 (seule proche : OFAB-100-120) ; history null."
+ },
+ {
+  "name": "FAB-1500",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 1500,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse soviétique d'emploi général, classe 1 500 kg",
+   "en": "Soviet unguided general-purpose bomb, 1,500 kg class"
+  },
+  "history": {
+   "fr": "La FAB-1500 est une bombe explosive soviétique dont le nombre indique le poids nominal en kilogrammes. La taille de 1 500 kg figure dans la série développée en 1946, puis dans celle de 1954, reconnaissable à l'anneau placé sur son nez pour aider les empennages à la stabiliser.\n\nEn Afghanistan, dans les années 1980, des bombardiers soviétiques Tu-16 et Tu-22M en ont largué pendant les offensives du Panchir. Plus récemment, la Russie en a transformé un grand nombre en bombes planantes guidées au moyen de kits UMPK, qui ajoutent des ailes déployables, des gouvernes et un guidage.",
+   "en": "The FAB-1500 is a Soviet high-explosive bomb whose number gives its nominal weight in kilograms. The 1,500 kg size appears in the series developed in 1946, then in the 1954 series, recognisable by the ring on the nose that helps the tail surfaces stabilise the bomb.\n\nIn Afghanistan in the 1980s, Soviet Tu-16 and Tu-22M bombers dropped them during the Panjshir offensives. More recently, Russia has converted many into guided glide bombs with UMPK kits, which add pop-out wings, control surfaces and guidance."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/General-purpose_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "FAB-250",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1962,
+  "mass_kg": 250,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse soviétique d'emploi général de 250 kg",
+   "en": "Soviet 250 kg general-purpose unguided bomb"
+  },
+  "history": {
+   "fr": "La FAB-250 est une bombe soviétique d'emploi général à charge explosive. Le premier modèle, M-46, apparaît en 1946, suivi en 1954 du M-54 renforcé, tous deux destinés aux soutes des bombardiers. Le M-62 de 1962, plus aérodynamique, est conçu pour l'emport extérieur sur les chasseurs-bombardiers. Très répandue, elle a été beaucoup employée en Afghanistan dans les années 1980, puis en Syrie. Depuis 2022, la Russie en équipe de modules de guidage et d'ailes qui permettent de la larguer loin de la cible.",
+   "en": "The FAB-250 is a Soviet general-purpose high-explosive bomb. The first model, the M-46, appeared in 1946, followed in 1954 by the strengthened M-54, both meant for bomb bays. The more streamlined M-62 of 1962 was designed for external carriage on fighter-bombers. Very widespread, it was used heavily in Afghanistan in the 1980s and later in Syria. Since 2022, Russia has fitted it with wing and guidance modules that allow release far from the target."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FAB-250"
+  ],
+  "note": "Année 1962 : modèle M-62."
+ },
+ {
+  "name": "FAB-3000",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 3000,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse soviétique d'emploi général, classe 3 000 kg",
+   "en": "Soviet unguided general-purpose bomb, 3,000 kg class"
+  },
+  "history": {
+   "fr": "La FAB-3000 est une bombe explosive soviétique d'environ trois tonnes, destinée surtout aux bombardiers lourds. La taille apparaît dans la série de 1946, puis dans celle de 1954. En Afghanistan, dans les années 1980, des Tu-16 et des Tu-22M soviétiques en ont employé pendant les offensives du Panchir.\n\nLa Russie a annoncé en mars 2024 la reprise de sa production. Équipée d'un kit ajoutant des ailes et un guidage, elle est alors devenue une bombe planante. En juillet 2024, le ministère russe de la Défense a diffusé la vidéo d'un tir depuis un Su-34.",
+   "en": "The FAB-3000 is a Soviet high-explosive bomb of about three tonnes, intended mainly for heavy bombers. The size appears in the 1946 series, then in the 1954 series. In Afghanistan in the 1980s, Soviet Tu-16s and Tu-22Ms used it during the Panjshir offensives.\n\nRussia announced in March 2024 that it was restarting production. Fitted with a kit adding wings and guidance, it then became a glide bomb. In July 2024, the Russian Ministry of Defence released footage of one being launched from a Su-34."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/General-purpose_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "FAB-500",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 500,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse soviétique à usage général de la classe des 500 kg",
+   "en": "Soviet general-purpose unguided bomb of the 500 kg class"
+  },
+  "history": {
+   "fr": "FAB-500 désigne une famille de bombes explosives soviétiques puis russes de 500 kg, dont la première version remonte à 1931. Plusieurs modèles se sont succédé, dont le M-54, profilé pour la soute des bombardiers, et le M-62, peu traînant, destiné à l'emport sous les avions de combat.\n\nUtilisée pendant la guerre d'Espagne et la Seconde Guerre mondiale, puis en Afghanistan et en Syrie, elle sert aussi en Ukraine. Depuis 2023, la Russie y ajoute un kit à ailes et guidage qui permet de la larguer loin de la cible.",
+   "en": "FAB-500 designates a family of Soviet and later Russian high-explosive bombs of the 500 kg class, the first of which dates back to 1931. Several models followed, including the M-54, shaped for bomber bays, and the low-drag M-62, meant to be carried under combat aircraft.\n\nUsed in the Spanish Civil War and the Second World War, then in Afghanistan and Syria, it also serves in Ukraine. Since 2023 Russia has been fitting it with a winged guidance kit so it can be released far from the target."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FAB-500"
+  ],
+  "note": ""
+ },
+ {
+  "name": "FAB-5000",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1943,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe soviétique à usage général de la classe des 5 tonnes",
+   "en": "Soviet general-purpose bomb of the five-tonne class"
+  },
+  "history": {
+   "fr": "La première FAB-5000 est conçue en 1942 par l'ingénieur Nison Gelperine pour frapper des sites industriels et des fortifications. Son enveloppe mince laisse une grande place à la charge explosive. Seul le bombardier Pe-8 pouvait l'emporter, soute entrouverte. Elle est employée pour la première fois en avril 1943 contre Königsberg, puis à Koursk et sur Helsinki.\n\nAprès la guerre, un nouveau modèle de même calibre, la FAB-5000M-54, prend la suite pour les bombardiers lourds. Son histoire en service est nettement moins documentée.",
+   "en": "The first FAB-5000 was designed in 1942 by the engineer Nison Gelperin to hit industrial sites and fortifications. Its thin casing left a large share of the weight for the explosive charge. Only the Pe-8 bomber could carry it, with the bomb bay doors partly open. It was first used in April 1943 against Königsberg, then at Kursk and over Helsinki.\n\nAfter the war a new model of the same calibre, the FAB-5000M-54, succeeded it for heavy bombers. Its service history is far less documented."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FAB-5000",
+   "https://www.globalsecurity.org/military/world/russia/fab-5000m-54.htm"
+  ],
+  "note": "Les porteurs sont d'après-guerre : M-54 probable, mais aucun emport sur Tu-22M confirmé. Masse laissée nulle (5 400 kg NG, 5 247 kg M-54)."
+ },
+ {
+  "name": "FAB-9000",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 9407,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe soviétique très lourde à effet de souffle, environ neuf tonnes",
+   "en": "Very heavy Soviet high-explosive bomb of about nine tonnes"
+  },
+  "history": {
+   "fr": "La FAB-9000 est une bombe d'aviation soviétique à effet de souffle. Son sigle désigne en russe une bombe explosive aérienne, et le nombre sa masse nominale en kilogrammes. Elle compte parmi les plus lourdes bombes des aviations soviétique puis russe, avec plus de neuf tonnes et environ cinq mètres de long. Seuls de grands bombardiers peuvent l'emporter.\n\nDéveloppée au début des années 1950 puis modifiée plus tard dans la même décennie, elle a été produite en Union soviétique, mais aussi en Irak sous le nom de NASR 9000.",
+   "en": "The FAB-9000 is a Soviet high-explosive aerial bomb. Its Russian initials stand for high-explosive aviation bomb, and the number gives its nominal weight in kilograms. At more than nine tonnes and about five metres long, it is one of the heaviest bombs of the Soviet and later Russian air forces. Only large bombers can carry it.\n\nDeveloped in the early 1950s and modified later that decade, it was produced in the Soviet Union and also in Iraq, where it was called NASR 9000."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FAB-9000"
+  ],
+  "note": ""
+ },
+ {
+  "name": "FAN-500",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe d'aviation de la classe des 500 kg",
+   "en": "Aircraft bomb in the 500 kg class"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source trouvée sur « FAN-500 » (les résultats portent sur la FAB-500 : désignation à vérifier)."
+ },
+ {
+  "name": "Grand Slam",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Vickers",
+  "service_year": 1945,
+  "mass_kg": 9979,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe britannique de 10 tonnes dite « à effet sismique »",
+   "en": "British ten-ton earthquake bomb"
+  },
+  "history": {
+   "fr": "Conçue par l'ingénieur Barnes Wallis, la Grand Slam est une bombe britannique de 22 000 livres, version agrandie de l'idée appliquée à la Tallboy. Elle devait s'enfoncer profondément dans le sol avant d'exploser et de faire s'effondrer les ouvrages situés au-dessus.\n\nSeuls des Lancaster spécialement modifiés pouvaient l'emporter. De mars à avril 1945, la Royal Air Force en a largué une quarantaine sur des viaducs, des ponts et des abris de sous-marins en Allemagne. Contre le béton armé, elle avait tendance à se briser ou à exploser trop tôt. Après la guerre, elle a servi à des essais britanniques et américains contre les fortifications.",
+   "en": "Designed by the engineer Barnes Wallis, Grand Slam was a British 22,000 lb bomb, a larger expression of the idea behind Tallboy. It was meant to bury itself deep in the ground before exploding and bringing down the structures above.\n\nOnly specially modified Lancasters could carry it. In March and April 1945 the Royal Air Force dropped about forty on viaducts, bridges and submarine shelters in Germany. Against reinforced concrete it tended to break up or explode too early. After the war it was used in British and American trials against fortifications."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grand_Slam_(bomb)"
+  ],
+  "note": "41 ou 42 bombes larguées selon les auteurs. La source ne dit pas que le Lincoln ni le B-50 l'ont emportée."
+ },
+ {
+  "name": "HAFR-1",
+  "name_en": null,
+  "country": "PAK",
+  "maker": "Air Weapons Complex",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe pakistanaise de pénétration contre les pistes d'aérodrome",
+   "en": "Pakistani penetration bomb for attacking airfield runways"
+  },
+  "history": {
+   "fr": "La HAFR-1 est une bombe de pénétration destinée à rendre inutilisables les pistes d'aérodrome, conçue par l'Air Weapons Complex du Pakistan. Sa ressemblance avec la Durandal française laisse penser qu'elle en est une dérivée ou une version fabriquée sous licence, sans que cela soit établi. Elle peut être larguée entre environ 830 et 1 200 km/h. Les informations publiques sur ses caractéristiques et sur son emploi restent très rares.",
+   "en": "The HAFR-1 is a penetration bomb meant to put airfield runways out of use, designed by Pakistan's Air Weapons Complex. Its resemblance to the French Durandal suggests it is a derivative or a licence-built version, although this is not established. It can be released at speeds of about 450 to 650 knots. Public information about its characteristics and use remains very scarce."
+  },
+  "sources": [
+   "https://www.militaryperiscope.com/weapons/munitions/bombs/hafr-1-penetration-bomb/overview/"
+  ],
+  "note": "Seule source : fiche Military Periscope lue via le résumé de recherche. L'emport sur JF-17 n'y est pas confirmé."
+ },
+ {
+  "name": "HAFR-2",
+  "name_en": null,
+  "country": "PAK",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe anti-piste pakistanaise",
+   "en": "Pakistani anti-runway bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Seulement des blogs et réseaux sociaux : pas de texte, chiffres vides."
+ },
+ {
+  "name": "JP233",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Hunting Engineering",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Distributeur britannique de sous-munitions contre les pistes d'aérodrome",
+   "en": "British submunition dispenser designed to attack airfield runways"
+  },
+  "history": {
+   "fr": "Le JP233 est un système britannique destiné à neutraliser les pistes. De grandes nacelles fixées sous l'avion dispersaient deux types de sous-munitions : des charges qui creusaient des cratères dans le béton et des mines qui gênaient les réparations.\n\nSon développement, lancé en 1977 avec l'US Air Force, fut achevé par les Britanniques seuls après le retrait américain. Le largage imposait de survoler la base à basse altitude, en ligne droite. Les Tornado l'ont employé pendant la guerre du Golfe. Ses mines étant interdites par traité, le Royaume-Uni l'a retiré en 1998.",
+   "en": "The JP233 was a British system designed to put runways out of action. Large pods fixed under the aircraft scattered two kinds of submunitions: charges that cratered the concrete and mines that hampered repairs.\n\nDevelopment began in 1977 with the US Air Force and was completed by the British alone after the Americans withdrew. Delivery required flying straight and level at low altitude over the airfield. Tornados used it during the Gulf War. Because its mines were banned by treaty, the United Kingdom withdrew it in 1998."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/JP233"
+  ],
+  "note": ""
+ },
+ {
+  "name": "M-121",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 4500,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Très grosse bombe américaine employée au Vietnam pour dégager la jungle",
+   "en": "Very large American bomb used in Vietnam to clear jungle"
+  },
+  "history": {
+   "fr": "La M121, bombe d'environ 4,5 tonnes, dérive de la Tallboy britannique de la Seconde Guerre mondiale et devait être larguée par le B-36. Sa production s'arrête en 1955, mais les stocks sont conservés.\n\nÀ partir de la fin des années 1960, au Vietnam, les Américains s'en servent pour ouvrir dans la jungle des zones d'atterrissage pour hélicoptères, d'abord depuis des hélicoptères lourds puis depuis des C-130 guidés par radar. Elle est employée jusqu'à épuisement des stocks, tandis que la BLU-82 est mise au point pour lui succéder.",
+   "en": "The M121, a bomb of about 4.5 tonnes, was derived from the British Tallboy of the Second World War and was meant to be dropped by the B-36. Production ended in 1955, but the stocks were kept.\n\nFrom the late 1960s in Vietnam, US forces used it to blast helicopter landing zones out of the jungle, first from heavy-lift helicopters and then from radar-guided C-130s. It was used until stocks ran out, while the BLU-82 was developed to replace it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M121_(bomb)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "M/71 120 kg",
+  "name_en": null,
+  "country": "SWE",
+  "maker": "Bofors",
+  "service_year": null,
+  "mass_kg": 120,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse suédoise de 120 kg à fragmentation",
+   "en": "Swedish 120 kg unguided fragmentation bomb"
+  },
+  "history": {
+   "fr": "La m/71 est une bombe d'aviation suédoise de 120 kg fabriquée par Bofors. C'est une version actualisée de la bombe m/61, conçue à l'origine pour l'avion d'attaque Saab A 32A Lansen. La m/71 a été adaptée à son successeur, le Saab AJ 37 Viggen, et reçoit pour cela une suspension au standard de l'OTAN.\n\nSes ailettes de queue sont droites. Le Viggen pouvait emporter des bombes à fragmentation de 120 kg groupées par quatre sur un même pylône.",
+   "en": "The m/71 is a Swedish 120 kg aerial bomb made by Bofors. It is an updated version of the m/61 bomb, which was originally designed for the Saab A 32A Lansen attack aircraft. The m/71 was adapted to its successor, the Saab AJ 37 Viggen, and was given NATO-standard suspension lugs for that purpose.\n\nIt has straight tail fins. The Viggen could carry 120 kg fragmentation bombs grouped in fours on a single pylon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Swedish_Air_Force_weapons",
+   "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_svenska_flygbomber",
+   "https://en.wikipedia.org/wiki/Saab_37_Viggen"
+  ],
+  "note": "Aucun porteur au catalogue ; sources secondaires lues via résultats de recherche."
+ },
+ {
+  "name": "M117",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 340,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse américaine de démolition de 750 livres",
+   "en": "American 750-pound free-fall demolition bomb"
+  },
+  "history": {
+   "fr": "La M117 est une bombe lisse de démolition américaine qui remonte à la guerre de Corée. Nominalement de 750 livres, soit 340 kg, elle reçoit un empennage à faible traînée pour les largages en altitude ou des volets freineurs qui laissent à l'avion le temps de s'éloigner à basse altitude.\n\nArme courante jusqu'au début des années 1970 et très employée au Viêt Nam, elle cède ensuite la place à la série Mk 80 sur les avions tactiques. Les B-52G en larguent encore 44 600 pendant la guerre du Golfe. Elle a aussi servi de base à la première bombe guidée par laser.",
+   "en": "The M117 is an American free-fall demolition bomb dating from the Korean War. Nominally a 750-pound (340 kg) weapon, it takes either a low-drag tail for high-altitude release or retarding fins that give the aircraft time to escape at low level.\n\nA standard weapon until the early 1970s and heavily used in Vietnam, it then gave way to the Mk 80 series on tactical aircraft. B-52Gs still dropped 44,600 during the Gulf War. It also served as the basis of the first laser-guided bomb."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M117_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "M118",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 1360,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse américaine de 3 000 livres, employée en Corée et au Vietnam",
+   "en": "American 3,000 lb general-purpose bomb used in Korea and Vietnam"
+  },
+  "history": {
+   "fr": "La M118 est une bombe américaine d'usage général, ou de démolition, d'un poids nominal de 3 000 livres, soit environ 1 360 kg. Apparue au début des années 1950, à l'époque de la guerre de Corée, elle a fait partie de l'armement courant de plusieurs chasseurs, dont le F-105, de la fin des années 1950 au début des années 1970.\n\nSa forte proportion d'explosif lui vaut le nom de bombe de démolition, et elle n'est plus que rarement employée. Au Vietnam, elle a aussi reçu des kits de guidage, notamment laser à partir de 1969.",
+   "en": "The M118 is an American general-purpose, or demolition, bomb with a nominal weight of 3,000 lb, about 1,360 kg. It appeared in the early 1950s, at the time of the Korean War, and was part of the standard armament of several fighters, including the F-105, from the late 1950s to the early 1970s.\n\nIts high explosive content earns it the name of demolition bomb, and it is now rarely used. In Vietnam it was also fitted with guidance kits, including a laser one from 1969."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_118_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "MW-1",
+  "name_en": null,
+  "country": "DEU",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Conteneur-distributeur allemand de sous-munitions",
+   "en": "German submunition dispenser"
+  },
+  "history": {
+   "fr": "La MW-1, pour Mehrzweckwaffe 1 ou arme à usages multiples, est un grand conteneur allemand fixé sous l'avion, comparable au JP233 britannique. Ses 112 tubes éjectent des sous-munitions sur une large zone pendant le passage de l'appareil à basse altitude.\n\nLe chargement variait selon l'objectif : petites bombes contre les véhicules et les avions, charges destinées à cratériser les pistes, ou mines contre les blindés et pour gêner les réparations. Conçue pour le Tornado, elle pouvait aussi être portée par le F-104 et le F-4. L'Allemagne a commencé à la retirer après avoir ratifié en 2009 la convention sur les armes à sous-munitions.",
+   "en": "The MW-1, for Mehrzweckwaffe 1 or multipurpose weapon, is a large German dispenser carried under the aircraft, comparable to the British JP233. Its 112 tubes eject submunitions over a wide area as the aircraft passes at low altitude.\n\nThe load varied with the objective: bomblets against vehicles and aircraft, charges to crater runways, or mines against armour and to hamper repairs. Designed for the Tornado, it could also be carried by the F-104 and F-4. Germany began phasing it out after ratifying the Convention on Cluster Munitions in 2009."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MW-1"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Matra Durandal",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Matra",
+  "service_year": 1977,
+  "mass_kg": 200,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe française de pénétration contre les pistes d'aérodrome",
+   "en": "French penetration bomb for cratering airfield runways"
+  },
+  "history": {
+   "fr": "La Durandal de Matra répond à un problème simple : un cratère ordinaire dans une piste se rebouche vite. Larguée à basse altitude, elle est freinée par un parachute, puis un moteur-fusée la précipite à travers le béton. Une double explosion soulève et disloque les dalles, ce qui rend la réparation bien plus longue. En service à partir de 1977, elle a été exportée dans de nombreux pays et adoptée par les États-Unis sous le nom de BLU-107. L'US Air Force l'a employée pendant la guerre du Golfe en 1991.",
+   "en": "Matra's Durandal answers a simple problem: an ordinary crater in a runway is quickly filled. Released at low altitude, it is slowed by a parachute, then a rocket motor drives it into the concrete. A double explosion heaves and breaks up the slabs, making repairs far longer. In service from 1977, it was exported to many countries and adopted by the United States as the BLU-107. The US Air Force used it in the 1991 Gulf War."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matra_Durandal"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Mk 20 Rockeye II",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1968,
+  "mass_kg": 222,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions antichar de l'US Navy",
+   "en": "US Navy anti-armour cluster bomb"
+  },
+  "history": {
+   "fr": "La Mk 20 Rockeye II est une bombe à sous-munitions non guidée, en service depuis 1968 et utilisée par la marine américaine. Larguée en chute libre, elle s'ouvre en vol sous la commande d'une fusée à retard et disperse 247 petites charges creuses destinées à percer le blindage, notamment celui des chars.\n\nLe conteneur est coupé en deux de l'avant vers l'arrière pour libérer son contenu. Des versions apparentées portent les désignations CBU-99 et CBU-100.",
+   "en": "The Mk 20 Rockeye II is an unguided cluster bomb, in service since 1968 and used by the US Navy. Dropped in free fall, it opens in flight under the control of a time fuze and scatters 247 small shaped charges designed to pierce armour, particularly that of tanks.\n\nThe dispenser is cut in half from front to rear to release its contents. Related versions carry the designations CBU-99 and CBU-100."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CBU-100_Cluster_Bomb"
+  ],
+  "note": "Masse de la CBU-100 (490 lb)."
+ },
+ {
+  "name": "Mk 77",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 230,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe incendiaire américaine, successeur du napalm",
+   "en": "American incendiary bomb, successor to napalm"
+  },
+  "history": {
+   "fr": "La Mk 77 est la principale arme incendiaire des forces armées américaines. Elle contient un gel à base de kérosène qui brûle au sol, avec des effets proches de ceux du napalm auquel elle a succédé. Plusieurs variantes existent, les plus récentes d'environ 230 kg.\n\nLes Marines en ont largué environ 500 pendant la guerre du Golfe, puis l'ont employée en Afghanistan et lors de l'invasion de l'Irak en 2003, où l'usage de ces bombes a d'abord été contesté ou mal reconnu. Les armes incendiaires sont encadrées par une convention de l'ONU de 1980.",
+   "en": "The Mk 77 is the main incendiary weapon of the US armed forces. It holds a kerosene-based gel that burns on the ground, with effects close to those of the napalm it replaced. There are several variants, the later ones weighing about 230 kg.\n\nUS Marines dropped about 500 in the Gulf War, then used it in Afghanistan and in the 2003 invasion of Iraq, where its use was at first disputed or poorly acknowledged. Incendiary weapons are restricted by a United Nations convention of 1980."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_77_bomb"
+  ],
+  "note": "Variantes de 230 kg (Mod 4 et 5) à 340 kg (Mod 0)."
+ },
+ {
+  "name": "Mk 81",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 119,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse américaine de 250 livres, la plus petite de la série Mk 80",
+   "en": "American 250 lb unguided bomb, smallest of the Mk 80 series"
+  },
+  "history": {
+   "fr": "La Mk 81 est la plus petite des bombes américaines à faible traînée de la série Mk 80, d'une masse nominale de 250 livres. Conçue dans les années 1950, elle a été employée pour la première fois au Vietnam. La variante Snakeye, munie d'un frein arrière qui ralentit sa chute, permettait des bombardements à très basse altitude en appui des troupes.\n\nJugée trop peu puissante, elle a vite été abandonnée par les forces américaines, mais des copies produites sous licence restent en service ailleurs, notamment en Turquie. Une version guidée a été envisagée puis annulée.",
+   "en": "The Mk 81 is the smallest of the American low-drag Mk 80 series bombs, with a nominal weight of 250 pounds. Designed in the 1950s, it was first used in Vietnam. The Snakeye variant, fitted with a tail brake that slowed its fall, allowed very low-level attacks in support of troops.\n\nJudged not powerful enough, it was soon dropped by US forces, but licence-built copies remain in service elsewhere, notably in Turkey. A guided version was considered and then cancelled."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_81_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Mk 82",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 241,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse américaine d'emploi général de 500 livres",
+   "en": "American 500 lb general-purpose unguided bomb"
+  },
+  "history": {
+   "fr": "La Mk 82 est une bombe lisse d'emploi général de la série américaine Mk 80, d'une masse nominale de 500 livres. Son corps en acier profilé offre peu de traînée et peut recevoir divers empennages et fusées. La version Snake Eye déploie des ailettes qui la freinent, pour que l'avion s'éloigne avant l'explosion lors d'un largage à basse altitude.\n\nEn service depuis les années 1950, c'est l'une des bombes les plus répandues au monde. Elle sert aussi de base à des armes guidées comme la GBU-12 à guidage laser et la GBU-38 à guidage par satellite.",
+   "en": "The Mk 82 is a general-purpose unguided bomb of the American Mk 80 series, with a nominal weight of 500 lb. Its streamlined steel body creates little drag and can take various tail units and fuzes. The Snake Eye version opens fins that slow it, so that the aircraft can get clear before the blast during low-level attacks.\n\nIn service since the 1950s, it is one of the most common bombs in the world. It also forms the basis of guided weapons such as the laser-guided GBU-12 and the satellite-guided GBU-38."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_82_bomb"
+  ],
+  "note": "Masse de la source : 241 kg (ancienne description : 227 kg, masse nominale)."
+ },
+ {
+  "name": "Mk 83",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 447,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse américaine de 1 000 livres à faible traînée",
+   "en": "American 1,000-pound low-drag general-purpose bomb"
+  },
+  "history": {
+   "fr": "La Mk 83 est la bombe de 1 000 livres, environ 450 kg, de la série Mk 80 de bombes d'usage général à faible traînée, en service américain depuis les années 1950. Son corps d'acier profilé permet l'emport extérieur sur les avions rapides, et sa masse exacte varie selon les fusées et l'empennage.\n\nElle sert aussi de charge à des armes guidées, comme les GBU-16 Paveway et GBU-32 JDAM, ou à des mines marines. Elle est surtout utilisée par l'US Navy. Des JF-17 pakistanais l'ont employée en 2019, munie d'un kit d'allonge de portée.",
+   "en": "The Mk 83 is the 1,000-pound (about 450 kg) member of the Mk 80 series of low-drag general-purpose bombs, in US service since the 1950s. Its streamlined steel body suits external carriage on fast aircraft, and its exact weight varies with fuzes and fins.\n\nIt also serves as the warhead of guided weapons such as the GBU-16 Paveway and GBU-32 JDAM, and of sea mines. It is used mostly by the US Navy. Pakistani JF-17s used it with a range extension kit in 2019."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_83_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Mk 84",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 925,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse d'usage général de 2 000 livres, la plus lourde de la série Mk 80",
+   "en": "2,000 lb general-purpose bomb, the largest of the Mk 80 series"
+  },
+  "history": {
+   "fr": "La Mk 84, appelée aussi BLU-117, est la plus grosse bombe d'usage général de la série américaine Mk 80. D'un poids nominal de 2 000 livres, soit environ 900 kg, elle a une enveloppe d'acier profilée pour limiter la traînée. Entrée en service pendant la guerre du Vietnam, elle a ensuite été employée dans le Golfe, en Yougoslavie, en Afghanistan et en Irak.\n\nElle sert aussi de charge à de nombreuses armes guidées, comme les Paveway GBU-10 et GBU-24, la GBU-15 ou la GBU-31 JDAM. Son usage à Gaza, où les États-Unis en ont fourni des milliers à Israël, a été très contesté en raison des victimes civiles.",
+   "en": "The Mk 84, also known as BLU-117, is the largest general-purpose bomb of the American Mk 80 series. With a nominal weight of 2,000 lb, about 900 kg, it has a streamlined steel casing that keeps drag low. It entered service during the Vietnam War and was later used in the Gulf, over Yugoslavia, in Afghanistan and in Iraq.\n\nIt also forms the warhead of many guided weapons, including the Paveway GBU-10 and GBU-24, the GBU-15 and the GBU-31 JDAM. Its use in Gaza, after the United States supplied thousands to Israel, has been strongly criticised because of civilian deaths."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_84_bomb"
+  ],
+  "note": "service : « depuis les années 1950 » dans l'encadré, « pendant la guerre du Vietnam » dans le texte."
+ },
+ {
+  "name": "NEB",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "TÜBİTAK SAGE",
+  "service_year": 2020,
+  "mass_kg": 870,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe perforante turque contre les abris et ouvrages enterrés",
+   "en": "Turkish penetrator bomb against shelters and buried targets"
+  },
+  "history": {
+   "fr": "La NEB, pour Nüfuz Edici Bomba ou bombe pénétrante, est développée par l'institut turc TÜBİTAK SAGE pour atteindre des abris et des ouvrages en béton, en surface ou enterrés. La version NEB-84 est présentée par son fabricant comme le premier système perforant conçu en Turquie.\n\nElle pèse environ 870 kg et reprend les dimensions extérieures et la répartition des masses de la bombe Mk 84, de sorte qu'un avion apte à emporter cette dernière peut la recevoir. Les premières livraisons aux forces turques sont datées de 2020, et son emport par le drone Akıncı était en préparation en 2021.",
+   "en": "The NEB, for Nüfuz Edici Bomba or penetrating bomb, is developed by the Turkish institute TÜBİTAK SAGE to reach shelters and concrete structures, on the surface or buried. Its maker presents the NEB-84 version as the first penetrator system designed in Türkiye.\n\nIt weighs about 870 kg and copies the external shape and mass distribution of the Mk 84 bomb, so that an aircraft able to carry the latter can take it. First deliveries to the Turkish forces are dated to 2020, and in 2021 the Akıncı drone was being prepared to carry it."
+  },
+  "sources": [
+   "https://www.sage.tubitak.gov.tr/en/shelter-penetrator-munitions/neb-84/",
+   "https://turdef.com/article/baykar-s-akinci-to-penetrate-with-sage-s-neb",
+   "https://en.wikipedia.org/wiki/N%C3%BCfuz_Edici_Bomba"
+  ],
+  "note": ""
+ },
+ {
+  "name": "ODAB-500",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe soviétique thermobarique, dite à explosion combustible-air",
+   "en": "Soviet thermobaric, or fuel-air, bomb"
+  },
+  "history": {
+   "fr": "L'ODAB-500 est une bombe soviétique dite thermobarique. Elle disperse un nuage de combustible qui s'enflamme avec l'oxygène de l'air et produit un souffle plus durable que celui d'une bombe classique, particulièrement destructeur dans les espaces clos comme les grottes ou les abris. Elle s'inscrit dans les travaux soviétiques qui ont suivi les armes américaines employées au Vietnam.\n\nEn Afghanistan, des MiG-27 ont utilisé des versions ODAB-500, jugées peu fiables et dangereuses pour les équipes au sol. Certains affirment que l'armée syrienne a employé une ODAB-500PM à Azaz en 2012.",
+   "en": "The ODAB-500 is a Soviet thermobaric bomb. It scatters a cloud of fuel that ignites using the oxygen in the air and produces a longer-lasting blast than a conventional bomb, especially destructive in enclosed spaces such as caves or shelters. It belongs to the Soviet work that followed American weapons of this kind used in Vietnam.\n\nIn Afghanistan, MiG-27s used ODAB-500 versions, which were found unreliable and dangerous to ground crews. Some have contended that Syrian forces used an ODAB-500PM at Azaz in 2012."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thermobaric_weapon"
+  ],
+  "note": "Aucune masse totale dans la source."
+ },
+ {
+  "name": "OFAB-100-120",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 123,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe à fragmentation et effet de souffle de la classe des 100 kg",
+   "en": "Small blast-fragmentation bomb in the 100 kg class"
+  },
+  "history": {
+   "fr": "L'OFAB-100-120 est une petite bombe lisse soviétique puis russe de la classe des 100 kg, à effet de souffle et de fragmentation. Elle vise le personnel à découvert, l'infanterie motorisée en colonne ou déployée, le matériel faiblement blindé et les installations militaires ou industrielles.\n\nSa conception cherche à répartir les éclats de façon plus dense dans la zone mortelle qu'avec une bombe d'emploi général. Elle peut être larguée entre 500 et 15 000 mètres d'altitude et s'accroche aussi à des points d'emport au standard de l'OTAN. Un grand nombre d'avions de combat russes peuvent l'emporter.",
+   "en": "The OFAB-100-120 is a small Soviet, then Russian, unguided bomb in the 100 kg class with blast and fragmentation effects. It is aimed at troops in the open, motorised infantry on the march or deployed, lightly armoured equipment, and military or industrial facilities.\n\nIts design aims for a denser spread of fragments within the lethal area than a general-purpose bomb would give. It can be released from 500 to 15,000 metres and can also be hung on NATO-standard racks. Many Russian combat aircraft are able to carry it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/OFAB-100-120"
+  ],
+  "note": ""
+ },
+ {
+  "name": "OFAB-250",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 250,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe lisse soviétique à effet de souffle et d'éclats, classe 250 kg",
+   "en": "Soviet unguided blast and fragmentation bomb, 250 kg class"
+  },
+  "history": {
+   "fr": "L'OFAB-250 est une bombe d'origine soviétique de la classe des 250 kg. Dans la nomenclature russe, la lettre O ajoutée au sigle FAB signale un effet de fragmentation : la bombe associe au souffle une projection d'éclats, utile contre le personnel et le matériel peu protégé.\n\nElle ne possède ni guidage ni propulsion. La famille à laquelle elle se rattache a connu en 1962 une génération de bombes profilées à faible traînée, en tailles de 250 et 500 kg, conçues pour être accrochées à l'extérieur des chasseurs-bombardiers.",
+   "en": "The OFAB-250 is a bomb of Soviet origin in the 250 kg class. In Russian nomenclature, the letter O added to the FAB abbreviation indicates a fragmentation effect: the bomb combines blast with a spray of fragments, useful against personnel and lightly protected equipment.\n\nIt has neither guidance nor propulsion. The family it belongs to gained a generation of streamlined, low-drag bombs in 1962, in 250 and 500 kg sizes, designed to be hung externally on fighter-bombers."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/General-purpose_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "RBK-250",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 250,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à sous-munitions soviétique de la classe 250 kg",
+   "en": "Soviet cluster bomb of the 250 kg class"
+  },
+  "history": {
+   "fr": "La RBK-250 est une bombe à sous-munitions d'origine soviétique, de la classe des 250 kg. Elle mesure environ 2,3 m de long pour 40 cm de diamètre. Au lieu d'exploser d'un seul bloc, elle renferme un ensemble de petites bombes qu'elle disperse, afin de couvrir une surface plus étendue qu'une bombe classique de même masse.\n\nChaque sous-munition mesure environ 33 cm de long et pèse près de 3 kg. Les sources ouvertes consultées ne précisent ni sa date d'entrée en service ni son emploi au combat.",
+   "en": "The RBK-250 is a cluster bomb of Soviet origin in the 250 kg class. It is about 2.3 m long and 40 cm across. Instead of exploding as a single block, it holds a load of small bombs that it scatters, so as to cover a wider area than a conventional bomb of the same weight.\n\nEach bomblet is about 33 cm long and weighs nearly 3 kg. The open sources consulted give neither its date of entry into service nor any record of its use in combat."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/RBK-250"
+  ],
+  "note": "Source réduite à une ébauche."
+ },
+ {
+  "name": "RBK-500",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Bazalt",
+  "service_year": 1987,
+  "mass_kg": 500,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe soviétique à sous-munitions de 500 kg",
+   "en": "Soviet 500 kg cluster bomb"
+  },
+  "history": {
+   "fr": "La RBK-500 est une bombe à sous-munitions de 500 kg, c'est-à-dire un conteneur qui s'ouvre après le largage pour disperser des charges plus petites. La version la mieux décrite emporte quinze sous-munitions antichars SPBE-D, développées par le bureau Bazalt, qui recherchent la chaleur des véhicules à l'aide d'un capteur infrarouge. Elle est entrée en service dans l'aviation soviétique en 1987.\n\nDepuis 2023, les forces russes en équipent certaines d'un kit de vol plané et de guidage, qui permet de les larguer à distance des défenses ukrainiennes.",
+   "en": "The RBK-500 is a 500 kg cluster bomb, a container that opens after release to scatter smaller charges. The best documented version carries fifteen SPBE-D anti-tank submunitions developed by the Bazalt bureau, which seek the heat of vehicles with an infrared sensor. It entered Soviet Air Force service in 1987.\n\nSince 2023, Russian forces have fitted some with a glide and guidance kit that allows them to be released at a distance from Ukrainian air defences."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/RBK-500"
+  ],
+  "note": "RBK-500 désigne un conteneur à plusieurs chargements ; la source ne décrit que la version SPBE-D."
+ },
+ {
+  "name": "RPB-1",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe anti-piste emportée par le JF-17",
+   "en": "Anti-runway bomb carried by the JF-17"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Sources : forums seulement ; rapport avec les Hafr-1/2 non établi."
+ },
+ {
+  "name": "T-12 Cloudmaker",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1949,
+  "mass_kg": 19777,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe sismique géante de 43 600 livres destinée au B-36",
+   "en": "Giant 43,600 lb earthquake bomb intended for the B-36"
+  },
+  "history": {
+   "fr": "La T-12 Cloudmaker est une bombe dite sismique, héritière des Tallboy et Grand Slam britanniques de Barnes Wallis. Très lourde et profilée, avec un nez épais et durci, elle devait être larguée de très haut, s'enfoncer profondément dans le sol puis détruire bunkers ou viaducs par l'onde de choc transmise à travers la terre.\n\nDéveloppée de 1944 à 1948, elle pesait environ 19,8 tonnes, le double de la plus grosse bombe américaine précédente. Le B-36 fut modifié pour l'emporter et un B-29 adapté servit aux essais. En service de 1949 à 1958, elle n'a jamais été employée au combat.",
+   "en": "The T-12 Cloudmaker was a so-called earthquake bomb, heir to the British Tallboy and Grand Slam of Barnes Wallis. Very heavy and streamlined, with a thick hardened nose, it was meant to be dropped from great height, bury itself deep in the ground and then destroy bunkers or viaducts with the shock wave carried through the earth.\n\nDeveloped from 1944 to 1948, it weighed about 19.8 tonnes, twice as much as the previous largest American bomb. The B-36 was modified to carry it and a converted B-29 was used for tests. In service from 1949 to 1958, it was never used in combat."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/T-12_Cloudmaker"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Tallboy",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Vickers",
+  "service_year": 1944,
+  "mass_kg": 5443,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe britannique de 5 tonnes dite sismique, de Barnes Wallis",
+   "en": "British 5-tonne earthquake bomb designed by Barnes Wallis"
+  },
+  "history": {
+   "fr": "Imaginée par l'ingénieur Barnes Wallis, la Tallboy est une bombe d'environ 5,4 tonnes destinée aux ouvrages fortifiés. Très profilée et mise en rotation par ses ailettes, elle tombait à grande vitesse, s'enfonçait profondément puis explosait après un délai, ébranlant les fondations. Seuls des Lancaster modifiés pouvaient l'emporter. Employée à partir de juin 1944 par les escadrons 9 et 617 de la RAF, elle a frappé le tunnel de Saumur et le site de La Coupole, et servi à couler le cuirassé Tirpitz. Les Américains en ont tiré la T-10.",
+   "en": "Conceived by the engineer Barnes Wallis, the Tallboy was a bomb of about 5.4 tonnes intended for fortified structures. Very streamlined and spun by its fins, it fell at great speed, buried itself deep and exploded after a delay, shaking foundations. Only modified Lancasters could carry it. Used from June 1944 by Nos. 9 and 617 Squadrons of the RAF, it struck the Saumur tunnel and the La Coupole site, and was used to sink the battleship Tirpitz. The Americans derived the T-10 from it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tallboy_(bomb)"
+  ],
+  "note": "Le porteur catalogue B-50 n'est pas cité par la source (T-10 : B-29 et B-36)."
+ },
+ {
+  "name": "ZAB-250",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe incendiaire soviétique de la classe des 250 kg",
+   "en": "Soviet incendiary bomb of the 250 kg class"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Pas de source exploitable hors composition."
+ },
+ {
+  "name": "ZAB-500",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe incendiaire soviétique de la famille ZAB",
+   "en": "Soviet incendiary bomb of the ZAB family"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Sources confondant ZAB-500, ZB-500 et ZAB-500Sh : pas de récit."
+ },
+ {
+  "name": "ZB-500",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 495,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe incendiaire soviétique de la classe des 500 kg",
+   "en": "Soviet incendiary bomb in the 500 kg class"
+  },
+  "history": {
+   "fr": "La ZB-500 est une bombe incendiaire soviétique de la classe des 500 kg. La version la plus répandue, ZB-500Sh, a un corps cylindrique sans ailettes : après le largage, elle bascule et la traînée l'écarte de l'avion. À l'impact, une charge disperse et enflamme un produit comparable au napalm.\n\nElle vise les dépôts de carburant, les constructions en bois, l'infanterie et les véhicules non blindés à découvert. Elle peut être larguée à basse altitude, entre 30 et 1 000 mètres. Apparue vers la fin de la guerre froide, elle reste en service sur de nombreux avions d'attaque.",
+   "en": "The ZB-500 is a Soviet incendiary bomb in the 500 kg class. The most common version, the ZB-500Sh, has a cylindrical body without fins: after release it tumbles and drag carries it away from the aircraft. On impact a charge scatters and ignites a substance comparable to napalm.\n\nIt is aimed at fuel depots, wooden structures, infantry and unarmoured vehicles in the open. It can be released at low level, between 30 and 1,000 metres. Introduced late in the Cold War, it remains in service on many attack aircraft."
+  },
+  "sources": [
+   "https://weaponsystems.net/system/1463-ZB-500Sh"
+  ],
+  "note": "Chiffres du ZB-500Sh. Une source non retenue date la conception de 1967."
+ }
+]

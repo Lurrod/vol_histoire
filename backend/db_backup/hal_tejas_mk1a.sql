@@ -53,16 +53,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM tech WHERE name = 'Fusion de capteurs')),
 ((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM armement WHERE name = 'R-73')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM armement WHERE name = 'Derby')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM armement WHERE name = 'Python 5')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM armement WHERE name = 'Astra Mk1'));
-
 -- Insertion des missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1A'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

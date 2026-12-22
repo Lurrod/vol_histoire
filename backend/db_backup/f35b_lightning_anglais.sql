@@ -51,15 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'), (SELECT id FROM tech WHERE name = 'Moteur à poussée vectorielle')),
 ((SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'), (SELECT id FROM tech WHERE name = 'Système navalisé'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'), (SELECT id FROM armement WHERE name = 'ASRAAM')),
-((SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'), (SELECT id FROM armement WHERE name = 'Meteor')),
-((SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'), (SELECT id FROM armement WHERE name = 'Paveway IV')),
-((SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'), (SELECT id FROM armement WHERE name = 'Storm Shadow'));
-
 -- Insertion des guerres
 -- Pas de participation à des conflits majeurs répertoriés à ce jour pour la version britannique
 

@@ -1,0 +1,25 @@
+{
+  "code": "FRC",
+  "founded": 1925,
+  "ended": 2003,
+  "place": {
+    "fr": "Hagerstown (Maryland), États-Unis",
+    "en": "Hagerstown, Maryland, United States"
+  },
+  "fate": {
+    "fr": "Arrête ses avions militaires en 1987 ; les derniers actifs du nom sont repris par M7 Aerospace en 2003.",
+    "en": "Stopped building military aircraft in 1987; the last assets under the name went to M7 Aerospace in 2003."
+  },
+  "history": {
+    "fr": "Sherman Fairchild fabrique des appareils de photographie aérienne. Faute d'avion adapté à la prise de vue, il crée au milieu des années 1920 sa propre société aéronautique, d'abord établie à Farmingdale, près de New York, puis installée à Hagerstown, dans le Maryland, en 1931.\n\nFairchild trouve sa place dans le transport militaire. Le Fairchild C-82 Packet, à double poutre et large porte arrière, est conçu dès l'origine pour le fret. Il conduit au C-119 Flying Boxcar, produit à plus de 1 100 exemplaires et transformé plus tard en avion d'appui armé, l'AC-119, pour le Vietnam. Le C-123 Provider vient au contraire d'un dessin de Chase Aircraft, dont Fairchild reprend la production. Devenue Fairchild Hiller en 1964, l'entreprise achète Republic Aviation l'année suivante. De cette union naît l'A-10 Thunderbolt II, avion d'attaque au sol construit autour d'un canon de forte puissance : 716 exemplaires sont produits jusqu'en 1984.\n\nL'avion d'entraînement Fairchild T-46, qui vole en 1985, devait prendre la suite. Son annulation, en mars 1987, entraîne la fermeture de l'usine de Farmingdale et met fin à l'activité militaire. Le nom subsiste dans l'aviation régionale, sous la forme Fairchild Dornier à partir de 1996, jusqu'au rachat des actifs par M7 Aerospace en 2003.",
+    "en": "Sherman Fairchild made aerial cameras. Finding no aircraft suited to photography, he set up his own aviation company in the mid-1920s, first at Farmingdale, near New York, then at Hagerstown, Maryland, from 1931.\n\nFairchild found its place in military transport. The Fairchild C-82 Packet, with twin booms and a wide rear door, was designed for cargo from the outset. It led to the C-119 Flying Boxcar, of which more than 1,100 were built and some later converted into the AC-119 gunship for Vietnam. The C-123 Provider, by contrast, was a Chase Aircraft design whose production Fairchild took over. Renamed Fairchild Hiller in 1964, the company bought Republic Aviation the following year. That union produced the A-10 Thunderbolt II, a ground-attack aircraft built around a very powerful gun: 716 were made up to 1984.\n\nThe Fairchild T-46 trainer, first flown in 1985, was meant to follow. Its cancellation in March 1987 led to the closure of the Farmingdale plant and ended the company's military aircraft work. The name survived in regional aviation, as Fairchild Dornier from 1996, until M7 Aerospace bought the assets in 2003."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fairchild_Aircraft",
+    "https://centennialofflight.net/essay/Aerospace/Fairchild/Aero25.htm",
+    "https://en.wikipedia.org/wiki/Fairchild_T-46",
+    "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II",
+    "https://en.wikipedia.org/wiki/Fairchild_Dornier"
+  ],
+  "note": "founded : 1925 (Centennial of Flight, encadré Wikipédia) ou 1924 (corps de l'article Wikipédia), d'où « au milieu des années 1920 ». ended = 2003, fin du nom dans la construction aéronautique ; la maison mère historique, Fairchild Industries, cesse de construire des avions en 1987 et est rachetée par Banner Industries en 1989. Rachat de Republic : 1965 ou septembre 1964 selon la source. Annulation du T-46 : 13 mars 1987 (1986 et 1988 se lisent aussi dans le même article). A-10 : 716 ou 715 exemplaires."
+}

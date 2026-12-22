@@ -1,0 +1,27 @@
+{
+  "code": "FIAT",
+  "founded": 1916,
+  "ended": 1969,
+  "place": {
+    "fr": "Turin, Italie",
+    "en": "Turin, Italy"
+  },
+  "fate": {
+    "fr": "Activité avions apportée à Aeritalia en 1969 ; la branche moteurs, devenue Avio, a poursuivi sa route.",
+    "en": "Aircraft business transferred to Aeritalia in 1969; the engine business, later Avio, carried on separately."
+  },
+  "history": {
+    "fr": "Fiat fabrique des moteurs d'avion à Turin dès 1908. En 1916, le groupe crée une société consacrée aux avions, la Società Italiana Aviazione, rebaptisée Fiat Aviazione en 1918. L'ingénieur Giuseppe Gabrielli, recruté en 1931, dirige son bureau technique et signe ses principaux avions d'après-guerre, dont les noms commencent par la lettre G.\n\nFiat revient à l'aviation militaire avec des appareils à hélice comme le Fiat G.46, puis fait voler en 1951 le Fiat G.80, premier avion à réaction italien. Le Fiat G.91, avion d'attaque léger apparu en 1956, est déclaré vainqueur d'un concours de l'OTAN en janvier 1958. Il équipe l'Italie, l'Allemagne de l'Ouest, où il est aussi construit sous licence, et le Portugal. En 1961, l'entreprise devient le maître d'œuvre italien du F-104G, conçu par Lockheed. Elle en tire le F-104S Starfighter Italien, dont le prototype vole en décembre 1966 et que l'Italie garde en service jusqu'en 2004.\n\nEn 1969, Fiat et le groupe public Finmeccanica fondent Aeritalia, qui reprend les avions de Fiat et ceux d'Aerfer. C'est elle qui construit le G.91Y de série et poursuit la production du F-104S. Aeritalia devient Alenia en 1990. Les moteurs restent chez Fiat jusqu'à la vente de Fiat Avio en 2003 ; General Electric en rachète l'activité aéronautique en 2013.",
+    "en": "Fiat was building aircraft engines in Turin as early as 1908. In 1916 the group created a company devoted to aeroplanes, Società Italiana Aviazione, renamed Fiat Aviazione in 1918. The engineer Giuseppe Gabrielli, hired in 1931, ran its technical office and designed its main post-war aircraft, whose names begin with the letter G.\n\nFiat returned to military aviation with propeller aircraft such as the Fiat G.46, then in 1951 flew the Fiat G.80, Italy's first jet. The Fiat G.91, a light attack aircraft that appeared in 1956, was declared the winner of a NATO competition in January 1958. It served with Italy, West Germany, where it was also built under licence, and Portugal. In 1961 the company became the Italian prime contractor for the Lockheed-designed F-104G. From it came the Italian F-104S Starfighter, whose prototype flew in December 1966 and which Italy kept in service until 2004.\n\nIn 1969 Fiat and the state-owned group Finmeccanica founded Aeritalia, which took over the aircraft of both Fiat and Aerfer. It was Aeritalia that built the production G.91Y and continued production of the F-104S. Aeritalia became Alenia in 1990. The engines stayed with Fiat until Fiat Avio was sold in 2003; General Electric bought its aviation business in 2013."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fiat_Aviazione",
+    "https://it.wikipedia.org/wiki/Fiat_Aviazione",
+    "https://en.wikipedia.org/wiki/Aeritalia",
+    "https://it.wikipedia.org/wiki/Aeritalia",
+    "https://en.wikipedia.org/wiki/Fiat_G.91",
+    "https://en.wikipedia.org/wiki/Fiat_G.80",
+    "https://en.wikipedia.org/wiki/Aeritalia_F-104S_Starfighter"
+  ],
+  "note": "Fondation : 1916 (Società Italiana Aviazione, ancêtre direct, renommée en 1918) ; Wikipédia EN retient 1908, début des moteurs d'avion. Fin : 1969, création d'Aeritalia ; Wikipédia IT situe en 1972 la cession effective de la section avions, et la branche moteurs continue sous d'autres noms. Le F-104S est donné à 246 exemplaires de 1966 à 1979, construits par Fiat puis Aeritalia. Sources surtout wikipédiennes."
+}

@@ -55,10 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Paramount Mwari'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'Paramount Mwari'), (SELECT id FROM tech WHERE name = 'Moteurs à turbopropulseurs'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Paramount Mwari'), (SELECT id FROM armement WHERE name = 'Mk 82'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Paramount Mwari'), (SELECT id FROM missions WHERE name = 'Reconnaissance armée')),

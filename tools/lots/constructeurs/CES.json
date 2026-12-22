@@ -1,0 +1,28 @@
+{
+  "code": "CES",
+  "founded": 1927,
+  "ended": 2014,
+  "place": {
+    "fr": "Wichita (Kansas), États-Unis",
+    "en": "Wichita, Kansas, United States"
+  },
+  "fate": {
+    "fr": "Devenue en 2014 l'une des marques de Textron Aviation, sous laquelle ses avions sont toujours produits.",
+    "en": "Since 2014 one of the brands of Textron Aviation, which still builds aircraft under the Cessna name."
+  },
+  "history": {
+    "fr": "Clyde Cessna, agriculteur du Kansas devenu constructeur d'avions, quitte Travel Air et fonde sa propre entreprise à Wichita en septembre 1927. La crise économique entraîne la fermeture de l'usine au début des années 1930. Ses neveux Dwane et Dwight Wallace la relancent en 1934. Pendant la Seconde Guerre mondiale, leur bimoteur T-50 sert d'avion-école aux États-Unis et au Canada.\n\nConnue surtout pour ses avions de tourisme, dont le Cessna 172, l'entreprise fournit aussi des appareils simples et légers aux forces américaines. Le Cessna O-1 Bird Dog, qui vole en décembre 1949, est un avion d'observation dérivé d'un modèle civil ; Cessna en construit 3 431, employés en Corée puis au Viêt Nam. Le T-37 Tweet, biplace d'entraînement à réaction de 1954, forme les pilotes de l'US Air Force jusqu'en 2009. Des moteurs bien plus puissants en font un avion d'attaque, l'A-37 Dragonfly, engagé au Viêt Nam à partir de 1967. La même année apparaît le Cessna O-2 Skymaster, version militaire du bimoteur civil 337, chargé de guider les frappes aériennes.\n\nGeneral Dynamics achète Cessna en 1985, puis la cède à Textron en 1992. En mars 2014, Cessna cesse d'être une société distincte : elle est réunie à Beechcraft dans Textron Aviation. C'est la date de fin retenue ici, bien que des avions Cessna sortent toujours d'usine.",
+    "en": "Clyde Cessna, a Kansas farmer turned aircraft builder, left Travel Air and founded his own company in Wichita in September 1927. The economic crisis closed the plant in the early 1930s. His nephews Dwane and Dwight Wallace revived it in 1934. During the Second World War their twin-engined T-50 was used as a trainer in the United States and Canada.\n\nBest known for light aircraft such as the Cessna 172, the company also supplied simple, light machines to the American forces. The Cessna O-1 Bird Dog, first flown in December 1949, was an observation aircraft derived from a civil model. Cessna built 3,431 of them, and they served in Korea and then in Vietnam. The T-37 Tweet, a two-seat jet trainer of 1954, taught US Air Force pilots until 2009. Far more powerful engines turned it into an attack aircraft, the A-37 Dragonfly, which was in action in Vietnam from 1967. That year also saw the Cessna O-2 Skymaster, a military version of the civil Model 337 twin, used to direct air strikes.\n\nGeneral Dynamics bought Cessna in 1985 and sold it to Textron in 1992. In March 2014 Cessna ceased to be a separate company and was combined with Beechcraft in Textron Aviation. That is the end date used here, even though Cessna aircraft are still being built."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cessna",
+    "https://www.kansashistory.gov/kansapedia/cessna-aircraft-company/16743",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/cessna-aircraft-company-0",
+    "https://www.sec.gov/Archives/edgar/data/0000217346/000110465914019616/a14-8147_1ex99d1.htm",
+    "https://en.wikipedia.org/wiki/Cessna_O-1_Bird_Dog",
+    "https://en.wikipedia.org/wiki/Cessna_T-37_Tweet",
+    "https://en.wikipedia.org/wiki/Cessna_A-37_Dragonfly",
+    "https://en.wikipedia.org/wiki/Cessna_O-2_Skymaster"
+  ],
+  "note": "Fin fixée à 2014 (fin de la société distincte) ; la marque existe toujours. Même convention que pour BEE. Fermeture de l'usine : 1931 (Kansas Historical Society, encyclopedia.com) ou 1932 (Wikipédia), d'où « début des années 1930 ». Relance de 1934 : par les neveux (Wikipédia, encyclopedia.com) ou par Clyde Cessna, qui leur vend en 1936 (Kansas). A-37 : liste.txt donne 1963 comme premier vol, Wikipédia octobre 1964 pour le YAT-37D : à vérifier."
+}

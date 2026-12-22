@@ -54,12 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage G8'), (SELECT id FROM tech WHERE name = 'Aile à géométrie variable')),
 ((SELECT id FROM airplanes WHERE name = 'Mirage G8'), (SELECT id FROM tech WHERE name = 'Radar Cyrano'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mirage G8'), (SELECT id FROM armement WHERE name = 'DEFA 553')),
-((SELECT id FROM airplanes WHERE name = 'Mirage G8'), (SELECT id FROM armement WHERE name = 'Matra Super 530F')),
-((SELECT id FROM airplanes WHERE name = 'Mirage G8'), (SELECT id FROM armement WHERE name = 'Matra R550 Magic'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage G8'), (SELECT id FROM missions WHERE name = 'Interception')),

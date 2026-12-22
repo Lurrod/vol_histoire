@@ -51,12 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Avro Vulcan'), (SELECT id FROM tech WHERE name = 'Système de navigation et d''attaque intégré')),
 ((SELECT id FROM airplanes WHERE name = 'Avro Vulcan'), (SELECT id FROM tech WHERE name = 'Perche de ravitaillement en vol'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Avro Vulcan'), (SELECT id FROM armement WHERE name = 'WE.177')),
-((SELECT id FROM airplanes WHERE name = 'Avro Vulcan'), (SELECT id FROM armement WHERE name = '1000 lb GP')),
-((SELECT id FROM airplanes WHERE name = 'Avro Vulcan'), (SELECT id FROM armement WHERE name = 'AGM-45 Shrike'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Avro Vulcan'), (SELECT id FROM wars WHERE name = 'Guerre froide')),

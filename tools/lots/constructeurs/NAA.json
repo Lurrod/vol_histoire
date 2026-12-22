@@ -1,0 +1,27 @@
+{
+  "code": "NAA",
+  "founded": 1928,
+  "ended": 1967,
+  "place": {
+    "fr": "Los Angeles (Californie), États-Unis",
+    "en": "Los Angeles, California, United States"
+  },
+  "fate": {
+    "fr": "Fusionnée en 1967 avec Rockwell-Standard pour former North American Rockwell.",
+    "en": "Merged with Rockwell-Standard in 1967 to form North American Rockwell."
+  },
+  "history": {
+    "fr": "North American Aviation naît en décembre 1928 comme société financière : Clement Keys y rassemble des participations dans des compagnies aériennes et des avionneurs. General Motors en prend le contrôle en 1933. L'année suivante, la loi oblige à séparer transport et construction ; sous la direction de James Kindelberger, l'entreprise devient un avionneur, établi à Los Angeles. La guerre fait sa fortune, avec l'avion d'entraînement T-6 et le chasseur P-51 Mustang.\n\nEn 1946, l'effectif est tombé de 91 000 à 5 000 personnes. Le F-86 Sabre, à ailes en flèche, relance la maison : il vole le 1er octobre 1947 et dépasse 8 000 exemplaires. General Motors se retire en 1948. Le F-100 Super Sabre, en 1953, est le premier chasseur de l'US Air Force supersonique en vol horizontal. L'US Navy reçoit pour sa part l'avion d'attaque A-5 Vigilante.\n\nNorth American explore aussi les très grandes vitesses. L'avion-fusée X-15 atteint Mach 6,7 en 1967 et le XB-70 Valkyrie vole en 1964. Chargée aussi du vaisseau Apollo, l'entreprise fusionne en 1967 avec l'équipementier automobile Rockwell-Standard. Le groupe devient Rockwell International en 1973, fait voler le bombardier B-1 l'année suivante, puis cède ses activités aérospatiales et de défense à Boeing en décembre 1996.",
+    "en": "North American Aviation began in December 1928 as a holding company, in which Clement Keys gathered stakes in airlines and aircraft makers. General Motors took control in 1933. The following year the law forced air transport and manufacturing apart; under James Kindelberger the firm became an aircraft builder, established in Los Angeles. The war made its fortune, with the T-6 trainer and the P-51 Mustang fighter.\n\nBy 1946 the workforce had fallen from 91,000 to 5,000. The swept-wing F-86 Sabre revived the company: it flew on 1 October 1947, and more than 8,000 were built. General Motors pulled out in 1948. The F-100 Super Sabre of 1953 was the first US Air Force fighter able to fly supersonically in level flight. The US Navy, for its part, received the A-5 Vigilante attack aircraft.\n\nNorth American also explored very high speeds. The X-15 rocket plane reached Mach 6.7 in 1967, and the XB-70 Valkyrie flew in 1964. Also responsible for the Apollo spacecraft, the company merged in 1967 with the automotive supplier Rockwell-Standard. The group became Rockwell International in 1973, flew the B-1 bomber the following year, then sold its aerospace and defence businesses to Boeing in December 1996."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/North_American_Aviation",
+    "https://centennialofflight.net/essay/Aerospace/NorthAmerican/Aero37.htm",
+    "https://www.boeing.com/features/2026/04/3-california-companies-that-helped-shape-boeing",
+    "https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre",
+    "https://en.wikipedia.org/wiki/North_American_X-15",
+    "https://en.wikipedia.org/wiki/Rockwell_International",
+    "https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer"
+  ],
+  "note": "Mois de la fusion de 1967 : mars (Centennial of Flight) ou septembre (Wikipédia) ; le texte s'en tient à l'année. Le B-1 (1974) a volé chez Rockwell alors que le catalogue le range chez Boeing."
+}

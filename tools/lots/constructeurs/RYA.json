@@ -1,0 +1,28 @@
+{
+  "code": "RYA",
+  "founded": 1934,
+  "ended": 1999,
+  "place": {
+    "fr": "San Diego (Californie), États-Unis",
+    "en": "San Diego, California, United States"
+  },
+  "fate": {
+    "fr": "Devenue Teledyne Ryan en 1969, puis rachetée en 1999 par Northrop Grumman, qui a repris ses drones.",
+    "en": "Became Teledyne Ryan in 1969 and was bought in 1999 by Northrop Grumman, which took over its drones."
+  },
+  "history": {
+    "fr": "T. Claude Ryan se lance dans l'aviation à San Diego en 1922. Il vend ses parts de cette première affaire en 1926, avant qu'elle ne construise le Spirit of St. Louis de Charles Lindbergh. La Ryan Aeronautical Company, fondée en 1934, est donc une autre entreprise. Elle débute avec des avions-écoles, dont le PT-22, commandé pendant la guerre.\n\nLe Ryan FR Fireball, qui vole en 1944, associe un moteur à pistons et un réacteur ; c'est le premier avion de l'US Navy doté d'un réacteur, mais 66 seulement sont construits. Ryan explore ensuite le décollage vertical : le X-13 Vertijet, qui se pose sur la queue, puis le Ryan XV-5 Vertifan, étudié pour l'armée de Terre américaine.\n\nSa spécialité durable est toutefois l'avion sans pilote. Le Ryan Firebee, cible à réaction essayée en 1951, est produit à plus de 7 000 exemplaires. Une version de reconnaissance, le Model 147, accomplit 3 435 missions au-dessus de la Chine, du Nord-Viêt Nam et de la Corée du Nord entre 1964 et 1975. Teledyne achète l'entreprise à la fin des années 1960 et la rebaptise Teledyne Ryan. Elle conçoit encore le grand drone de surveillance Global Hawk, qui vole en février 1998. Northrop Grumman la rachète en juillet 1999, pour environ 140 millions de dollars, et poursuit ce programme.",
+    "en": "T. Claude Ryan went into aviation in San Diego in 1922. He sold his share of that first business in 1926, before it built Charles Lindbergh's Spirit of St. Louis. The Ryan Aeronautical Company, founded in 1934, was therefore a different firm. It started with trainers, including the PT-22, ordered in quantity during the war.\n\nThe Ryan FR Fireball, first flown in 1944, combined a piston engine with a jet. It was the US Navy's first aircraft with a jet engine, but only 66 were built. Ryan then explored vertical take-off with experimental machines: the X-13 Vertijet, which landed on its tail, and later the Ryan XV-5 Vertifan, developed for the US Army.\n\nIts lasting speciality, however, was the pilotless aircraft. More than 7,000 examples were built of the Ryan Firebee, a jet-powered target first tested in 1951. A reconnaissance version, the Model 147, flew 3,435 missions over China, North Vietnam and North Korea between 1964 and 1975. Teledyne bought the company at the end of the 1960s and renamed it Teledyne Ryan. It went on to design the large Global Hawk surveillance drone, which flew in February 1998. Northrop Grumman bought the business in July 1999 for about 140 million dollars and carried on with that programme."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ryan_Aeronautical",
+    "https://en.wikipedia.org/wiki/T._Claude_Ryan",
+    "https://sandiegoairandspace.org/collection/item/ryan-aeronautical-collection",
+    "https://en.wikipedia.org/wiki/Ryan_Firebee",
+    "https://en.wikipedia.org/wiki/Ryan_Model_147",
+    "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
+    "https://flightglobal.com/northrop-grumman-scoops-up-ryan/26472.article",
+    "https://aviationweek.com/northrop-grumman-completes-acquisition-ryan-aeronautical"
+  ],
+  "note": "Création : 1934 (Wikipédia, article de l'entreprise) ; l'article sur T. Claude Ryan date le nom Ryan Aeronautical de 1935. Rachat par Teledyne : 1968 (San Diego Air & Space Museum, Wikipédia) ou 1969 (filialisation et changement de nom), d'où « à la fin des années 1960 ». Fin fixée à 1999 et non à 1969, car le catalogue comprend le Teledyne Ryan YQM-98 (1974). Le VZ-3 est daté de 1959 par Wikipédia et de 1958 par liste.txt ; non cité dans le texte."
+}

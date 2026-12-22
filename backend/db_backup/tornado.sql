@@ -57,17 +57,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM tech WHERE name = 'Système de contrôle de vol numérique')),
 ((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM armement WHERE name = 'Mauser BK-27')),
-((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM armement WHERE name = 'Storm Shadow')),
-((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM armement WHERE name = 'AGM-88 HARM')),
-((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM armement WHERE name = 'Brimstone')),
-((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM armement WHERE name = 'Paveway IV')),
-((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM armement WHERE name = 'BL755'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), (SELECT id FROM wars WHERE name = 'Guerre du Golfe')),

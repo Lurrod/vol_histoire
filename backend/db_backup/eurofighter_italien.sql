@@ -52,17 +52,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM tech WHERE name = 'Matériaux composites'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM armement WHERE name = 'Mauser BK-27')),
-((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM armement WHERE name = 'Meteor')),
-((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM armement WHERE name = 'IRIS-T')),
-((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM armement WHERE name = 'GBU-16 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM armement WHERE name = 'GBU-49')),
-((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM armement WHERE name = 'Storm Shadow'));
-
 -- Insertion des missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

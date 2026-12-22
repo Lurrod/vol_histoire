@@ -16,6 +16,9 @@ global.showToast = jest.fn();
 
 const { loadMotion } = require('./helpers/motion-env');
 require('../js/shared/motion');
+require('../js/shared/aircraft-figures');
+require('../js/shared/capability-profile');
+require('../js/shared/compare-view');
 const compare = require('../js/shared/compare');
 
 // jsdom ne charge aucune feuille : on déclare les durées de sortie du CSS.

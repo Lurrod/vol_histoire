@@ -1,0 +1,880 @@
+[
+ {
+  "name": "APKWS II",
+  "name_en": null,
+  "country": "USA",
+  "maker": "BAE Systems",
+  "service_year": 2012,
+  "mass_kg": 15,
+  "range_km": null,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit de guidage laser pour roquettes Hydra 70",
+   "en": "Laser guidance kit for Hydra 70 rockets"
+  },
+  "history": {
+   "fr": "L'APKWS II transforme la roquette non guidée Hydra 70 en arme de précision : une section de guidage s'insère entre le moteur et la charge, avec des capteurs laser placés sur le bord d'attaque des gouvernes. La cible doit être illuminée par un désignateur. L'ensemble comble l'écart entre la roquette ordinaire et le missile Hellfire, pour un coût et un poids bien moindres.\n\nOpérationnel en 2012 avec les Marines en Afghanistan, il sert aussi désormais contre les drones : des F-16 ont abattu des engins houthis au-dessus de la mer Rouge.",
+   "en": "APKWS II turns the unguided Hydra 70 rocket into a precision weapon: a guidance section fits between the motor and the warhead, with laser sensors set in the leading edges of its control fins. The target has to be lit by a designator. It fills the gap between a plain rocket and the Hellfire missile, at far lower cost and weight.\n\nFielded in 2012 with the Marines in Afghanistan, it is now also used against drones: F-16s have shot down Houthi craft over the Red Sea."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Advanced_Precision_Kill_Weapon_System"
+  ],
+  "note": "Masse 32 lb environ ; portée non retenue (roquette)."
+ },
+ {
+  "name": "ARM-657 Mamboretá",
+  "name_en": null,
+  "country": "ARG",
+  "maker": "Fabricaciones Militares",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 57,
+  "fire_rate": null,
+  "description": {
+   "fr": "Lance-roquettes argentin de six roquettes de 57 mm",
+   "en": "Argentine pod holding six 57 mm rockets"
+  },
+  "history": {
+   "fr": "L'ARM-657 Mamboretá est un panier lance-roquettes de conception argentine, dû à Fabricaciones Militares et à l'institut de recherche CITEDEF. Chaque conteneur loge six roquettes Áspid de 57 mm, dont la tête peut être changée selon la cible, pour l'appui des troupes et la lutte contre la guérilla. Il pèse 52 kg.\n\nIl en existe deux variantes, avec ou sans intervallomètre, le dispositif qui espace les tirs d'une salve. Il équipe des avions et des hélicoptères argentins, dont le Pucará et le Pampa.",
+   "en": "The ARM-657 Mamboretá is an Argentine rocket pod designed by Fabricaciones Militares and the CITEDEF research institute. Each pod holds six 57 mm Áspid rockets, whose warhead can be swapped to suit the target, for close air support and counter-insurgency work. It weighs 52 kg.\n\nThere are two variants, with or without an intervalometer, the device that spaces out the shots of a salvo. It equips Argentine aircraft and helicopters, including the Pucará and the Pampa."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/ARM-657_Mamboret%C3%A1"
+  ],
+  "note": "52 kg = panier, pas une roquette : masse laissée vide. Source unique."
+ },
+ {
+  "name": "BRM-1",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 90,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette guidée chinoise de 90 mm, emportée notamment par des drones",
+   "en": "Chinese 90 mm guided rocket, carried notably by drones"
+  },
+  "history": {
+   "fr": "La BRM-1, aussi désignée FS90A ou Fire Snake 90A, est une roquette guidée chinoise de 90 mm. Elle associe une navigation inertielle à un guidage laser semi-actif en fin de course : la roquette se dirige vers la lumière d'un faisceau pointé sur la cible.\n\nElle succède à la roquette Tianjian 90, montrée au salon de Zhuhai en 2012, et donne aux drones armés une arme de précision légère. Au salon de 2014, elle figurait parmi les armements présentés avec le drone Wing Loong I.",
+   "en": "The BRM-1, also designated FS90A or Fire Snake 90A, is a Chinese 90 mm guided rocket. It combines inertial navigation with semi-active laser guidance in the final phase: the rocket steers toward the light of a beam aimed at the target.\n\nIt follows the Tianjian 90 rocket, shown at the Zhuhai air show in 2012, and gives armed drones a light precision weapon. At the 2014 show it was among the weapons displayed with the Wing Loong I drone."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fire_snake_(rocket)",
+   "https://www.popsci.com/missiles-zhuhai-china-displays-new-strike-arsenal/",
+   "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2014/wing-loong-i-airshow-china-2014-press-release-21-november-2014-uk"
+  ],
+  "note": "Fabricant divergent (Harbin Jiancheng ou Norinco) : nul. Masse annoncée de 16,8 à 25 kg : nulle."
+ },
+ {
+  "name": "Bofors 135 mm",
+  "name_en": null,
+  "country": "SWE",
+  "maker": "Bofors",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 135,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette air-sol suédoise de 135 mm conçue pour le Viggen",
+   "en": "Swedish 135 mm air-to-ground rocket designed for the Viggen"
+  },
+  "history": {
+   "fr": "La roquette Bofors de 135 mm, désignée m/70 en Suède, est une arme non guidée destinée à l'attaque au sol. Le fabricant suédois Bofors l'a mise au point pour le Saab AJ 37 Viggen.\n\nSon calibre est nettement supérieur à celui des roquettes occidentales courantes de 68 ou 70 mm. Le système a aussi été installé avec succès sur d'autres avions, notamment le F-4, l'A-4, l'A-7 et le Hawker Hunter.",
+   "en": "The Bofors 135 mm rocket, designated m/70 in Sweden, is an unguided weapon for ground attack. The Swedish manufacturer Bofors developed it for the Saab AJ 37 Viggen.\n\nIts calibre is considerably larger than that of the common Western 68 or 70 mm rockets. The system has also been fitted successfully to other aircraft, including the F-4, the A-4, the A-7 and the Hawker Hunter."
+  },
+  "sources": [
+   "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=373"
+  ],
+  "note": "Article Wikipédia Bofors sans rapport avec la roquette ; source lue via résumé de recherche."
+ },
+ {
+  "name": "CRV7",
+  "name_en": null,
+  "country": "CAN",
+  "maker": "Bristol Aerospace",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette air-sol canadienne de 70 mm à empennage repliable",
+   "en": "Canadian 70 mm folding-fin air-to-ground rocket"
+  },
+  "history": {
+   "fr": "La CRV7 est une roquette de 70 mm fabriquée par Bristol Aerospace à Winnipeg, apparue au début des années 1970 pour remplacer la roquette américaine de même calibre. Elle est issue de recherches canadiennes sur les propergols solides performants, et fut d'abord destinée au CF-104 Starfighter.\n\nPlus énergique, elle a une trajectoire plus tendue, frappe deux fois plus fort à l'arrivée et peut être tirée de plus loin. De petits déflecteurs dans le jet la font tourner dès le tube de lancement, ce qui améliore nettement la précision.",
+   "en": "The CRV7 is a 70 mm rocket made by Bristol Aerospace in Winnipeg, introduced in the early 1970s to replace the American rocket of the same calibre. It grew out of Canadian research into high-performance solid propellants and was first intended for the CF-104 Starfighter.\n\nWith more energy, it flies a flatter path, hits with twice the force and can be fired from farther away. Small vanes in the exhaust start it spinning while still in the launch tube, which greatly improves accuracy."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/CRV7"
+  ],
+  "note": "Masse non donnée pour la roquette complète (6,6 kg à vide, charge de 4,5 kg)."
+ },
+ {
+  "name": "Cirit",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Roketsan",
+  "service_year": 2012,
+  "mass_kg": 15,
+  "range_km": 8,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette turque de 70 mm guidée par laser",
+   "en": "Turkish 70 mm laser-guided rocket"
+  },
+  "history": {
+   "fr": "Cirit est une roquette guidée de 70 mm développée par Roketsan à partir de 2004 pour offrir aux hélicoptères et aux drones une frappe précise à moindre coût qu'un missile. Plutôt que d'ajouter un kit à des roquettes existantes, le constructeur a conçu une munition complète, compatible avec les paniers de 70 mm courants.\n\nUne centrale inertielle la guide en croisière, puis un autodirecteur laser en phase finale, de 1,5 à 8 km. Livrée à partir de 2012, elle a été engagée en Syrie et au Haut-Karabakh. Son nom vient d'un jeu équestre turc au javelot.",
+   "en": "Cirit is a 70 mm guided rocket that Roketsan developed from 2004 to give helicopters and drones precise strikes more cheaply than with a missile. Instead of adding a kit to existing rockets, the company designed a complete round that fits common 70 mm launchers.\n\nInertial navigation guides it in mid-course and a laser seeker in the final phase, from 1.5 to 8 km. Delivered from 2012, it has been used in Syria and Nagorno-Karabakh. It is named after a Turkish equestrian javelin game."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roketsan_Cirit"
+  ],
+  "note": ""
+ },
+ {
+  "name": "FFAR Mighty Mouse",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Naval Ordnance Test Center",
+  "service_year": null,
+  "mass_kg": 8.4,
+  "range_km": null,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette non guidée américaine de 70 mm à ailettes repliables",
+   "en": "American 70 mm folding-fin unguided rocket"
+  },
+  "history": {
+   "fr": "La FFAR Mk 4, surnommée Mighty Mouse d'après un héros de dessin animé, est mise au point à la fin des années 1940 pour permettre aux intercepteurs d'abattre des bombardiers d'un seul coup au but. Ses quatre ailettes se déploient au tir.\n\nSa dispersion, très forte, obligeait à tirer de grandes salves : en 1956, deux F-89 en lancèrent 208 sans abattre un drone devenu incontrôlable. Remplacée par les missiles guidés pour le combat aérien, elle trouve une seconde carrière contre les objectifs au sol, notamment sur hélicoptères, et donne naissance à la famille Hydra 70.",
+   "en": "The Mk 4 FFAR, nicknamed Mighty Mouse after a cartoon character, was developed in the late 1940s to let interceptors bring down a bomber with a single hit. Its four fins unfold at launch.\n\nIts wide dispersion meant firing large salvoes: in 1956 two F-89s fired 208 of them without downing a runaway drone. Replaced by guided missiles for air combat, it found a second career against ground targets, notably on helicopters, and led to the Hydra 70 family."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Folding-Fin_Aerial_Rocket"
+  ],
+  "note": "Développement attribué à la marine et à North American Aviation (citation requise dans l'article)."
+ },
+ {
+  "name": "FZ275 LGR",
+  "name_en": null,
+  "country": "BEL",
+  "maker": "Thales Belgium",
+  "service_year": null,
+  "mass_kg": 12.7,
+  "range_km": null,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette de 70 mm guidée par laser",
+   "en": "Laser-guided 70 mm rocket"
+  },
+  "history": {
+   "fr": "La FZ275 LGR a été conçue à partir de 2006 par les Forges de Zeebrugge, devenues Thales Belgium. L'idée est d'offrir une arme guidée peu coûteuse compatible avec les lance-roquettes de 70 mm déjà en service. Un autodirecteur laser semi-actif et quatre petites gouvernes repliables la dirigent vers le point illuminé, avec une précision annoncée de l'ordre du mètre.\n\nLe premier tir réussi date de 2010 et la production a commencé en 2017. Elle a été essayée sur l'hélicoptère sud-africain Rooivalk, et proposée plus récemment pour la lutte contre les drones.",
+   "en": "The FZ275 LGR was designed from 2006 by Forges de Zeebrugge, now Thales Belgium. The aim is a low-cost guided weapon that fits existing 70 mm rocket launchers. A semi-active laser seeker and four small folding control surfaces steer it onto the illuminated spot, with a stated accuracy of about a metre.\n\nThe first successful firing took place in 2010 and production began in 2017. It has been tested on the South African Rooivalk helicopter and more recently offered for use against drones."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FZ275_LGR"
+  ],
+  "note": "Masse 12,5 ou 12,7 kg, portée 7 ou 8 km selon les passages."
+ },
+ {
+  "name": "HF-16",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette d'avion chinoise non guidée",
+   "en": "Chinese unguided aircraft rocket"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source trouvée."
+ },
+ {
+  "name": "HVAR 127 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Caltech",
+  "service_year": 1944,
+  "mass_kg": 61,
+  "range_km": null,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette américaine de 5 pouces contre les objectifs au sol",
+   "en": "American 5-inch air-to-ground rocket"
+  },
+  "history": {
+   "fr": "La HVAR, surnommée « Holy Moses », est une roquette non guidée de 127 mm conçue par des ingénieurs de Caltech pendant la Seconde Guerre mondiale. Son moteur, du même diamètre que la tête, lui donne plus de vitesse que les roquettes précédentes et donc une trajectoire plus tendue.\n\nDès l'été 1944, les avions américains l'emploient en Normandie, puis dans le Pacifique, contre des navires, des casemates, des chars et des locomotives. Elle sert abondamment en Corée. Plus d'un million d'exemplaires sont produits pendant la guerre, et la fabrication se poursuit jusqu'en 1955. Elle demande un pilote entraîné à bien juger la distance.",
+   "en": "The HVAR, nicknamed Holy Moses, is an unguided 127 mm rocket designed by Caltech engineers during the Second World War. Its motor, the same diameter as the warhead, gave it more speed than earlier rockets and so a flatter trajectory.\n\nFrom the summer of 1944 American aircraft used it in Normandy and later in the Pacific against ships, pillboxes, tanks and locomotives. It saw extensive use in Korea. More than a million were made during the war, and production continued until 1955. It required a pilot able to judge range carefully."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/High_Velocity_Aircraft_Rocket"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Hydra 70",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 11,
+  "range_km": null,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette non guidée américaine de 70 mm",
+   "en": "American unguided 70 mm rocket"
+  },
+  "history": {
+   "fr": "La Hydra 70 est une famille de roquettes non guidées de 70 mm, tirées en nombre depuis des paniers par des hélicoptères et des avions contre des objectifs au sol. Elle descend de la roquette à ailettes repliables mise au point par l'US Navy à la fin des années 1940, employée en Corée et au Vietnam.\n\nSon moteur Mk 66, plus puissant, et ses ailettes enroulées autour du corps la distinguent de ses devancières. Elle reçoit des charges explosives, fumigènes, éclairantes ou d'exercice, et peut désormais être guidée.",
+   "en": "The Hydra 70 is a family of unguided 70 mm rockets, fired in numbers from pods by helicopters and aircraft against ground targets. It descends from the folding-fin rocket developed by the US Navy in the late 1940s and used in Korea and Vietnam.\n\nIts more powerful Mk 66 motor and fins wrapped around the body set it apart from its predecessors. It takes explosive, smoke, illumination or training warheads, and can now be fitted with guidance."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hydra_70"
+  ],
+  "note": ""
+ },
+ {
+  "name": "PRND-122",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 122,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette non guidée de 122 mm emportée par l'IAR-93",
+   "en": "122 mm unguided rocket carried by the IAR-93"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source trouvée."
+ },
+ {
+  "name": "RP-3",
+  "name_en": null,
+  "country": "GBR",
+  "maker": null,
+  "service_year": 1943,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 76,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette britannique de 3 pouces pour l'attaque au sol et antinavire",
+   "en": "British 3-inch rocket for ground attack and anti-shipping strikes"
+  },
+  "history": {
+   "fr": "La RP-3 est une roquette non guidée britannique dont le moteur mesure environ 3 pouces de diamètre. Avec sa tête la plus connue, de 60 livres, elle a été surnommée « roquette de 60 livres ». Issue de travaux antiaériens des années 1930, elle est devenue en 1941 une réponse au besoin de détruire des chars.\n\nLes chasseurs-bombardiers l'ont employée contre les blindés, les trains et les bâtiments, l'aviation côtière et navale contre les navires et les sous-marins. Les stocks ont servi loin dans l'ère du jet, notamment en Corée et à Aden, jusqu'à son retrait fin 1967 au profit de la SNEB.",
+   "en": "The RP-3 is a British unguided rocket whose motor is about 3 inches in diameter. With its best-known 60 lb warhead, it became known as the 60-pounder. It grew out of anti-aircraft work of the 1930s and in 1941 was turned to the need to destroy tanks.\n\nFighter-bombers used it against armour, trains and buildings, while Coastal Command and naval aircraft used it against ships and submarines. Remaining stocks served well into the jet age, notably in Korea and Aden, until it was withdrawn at the end of 1967 in favour of the SNEB."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/RP-3"
+  ],
+  "note": "Masse de la roquette complète non donnée (seul le moteur, environ 17 à 18 kg)."
+ },
+ {
+  "name": "Roquettes 105 mm",
+  "name_en": "105 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 105,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 105 mm, modèle non précisé",
+   "en": "105 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 127 mm",
+  "name_en": "127 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 127 mm, modèle non précisé",
+   "en": "127 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 128 mm",
+  "name_en": "128 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 128,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 128 mm, modèle non précisé",
+   "en": "128 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 130 mm",
+  "name_en": "130 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 130,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 130 mm, modèle non précisé",
+   "en": "130 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 145 mm",
+  "name_en": "145 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 145,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 145 mm, modèle non précisé",
+   "en": "145 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 150 mm",
+  "name_en": "150 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 150,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 150 mm, modèle non précisé",
+   "en": "150 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 180 mm",
+  "name_en": "180 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 180,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 180 mm, modèle non précisé",
+   "en": "180 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 37 mm",
+  "name_en": "37 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 37,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 37 mm, modèle non précisé",
+   "en": "37 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 51 mm",
+  "name_en": "51 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 51,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 51 mm, modèle non précisé",
+   "en": "51 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 55 mm",
+  "name_en": "55 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 55,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 55 mm, modèle non précisé",
+   "en": "55 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 57 mm",
+  "name_en": "57 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 57,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 57 mm, modèle non précisé",
+   "en": "57 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 68 mm",
+  "name_en": "68 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 68,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 68 mm, modèle non précisé",
+   "en": "68 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 70 mm",
+  "name_en": "70 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 70 mm, modèle non précisé",
+   "en": "70 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 75 mm",
+  "name_en": "75 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 75,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 75 mm, modèle non précisé",
+   "en": "75 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 80 mm",
+  "name_en": "80 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 80,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 80 mm, modèle non précisé",
+   "en": "80 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 82 mm",
+  "name_en": "82 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 82,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 82 mm, modèle non précisé",
+   "en": "82 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes 90 mm",
+  "name_en": "90 mm rockets",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 90,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquettes non guidées de 90 mm, modèle non précisé",
+   "en": "90 mm unguided rockets, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Roquettes Sakr 78 mm",
+  "name_en": "Sakr 78 mm rockets",
+  "country": "EGY",
+  "maker": "Sakr",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 78,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette air-sol non guidée égyptienne de 78 mm",
+   "en": "Egyptian unguided 78 mm air-to-ground rocket"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Emport sur Yak-11 égyptien au Yémen rapporté seulement par un forum, non confirmé."
+ },
+ {
+  "name": "S-13",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1983,
+  "mass_kg": 57,
+  "range_km": null,
+  "caliber_mm": 122,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette soviétique de 122 mm contre les abris et les fortifications",
+   "en": "Soviet 122 mm rocket against shelters and fortifications"
+  },
+  "history": {
+   "fr": "La S-13 est une roquette non guidée soviétique de 122 mm, tirée depuis des paniers B-13L à cinq tubes. Elle a été conçue pour percer les abris d'avions renforcés, les bunkers et les casemates, et pour combler l'écart entre les roquettes de 80 mm et celles de 240 mm.\n\nLes premiers essais datent de 1973 et la mise en service de 1983. De nombreuses variantes existent, avec des têtes pénétrantes, antichar, à fragmentation ou thermobariques. L'arme reste employée par les forces aériennes russes, et une photographie la montre sous un Su-25 lors de l'intervention en Syrie.",
+   "en": "The S-13 is a Soviet 122 mm unguided rocket fired from five-tube B-13L pods. It was designed to break into hardened aircraft shelters, bunkers and pillboxes, and to fill the gap between 80 mm and 240 mm rockets.\n\nFirst trials took place in 1973 and it entered service in 1983. Many variants exist, with penetrating, anti-tank, fragmentation or thermobaric warheads. The weapon remains in use with the Russian air forces, and a photograph shows it under a Su-25 during the intervention in Syria."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/S-13_rocket"
+  ],
+  "note": "Certaines bases donnent 1977 pour la mise en service."
+ },
+ {
+  "name": "S-24",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 235,
+  "range_km": null,
+  "caliber_mm": 240,
+  "fire_rate": null,
+  "description": {
+   "fr": "Grosse roquette soviétique non guidée de 240 mm",
+   "en": "Large Soviet 240 mm unguided rocket"
+  },
+  "history": {
+   "fr": "La S-24 est une roquette d'avion soviétique non guidée destinée aux objectifs au sol. Son nom vient de son diamètre de 240 mm. Longue de 2,33 m et lourde de 235 kg, dont 123 pour la tête militaire, elle se monte à l'unité sous l'aile, à la différence des petites roquettes tirées en paniers.\n\nApparue dans les années 1960, elle a connu une variante, la S-24B, au moteur produisant moins de fumée. Elle reste utilisée par la Russie, l'Ukraine et de nombreux clients à l'exportation.",
+   "en": "The S-24 is a Soviet unguided aircraft rocket intended for ground targets. Its name comes from its 240 mm diameter. At 2.33 m long and 235 kg, of which 123 kg is warhead, it is hung singly under the wing, unlike small rockets fired from pods.\n\nIt appeared in the 1960s and gained a variant, the S-24B, with a motor producing less smoke. It remains in use with Russia, Ukraine and many export customers."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/S-24_rocket",
+   "https://www.armedconflicts.com/-t10819"
+  ],
+  "note": "Pas d'article fourni. Une base (ArmsNet) donne 2017, écartée."
+ },
+ {
+  "name": "S-25",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1975,
+  "mass_kg": 370,
+  "range_km": null,
+  "caliber_mm": 340,
+  "fire_rate": null,
+  "description": {
+   "fr": "Grosse roquette air-sol soviétique tirée d'un tube individuel",
+   "en": "Heavy Soviet air-to-ground rocket fired from a single-round tube"
+  },
+  "history": {
+   "fr": "La S-25 est une roquette air-sol soviétique de 340 mm, bien plus lourde que les roquettes tirées en paniers : chaque exemplaire occupe à lui seul un tube de lancement O-25. Elle est entrée en service dans l'aviation soviétique en 1975.\n\nPlusieurs versions se distinguent par leur tête militaire : explosive à fragmentation, à fragmentation avec fusée de proximité, ou destinée aux objectifs durcis. La variante S-25L reçoit en plus un guidage laser. La famille a été employée dans la guerre entre la Russie et l'Ukraine.",
+   "en": "The S-25 is a Soviet 340 mm air-to-ground rocket, far heavier than rockets fired from multi-round pods: each one occupies an O-25 launch tube by itself. It entered service with the Soviet Air Force in 1975.\n\nSeveral versions differ in their warhead: high-explosive fragmentation, fragmentation with a proximity fuze, or a type for hardened targets. The S-25L variant adds laser guidance. The family has been used in the war between Russia and Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/S-25_(rocket)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "S-5",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1955,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 57,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette aérienne non guidée soviétique, tirée de paniers de 57 mm",
+   "en": "Soviet unguided aircraft rocket fired from 57 mm pods"
+  },
+  "history": {
+   "fr": "La S-5 est issue de recherches soviétiques engagées en 1946 et financées à partir de 1951, sous le nom ARS-57, sur la base de la roquette allemande R4M. Admise au service en 1955, cette petite roquette à ailettes dépliables est tirée en salve depuis des paniers contenant de quatre à trente-deux tubes, contre des véhicules, des troupes ou des installations.\n\nElle connut de nombreuses variantes, à charge explosive à fragmentation ou à charge antiblindage, et fut largement exportée. En Afghanistan, son efficacité fut jugée médiocre, et la roquette S-8, plus puissante, prit peu à peu sa place.",
+   "en": "The S-5 came out of Soviet research begun in 1946 and funded from 1951 as ARS-57, based on the German R4M rocket. Accepted in 1955, this small folding-fin rocket is fired in salvoes from pods holding four to thirty-two tubes, against vehicles, troops or installations.\n\nIt appeared in many variants, with fragmentation or anti-armour warheads, and was widely exported. In Afghanistan its effectiveness was judged poor, and the more powerful S-8 rocket gradually took its place."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/S-5_rocket"
+  ],
+  "note": "Diamètre réel 55 mm, tube de 57 mm ; 57 retenu."
+ },
+ {
+  "name": "S-8",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1984,
+  "mass_kg": 11.3,
+  "range_km": null,
+  "caliber_mm": 80,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette soviétique de 80 mm tirée en paniers",
+   "en": "Soviet 80 mm rocket fired from pods"
+  },
+  "history": {
+   "fr": "La S-8 est une roquette non guidée de 80 mm mise au point dans les années 1970 pour l'aviation soviétique et entrée en service en 1984. Elle est tirée par salves depuis des paniers de la série B, qui en contiennent sept ou vingt, par des avions d'attaque et des hélicoptères.\n\nSa famille compte de nombreuses variantes : antiblindage, explosive à éclats, contre les pistes, fumigène, éclairante ou de marquage. Chaque roquette pèse de 11 à 15 kg environ, pour une portée de l'ordre de 2 à 4 km. Elle reste en service en Russie et dans de nombreux pays clients.",
+   "en": "The S-8 is an 80 mm unguided rocket developed in the 1970s for Soviet aviation and in service since 1984. Attack aircraft and helicopters fire it in salvoes from B-series pods holding seven or twenty rounds.\n\nThe family has many variants: anti-armour, blast and fragmentation, anti-runway, smoke, illuminating or target marking. Each rocket weighs about 11 to 15 kg and has a range of roughly 2 to 4 km. It remains in service in Russia and with many export customers."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/S-8_(rocket)"
+  ],
+  "note": "Masse : S-8KOM antiblindage."
+ },
+ {
+  "name": "SCAR 57 mm",
+  "name_en": null,
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 57,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette d'avion de 57 mm",
+   "en": "57 mm aircraft rocket"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source trouvée."
+ },
+ {
+  "name": "SNEB 68 mm",
+  "name_en": "68 mm SNEB",
+  "country": "FRA",
+  "maker": "Thomson-Brandt",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 68,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette française non guidée de 68 mm tirée en paniers",
+   "en": "French 68 mm unguided rocket fired from pods"
+  },
+  "history": {
+   "fr": "La SNEB est une roquette air-sol française de 68 mm, étudiée dès le début des années 1950 par les établissements Brandt. Non guidée, elle se tire depuis des paniers, souvent fabriqués par Matra, qui en contiennent par exemple 18 ou 19, lâchées une à une ou en salve.\n\nPlusieurs têtes existent : explosive, antichar, à fléchettes, fumigène, éclairante ou d'exercice. Fabriquée sous licence dans divers pays et montée sur une très grande variété d'avions et d'hélicoptères, elle a même donné lieu à un panier combiné avec un réservoir largable.",
+   "en": "The SNEB is a French 68 mm air-to-ground rocket developed from the early 1950s by the Brandt company. Unguided, it is fired from pods, often made by Matra, holding for instance 18 or 19 rounds, released singly or in a ripple.\n\nWarheads include high explosive, anti-tank, flechette, smoke, illuminating and training types. Licence-built in several countries and carried by a very wide range of aeroplanes and helicopters, it even inspired a pod combined with a drop tank."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/SNEB"
+  ],
+  "note": ""
+ },
+ {
+  "name": "SURA 80 mm",
+  "name_en": null,
+  "country": "CHE",
+  "maker": "Hispano-Suiza",
+  "service_year": null,
+  "mass_kg": 11,
+  "range_km": null,
+  "caliber_mm": 80,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette air-sol non guidée de 80 mm d'origine suisse",
+   "en": "Swiss unguided 80 mm air-to-ground rocket"
+  },
+  "history": {
+   "fr": "La SURA est une roquette non guidée de 80 mm, à ailettes coulissantes, mise au point par Hispano-Suiza dans les années 1960. Son nom renvoie à la manière de l'accrocher sous l'avion : les roquettes sont suspendues les unes sous les autres en grappe verticale, sans panier de lancement. Prête au tir, chacune pèse environ 11 kg.\n\nEn 1971, Oerlikon reprit l'activité militaire d'Hispano-Suiza et poursuivit le développement de l'arme sous le nom de SURA-FL, puis SURA-D. L'aviation suisse l'a notamment employée sur ses Hawker Hunter.",
+   "en": "SURA is an unguided 80 mm rocket with sliding fins, developed by Hispano-Suiza in the 1960s. Its name refers to the way it is hung under the aircraft: the rockets are suspended one below another in a vertical stack, without a launch pod. Ready to fire, each weighs about 11 kg.\n\nIn 1971 Oerlikon took over the military business of Hispano-Suiza and continued developing the weapon as the SURA-FL, then SURA-D. The Swiss Air Force used it notably on its Hawker Hunters."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/SNORA_and_SURA-D_rockets",
+   "https://www.bulletpicker.com/pdf/SURA-Oerlikon-80mm-Rockets.pdf"
+  ],
+  "note": "Liens entre SURA-FL et SURA-D incohérents selon les sources."
+ },
+ {
+  "name": "T-10 105 mm",
+  "name_en": null,
+  "country": "FRA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 105,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette d'avion française non guidée de 105 mm",
+   "en": "French 105 mm unguided aircraft rocket"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Sources trop minces (forums, wiki de jeu) ; pas de texte."
+ },
+ {
+  "name": "Tiny Tim",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Caltech / NOTS",
+  "service_year": 1944,
+  "mass_kg": 569,
+  "range_km": null,
+  "caliber_mm": 298,
+  "fire_rate": null,
+  "description": {
+   "fr": "Grosse roquette air-surface américaine contre les navires et les ouvrages",
+   "en": "Large American air-to-surface rocket against ships and fortifications"
+  },
+  "history": {
+   "fr": "Tiny Tim est une grosse roquette non guidée conçue en 1944 par le Caltech et le centre d'essais de la marine américaine pour frapper des navires hors de portée de leur défense antiaérienne. Son corps de 298 mm réutilisait des tubes fabriqués pour les puits de pétrole. L'allumage ne se faisait qu'après le largage, à bonne distance de l'avion.\n\nLa Navy et les Marines l'ont employée à la fin de la Seconde Guerre mondiale, notamment à Okinawa, puis en Corée, où elle a détruit un pont important. Elle a ensuite servi d'accélérateur à la fusée-sonde WAC Corporal.",
+   "en": "Tiny Tim was a large unguided rocket designed in 1944 by Caltech and the US Navy's test station to hit ships from beyond the reach of their anti-aircraft guns. Its 298 mm body reused pipe made for oil wells. It ignited only after being released, at a safe distance from the aircraft.\n\nThe Navy and Marines used it at the end of the Second World War, notably at Okinawa, and then in Korea, where it destroyed an important bridge. It later served as the booster of the WAC Corporal sounding rocket."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiny_Tim_(rocket)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Type 90-1",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 90,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette non guidée chinoise de 90 mm",
+   "en": "Chinese 90 mm unguided rocket"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Seules des sources de jeu vidéo ou de forum : pas de texte."
+ },
+ {
+  "name": "Zuni 127 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Hunter Douglas",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette aérienne non guidée américaine de 127 mm à ailettes repliables",
+   "en": "American 127 mm unguided aircraft rocket with folding fins"
+  },
+  "history": {
+   "fr": "La Zuni est une roquette non guidée de 127 mm à ailettes repliables, née au début des années 1950 à China Lake pour remplacer la roquette HVAR. Pensée d'abord aussi pour le combat aérien, elle est modulaire et reçoit différentes têtes et fusées, y compris des paillettes de leurre. Elle se tire le plus souvent d'un panier LAU-10 à quatre tubes.\n\nApprouvée pour la production en 1957, elle fut très employée en attaque au sol au Vietnam, où un A-4 abattit même un MiG-17 avec elle. Une Zuni fut à l'origine du grave incendie du porte-avions Forrestal en 1967.",
+   "en": "The Zuni is a 127 mm folding-fin unguided rocket, begun in the early 1950s at China Lake to replace the HVAR rocket. Originally intended for air combat too, it is modular and takes various warheads and fuzes, including decoy chaff. It is usually fired from a four-tube LAU-10 pod.\n\nApproved for production in 1957, it was widely used for ground attack in Vietnam, where an A-4 even shot down a MiG-17 with it. A Zuni started the serious fire aboard the carrier Forrestal in 1967."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zuni_(rocket)"
+  ],
+  "note": "Masse complète non donnée (moteur seul). Année de mise en service non donnée (production approuvée en 1957)."
+ }
+]
