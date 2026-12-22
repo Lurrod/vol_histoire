@@ -49,10 +49,6 @@ INSERT INTO airplanes (
     'Retired'
 );
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Yak-15'), (SELECT id FROM armement WHERE name = 'NS-23'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Yak-15'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

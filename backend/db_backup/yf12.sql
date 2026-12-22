@@ -56,10 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Lockheed YF-12'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'Lockheed YF-12'), (SELECT id FROM tech WHERE name = 'Conception aérodynamique pour haute altitude'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Lockheed YF-12'), (SELECT id FROM armement WHERE name = 'AIM-47 Falcon'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Lockheed YF-12'), (SELECT id FROM missions WHERE name = 'Interception')),

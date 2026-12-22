@@ -54,10 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Aeritalia G.91Y'), (SELECT id FROM tech WHERE name = 'Aile en flèche')),
 ((SELECT id FROM airplanes WHERE name = 'Aeritalia G.91Y'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Aeritalia G.91Y'), (SELECT id FROM armement WHERE name = 'DEFA 552'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Aeritalia G.91Y'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

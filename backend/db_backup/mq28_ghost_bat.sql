@@ -55,10 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MQ-28 Ghost Bat'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'MQ-28 Ghost Bat'), (SELECT id FROM tech WHERE name = 'Système de gestion de mission avancé'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MQ-28 Ghost Bat'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MQ-28 Ghost Bat'), (SELECT id FROM missions WHERE name = 'Escorte')),

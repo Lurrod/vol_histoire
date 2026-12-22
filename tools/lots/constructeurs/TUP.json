@@ -1,0 +1,28 @@
+{
+  "code": "TUP",
+  "founded": 1922,
+  "ended": null,
+  "place": {
+    "fr": "Moscou, Russie",
+    "en": "Moscow, Russia"
+  },
+  "fate": {
+    "fr": "Toujours en activité au sein du groupe public russe OAK, avec l'usine de Kazan.",
+    "en": "Still active within the Russian state-controlled group UAC, with the Kazan factory."
+  },
+  "history": {
+    "fr": "La maison fait remonter sa naissance au 22 octobre 1922, quand Andreï Tupolev forme, au sein de l'institut d'aérodynamique TsAGI, une commission chargée de concevoir des avions entièrement métalliques. L'usine n° 156, à Moscou, se sépare de l'institut en 1936. Arrêté en octobre 1937 pendant les purges staliniennes, Tupolev continue de travailler en détention avec d'autres ingénieurs, jusqu'à sa libération en juillet 1941. Son équipe retrouve l'usine en 1943 et devient l'OKB-156.\n\nL'après-guerre en fait un grand fournisseur de bombardiers de l'Union soviétique. Le Tupolev Tu-4, copie du B-29 américain ordonnée par Staline, vole en 1947. Viennent ensuite le Tu-16 à réaction et le Tu-95 à turbopropulseurs, tous deux essayés en 1952. Le second vole toujours dans l'armée russe et a donné un avion de lutte anti-sous-marine, le Tu-142. Les Tu-22 et Tu-22M passent au vol supersonique, de même que le Tu-160, en service depuis 1987.\n\nAndreï Tupolev meurt en 1972 et son fils Alexeï lui succède. L'entreprise, qui a aussi construit de nombreux avions de ligne, entre en 2006 dans OAK, le groupe public des avionneurs russes. Elle modernise aujourd'hui le Tu-160, dont la production a repris à Kazan.",
+    "en": "The firm traces its birth to 22 October 1922, when Andrei Tupolev formed a commission within the TsAGI aerodynamics institute to design all-metal aircraft. Plant No. 156 in Moscow separated from the institute in 1936. Arrested in October 1937 during Stalin's purges, Tupolev went on working in detention alongside other engineers until his release in July 1941. His team returned to the plant in 1943 and became OKB-156.\n\nAfter the war it became a major supplier of bombers to the Soviet Union. The Tupolev Tu-4, a copy of the American B-29 ordered by Stalin, flew in 1947. Next came the jet-powered Tu-16 and the turboprop Tu-95, both first flown in 1952. The latter still serves with the Russian forces and gave rise to an anti-submarine aircraft, the Tu-142. The Tu-22 and Tu-22M brought supersonic speed, as did the Tu-160, in service since 1987.\n\nAndrei Tupolev died in 1972 and was succeeded by his son Alexei. The company, which also built many airliners, joined United Aircraft Corporation (UAC), the state-controlled group of Russian aircraft makers, in 2006. Today it is modernising the Tu-160, production of which has resumed in Kazan."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tupolev",
+    "https://centennialofflight.net/essay/Aerospace/Tupulov/Aero59.htm",
+    "https://en.wikipedia.org/wiki/Andrei_Tupolev",
+    "https://fr.wikipedia.org/wiki/Tupolev",
+    "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+    "https://en.wikipedia.org/wiki/Tupolev_Tu-95",
+    "https://en.wikipedia.org/wiki/Tupolev_Tu-160",
+    "https://www1.ru/news/2026/06/23/glava-tupoleva-bez-opyta-konstruktorskoi-raboty-mozet-polucit-novyi-status.html"
+  ],
+  "note": "founded : 1922 est la date revendiquée par l'entreprise (commission au sein du TsAGI) ; l'usine et le bureau ne s'en séparent qu'en 1936. La presse russe évoque en 2026 une réorganisation d'OAK (partie civile de Tupolev confiée à Yakovlev), sans confirmation trouvée."
+}

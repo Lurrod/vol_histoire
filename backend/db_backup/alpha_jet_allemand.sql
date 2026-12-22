@@ -50,15 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM tech WHERE name = 'Système de navigation et d''attaque intégré')),
 ((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM armement WHERE name = 'Mauser BK-27')),
-((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM armement WHERE name = 'SNEB 68 mm')),
-((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM armement WHERE name = 'BL755'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'), (SELECT id FROM wars WHERE name = 'Guerre froide'));

@@ -159,6 +159,10 @@ components:
               type: string
             manufacturer_name:
               type: string
+            manufacturer_slug:
+              type: string
+              nullable: true
+              description: Page du constructeur (/constructeurs/{slug}) ; null s'il n'en a pas
             date_concept:
               type: string
               format: date
@@ -379,6 +383,14 @@ components:
           type: string
         description:
           type: string
+        slug:
+          type: string
+          nullable: true
+          description: Page de l'arme (/armement/{slug}) ; null si elle n'en a pas
+        category:
+          type: string
+          nullable: true
+          description: Famille de l'arme (canon, air-air, bombe-guidee…)
 
     Tech:
       type: object

@@ -16,8 +16,10 @@ async function getAirplane(ctx, req, res) {
   if (!airplane) {
     return res.status(404).json({ message: 'Avion non trouvé' });
   }
+  // Page du constructeur : slug du nom français, comme celui des conflits.
+  const { has_manufacturer_page: hasPage, ...sheet } = airplane;
   const row = pickLang(
-    airplane,
+    { ...sheet, manufacturer_slug: hasPage ? slugify(sheet.manufacturer_name) : null },
     req.lang,
     ['name', 'complete_name', 'little_description', 'description', 'status',
      'manufacturer_name', 'type_name', 'country_name', 'generation_description',
@@ -29,9 +31,17 @@ async function getAirplane(ctx, req, res) {
   res.json(row);
 }
 
+/** Armes traduites ; slug : page de l'arme (nom français), null si elle n'en a pas. */
+function weaponRows(rows, lang) {
+  return pickLangMany(rows, lang, ['name', 'description'], ['name']).map(({ has_page: hasPage, ...weapon }, i) => ({
+    ...weapon,
+    slug: hasPage ? slugify(rows[i].name) : null,
+  }));
+}
+
 async function getArmament(ctx, req, res) {
   const rows = await airplanesRepo.findArmament(ctx.getPool(), req.params.id);
-  res.json(pickLangMany(rows, req.lang, ['name', 'description'], ['name']));
+  res.json(weaponRows(rows, req.lang));
 }
 
 async function getTech(ctx, req, res) {
@@ -59,7 +69,7 @@ async function getRelated(ctx, req, res) {
     ...(withSlug ? { slug: slugify(rows[i].name) } : {}),
   }));
   res.json({
-    armament: pickLangMany(related.armament, req.lang, ['name', 'description'], ['name']),
+    armament: weaponRows(related.armament, req.lang),
     tech: pickLangMany(related.tech, req.lang, ['name', 'description'], ['name']),
     missions: withKeys(related.missions, pickLangMany(related.missions, req.lang, ['name', 'description']), false),
     wars: withKeys(related.wars, pickLangMany(related.wars, req.lang, WAR_FIELDS), true),

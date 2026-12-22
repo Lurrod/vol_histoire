@@ -52,18 +52,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM tech WHERE name = 'Fusion de capteurs')),
 ((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'Mauser BK-27')),
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'IRIS-T')),
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'Meteor')),
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'M/71 500 kg')),
-((SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), (SELECT id FROM armement WHERE name = 'Rb 15F'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

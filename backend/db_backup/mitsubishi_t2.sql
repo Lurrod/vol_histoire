@@ -49,12 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi T-2'), (SELECT id FROM tech WHERE name = 'Réacteur Rolls-Royce/Turbomeca Adour')),
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi T-2'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi T-2'), (SELECT id FROM armement WHERE name = 'JM61A1')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi T-2'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi T-2'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

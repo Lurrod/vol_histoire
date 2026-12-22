@@ -1,0 +1,28 @@
+{
+  "code": "MIG",
+  "founded": 1939,
+  "ended": 2022,
+  "place": {
+    "fr": "Moscou, Russie",
+    "en": "Moscow, Russia"
+  },
+  "fate": {
+    "fr": "Société absorbée en 2022 par le groupe public russe OAK ; la marque MiG est conservée.",
+    "en": "Company absorbed in 2022 by the Russian state-controlled group UAC; the MiG brand is retained."
+  },
+  "history": {
+    "fr": "Le 8 décembre 1939, un bureau d'études est créé au sein de l'usine d'aviation n° 1 de Moscou, avec des ingénieurs venus de l'équipe Polikarpov. Artem Mikoyan le dirige, Mikhaïl Gourevitch le seconde : leurs initiales donnent le nom MiG. Évacué en octobre 1941, il devient l'OKB-155, un bureau d'études expérimental d'État.\n\nAprès la guerre, il se consacre surtout aux chasseurs à réaction. Le MiG-15, dont les prototypes volent avec un moteur britannique Rolls-Royce Nene, affronte les avions des Nations unies en Corée dès novembre 1950. Le MiG-21 devient l'avion à réaction supersonique le plus produit de l'histoire, avec plus de 11 000 exemplaires, dont une partie construite en Inde et en Tchécoslovaquie. Suivent le MiG-23 à aile à géométrie variable, l'intercepteur MiG-25, son successeur le MiG-31, et le MiG-29, utilisé par plus de trente pays.\n\nGourevitch se retire en 1964 et Mikoyan meurt en 1970 ; Rostislav Beliakov prend la suite. En 1995, le bureau fusionne avec ses usines pour former MAPO-MiG, rebaptisé RSK MiG quelques années plus tard. L'entreprise rejoint en 2006 le groupe public OAK, qui réunit les avionneurs russes. Elle perd son existence juridique propre en 2022, en même temps que Sukhoi, mais ses avions gardent leur nom.",
+    "en": "On 8 December 1939 a design department was set up inside Aviation Plant No. 1 in Moscow, staffed with engineers from the Polikarpov team. Artem Mikoyan led it with Mikhail Gurevich as his deputy, and their initials gave the name MiG. Evacuated in October 1941, it became OKB-155, a state experimental design bureau.\n\nAfter the war it concentrated on jet fighters. The MiG-15, whose prototypes flew with a British Rolls-Royce Nene engine, met United Nations aircraft over Korea from November 1950. The MiG-21 became the most-produced supersonic jet in history, with more than 11,000 built, some of them in India and Czechoslovakia. It was followed by the swing-wing MiG-23, the MiG-25 interceptor, its successor the MiG-31, and the MiG-29, which more than thirty countries have flown.\n\nGurevich retired in 1964 and Mikoyan died in 1970; Rostislav Belyakov took over. In 1995 the bureau merged with its factories to form MAPO-MiG, renamed RSK MiG a few years later. In 2006 it joined United Aircraft Corporation (UAC), the state-controlled group that brought Russia's aircraft makers together. It ceased to be a separate legal entity in 2022, at the same time as Sukhoi, but its aircraft keep their name."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mikoyan",
+    "https://www.encyclopedia.com/doc/1G2-2690200084.html",
+    "https://tass.com/defense/1459039",
+    "https://www.aerotime.aero/articles/31202-sukhoi-mig-merger-russia-uac/amp",
+    "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15",
+    "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+    "https://en.wikipedia.org/wiki/Mikoyan_MiG-29",
+    "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+  ],
+  "note": "ended = 2022 : fin de la personne morale RSK MiG (fusion dans OAK), pas de la marque ; mettre null si l'on préfère suivre la marque. Inscription au registre : 1er juin 2022 selon TASS, 1er juillet selon AeroTime ; seule l'année est donnée. Total MiG-21 : 11 496 selon Wikipédia EN, dont le détail par pays ne tombe pas juste (840 ou 657 exemplaires indiens)."
+}

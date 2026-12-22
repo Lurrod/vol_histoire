@@ -56,12 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-58 Hustler'), (SELECT id FROM tech WHERE name = 'Matériaux résistants à la chaleur')),
 ((SELECT id FROM airplanes WHERE name = 'B-58 Hustler'), (SELECT id FROM tech WHERE name = 'Perche de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'B-58 Hustler'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'B-58 Hustler'), (SELECT id FROM armement WHERE name = 'B43')),
-((SELECT id FROM airplanes WHERE name = 'B-58 Hustler'), (SELECT id FROM armement WHERE name = 'B61'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-58 Hustler'), (SELECT id FROM missions WHERE name = 'Frappe stratégique')),

@@ -1,0 +1,26 @@
+{
+  "code": "VOU",
+  "founded": 1917,
+  "ended": 2010,
+  "place": {
+    "fr": "Dallas (Texas), États-Unis",
+    "en": "Dallas, Texas, United States"
+  },
+  "fate": {
+    "fr": "Racheté en juin 2010 par Triumph Group, qui en fait une division de structures d'avions.",
+    "en": "Bought in June 2010 by Triumph Group, which turned it into an aircraft structures division."
+  },
+  "history": {
+    "fr": "Chance Vought et Birdseye Lewis fondent leur société à New York en juin 1917. Devenue Chance Vought en 1922, elle se spécialise dans l'avion de marine et rejoint le groupe United Aircraft. Son F4U Corsair, qui vole en 1940, est construit jusqu'en 1952. En 1948 et 1949, à la demande de la marine, qui veut éloigner ses fournisseurs des côtes, l'entreprise quitte le Connecticut pour Dallas, au Texas.\n\nSes débuts dans le réacteur sont difficiles : le F6U Pirate reste sans suite et le F7U Cutlass, sans empennage horizontal, quitte le service à la fin des années 1950. Le F-8 Crusader rétablit sa position. Supersonique dès son premier vol, en mars 1955, il est le dernier chasseur américain dont le canon est l'arme principale. La marine française en commande 42, les F-8E (FN) Crusader, et les garde jusqu'en décembre 1999.\n\nRedevenue indépendante en 1954, Vought est absorbée en 1961 par le groupe qui prend le nom de Ling-Temco-Vought, ou LTV. L'avion d'attaque A-7 Corsair II, qui vole en 1965, est le dernier appareil qu'elle conçoit et produit. Elle fabrique ensuite des éléments de structure pour d'autres constructeurs. LTV la vend en 1992 à Northrop et au fonds Carlyle ; Triumph Group la rachète en juin 2010.",
+    "en": "Chance Vought and Birdseye Lewis founded their company in New York in June 1917. Renamed Chance Vought in 1922, it specialised in naval aircraft and joined the United Aircraft group. Its F4U Corsair, first flown in 1940, stayed in production until 1952. In 1948 and 1949, at the request of the Navy, which wanted its suppliers away from the coasts, the company left Connecticut for Dallas, Texas.\n\nIts first jets struggled: the F6U Pirate led nowhere and the F7U Cutlass, which had no horizontal tail, left service in the late 1950s. The F-8 Crusader restored its standing. Supersonic on its maiden flight in March 1955, it was the last American fighter designed with guns as its main weapon. The French Navy ordered 42, known as the F-8E (FN) Crusader, and kept them until December 1999.\n\nIndependent again in 1954, Vought was taken over in 1961 by the group that became Ling-Temco-Vought, or LTV. The A-7 Corsair II attack aircraft, first flown in 1965, was the last aircraft it designed and produced. It then made structural parts for other manufacturers. LTV sold it to Northrop and the Carlyle investment fund in 1992, and Triumph Group bought it in June 2010."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vought",
+    "https://centennialofflight.net/essay/Aerospace/Vought/Aero23.htm",
+    "https://www.fundinguniverse.com/company-histories/vought-aircraft-industries-inc-history/",
+    "https://en.wikipedia.org/wiki/Vought_F-8_Crusader",
+    "https://en.wikipedia.org/wiki/Vought_F7U_Cutlass",
+    "https://www.airframer.com/news/release/8962"
+  ],
+  "note": "ended = 2010 (fin de Vought Aircraft Industries comme société autonome) ; Triumph a gardé un temps « Vought » dans le nom de sa division. Entrée dans LTV : 1961 (Centennial of Flight, FundingUniverse, introduction de Wikipédia) ou 1962 (corps de l'article Wikipédia). Déménagement à Dallas : annoncé en 1948, achevé en 1949. Retrait du F7U : 1957 (Centennial of Flight) ou mars 1959 (Wikipédia). L'A-7 Corsair II est cité alors qu'il ne figure pas dans liste.txt."
+}

@@ -57,11 +57,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'TAI Kaan'), (SELECT id FROM tech WHERE name = 'Fusion de capteurs')),
 ((SELECT id FROM airplanes WHERE name = 'TAI Kaan'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'TAI Kaan'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'TAI Kaan'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'TAI Kaan'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

@@ -49,15 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Nanchang Q-5'), (SELECT id FROM tech WHERE name = 'Réacteur WP-6')),
 ((SELECT id FROM airplanes WHERE name = 'Nanchang Q-5'), (SELECT id FROM tech WHERE name = 'Système de navigation semi-automatique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Nanchang Q-5'), (SELECT id FROM armement WHERE name = 'NR-23')),
-((SELECT id FROM airplanes WHERE name = 'Nanchang Q-5'), (SELECT id FROM armement WHERE name = 'FAB-250')),
-((SELECT id FROM airplanes WHERE name = 'Nanchang Q-5'), (SELECT id FROM armement WHERE name = 'FAB-500')),
-((SELECT id FROM airplanes WHERE name = 'Nanchang Q-5'), (SELECT id FROM armement WHERE name = 'Type 90-1')),
-((SELECT id FROM airplanes WHERE name = 'Nanchang Q-5'), (SELECT id FROM armement WHERE name = 'HF-16')),
-((SELECT id FROM airplanes WHERE name = 'Nanchang Q-5'), (SELECT id FROM armement WHERE name = 'PL-2'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

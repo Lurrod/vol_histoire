@@ -1,0 +1,27 @@
+{
+  "code": "DAS",
+  "founded": 1929,
+  "ended": null,
+  "place": {
+    "fr": "Saint-Cloud, France",
+    "en": "Saint-Cloud, France"
+  },
+  "fate": {
+    "fr": "Toujours en activité : société cotée, contrôlée par la famille Dassault à travers son groupe industriel.",
+    "en": "Still in business: a listed company controlled by the Dassault family through its industrial group."
+  },
+  "history": {
+    "fr": "L'entreprise descend de la Société des Avions Marcel Bloch, fondée en 1929. Ses usines sont nationalisées en 1936 et 1937 au profit de la SNCASO. Déporté à Buchenwald pendant la guerre, Marcel Bloch relance ensuite son affaire et prend le nom de Dassault, que la société adopte en 1947.\n\nElle se spécialise dans l'avion de combat à réaction. L'Ouragan, qui vole en 1949, est le premier avion à réaction de conception française produit en série. Le Mirage III, apparu en 1956, dépasse Mach 2 en palier deux ans plus tard ; construit à plus de 1 400 exemplaires, il installe la marque à l'exportation. Le Mirage IV sert de bombardier stratégique, puis viennent le Mirage F1 et le Mirage 2000.\n\nEn 1967, à la demande de l'État, Dassault prend le contrôle de Breguet. La fusion de 1971 donne naissance aux Avions Marcel Dassault-Breguet Aviation, devenus Dassault Aviation en 1990. L'État entre au capital en 1979 et porte sa part à environ 46 % en 1981. Cette participation passe à Aérospatiale en 1998, puis à EADS, futur Airbus, qui en revend ensuite l'essentiel. La famille Dassault détient aujourd'hui environ les deux tiers du capital. L'entreprise construit le Rafale, vendu à l'étranger depuis la commande égyptienne de 2015, et les avions d'affaires Falcon.",
+    "en": "The company descends from Société des Avions Marcel Bloch, founded in 1929. Its factories were nationalised in 1936 and 1937 and went to SNCASO. Marcel Bloch was deported to Buchenwald during the war. He then rebuilt his business and took the name Dassault, which the company adopted in 1947.\n\nIt made jet combat aircraft its speciality. The Ouragan, first flown in 1949, was the first French-designed jet to enter series production. The Mirage III appeared in 1956 and exceeded Mach 2 in level flight two years later; more than 1,400 were built, and it established the firm on export markets. The Mirage IV served as a strategic bomber, and was followed by the Mirage F1 and the Mirage 2000.\n\nIn 1967, at the government's request, Dassault took control of Breguet. The 1971 merger created Avions Marcel Dassault-Breguet Aviation, renamed Dassault Aviation in 1990. The state bought into the company in 1979 and raised its share to about 46% in 1981. That holding passed to Aérospatiale in 1998 and then to EADS, the future Airbus, which later sold most of it. The Dassault family now owns about two thirds of the capital. The company builds the Rafale, sold abroad since Egypt's order in 2015, and the Falcon business jets."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dassault_Aviation",
+    "https://fr.wikipedia.org/wiki/Dassault_Aviation",
+    "https://www.dassault-aviation.com/en/passion/history/1916-to-2000/1965-1986/",
+    "https://encyclopedia.com/books/politics-and-business-magazines/avions-marcel-dassault-breguet-aviation",
+    "https://en.wikipedia.org/wiki/Dassault_Mirage_III",
+    "https://en.wikipedia.org/wiki/Dassault_Rafale",
+    "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_Avions_Marcel_Bloch"
+  ],
+  "note": "Fondation : 1929 (Wikipédia EN, encadré FR), 1928 dans le corps de l'article FR, qui fait aussi remonter l'activité à 1916 (hélice Éclair). Changement de nom en 1947 : 20 janvier (EN) ou 20 décembre (FR), seule l'année est donnée. Part de l'État en 1979 : 20 % (Dassault, Wikipédia) ou 21 % (encyclopedia.com), chiffre omis. Part acquise dans Breguet en 1967 : 66 % (Dassault) ou 62 % (encyclopedia.com). Siège : Saint-Cloud ou Paris (rond-point des Champs-Élysées) selon les sources. Le Jaguar, classé ici par le catalogue, vient de Breguet (SEPECAT) ; il vole en 1968, après la prise de contrôle par Dassault."
+}

@@ -166,6 +166,17 @@ describe('details-ssr — construction', () => {
     expect(meta.url).toBe('https://vol-histoire.titouan-borde.com/details/rafale-42');
   });
 
+  test('image de partage : carte composée et ses dimensions ; sans photo locale, image par défaut sans dimensions', () => {
+    const template = require('fs').readFileSync(require('path').join(__dirname, '../../frontend/details.html'), 'utf8');
+    const html = details.renderHtml(template, aircraft, 'en');
+    expect(html).toMatch(/og:image" content="https:\/\/vol-histoire\.titouan-borde\.com\/partage\/rafale-42\.jpg\?lang=en&amp;v=[0-9a-f]{10}"/);
+    expect(html).toContain('<meta property="og:image:width" content="1200">');
+    expect(html).toContain('<meta property="og:image:height" content="630">');
+    const plain = details.renderHtml(template, { id: 1, name: 'X-1' }, 'fr');
+    expect(plain).not.toContain('og:image:width');
+    expect(plain).toContain(`og:image" content="${DEFAULT_OG_IMAGE}"`);
+  });
+
   test('buildDetailsMeta : repli EN générique si la description anglaise manque', () => {
     const meta = details.buildDetailsMeta({ id: 1, name: 'X-1' }, 'en');
     expect(meta.description).toBe('Specifications, armament, production and history of the X-1.');

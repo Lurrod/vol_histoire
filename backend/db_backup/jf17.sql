@@ -50,16 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM tech WHERE name = 'Réacteur RD-93')),
 ((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM tech WHERE name = 'Radar KLJ-7'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM armement WHERE name = 'PL-5')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM armement WHERE name = 'PL-8')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM armement WHERE name = 'PL-12')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM armement WHERE name = 'C-802A')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu FC-1/JF-17'), (SELECT id FROM armement WHERE name = 'LS-6'));
-
 -- Insertion des guerres
 -- Le FC-1/JF-17 n'a pas été engagé dans des conflits majeurs à ce jour (les escarmouches indo-pakistanaises de 2019 ne constituent pas un conflit répertorié)
 

@@ -19,6 +19,7 @@ RACINE = Path(__file__).resolve().parents[2] / '.lots'  # données de travail ho
 DEPOT = RACINE.parent
 DB_SQL = DEPOT / 'backend' / 'db_backup' / 'db.sql'
 SORTIE = DEPOT / 'backend' / 'db_backup'
+ARMEMENT = DEPOT / 'tools' / 'lots' / 'armement'
 
 STATUTS = {'Retiré': 'Retired', 'En service': 'In service', 'Annulé': 'Cancelled',
            'En développement': 'In development'}
@@ -45,7 +46,7 @@ REQUIS += [c for _, cols in SPECS for c in cols]
 
 
 def referentiel():
-    """Noms connus de chaque table de référence, lus dans db.sql."""
+    """Noms connus de chaque table de référence, lus dans db.sql (armes : tools/lots/armement/)."""
     sql = DB_SQL.read_text(encoding='utf-8')
     ref = {t: set() for t in ('countries', 'manufacturer', 'type', 'tech', 'armement', 'missions', 'wars')}
     for m in re.finditer(r'INSERT INTO (\w+) \([^)]*\) VALUES\s*(.*?);\s*$', sql, re.S | re.M):
@@ -65,6 +66,7 @@ def referentiel():
                 ref[table].add(litteraux[2])
             else:
                 ref[table].add(litteraux[0])
+    ref['armement'] = {a['name'] for p in ARMEMENT.glob('armes-*.json') for a in json.loads(p.read_text(encoding='utf-8'))}
     return ref
 
 
@@ -180,7 +182,6 @@ def rendre(f):
         out.append(',\n'.join(lignes) + ';')
 
     liaison('Technologies', 'airplane_tech', 'id_tech', 'tech', f['tech'])
-    liaison('Armement', 'airplane_armement', 'id_armement', 'armement', f['armement'])
     liaison('Missions', 'airplane_missions', 'id_mission', 'missions', f['missions'])
     liaison('Conflits', 'airplane_wars', 'id_wars', 'wars', f['wars'])
 
@@ -208,6 +209,25 @@ def rendre(f):
     return '\n'.join(out)
 
 
+def lier_armes(f, remplacer=False):
+    """Les armes d'une fiche neuve vont dans tools/lots/armement/liaisons.json, source de zz_armement.sql.
+
+    Une fiche déjà présente garde sa liste, revue source par source : l'ancien
+    JSON du lot ne l'écrase que sur demande (--armes).
+    """
+    chemin = ARMEMENT / 'liaisons.json'
+    liaisons = json.loads(chemin.read_text(encoding='utf-8'))
+    connues = liaisons.get(f['name'], {})
+    if connues and not remplacer:
+        ecart = sorted(set(connues) ^ set(f['armement']))
+        if ecart:
+            print(f"-- {f['name']} : armement revu conservé, écart avec le lot : {', '.join(ecart)} (--armes pour remplacer)")
+        return
+    nouvelles = {n: connues.get(n, '') for n in f['armement']}
+    fusion = {**{k: v for k, v in liaisons.items() if k != f['name']}, **({f['name']: nouvelles} if nouvelles else {})}
+    chemin.write_text(json.dumps(dict(sorted(fusion.items())), ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+
+
 def slugs_du_lot(lot):
     lignes = (RACINE / 'manifest.tsv').read_text(encoding='utf-8').splitlines()[1:]
     return [l.split('\t')[1] for l in lignes if l.split('\t')[0] == lot]
@@ -216,7 +236,8 @@ def slugs_du_lot(lot):
 def main():
     args = sys.argv[1:]
     seulement_verifier = '--check' in args
-    args = [a for a in args if a != '--check']
+    remplacer_armes = '--armes' in args
+    args = [a for a in args if a not in ('--check', '--armes')]
     if args and args[0] == '--lot':
         args = slugs_du_lot(args[1])
     ref = referentiel()
@@ -235,6 +256,7 @@ def main():
             continue
         if not seulement_verifier:
             (SORTIE / f'{slug}.sql').write_text(rendre(f), encoding='utf-8', newline='\n')
+            lier_armes(f, remplacer_armes)
         print(f'ok {slug}')
     sys.exit(1 if ko else 0)
 

@@ -1,0 +1,26 @@
+{
+  "code": "AV",
+  "founded": 1971,
+  "ended": null,
+  "place": {
+    "fr": "Arlington (Virginie), États-Unis",
+    "en": "Arlington, Virginia, United States"
+  },
+  "fate": {
+    "fr": "Toujours en activité, société cotée au Nasdaq, élargie en 2025 par le rachat de BlueHalo.",
+    "en": "Still in business, listed on Nasdaq and enlarged in 2025 by the purchase of BlueHalo."
+  },
+  "history": {
+    "fr": "AeroVironment est créée en Californie en juillet 1971 par Paul MacCready, concepteur d'avions à propulsion humaine. Son Gossamer Condor remporte le premier prix Kremer en 1977 et son Gossamer Albatross traverse la Manche en 1979. L'entreprise passe ensuite à l'énergie solaire : pour un programme de recherche de la NASA, elle construit de grandes ailes volantes électriques, dont l'AeroVironment Helios, qui atteint 29 524 mètres d'altitude. Ce programme s'arrête en 2003.\n\nDans le domaine militaire, elle se spécialise dans les petits drones qu'un fantassin transporte et met en œuvre lui-même. Elle obtient en 2003 la production de l'AeroVironment RQ-14 Dragon Eye, conçu par des laboratoires de la Marine et des Marines. L'AeroVironment RQ-11 Raven, retenu par l'armée de Terre américaine en 2005, dépasse ensuite 19 000 exemplaires livrés. En 2011, un premier contrat envoie en Afghanistan l'AeroVironment Switchblade, une munition rôdeuse : un petit engin qui survole la zone avant de plonger sur sa cible. Les États-Unis en fournissent environ 700 à l'Ukraine à partir de 2022.\n\nEntrée en Bourse en janvier 2007, alors que son siège est à Monrovia, en Californie, l'entreprise est aujourd'hui dirigée depuis Arlington, en Virginie. Elle rachète le fabricant de drones Arcturus UAV en 2021, puis BlueHalo en mai 2025, ce qui l'étend au spatial et aux armes à énergie dirigée.",
+    "en": "AeroVironment was incorporated in California in July 1971 by Paul MacCready, a designer of human-powered aircraft. His Gossamer Condor won the first Kremer Prize in 1977, and the Gossamer Albatross crossed the English Channel in 1979. The company then turned to solar power. For a NASA research programme it built large electric flying wings, among them the AeroVironment Helios, which reached 96,863 feet. That programme ended in 2003.\n\nIts military speciality is the small drone that an infantry soldier can carry and operate alone. In 2003 it won the production contract for the AeroVironment RQ-14 Dragon Eye, designed by Navy and Marine Corps laboratories. The AeroVironment RQ-11 Raven, chosen by the US Army in 2005, went on to pass 19,000 airframes delivered. In 2011 a first contract sent the AeroVironment Switchblade to Afghanistan. It is a loitering munition, a small craft that circles over an area before diving onto its target. The United States supplied about 700 of them to Ukraine from 2022.\n\nThe company went public in January 2007, when its head office was in Monrovia, California. It is now run from Arlington, Virginia. It bought the drone maker Arcturus UAV in 2021 and BlueHalo in May 2025, which took it into space systems and directed-energy weapons."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/AeroVironment",
+    "https://www.sec.gov/Archives/edgar/data/1368622/000095013407001059/a22303b4e424b4.htm",
+    "https://www.sec.gov/Archives/edgar/data/1368622/000155837025008838/avav-20250430x10k.htm",
+    "https://en.wikipedia.org/wiki/AeroVironment_RQ-11_Raven",
+    "https://en.wikipedia.org/wiki/AeroVironment_RQ-14_Dragon_Eye",
+    "https://en.wikipedia.org/wiki/AeroVironment_Switchblade"
+  ],
+  "note": "Lieu : siège actuel (Arlington) ; l'entreprise est née en Californie et son siège était à Monrovia en 2007 ; année exacte du transfert non vérifiée, donc non écrite. Nombre de Raven et de Switchblade livrés à l'Ukraine : Wikipédia seule."
+}

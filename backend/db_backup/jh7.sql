@@ -56,17 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)')),
 ((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM armement WHERE name = 'PL-5')),
-((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM armement WHERE name = 'PL-8')),
-((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM armement WHERE name = 'PL-12')),
-((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM armement WHERE name = 'YJ-83')),
-((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM armement WHERE name = 'KD-88')),
-((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM armement WHERE name = 'YJ-91')),
-((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM armement WHERE name = 'Kh-31P'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Xian JH-7'), (SELECT id FROM missions WHERE name = 'Attaque antinavire')),

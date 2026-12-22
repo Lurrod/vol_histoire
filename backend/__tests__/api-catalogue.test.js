@@ -584,11 +584,17 @@ describe('DELETE /api/airplanes/:id', () => {
 describe('Relations avions', () => {
   test('GET /api/airplanes/:id/armament — 200', async () => {
     mockPool.query.mockResolvedValueOnce({
-      rows: [{ name: 'AIM-120', description: 'Missile air-air' }],
+      rows: [
+        { name: 'AIM-120', description: 'Missile air-air', has_page: true },
+        { name: 'Mines navales', name_en: 'Naval mines', description: '', has_page: false },
+      ],
     });
-    const res = await request(app).get('/api/airplanes/1/armament');
+    const res = await request(app).get('/api/airplanes/1/armament?lang=en');
     expect(res.status).toBe(200);
-    expect(res.body[0].name).toBe('AIM-120');
+    // slug : page de l'arme, tirée du nom français ; null si elle n'en a pas.
+    expect(res.body[0]).toMatchObject({ name: 'AIM-120', slug: 'aim-120' });
+    expect(res.body[1]).toMatchObject({ name: 'Naval mines', slug: null });
+    expect(res.body[0]).not.toHaveProperty('has_page');
   });
 
   test('GET /api/airplanes/:id/tech — 200', async () => {

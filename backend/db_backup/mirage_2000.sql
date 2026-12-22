@@ -51,14 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), (SELECT id FROM armement WHERE name = 'DEFA 554')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), (SELECT id FROM armement WHERE name = 'Matra R550 Magic')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), (SELECT id FROM armement WHERE name = 'Matra Super 530D')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), (SELECT id FROM armement WHERE name = 'AS-30L')),
-((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), (SELECT id FROM wars WHERE name = 'Guerre du Golfe')),

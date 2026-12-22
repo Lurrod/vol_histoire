@@ -56,13 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-20 Tigershark'), (SELECT id FROM tech WHERE name = 'Radar multi-mode')),
 ((SELECT id FROM airplanes WHERE name = 'F-20 Tigershark'), (SELECT id FROM tech WHERE name = 'Système de contrôle de vol numérique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-20 Tigershark'), (SELECT id FROM armement WHERE name = 'M39')),
-((SELECT id FROM airplanes WHERE name = 'F-20 Tigershark'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-20 Tigershark'), (SELECT id FROM armement WHERE name = 'AIM-7 Sparrow')),
-((SELECT id FROM airplanes WHERE name = 'F-20 Tigershark'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-20 Tigershark'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

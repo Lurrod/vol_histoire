@@ -67,6 +67,18 @@ describe('selfId', () => {
 });
 
 describe('photoFor', () => {
+  test('appareil présent deux fois : la carte cliquée (data-morph-from) l\'emporte', () => {
+    load();
+    document.body.innerHTML = `${CARDS}<a class="next" href="/details/f-22-12" data-morph-id="12" data-morph-from="next"><div data-morph="photo"></div></a>`;
+    const next = document.querySelector('.next [data-morph="photo"]');
+    expect(vm.photoFor('12', document, 'next')).toBe(next);
+    expect(vm.photoFor('12', document, '')).not.toBe(next);
+    listeners.document.click({ target: document.querySelector('.next'), button: 0 });
+    expect(sessionStorage.getItem('vh-morph-from')).toBe('next');
+    listeners.document.click({ target: document.querySelector('.aircraft-card a'), button: 0 });
+    expect(sessionStorage.getItem('vh-morph-from')).toBe('');
+  });
+
   test('carte de l\'appareil, sinon hero de la fiche courante, sinon rien', () => {
     load();
     document.body.innerHTML = CARDS + HERO;

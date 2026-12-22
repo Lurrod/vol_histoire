@@ -55,15 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM tech WHERE name = 'Perche de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM armement WHERE name = 'M39')),
-((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM armement WHERE name = 'AGM-12 Bullpup')),
-((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg')),
-((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM armement WHERE name = 'Zuni 127 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-100 Super Sabre'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

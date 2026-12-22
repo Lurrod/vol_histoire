@@ -6,6 +6,8 @@ const cache = require('../utils/cache');
 const logger = require('../logger');
 const sitemapRepo = require('../repositories/sitemap');
 const warsRepo = require('../repositories/wars');
+const manufacturersRepo = require('../repositories/manufacturers');
+const weaponsRepo = require('../repositories/weapons');
 
 const SITEMAP_CACHE_KEY = 'vdh:sitemap:xml';
 const SITEMAP_TTL_SECONDS = 24 * 60 * 60; // 24h côté serveur
@@ -22,6 +24,8 @@ const STATIC_PAGES = [
   '/hangar',
   '/timeline',
   '/conflits',
+  '/constructeurs',
+  '/armement',
   '/credits',
   '/contact',
   '/mentions-legales',
@@ -73,10 +77,12 @@ function buildStaticSitemapXml() {
 
 async function buildSitemapXml(getPool) {
   const pool = getPool();
-  const [airplanes, wars] = await Promise.all([
+  const [airplanes, wars, manufacturers, weapons] = await Promise.all([
     sitemapRepo.listAirplanesForSitemap(pool),
     // Une page par conflit rattaché à au moins un appareil (routes/wars.js).
     warsRepo.listLinkedNames(pool),
+    manufacturersRepo.listPageNames(pool),
+    weaponsRepo.listPageNames(pool),
   ]);
 
   // Fiches : date de leur dernière écriture en base (updated_at).
@@ -89,7 +95,7 @@ async function buildSitemapXml(getPool) {
     .sort()
     .pop() || null;
 
-  // Pages fixes et conflits : aucune date de modification n'est tenue en base
+  // Pages fixes, conflits, constructeurs et armes : aucune date de modification n'est tenue en base
   // pour leur texte, lastmod est donc omis plutôt qu'inventé.
   const staticUrls = STATIC_PAGES
     .map(loc => renderUrlEntries(loc, CATALOGUE_PAGES.has(loc) ? catalogueLastmod : null))
@@ -98,7 +104,15 @@ async function buildSitemapXml(getPool) {
     .map(row => renderUrlEntries(`/conflits/${slugify(row.name)}`, null))
     .join('');
 
-  return wrapSitemap(staticUrls + warUrls + airplaneUrls);
+  const manufacturerUrls = manufacturers
+    .map(row => renderUrlEntries(`/constructeurs/${slugify(row.name)}`, null))
+    .join('');
+
+  const weaponUrls = weapons
+    .map(row => renderUrlEntries(`/armement/${slugify(row.name)}`, null))
+    .join('');
+
+  return wrapSitemap(staticUrls + warUrls + manufacturerUrls + weaponUrls + airplaneUrls);
 }
 
 module.exports = function createSitemapRouter(getPool) {

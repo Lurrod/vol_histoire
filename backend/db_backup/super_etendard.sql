@@ -50,13 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Super Étendard'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique')),
 ((SELECT id FROM airplanes WHERE name = 'Super Étendard'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Super Étendard'), (SELECT id FROM armement WHERE name = 'DEFA 552')),
-((SELECT id FROM airplanes WHERE name = 'Super Étendard'), (SELECT id FROM armement WHERE name = 'AM39 Exocet')),
-((SELECT id FROM airplanes WHERE name = 'Super Étendard'), (SELECT id FROM armement WHERE name = 'AS-30L')),
-((SELECT id FROM airplanes WHERE name = 'Super Étendard'), (SELECT id FROM armement WHERE name = 'Bombe lisse 400 kg'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Super Étendard'), (SELECT id FROM wars WHERE name = 'Guerre des Malouines'));

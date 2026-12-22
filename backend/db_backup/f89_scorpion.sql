@@ -55,12 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-89 Scorpion'), (SELECT id FROM tech WHERE name = 'Radar multi-mode')),
 ((SELECT id FROM airplanes WHERE name = 'F-89 Scorpion'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-89 Scorpion'), (SELECT id FROM armement WHERE name = 'AIR-2 Genie')),
-((SELECT id FROM airplanes WHERE name = 'F-89 Scorpion'), (SELECT id FROM armement WHERE name = 'AIM-4 Falcon')),
-((SELECT id FROM airplanes WHERE name = 'F-89 Scorpion'), (SELECT id FROM armement WHERE name = 'FFAR Mighty Mouse'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-89 Scorpion'), (SELECT id FROM missions WHERE name = 'Interception')),

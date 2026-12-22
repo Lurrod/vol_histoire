@@ -49,12 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL Ajeet'), (SELECT id FROM tech WHERE name = 'Réacteur Rolls-Royce Orpheus')),
 ((SELECT id FROM airplanes WHERE name = 'HAL Ajeet'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'HAL Ajeet'), (SELECT id FROM armement WHERE name = 'ADEN 30 mm')),
-((SELECT id FROM airplanes WHERE name = 'HAL Ajeet'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'HAL Ajeet'), (SELECT id FROM armement WHERE name = 'SNEB 68 mm'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

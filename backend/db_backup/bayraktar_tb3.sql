@@ -56,10 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Bayraktar TB3'), (SELECT id FROM tech WHERE name = 'Système de caméra intégré')),
 ((SELECT id FROM airplanes WHERE name = 'Bayraktar TB3'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Bayraktar TB3'), (SELECT id FROM armement WHERE name = 'MAM-L'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Bayraktar TB3'), (SELECT id FROM missions WHERE name = 'Reconnaissance armée')),

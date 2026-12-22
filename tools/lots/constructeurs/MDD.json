@@ -1,0 +1,26 @@
+{
+  "code": "MDD",
+  "founded": 1939,
+  "ended": 1997,
+  "place": {
+    "fr": "Saint-Louis (Missouri), États-Unis",
+    "en": "St. Louis, Missouri, United States"
+  },
+  "fate": {
+    "fr": "Absorbé par Boeing le 1er août 1997, dans un échange d'actions d'environ 13 milliards de dollars.",
+    "en": "Absorbed by Boeing on 1 August 1997 in a stock swap worth about 13 billion dollars."
+  },
+  "history": {
+    "fr": "James S. McDonnell fonde McDonnell Aircraft à Saint-Louis en 1939. L'entreprise se tourne vers le réacteur dès la guerre : son FH-1 Phantom, qui vole en janvier 1945, devient l'année suivante le premier avion purement à réaction à se poser sur un porte-avions américain. Viennent ensuite le F2H Banshee, le F-101 Voodoo et surtout le F-4 Phantom II. Entré en service dans la marine, puis adopté par les Marines et par l'armée de l'Air, ce dernier est construit à 5 195 exemplaires, production japonaise comprise.\n\nLe 28 avril 1967, McDonnell fusionne avec Douglas, alors en difficulté financière. Les avions que Douglas a fait voler avant cette date relèvent de sa propre histoire. Le nouveau groupe garde son siège à Saint-Louis et produit à la fois des avions de ligne et des avions de combat : le F-15 Eagle vole en 1972, le F/A-18 Hornet est mis au point avec Northrop, l'AV-8B Harrier II avec British Aerospace.\n\nL'effectif dépasse 132 000 personnes en 1990, puis la situation se dégrade. L'avion d'attaque furtif A-12, mené avec General Dynamics, est annulé en janvier 1991, les commandes militaires reculent après la guerre froide et les avions de ligne perdent de l'argent. Boeing annonce le rachat le 15 décembre 1996 et le conclut le 1er août 1997.",
+    "en": "James S. McDonnell founded McDonnell Aircraft in St. Louis in 1939. The company turned to jet power during the war: its FH-1 Phantom, first flown in January 1945, became the following year the first purely jet-powered aircraft to land on an American carrier. The F2H Banshee and F-101 Voodoo followed, and above all the F-4 Phantom II. It entered service with the Navy, was then adopted by the Marine Corps and the Air Force, and reached 5,195 aircraft, including those built in Japan.\n\nOn 28 April 1967 McDonnell merged with Douglas, which was in financial trouble. Aircraft that Douglas had flown before that date belong to its own story. The new group kept its headquarters in St. Louis and built both airliners and combat aircraft: the F-15 Eagle flew in 1972, the F/A-18 Hornet was developed with Northrop and the AV-8B Harrier II with British Aerospace.\n\nThe workforce passed 132,000 in 1990, but the outlook then worsened. The A-12 stealth attack aircraft, a joint project with General Dynamics, was cancelled in January 1991, military orders fell after the Cold War and the airliners were losing money. Boeing announced its takeover on 15 December 1996 and completed it on 1 August 1997."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/McDonnell_Douglas",
+    "https://en.wikipedia.org/wiki/McDonnell_Aircraft_Corporation",
+    "https://centennialofflight.net/essay/Aerospace/McDac/Aero32.htm",
+    "https://www.airwaysmag.com/new-post/boeing-mcdonnell-douglas-finalize-merger",
+    "https://en.wikipedia.org/wiki/McDonnell_FH_Phantom",
+    "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II"
+  ],
+  "note": "founded = 1939, création de McDonnell Aircraft (6 juillet 1939 ; la page Wikipédia de McDonnell Douglas écrit 1938, date du départ de chez Martin), car le catalogue range ici les McDonnell d'avant la fusion ; la raison sociale McDonnell Douglas date du 28 avril 1967. Annulation de l'A-12 : 7 janvier 1991 (Centennial of Flight) ou 13 janvier (Wikipédia), d'où « janvier 1991 ». Prix du rachat : 13 ou 13,3 milliards de dollars. Centennial of Flight donne 1996 pour le rachat : c'est l'annonce. Hors fiche : liste.txt range le C-17 (1991) chez Boeing alors qu'il a volé avant la fusion, sous McDonnell Douglas ; non cité dans le texte."
+}

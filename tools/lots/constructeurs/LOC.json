@@ -1,0 +1,25 @@
+{
+  "code": "LOC",
+  "founded": 1926,
+  "ended": 1995,
+  "place": {
+    "fr": "Burbank (Californie), États-Unis",
+    "en": "Burbank, California, United States"
+  },
+  "fate": {
+    "fr": "Fusionnée en mars 1995 avec Martin Marietta pour former Lockheed Martin.",
+    "en": "Merged with Martin Marietta in March 1995 to form Lockheed Martin."
+  },
+  "history": {
+    "fr": "Les frères Allan et Malcolm Loughead créent une première société d'aviation en 1912, puis la Loughead Aircraft Manufacturing Company en 1916, disparue au début des années 1920. Le nom Lockheed naît avec la Lockheed Aircraft Company, fondée en décembre 1926 à Hollywood et bientôt installée à Burbank. Vendue en 1929 à Detroit Aircraft, qui fait faillite, elle est rachetée en 1932 par un groupe d'investisseurs mené par les frères Gross.\n\nEn 1943, l'équipe de Kelly Johnson conçoit et construit en 143 jours le prototype du F-80 Shooting Star. Ce bureau d'études à part, connu sous le nom de Skunk Works, produit ensuite des appareils secrets : l'avion espion U-2 Dragon Lady, le SR-71 Blackbird, puis le F-117 Nighthawk, dont l'existence n'est révélée qu'en 1988. À Marietta, en Géorgie, Lockheed assemble des avions de transport, dont le C-130 Hercules, toujours produit aujourd'hui.\n\nLes années 1970 sont difficiles. En 1971, le Congrès garantit un prêt de 250 millions de dollars pour sauver l'avion de ligne TriStar ; en 1976, l'entreprise reconnaît avoir versé environ 22 millions de dollars à des responsables étrangers. Devenue Lockheed Corporation en 1977, elle reprend en 1993 l'usine de General Dynamics à Fort Worth, où est produit le F-16, avant de s'unir à Martin Marietta en 1995.",
+    "en": "Brothers Allan and Malcolm Loughead set up a first aviation company in 1912, then the Loughead Aircraft Manufacturing Company in 1916, which was gone by the early 1920s. The Lockheed name dates from the Lockheed Aircraft Company, founded in Hollywood in December 1926 and soon based in Burbank. Sold in 1929 to Detroit Aircraft, which went bankrupt, it was bought in 1932 by investors led by the Gross brothers.\n\nIn 1943 Kelly Johnson's team designed and built the prototype of the F-80 Shooting Star in 143 days. This separate design office, known as the Skunk Works, went on to produce secret aircraft: the U-2 Dragon Lady spyplane, the SR-71 Blackbird and the F-117 Nighthawk, whose existence was only revealed in 1988. In Marietta, Georgia, Lockheed assembled transport aircraft, including the C-130 Hercules, which is still in production.\n\nThe 1970s were hard. In 1971 Congress guaranteed a $250 million loan to save the TriStar airliner, and in 1976 the company admitted paying about $22 million to foreign officials. Renamed Lockheed Corporation in 1977, it took over General Dynamics' Fort Worth plant, home of the F-16, in 1993, before joining Martin Marietta in 1995."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lockheed_Corporation",
+    "https://centennialofflight.net/essay/Aerospace/lockheed-modern/Aero16.htm",
+    "https://en.wikipedia.org/wiki/Skunk_Works",
+    "https://www.georgiaencyclopedia.org/articles/business-economy/lockheed-martin",
+    "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+  ],
+  "note": "founded = 1926, première société au nom Lockheed ; Lockheed Martin fait remonter son histoire à 1912 (Alco Hydro-Aeroplane). Fin de la société Loughead : 1920 ou 1921 selon les sources. Naissance des Skunk Works : juin 1943 selon Ben Rich, 1939 selon certains propos de Kelly Johnson. Rachat de Fort Worth : 1993 (Wikipédia) ou 1992 (Centennial of Flight)."
+}

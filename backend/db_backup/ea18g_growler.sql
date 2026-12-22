@@ -55,11 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'EA-18G Growler'), (SELECT id FROM tech WHERE name = 'Radar AESA')),
 ((SELECT id FROM airplanes WHERE name = 'EA-18G Growler'), (SELECT id FROM tech WHERE name = 'Système navalisé'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'EA-18G Growler'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'EA-18G Growler'), (SELECT id FROM armement WHERE name = 'AGM-88 HARM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'EA-18G Growler'), (SELECT id FROM missions WHERE name = 'Guerre électronique')),

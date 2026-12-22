@@ -1,0 +1,26 @@
+{
+  "code": "GRU",
+  "founded": 1929,
+  "ended": 1994,
+  "place": {
+    "fr": "Bethpage (New York), États-Unis",
+    "en": "Bethpage, New York, United States"
+  },
+  "fate": {
+    "fr": "Rachetée en avril 1994 par Northrop, qui devient Northrop Grumman.",
+    "en": "Bought in April 1994 by Northrop, which became Northrop Grumman."
+  },
+  "history": {
+    "fr": "Leroy Grumman et d'anciens collègues de l'avionneur Loening enregistrent leur société en décembre 1929 et ouvrent en janvier 1930 un atelier à Baldwin, sur Long Island. Dès le début des années 1930, elle livre un chasseur à l'US Navy, qui restera son grand client. Installée ensuite à Bethpage, elle construit pendant la guerre les chasseurs Wildcat et Hellcat et l'avion torpilleur Avenger.\n\nAprès 1945, Grumman équipe les porte-avions américains dans presque tous les rôles. Le F9F Panther combat en Corée, où il affronte en novembre 1950 un avion à réaction adverse. Le S-2 Tracker chasse les sous-marins, l'A-6 Intruder assure l'attaque et l'E-2 Hawkeye la surveillance radar. L'entreprise construit aussi le module lunaire du programme Apollo, commandé en 1962.\n\nChoisi en 1969, le F-14 Tomcat, à ailes à géométrie variable, vole en décembre 1970. Son contrat fait perdre à Grumman environ un million de dollars par avion, jusqu'à ce que le département de la Défense accepte de couvrir les pertes. Fragilisée à partir des années 1980, l'entreprise est achetée en avril 1994 par Northrop pour 2,1 milliards de dollars, contre une offre de Martin Marietta. Presque tous les sites de Long Island ferment ensuite ; la Navy retire ses derniers F-14 en 2006.",
+    "en": "Leroy Grumman and former colleagues from the aircraft maker Loening registered their company in December 1929 and opened a workshop in Baldwin, Long Island, in January 1930. By the early 1930s it was supplying a fighter to the US Navy, which would remain its main customer. Later based in Bethpage, it built the Wildcat and Hellcat fighters and the Avenger torpedo bomber during the war.\n\nAfter 1945 Grumman equipped American carriers for almost every role. The F9F Panther fought in Korea, where it met an enemy jet in November 1950. The S-2 Tracker hunted submarines, the A-6 Intruder handled attack and the E-2 Hawkeye radar surveillance. The company also built the Apollo programme's Lunar Module, ordered in 1962.\n\nSelected in 1969, the variable-sweep F-14 Tomcat flew in December 1970. Its contract cost Grumman about a million dollars per aircraft until the Defense Department agreed to cover the losses. Weakened from the 1980s on, the company was bought by Northrop in April 1994 for $2.1 billion, against a rival bid from Martin Marietta. Almost all the Long Island sites then closed; the Navy retired its last F-14s in 2006."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Grumman",
+    "https://centennialofflight.net/essay/Aerospace/Grumman-II/Aero39.htm",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/grumman-corporation-0",
+    "https://www.fundinguniverse.com/company-histories/grumman-corporation-history/",
+    "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+    "https://en.wikipedia.org/wiki/Bethpage,_New_York"
+  ],
+  "note": "Installation à Bethpage : 1936 (Wikipédia, page de la ville), autres dates ailleurs ; le texte ne la date pas. Prix de rachat : 2,1 ou 2,17 milliards de dollars. L'E-8 Joint STARS (1988), développé par Grumman, est rangé chez Northrop dans le catalogue."
+}

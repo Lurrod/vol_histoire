@@ -56,10 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Martin P6M SeaMaster'), (SELECT id FROM tech WHERE name = 'Coque d''hydravion')),
 ((SELECT id FROM airplanes WHERE name = 'Martin P6M SeaMaster'), (SELECT id FROM tech WHERE name = 'Perche de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Martin P6M SeaMaster'), (SELECT id FROM armement WHERE name = 'B28'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Martin P6M SeaMaster'), (SELECT id FROM missions WHERE name = 'Essais en vol')),

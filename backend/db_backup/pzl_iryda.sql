@@ -49,13 +49,6 @@ INSERT INTO airplanes (
     'Retired'
 );
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'PZL I-22 Iryda'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'PZL I-22 Iryda'), (SELECT id FROM armement WHERE name = 'S-5')),
-((SELECT id FROM airplanes WHERE name = 'PZL I-22 Iryda'), (SELECT id FROM armement WHERE name = 'R-60')),
-((SELECT id FROM airplanes WHERE name = 'PZL I-22 Iryda'), (SELECT id FROM armement WHERE name = 'FAB-250'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'PZL I-22 Iryda'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

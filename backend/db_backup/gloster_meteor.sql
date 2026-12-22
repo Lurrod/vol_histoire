@@ -53,13 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Gloster Meteor'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Gloster Meteor'), (SELECT id FROM armement WHERE name = 'Hispano-Suiza HS.404')),
-((SELECT id FROM airplanes WHERE name = 'Gloster Meteor'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'Gloster Meteor'), (SELECT id FROM armement WHERE name = 'HVAR 127 mm')),
-((SELECT id FROM airplanes WHERE name = 'Gloster Meteor'), (SELECT id FROM armement WHERE name = 'RP-3'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Gloster Meteor'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

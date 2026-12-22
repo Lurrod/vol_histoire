@@ -49,12 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Aermacchi MB-339'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle')),
 ((SELECT id FROM airplanes WHERE name = 'Aermacchi MB-339'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Aermacchi MB-339'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Aermacchi MB-339'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'Aermacchi MB-339'), (SELECT id FROM armement WHERE name = 'Mk 83'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

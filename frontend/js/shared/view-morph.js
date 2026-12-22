@@ -28,6 +28,7 @@
   window.VH = window.VH || {};
 
   var KEY = 'vh-morph';
+  var FROM_KEY = 'vh-morph-from';
   var PHOTO = 'vh-photo';
 
   function reduced() {
@@ -38,8 +39,15 @@
     try { return window.sessionStorage.getItem(KEY); } catch { return null; }
   }
 
-  function writeId(id) {
-    try { window.sessionStorage.setItem(KEY, String(id)); } catch { /* stockage bloqué : pas de morphing */ }
+  function writeId(id, from) {
+    try {
+      window.sessionStorage.setItem(KEY, String(id));
+      window.sessionStorage.setItem(FROM_KEY, from || '');
+    } catch { /* stockage bloqué : pas de morphing */ }
+  }
+
+  function readFrom() {
+    try { return window.sessionStorage.getItem(FROM_KEY) || ''; } catch { return ''; }
   }
 
   /** Id de la fiche affichée (/details/<slug>-<id> ou ?id=), sinon null. */
@@ -56,11 +64,14 @@
     return String(s).replace(/[^\w-]/g, '');
   }
 
-  /** Photo de l'appareil `id` dans la page (carte ou hero de la fiche). */
-  function photoFor(id, doc) {
+  /** Photo de l'appareil `id` dans la page (carte ou hero de la fiche). Un
+   * même appareil peut y figurer deux fois (carte « Successeur » et bloc
+   * « Fiche suivante ») : `from` désigne celui qui a été cliqué. */
+  function photoFor(id, doc, from) {
     var d = doc || document;
     if (!id) return null;
-    var item = d.querySelector('[data-morph-id="' + cssEscape(id) + '"]');
+    var byId = '[data-morph-id="' + cssEscape(id) + '"]';
+    var item = (from && d.querySelector(byId + '[data-morph-from="' + cssEscape(from) + '"]')) || d.querySelector(byId);
     if (!item && selfId() === String(id)) item = d.querySelector('[data-morph-self]');
     if (!item) return null;
     var photo = item.matches('[data-morph="photo"]') ? item : item.querySelector('[data-morph="photo"]');
@@ -88,7 +99,7 @@
     var link = e.target.closest && e.target.closest('a[href]');
     if (!link) return;
     var item = link.closest('[data-morph-id]');
-    if (item) writeId(item.getAttribute('data-morph-id'));
+    if (item) writeId(item.getAttribute('data-morph-id'), item.getAttribute('data-morph-from'));
   }
 
   /** Nomme la photo de l'appareil mémorisé ; sinon saute la transition.
@@ -96,7 +107,7 @@
    * est une autre (carte de la filiation), le hero est retiré de la
    * transition — deux éléments au même nom l'annuleraient. */
   function nameOrSkip(vt) {
-    var photo = reduced() ? null : photoFor(readId());
+    var photo = reduced() ? null : photoFor(readId(), document, readFrom());
     if (!photo) {
       vt.skipTransition();
       return;
@@ -107,6 +118,8 @@
     setName(photo, PHOTO);
     // finished ne rejette pas sur une transition sautée ; le catch évite
     // seulement un rejet non traité si le navigateur l'interrompt.
+    // `ready` est rejetée quand une transition plus récente prend la place.
+    if (vt.ready) vt.ready.catch(function () {});
     vt.finished.catch(function () {}).then(function () {
       clearName(photo);
       if (muted) clearName(muted);
@@ -186,6 +199,8 @@
     });
     // Une erreur de update() remonte par updateCallbackDone (renvoyée à
     // l'appelant) ; finished la répète, d'où le catch ici.
+    // `ready` est rejetée quand une transition plus récente prend la place.
+    if (vt.ready) vt.ready.catch(function () {});
     vt.finished.catch(function () {}).then(function () {
       named.forEach(clearName);
       classes.forEach(function (c) { html.classList.remove(c); });

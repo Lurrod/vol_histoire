@@ -54,12 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'PZL TS-11 Iskra'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'PZL TS-11 Iskra'), (SELECT id FROM tech WHERE name = 'Système de navigation semi-automatique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'PZL TS-11 Iskra'), (SELECT id FROM armement WHERE name = 'NR-23')),
-((SELECT id FROM airplanes WHERE name = 'PZL TS-11 Iskra'), (SELECT id FROM armement WHERE name = 'S-5')),
-((SELECT id FROM airplanes WHERE name = 'PZL TS-11 Iskra'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'PZL TS-11 Iskra'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

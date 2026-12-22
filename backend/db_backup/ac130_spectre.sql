@@ -55,13 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AC-130 Spectre'), (SELECT id FROM tech WHERE name = 'Pod désignateur laser')),
 ((SELECT id FROM airplanes WHERE name = 'AC-130 Spectre'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'AC-130 Spectre'), (SELECT id FROM armement WHERE name = 'GAU-12 Equalizer')),
-((SELECT id FROM airplanes WHERE name = 'AC-130 Spectre'), (SELECT id FROM armement WHERE name = 'Canon M102 105 mm')),
-((SELECT id FROM airplanes WHERE name = 'AC-130 Spectre'), (SELECT id FROM armement WHERE name = 'AGM-114 Hellfire')),
-((SELECT id FROM airplanes WHERE name = 'AC-130 Spectre'), (SELECT id FROM armement WHERE name = 'GBU-39 SDB'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AC-130 Spectre'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

@@ -51,14 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-2 Spirit'), (SELECT id FROM tech WHERE name = 'Moteurs à turbofan')),
 ((SELECT id FROM airplanes WHERE name = 'B-2 Spirit'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'B-2 Spirit'), (SELECT id FROM armement WHERE name = 'B61')),
-((SELECT id FROM airplanes WHERE name = 'B-2 Spirit'), (SELECT id FROM armement WHERE name = 'B83')),
-((SELECT id FROM airplanes WHERE name = 'B-2 Spirit'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'B-2 Spirit'), (SELECT id FROM armement WHERE name = 'Mk 84')),
-((SELECT id FROM airplanes WHERE name = 'B-2 Spirit'), (SELECT id FROM armement WHERE name = 'GBU-39 SDB'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-2 Spirit'), (SELECT id FROM wars WHERE name = 'Guerre de Yougoslavie')),

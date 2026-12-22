@@ -1,0 +1,1797 @@
+[
+ {
+  "name": "AASM Hammer",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Safran",
+  "service_year": 2007,
+  "mass_kg": 340,
+  "range_km": 70,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée modulaire française à propulseur d'appoint",
+   "en": "French modular guided bomb with a rocket booster"
+  },
+  "history": {
+   "fr": "L'AASM, ou Hammer, est une arme française de précision à distance de sécurité. Un kit de guidage à l'avant et un ensemble à l'arrière, avec ailettes et moteur-fusée, se montent sur des bombes de 125 à 1 000 kg. Le guidage associe inertie et GPS, complétés selon la version par l'infrarouge ou le laser. La version de 250 kg porte à plus de 70 km.\n\nEntré en service en 2007 sur Rafale, il a connu le feu en Afghanistan en 2008, puis en Libye. Depuis 2024, la France le fournit à l'Ukraine, dont les avions de conception soviétique ont été adaptés.",
+   "en": "The AASM, or Hammer, is a French precision stand-off weapon. A guidance kit on the nose and a tail unit with fins and a rocket motor fit onto bombs from 125 to 1,000 kg. Guidance combines inertial navigation and GPS, backed in some versions by infrared or laser homing. The 250 kg version reaches more than 70 km.\n\nIt entered service on the Rafale in 2007, first saw combat in Afghanistan in 2008 and was then used over Libya. Since 2024 France has supplied it to Ukraine, whose Soviet-designed aircraft were adapted to carry it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Armement_Air-Sol_Modulaire"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AGM-123 Skipper",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Emerson Electric",
+  "service_year": 1985,
+  "mass_kg": 582,
+  "range_km": 25,
+  "caliber_mm": 500,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée par laser dotée d'un moteur-fusée, surtout contre les navires",
+   "en": "Rocket-assisted laser-guided bomb, mainly for attacking ships"
+  },
+  "history": {
+   "fr": "Le Skipper II associe une bombe Mk 83 d'environ 450 kg, un kit de guidage laser Paveway et un moteur-fusée. Développé au centre d'essais naval de China Lake, il permettait à l'avion de tirer de plus loin qu'avec une bombe lisse et donc de rester à distance de la défense antiaérienne. La marine américaine le destinait avant tout à la lutte contre les navires.\n\nLe 18 avril 1988, pendant l'opération Praying Mantis, quatre Skipper tirés par des A-6E contribuèrent à couler la frégate iranienne Sahand. Il servit encore contre des bâtiments irakiens pendant la guerre du Golfe.",
+   "en": "The Skipper II combines a Mk 83 bomb of about 450 kg, a Paveway laser guidance kit and a rocket motor. Developed at the China Lake naval weapons centre, it let the launch aircraft release from farther away than with a free-fall bomb and so keep clear of air defences. The US Navy intended it mainly for use against ships.\n\nOn 18 April 1988, during Operation Praying Mantis, four Skippers fired by A-6Es helped sink the Iranian frigate Sahand. It was used again against Iraqi vessels in the Gulf War."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-123_Skipper_II"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AGM-154 JSOW",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Texas Instruments",
+  "service_year": 1999,
+  "mass_kg": 483,
+  "range_km": 130,
+  "caliber_mm": 330,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante guidée tirée hors de portée des défenses adverses",
+   "en": "Guided glide bomb released from outside enemy air defences"
+  },
+  "history": {
+   "fr": "Le JSOW est une bombe planante à voilure escamotable commune à l'US Navy et à l'US Air Force. Sans moteur, il rejoint sa cible par guidage inertiel et GPS, et peut être largué à une centaine de kilomètres depuis la haute altitude, hors de portée des défenses rapprochées. La version A disperse des sous-munitions, la version C porte une charge unique contre les objectifs durcis, avec un autodirecteur infrarouge.\n\nConçu par Texas Instruments puis repris par Raytheon, il a été employé pour la première fois en décembre 1998 contre l'Irak, lors de l'opération Desert Fox.",
+   "en": "JSOW is a glide bomb with pop-out wings shared by the US Navy and Air Force. Unpowered, it finds its target by inertial and GPS guidance and can be released from about 100 kilometres out at high altitude, beyond the reach of point defences. The A version scatters submunitions, while the C version carries a single warhead against hardened targets and has an infrared seeker.\n\nDesigned by Texas Instruments and later taken over by Raytheon, it was first used in December 1998 against Iraq during Operation Desert Fox."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-154_Joint_Standoff_Weapon"
+  ],
+  "note": "Mise en service : décembre 1998 (encadré) ou janvier 1999 (texte). Masse 1 065 à 1 095 lb. Portée 70 milles marins à haute altitude."
+ },
+ {
+  "name": "AGM-62 Walleye",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Martin Marietta",
+  "service_year": 1967,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante américaine guidée par télévision",
+   "en": "American television-guided glide bomb"
+  },
+  "history": {
+   "fr": "La Walleye est une bombe planante sans moteur, guidée par télévision, malgré sa désignation de missile. Imaginée par des ingénieurs civils du centre naval de China Lake, elle est produite par Martin Marietta. Le pilote désigne la cible sur un écran, largue l'arme et peut aussitôt se dégager.\n\nEn service à partir de 1967, elle est employée au Vietnam contre des centrales et des ponts. Une version plus lourde, Walleye II, contribue à la destruction du pont de Thanh Hoa en 1972. La liaison de données ajoutée ensuite permet de corriger la trajectoire après le largage. L'US Navy s'en sert encore pendant la guerre du Golfe en 1991.",
+   "en": "The Walleye is an unpowered, television-guided glide bomb, despite its missile designation. Conceived by civilian engineers at the China Lake naval test centre, it was produced by Martin Marietta. The pilot designates the target on a screen, releases the weapon and can turn away at once.\n\nIt entered service in 1967 and was used in Vietnam against power stations and bridges. A heavier version, Walleye II, helped to bring down the Thanh Hoa bridge in 1972. A data link added later allowed the path to be corrected after release. The US Navy still used it in the 1991 Gulf War."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-62_Walleye"
+  ],
+  "note": "Masse totale non donnée (charge 374 kg pour la Walleye I)."
+ },
+ {
+  "name": "Al Tariq",
+  "name_en": null,
+  "country": null,
+  "maker": "Al Tariq (EDGE)",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 120,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit de guidage modulaire qui transforme une bombe en arme de précision à distance",
+   "en": "Modular guidance kit turning a bomb into a stand-off precision weapon"
+  },
+  "history": {
+   "fr": "Al Tariq est une famille modulaire de munitions de précision des Émirats arabes unis, fondée sur le kit de guidage Umbani de l'entreprise sud-africaine Denel Dynamics. Elle est issue d'une coentreprise créée en 2012 avec Denel et relève aujourd'hui du groupe EDGE. Le kit s'adapte aux bombes Mk 81, Mk 82 et Mk 83.\n\nAvec des ailes en option, la portée annoncée atteint environ 120 km. L'aviation émiratie l'emploie depuis plusieurs années sur ses Mirage 2000-9 et ses Hawk.",
+   "en": "Al Tariq is a modular family of precision munitions from the United Arab Emirates, based on the Umbani guidance kit of the South African company Denel Dynamics. It came out of a joint venture set up with Denel in 2012 and now belongs to the EDGE group. The kit fits Mk 81, Mk 82 and Mk 83 bombs.\n\nWith optional wings, the stated range reaches about 120 km. The Emirati air force has used it for several years on its Mirage 2000-9s and Hawks."
+  },
+  "sources": [
+   "https://www.airforce-technology.com/projects/al-tariq-lr-long-range-precision-guided-munition-pgm-uae/",
+   "https://flightglobal.com/edge-a-new-global-force-in-aerospace-and-defence/powered-by-precision/146010.article",
+   "https://en.wikipedia.org/wiki/Denel_Dynamics_Umbani"
+  ],
+  "note": "Portée 40 km (standard), 120 km (LR). Lu via résultats de recherche."
+ },
+ {
+  "name": "Bozok",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "TÜBİTAK SAGE",
+  "service_year": null,
+  "mass_kg": 16,
+  "range_km": 17,
+  "caliber_mm": 120,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite munition turque à guidage laser pour drones",
+   "en": "Small Turkish laser-guided munition for drones"
+  },
+  "history": {
+   "fr": "Bozok est une petite munition guidée développée par l'institut turc TÜBİTAK SAGE pour armer des drones. D'environ 16 kg, 80 cm de long et 120 mm de diamètre, elle est conçue pour l'emport multiple et pour limiter les risques pour les forces amies.\n\nPendant le vol, une centrale inertielle la dirige vers la zone visée. Dans la phase finale, un autodirecteur suit la tache d'un faisceau laser pointé sur la cible. Le fabricant annonce aujourd'hui une portée de plus de 17 km, et la production en série a été annoncée en 2022.",
+   "en": "Bozok is a small guided munition developed by the Turkish institute TÜBİTAK SAGE to arm drones. Weighing about 16 kg, 80 cm long and 120 mm in diameter, it is designed to be carried in numbers and to limit the risk to friendly forces.\n\nIn flight, an inertial unit steers it towards the target area. In the final phase, a seeker follows the spot of a laser beam aimed at the target. The maker now quotes a range of more than 17 km, and series production was announced in 2022."
+  },
+  "sources": [
+   "https://www.sage.tubitak.gov.tr/en/uav-munition/bozok/",
+   "https://defensenews.com/global/mideast-africa/2022/06/07/turkey-starts-mass-production-of-miniature-drone-missile"
+  ],
+  "note": "Une source donne 120 mm de longueur, sans doute erroné. Production annoncée en 2022, date de mise en service non donnée."
+ },
+ {
+  "name": "CS/BBC5",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 500,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Conteneur planant chinois de 500 kg guidé par satellite",
+   "en": "Chinese 500 kg satellite-guided glide dispenser"
+  },
+  "history": {
+   "fr": "La CS/BBC5, aussi appelée YJ-6, est une arme planante chinoise d'environ 500 kg guidée par satellite. Elle est larguée à distance de l'objectif, se dirige ensuite seule et peut emporter des sous-munitions ou une charge unique. Les sources la comparent à l'AGM-154 JSOW américain.\n\nLe groupe China South Industries a dévoilé ses séries de bombes guidées YL et YJ au salon de Zhuhai en 2012. Des images diffusées par la télévision chinoise en 2020 ont montré six petites ailettes de queue améliorant le contrôle en vol.",
+   "en": "The CS/BBC5, also known as YJ-6, is a Chinese satellite-guided glide weapon of about 500 kg. It is released at a distance from the target, then steers itself, and can carry submunitions or a single warhead. Sources compare it to the American AGM-154 JSOW.\n\nThe China South Industries group unveiled its YL and YJ series of guided bombs at the Zhuhai air show in 2012. Footage broadcast by Chinese television in 2020 showed six tail strakes that improve control in flight."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YL_PGB"
+  ],
+  "note": "Constructeur divergent : Norinco (GlobalSecurity) ou China South Industries (Wikipédia)."
+ },
+ {
+  "name": "CS/BBM3 (YL-12)",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Norinco",
+  "service_year": null,
+  "mass_kg": 50,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe guidée chinoise par satellite ou laser, pour drones",
+   "en": "Small Chinese satellite or laser guided bomb for drones"
+  },
+  "history": {
+   "fr": "La CS/BBM3, aussi appelée YL-12, est une petite bombe guidée chinoise de 50 kg. Elle appartient à la série YL, ou Yunlei, du groupe China South Industries, et elle est commercialisée par Norinco. Son guidage s'appuie sur la navigation par satellite ou sur un laser désignant la cible.\n\nSa faible masse la destine aux drones armés. Elle figurait parmi les armements proposés pour le drone de haute altitude Cloud Shadow lors de sa présentation au salon de Zhuhai en novembre 2016. Son emploi au combat n'est pas documenté.",
+   "en": "The CS/BBM3, also known as YL-12, is a small Chinese guided bomb weighing 50 kg. It belongs to the YL, or Yunlei, series of the China South Industries group and is marketed by Norinco. It is guided by satellite navigation or by a laser marking the target.\n\nIts low weight suits it to armed drones. It was among the weapons offered for the Cloud Shadow high-altitude drone when it was unveiled at the Zhuhai air show in November 2016. No combat use is documented."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YL_PGB",
+   "https://www.airforce-technology.com/projects/cloud-shadow-unmanned-aerial-vehicle-uav/"
+  ],
+  "note": "Un article (Quwa, 2016) donne YL-12 comme une version de 500 kg ; la plupart des sources 50 kg."
+ },
+ {
+  "name": "FT-1",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CALT",
+  "service_year": 2006,
+  "mass_kg": 510,
+  "range_km": 19,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée chinoise de 500 kg à guidage inertiel et satellitaire",
+   "en": "Chinese 500 kg guided bomb with inertial and satellite guidance"
+  },
+  "history": {
+   "fr": "La FT-1 appartient à la famille Fei Teng de munitions guidées, développée par l'académie chinoise CALT et présentée au salon de Zhuhai en 2006. Elle consiste en un kit ajouté à une bombe lisse de la classe 500 kg, avec des surfaces de guidage en croix et de petites ailettes latérales. La navigation inertielle, recalée par satellite, la conduit vers des coordonnées connues. Sa portée annoncée atteint environ 19 km, avec une précision donnée à 20 mètres ou moins. Ses performances sont comparées à celles de la JDAM américaine GBU-32.",
+   "en": "The FT-1 belongs to the Fei Teng family of guided munitions, developed by China's CALT academy and shown at the Zhuhai air show in 2006. It is a kit fitted to a 500 kg class unguided bomb, with cross-shaped control surfaces and small side strakes. Inertial navigation, updated by satellite, takes it to known coordinates. Its quoted range is about 19 km, with a stated accuracy of 20 metres or better. Its performance is compared to that of the American GBU-32 JDAM."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FT_PGB"
+  ],
+  "note": "Portée : 18 km dans le texte, 19 km dans le tableau."
+ },
+ {
+  "name": "FT-10",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CALT",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe guidée par satellite de la classe 25 kg, pour drones",
+   "en": "Small 25 kg class satellite-guided bomb for drones"
+  },
+  "history": {
+   "fr": "La FT-10 est la plus petite bombe guidée par satellite de la série chinoise Fei Teng, conçue par l'académie CALT. De la classe des 25 kg, elle porte des gouvernes en croix et suit une navigation par satellite et inertielle, compatible avec les réseaux BeiDou, GPS et GLONASS. Comme la FT-9, plus lourde, sa faible masse la destine notamment aux drones armés tels que le Wing Loong II, qui ne peuvent emporter des bombes de plusieurs centaines de kilos en nombre.",
+   "en": "The FT-10 is the smallest satellite-guided bomb in China's Fei Teng series, designed by the CALT academy. In the 25 kg class, it has cross-shaped control surfaces and relies on satellite and inertial navigation compatible with the BeiDou, GPS and GLONASS networks. Like the heavier FT-9, its low weight makes it particularly suited to armed drones such as the Wing Loong II, which cannot carry many bombs weighing several hundred kilograms."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FT_PGB"
+  ],
+  "note": "La source ne donne ni portée ni date ; 25 kg est une classe nominale."
+ },
+ {
+  "name": "FT-7",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CALT",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 88,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante chinoise guidée, à ailes en losange, classe 130 kg",
+   "en": "Chinese guided glide bomb with diamond wings, 130 kg class"
+  },
+  "history": {
+   "fr": "La FT-7 est une bombe guidée de la série chinoise Fei Teng, produite par l'académie CALT. De la classe des 130 kg, elle reçoit des ailes en losange qui lui permettent de planer loin de son point de largage, tandis que la navigation inertielle et satellitaire la dirige vers sa cible. La portée annoncée va de 58 à 88 km, selon les conditions de largage, pour une précision donnée à 15 mètres ou moins. Une variante, la FT-7A, remplace ces ailes par des gouvernes en croix et accepte divers autodirecteurs.",
+   "en": "The FT-7 is a guided bomb in China's Fei Teng series, produced by the CALT academy. In the 130 kg class, it has diamond-shaped wings that let it glide far from its release point, while inertial and satellite navigation steers it to the target. The quoted range is 58 to 88 km depending on release conditions, with a stated accuracy of 15 metres or better. A variant, the FT-7A, replaces these wings with cross-shaped control surfaces and accepts several types of seeker."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FT_PGB"
+  ],
+  "note": "Masse au lancement 95 à 125 kg dans le tableau, 130 kg dans la liste des variantes : null."
+ },
+ {
+  "name": "FT-9",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CALT",
+  "service_year": null,
+  "mass_kg": 42,
+  "range_km": 20,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée légère chinoise de la classe 50 kg, pour drones",
+   "en": "Light Chinese guided bomb in the 50 kg class, for drones"
+  },
+  "history": {
+   "fr": "La FT-9 est une bombe guidée légère de la série chinoise Fei Teng, produite par l'académie CALT. Classée à 50 kg, elle pèse environ 42 kg au lancement et se dirige grâce à des gouvernes en croix. Elle associe navigation inertielle et satellitaire, et peut recevoir pour la phase finale un guidage laser, télévisuel ou infrarouge. Sa portée annoncée va de 5 à 20 km. Elle équipe notamment les drones de combat chinois, comme le Wing Loong II, auxquels elle permet de frapper des cibles peu étendues.",
+   "en": "The FT-9 is a light guided bomb in China's Fei Teng series, produced by the CALT academy. Rated in the 50 kg class, it weighs about 42 kg at launch and steers with cross-shaped control surfaces. It combines inertial and satellite navigation and can take a laser, television or infrared seeker for the final phase. Its quoted range is 5 to 20 km. It notably arms Chinese combat drones such as the Wing Loong II, allowing them to strike small targets."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/FT_PGB"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GB-2A",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée chinoise de la famille GB",
+   "en": "Chinese guided bomb of the GB family"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Seulement citée dans un tableau de désignations."
+ },
+ {
+  "name": "GB-4",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Harbin Jiancheng",
+  "service_year": null,
+  "mass_kg": 100,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée chinoise de 100 kg pour drones armés",
+   "en": "Chinese 100 kg guided bomb for armed drones"
+  },
+  "history": {
+   "fr": "La GB-4 est une bombe guidée chinoise d'environ 100 kg, issue de la série de munitions de précision mise au point par Harbin Jiancheng, filiale du groupe Norinco. La version de base se guide sur la tache d'un laser. Une version actualisée reçoit un autodirecteur plus récent et associe ce laser à la navigation inertielle et par satellite.\n\nEn 2014, au salon de Zhuhai, elle figurait parmi les armes présentées avec le drone Wing Loong I.",
+   "en": "The GB-4 is a Chinese guided bomb of about 100 kg, part of the series of precision munitions developed by Harbin Jiancheng, a subsidiary of the Norinco group. The basic version homes on a laser spot. An updated version has a newer seeker and combines that laser with inertial and satellite navigation.\n\nAt the 2014 Zhuhai air show, it was among the weapons displayed with the Wing Loong I drone."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/TG_PGB",
+   "https://armyrecognition.com/archives/archives-land-defense/land-defense-2014/wing-loong-i-airshow-china-2014-press-release-21-november-2014-uk"
+  ],
+  "note": "L'article fourni traite de la GB-4 américaine de 1944 (autre arme) : écarté. Sources chinoises lues via résultats de recherche."
+ },
+ {
+  "name": "GB-5",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Norinco",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée chinoise de la série GB",
+   "en": "Chinese guided bomb of the GB series"
+  },
+  "history": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/GB_PGB"
+  ],
+  "note": "Le wikitexte fourni traite de la GB-1 américaine de 1943, autre arme. Sources trouvées trop minces ou contradictoires sur cette désignation : pas de texte."
+ },
+ {
+  "name": "GB-6",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Norinco",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Arme planante guidée chinoise de la série GB",
+   "en": "Chinese guided glide weapon of the GB series"
+  },
+  "history": null,
+  "sources": [
+   "https://www.globalsecurity.org/military/world/china/yj-6.htm"
+  ],
+  "note": "Le wikitexte fourni traite de la GB-1 américaine de 1943, autre arme. Sources trouvées trop minces ou contradictoires sur cette désignation : pas de texte. GB-6 parfois assimilée à la bombe à sous-munitions YJ-6, sans certitude."
+ },
+ {
+  "name": "GB-7",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Norinco",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée chinoise de la série GB",
+   "en": "Chinese guided bomb of the GB series"
+  },
+  "history": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/GB_PGB"
+  ],
+  "note": "Le wikitexte fourni traite de la GB-1 américaine de 1943, autre arme. Sources trouvées trop minces ou contradictoires sur cette désignation : pas de texte."
+ },
+ {
+  "name": "GBU-10 Paveway II",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1976,
+  "mass_kg": 907,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée laser fondée sur la bombe Mk 84",
+   "en": "Laser-guided bomb based on the Mk 84"
+  },
+  "history": {
+   "fr": "La GBU-10 Paveway II transforme la bombe Mk 84 de 2 000 livres en arme guidée par laser : un autodirecteur placé à l'avant suit la tache d'un faisceau pointé sur la cible, et des ailettes corrigent la trajectoire. Sans moteur, elle est entrée en service vers 1976 et existe en plusieurs variantes.\n\nElle a été employée par de nombreuses forces aériennes. Le 14 février 1991, un F-15E américain a détruit en vol un hélicoptère irakien Mi-24 avec une bombe de ce type. Des versions recevant en plus un guidage par satellite ont ensuite été développées.",
+   "en": "The GBU-10 Paveway II turns the 2,000 lb Mk 84 bomb into a laser-guided weapon: a seeker at the front follows the spot of a beam aimed at the target, and fins correct the path. Unpowered, it entered service around 1976 and exists in several variants.\n\nIt has been used by many air forces. On 14 February 1991, an American F-15E destroyed an Iraqi Mi-24 helicopter in flight with one of these bombs. Versions that add satellite guidance were developed later."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-10_Paveway_II"
+  ],
+  "note": "Le principe du désignateur laser n'est pas détaillé dans l'article (autodirecteur laser, ailes de guidage)."
+ },
+ {
+  "name": "GBU-12 Paveway II",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Texas Instruments",
+  "service_year": 1976,
+  "mass_kg": 230,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe américaine de 230 kg guidée par laser",
+   "en": "American 230 kg laser-guided bomb"
+  },
+  "history": {
+   "fr": "La GBU-12 est la version de 230 kg de la famille Paveway II : « Paveway II » désigne le kit de guidage ajouté à une bombe classique. Un autodirecteur suit la tache laser projetée sur la cible, et les gouvernes corrigent la trajectoire par braquages complets successifs, une solution simple et peu coûteuse.\n\nEn service depuis 1976, c'est l'une des munitions guidées les plus employées. Pendant la guerre du Golfe, les F-111 ont détruit avec elle 920 chars et blindés irakiens. Elle a aussi servi en Afghanistan et en Irak, et certaines versions ont reçu un guidage par satellite.",
+   "en": "The GBU-12 is the 230 kg member of the Paveway II family, the name referring to the guidance kit added to a conventional bomb. A seeker follows the laser spot on the target, and the fins correct the path by swinging fully one way or the other, a simple and inexpensive method.\n\nIn service since 1976, it is among the most widely used guided weapons. In the Gulf War, F-111s destroyed 920 Iraqi tanks and armoured carriers with it. It also served in Afghanistan and Iraq, and some versions gained satellite guidance."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-12_Paveway_II"
+  ],
+  "note": "Fabricant actuel Lockheed Martin ; Texas Instruments cité comme à l'origine de la gamme."
+ },
+ {
+  "name": "GBU-15",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Rockwell",
+  "service_year": 1975,
+  "mass_kg": 1111,
+  "range_km": 28,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante guidée par télévision ou infrarouge et liaison de données",
+   "en": "TV or infrared guided glide bomb with a data link"
+  },
+  "history": {
+   "fr": "La GBU-15 est une bombe planante sans moteur, constituée d'éléments de guidage et d'ailettes montés sur une Mark 84 ou une BLU-109 pénétrante. Une caméra de télévision, ou une caméra infrarouge pour la nuit, transmet l'image à l'équipage, qui peut verrouiller la cible avant le largage ou piloter la bombe à distance ensuite.\n\nDéveloppée par Rockwell à partir de la GBU-8, elle a été essayée en vol à partir de 1975. Pendant la guerre du Golfe, les 71 exemplaires employés furent largués par des F-111F, notamment pour arrêter le déversement de pétrole dans le golfe Persique.",
+   "en": "The GBU-15 is an unpowered glide bomb made of guidance and wing sections fitted to a Mark 84 or a penetrating BLU-109. A television camera, or an infrared one for night use, sends the picture to the crew, who can lock on to the target before release or fly the bomb remotely afterwards.\n\nDeveloped by Rockwell as an improvement on the GBU-8, it began flight testing in 1975. In the Gulf War all 71 used were dropped by F-111Fs, notably to stop oil spilling into the Persian Gulf."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-15"
+  ],
+  "note": "Portée : 5 à 15 milles nautiques."
+ },
+ {
+  "name": "GBU-16 Paveway II",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Texas Instruments",
+  "service_year": 1976,
+  "mass_kg": 454,
+  "range_km": 14.8,
+  "caliber_mm": 360,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée par laser fondée sur la bombe Mk 83",
+   "en": "Laser-guided bomb based on the Mk 83"
+  },
+  "history": {
+   "fr": "La GBU-16 appartient à la famille américaine Paveway : on équipe une bombe d'usage général Mk 83 d'environ 454 kg d'un autodirecteur laser et d'ailettes de guidage. Elle n'a pas de moteur. La cible doit être illuminée par un désignateur laser, tenu par l'avion tireur, un autre appareil ou un observateur au sol, et la bombe suit la tache réfléchie.\n\nLa précision progresse très fortement par rapport à une bombe lisse : environ 1 mètre d'écart probable contre près de 95, selon le fabricant Raytheon. Elle est entrée en service vers 1976.",
+   "en": "The GBU-16 belongs to the American Paveway family: a Mk 83 general-purpose bomb of about 454 kg is fitted with a laser seeker and guidance wings. It has no motor. The target must be marked by a laser designator, held by the launch aircraft, another aircraft or a ground observer, and the bomb follows the reflected spot.\n\nAccuracy improves enormously over an unguided bomb: a circular error probable of about 1 metre against nearly 95, according to the manufacturer Raytheon. It entered service around 1976."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-16_Paveway_II"
+  ],
+  "note": "Production reprise ensuite par Raytheon et Lockheed Martin."
+ },
+ {
+  "name": "GBU-22 Paveway III",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Texas Instruments",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée laser de la famille Paveway III, sur corps Mk 82 de 227 kg",
+   "en": "Paveway III laser-guided bomb built on the 227 kg Mk 82 body"
+  },
+  "history": {
+   "fr": "La GBU-22 associe un kit de guidage laser Paveway III à une bombe Mk 82 d'environ 227 kg. Le chercheur capte la lumière d'un désignateur laser réfléchie par la cible et des gouvernes avant corrigent la trajectoire. Cette troisième génération, demandée par l'armée de l'air américaine en 1976 et entrée en service en 1986, corrige sa course de façon proportionnelle, ce qui lui donne une plus grande portée de plané et une meilleure précision que la Paveway II.\n\nDéveloppée en même temps que la GBU-24, plus lourde, la GBU-22 n'a pas été adoptée par les États-Unis, qui jugeaient sa charge trop faible. Elle a connu un succès limité à l'exportation.",
+   "en": "The GBU-22 pairs a Paveway III laser guidance kit with a Mk 82 bomb of about 227 kg. Its seeker picks up light from a laser designator reflected off the target, and forward control surfaces adjust the flight path. This third generation, requested by the US Air Force in 1976 and in service from 1986, steers with proportional guidance, which gives it a longer glide range and better accuracy than Paveway II.\n\nDeveloped at the same time as the heavier GBU-24, the GBU-22 was not adopted by the United States, which considered its warhead too small. It had limited success on the export market."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paveway"
+  ],
+  "note": "service_year : la source ne date que la famille Paveway III (1986)."
+ },
+ {
+  "name": "GBU-24 Paveway III",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Texas Instruments",
+  "service_year": 1983,
+  "mass_kg": 1050,
+  "range_km": 30,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée laser de 2 000 livres à vol plané allongé",
+   "en": "2,000 lb laser-guided bomb with extended glide"
+  },
+  "history": {
+   "fr": "La GBU-24 appartient à la troisième génération des bombes guidées Paveway. Un autodirecteur monté à l'avant et un jeu d'ailes à l'arrière transforment une bombe de 2 000 livres, d'emploi général ou perforante, en arme de précision.\n\nElle se dirige vers la tache d'un faisceau laser projeté depuis l'avion, un autre appareil ou le sol. Sans moteur, elle plane plus loin que la génération précédente. Entrée en service en 1983, coûteuse, elle est réservée aux cibles importantes et défendues ; l'US Navy en a largué 23 en Irak en 2003.",
+   "en": "The GBU-24 belongs to the third generation of Paveway guided bombs. A seeker on the nose and a wing kit at the rear turn a 2,000 lb general-purpose or penetrating bomb into a precision weapon.\n\nIt steers towards the spot of a laser beam aimed from the launch aircraft, another aircraft or the ground. Unpowered, it glides farther than the previous generation. In service since 1983 and expensive, it is kept for important, well-defended targets; the US Navy dropped 23 over Iraq in 2003."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-24_Paveway_III"
+  ],
+  "note": "Portée 10 à 16 milles nautiques (infobox)."
+ },
+ {
+  "name": "GBU-250",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée chinoise de la classe des 250 kg",
+   "en": "Chinese guided bomb, 250 kg class"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source trouvée pour cette désignation : texte et chiffres laissés vides."
+ },
+ {
+  "name": "GBU-27 Paveway III",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Texas Instruments",
+  "service_year": 1987,
+  "mass_kg": 900,
+  "range_km": 19,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée laser perforante adaptée à l'avion furtif F-117",
+   "en": "Laser-guided penetrating bomb adapted to the F-117 stealth aircraft"
+  },
+  "history": {
+   "fr": "La GBU-27 associe le guidage laser Paveway III au corps de bombe perforant BLU-109. Elle dérive de la GBU-24, remaniée pour pouvoir être emportée par l'avion furtif F-117 Nighthawk. La cible est éclairée par un laser sur lequel la bombe se dirige, ce qui permet de frapper des ouvrages durcis.\n\nElle a été employée en 1991 pendant la guerre du Golfe, notamment contre l'abri d'Amiriya à Bagdad, où plus de 400 civils irakiens ont été tués. Elle a ensuite servi en Yougoslavie en 1999 et en Irak en 2003.",
+   "en": "The GBU-27 combines Paveway III laser guidance with the BLU-109 penetrating bomb body. It derives from the GBU-24, reworked so that the F-117 Nighthawk stealth aircraft could carry it. A laser lights the target and the bomb steers onto it, which allows strikes on hardened structures.\n\nIt was used in the 1991 Gulf War, notably against the Amiriyah shelter in Baghdad, where more than 400 Iraqi civilians were killed. It later served over Yugoslavia in 1999 and Iraq in 2003."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-27_Paveway_III"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GBU-28",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Watervliet Arsenal",
+  "service_year": 1991,
+  "mass_kg": 2268,
+  "range_km": 30.5,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à guidage laser conçue pour détruire les abris enterrés",
+   "en": "Laser-guided bomb designed to destroy buried bunkers"
+  },
+  "history": {
+   "fr": "La GBU-28 a été créée dans l'urgence pendant la guerre du Golfe, les bombes existantes ne pouvant atteindre les postes de commandement irakiens profondément enterrés. Les premiers corps de bombe furent tirés de tubes d'artillerie réformés. Guidée sur la tache d'un désignateur laser, elle pénètre le sol ou le béton avant que sa fusée à retard ne la fasse exploser. Deux exemplaires seulement ont été largués en février 1991, par des F-111F. Des versions ultérieures ajoutent le GPS. Elle a resservi en 1999, en Afghanistan et en Irak.",
+   "en": "The GBU-28 was created in a hurry during the Gulf War, as existing bombs could not reach deeply buried Iraqi command posts. The first bomb bodies were made from retired artillery barrels. Homing on the spot of a laser designator, it penetrates earth or concrete before a delay fuze detonates it. Only two were dropped in February 1991, by F-111F aircraft. Later versions added GPS. It was used again in 1999, in Afghanistan and in Iraq."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-28"
+  ],
+  "note": "Conçue et employée en moins de trois semaines (introduction) ou deux semaines (essais à emploi)."
+ },
+ {
+  "name": "GBU-31 JDAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "McDonnell Douglas",
+  "service_year": 1999,
+  "mass_kg": 925,
+  "range_km": 24,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe de 907 kg dotée d'un kit de guidage inertiel et GPS",
+   "en": "2,000 lb bomb fitted with an inertial and GPS guidance kit"
+  },
+  "history": {
+   "fr": "La GBU-31 associe une bombe de 907 kg, Mk 84 ou BLU-109, au kit JDAM : une partie arrière à gouvernes, des surfaces fixées au corps et un guidage inertiel recalé par GPS. Elle vise des coordonnées, de jour comme de nuit et par mauvais temps, sans que l'avion ait à rester sur place.\n\nLe JDAM est né des limites des bombes à guidage laser pendant la guerre du Golfe. La GBU-31 a connu le feu en 1999 au-dessus de la Yougoslavie, larguée par des bombardiers furtifs B-2 partis du Missouri pour des missions d'une trentaine d'heures.",
+   "en": "The GBU-31 pairs a 2,000 lb bomb, either Mk 84 or BLU-109, with the JDAM kit: a tail section with control surfaces, strakes on the body and inertial guidance corrected by GPS. It flies to set coordinates by day or night and in bad weather, leaving the aircraft free to depart.\n\nJDAM grew out of the limits of laser-guided bombs during the Gulf War. The GBU-31 first saw combat over Yugoslavia in 1999, dropped by B-2 stealth bombers on round trips from Missouri lasting about thirty hours."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GBU-32 JDAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "McDonnell Douglas",
+  "service_year": 1999,
+  "mass_kg": 461,
+  "range_km": 24,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe de 454 kg dotée d'un kit de guidage inertiel et GPS",
+   "en": "1,000 lb bomb fitted with an inertial and GPS guidance kit"
+  },
+  "history": {
+   "fr": "La GBU-32 est la version intermédiaire de la famille JDAM : une bombe Mk 83 de 454 kg transformée en arme de précision par un kit de guidage. Une centrale inertielle, recalée par GPS, pilote les gouvernes arrière jusqu'aux coordonnées choisies, quelle que soit la météo.\n\nAprès le succès du premier modèle, monté sur la bombe de 907 kg, le programme a été étendu fin 1999 aux calibres de 227 et 454 kg. La portée publiée atteint environ 24 km.",
+   "en": "The GBU-32 is the middle member of the JDAM family: a 1,000 lb Mk 83 bomb turned into a precision weapon by a guidance kit. An inertial unit, corrected by GPS, steers the tail surfaces to the chosen coordinates whatever the weather.\n\nAfter the success of the first model, built around the 2,000 lb bomb, the programme was extended in late 1999 to the 500 and 1,000 lb sizes. The published range is about 24 km."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GBU-38 JDAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "McDonnell Douglas",
+  "service_year": null,
+  "mass_kg": 254,
+  "range_km": 24,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe de 227 kg dotée d'un kit de guidage inertiel et GPS",
+   "en": "500 lb bomb fitted with an inertial and GPS guidance kit"
+  },
+  "history": {
+   "fr": "La GBU-38 applique le kit JDAM à la bombe Mk 82 de 227 kg, le plus petit des trois calibres courants de la famille. Le guidage inertiel recalé par GPS permet de frapper des coordonnées par tous les temps ; si le signal est brouillé, la centrale inertielle continue seule avec une précision moindre.\n\nSon développement a commencé fin 1999, après les premiers succès de la version de 907 kg. Une variante navale destinée à attaquer les navires, issue de ce modèle, a été essayée en 2025.",
+   "en": "The GBU-38 applies the JDAM kit to the 500 lb Mk 82 bomb, the smallest of the family's three common sizes. GPS-corrected inertial guidance lets it hit coordinates in any weather; if the signal is jammed, the inertial unit carries on alone with reduced accuracy.\n\nDevelopment began in late 1999, after the early success of the 2,000 lb version. An anti-ship variant derived from this model was tested in 2025."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition"
+  ],
+  "note": "Année de mise en service propre à la GBU-38 non donnée."
+ },
+ {
+  "name": "GBU-39 SDB",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Boeing",
+  "service_year": 2006,
+  "mass_kg": 129,
+  "range_km": 110,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe planante guidée de 113 kg à ailes déployables",
+   "en": "Small 250 lb precision glide bomb with pop-out wings"
+  },
+  "history": {
+   "fr": "La GBU-39 Small Diameter Bomb, produite par Boeing, est une bombe planante de la classe des 113 kg. Sa petite taille permet à un avion d'en emporter beaucoup, quatre tenant à la place d'une bombe de 900 kg, et de limiter les dégâts autour de la cible.\n\nDes ailes se déploient après le largage et portent l'arme à plus de 110 km. La version de base se guide par GPS et navigation inertielle avec une précision d'environ un mètre, et peut percer du béton armé. Employée au combat dès 2006, elle a aussi servi à Gaza et en Ukraine.",
+   "en": "The GBU-39 Small Diameter Bomb, produced by Boeing, is a glide bomb of the 250 lb class. Its small size lets an aircraft carry many of them, four fitting in place of one 2,000 lb bomb, and limits damage around the target.\n\nWings unfold after release and carry the weapon more than 110 km. The basic version is guided by GPS and inertial navigation with an accuracy of about one metre, and can penetrate reinforced concrete. First used in combat in 2006, it has also been employed in Gaza and in Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-39_Small_Diameter_Bomb"
+  ],
+  "note": "Masse : 285 lb (129 kg) ; portée « plus de 60 milles nautiques »."
+ },
+ {
+  "name": "GBU-43/B MOAB",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Air Force Research Laboratory",
+  "service_year": 2003,
+  "mass_kg": 9850,
+  "range_km": null,
+  "caliber_mm": 1029,
+  "fire_rate": null,
+  "description": {
+   "fr": "Très grosse bombe américaine guidée par GPS, larguée par avion-cargo",
+   "en": "Very large American GPS-guided bomb dropped from a cargo aircraft"
+  },
+  "history": {
+   "fr": "La MOAB, pour Massive Ordnance Air Blast, prolonge l'idée de la BLU-82 avec un guidage par GPS. Testée pour la première fois en mars 2003, cette bombe d'environ 9,8 tonnes est sortie de la soute d'un C-130 sur un plateau tiré par des parachutes. Elle explose au-dessus du sol pour agir sur une vaste zone ou dans des espaces encaissés.\n\nQuinze exemplaires ont été fabriqués à McAlester, dans l'Oklahoma. Son seul emploi au combat documenté date d'avril 2017, contre un réseau de tunnels du groupe État islamique en Afghanistan.",
+   "en": "MOAB, for Massive Ordnance Air Blast, carries the idea of the BLU-82 further by adding GPS guidance. First tested in March 2003, the bomb of about 9.8 tonnes is pulled out of a C-130's hold on a platform by parachutes. It bursts above the ground to affect a wide area or confined terrain.\n\nFifteen were built at McAlester, Oklahoma. Its only documented combat use came in April 2017, against an Islamic State tunnel complex in Afghanistan."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-43/B_MOAB"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GBU-44/B Viper Strike",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Northrop Grumman",
+  "service_year": 2007,
+  "mass_kg": 20,
+  "range_km": 10,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe planante guidée par GPS et laser, pour drones et avions d'appui",
+   "en": "Small GPS and laser guided glide bomb for drones and gunships"
+  },
+  "history": {
+   "fr": "La Viper Strike est une petite bombe planante de 20 kg dérivée de la sous-munition antichar BAT de Northrop Grumman. Le GPS la conduit vers la zone de l'objectif, puis un autodirecteur laser la guide jusqu'à la cible désignée, à plus de 10 km. Sa petite charge limite les dégâts alentour.\n\nConçue d'abord pour les drones, elle a aussi été intégrée à des avions d'appui dérivés du C-130. Un drone Hunter l'a employée pour la première fois au combat en septembre 2007. MBDA a racheté le programme en 2011, et les forces spéciales américaines l'ont ensuite retirée faute d'efficacité suffisante.",
+   "en": "The Viper Strike is a small 20 kg glide bomb derived from Northrop Grumman's BAT anti-tank submunition. GPS takes it to the target area, then a laser seeker guides it to the designated target, more than 10 km away. Its small warhead limits damage nearby.\n\nFirst designed for drones, it was also fitted to gunships based on the C-130. A Hunter drone first used it in combat in September 2007. MBDA bought the programme in 2011, and US special operations forces later withdrew it because it was not lethal enough."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-44/B_Viper_Strike"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GBU-49",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Raytheon",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe de 227 kg à double guidage, GPS et laser (Enhanced Paveway II)",
+   "en": "227 kg bomb with dual GPS and laser guidance (Enhanced Paveway II)"
+  },
+  "history": {
+   "fr": "La GBU-49, ou Enhanced Paveway II, est la version à double guidage de la GBU-12 produite par Raytheon. Elle ajoute au guidage laser un récepteur GPS qui permet de l'employer par tous les temps, lorsque nuages ou fumées gênent la désignation de la cible. Elle utilise un corps de bombe BLU-133 d'environ 227 kg.\n\nLe laser conserve l'intérêt de pouvoir atteindre des objectifs mobiles. C'est pour cette capacité que le programme F-35 en a accéléré la mise en service en 2017, afin aussi de combler le vide laissé par le retrait anticipé de la bombe à sous-munitions CBU-103.",
+   "en": "The GBU-49, or Enhanced Paveway II, is Raytheon's dual-mode version of the GBU-12. It adds a GPS receiver to laser guidance, so it can be used in all weather, when cloud or smoke hinders target designation. It is built on a BLU-133 bomb body of about 227 kg.\n\nThe laser mode keeps the ability to hit moving targets. That capability is why the F-35 programme rushed to field the weapon in 2017, also to fill the gap left by the early retirement of the CBU-103 cluster bomb."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paveway"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GBU-53/B StormBreaker",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Raytheon",
+  "service_year": 2020,
+  "mass_kg": 93,
+  "range_km": 110,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe planante guidée contre des cibles mobiles par tous temps",
+   "en": "Small all-weather glide bomb designed to hit moving targets"
+  },
+  "history": {
+   "fr": "La StormBreaker, d'abord appelée Small Diameter Bomb II, est une petite bombe planante de Raytheon. Développée à partir de 2006, elle doit identifier et frapper à distance des cibles mobiles par tous les temps, y compris dans la poussière.\n\nElle approche de la zone grâce au GPS et à une centrale inertielle, avec des corrections transmises par liaison de données. Son autodirecteur combine un radar millimétrique, un capteur infrarouge et un récepteur laser. Sa petite taille permet d'en emporter beaucoup : un F-15E peut en porter 28. L'US Air Force a approuvé son emploi opérationnel en 2020.",
+   "en": "StormBreaker, first known as the Small Diameter Bomb II, is a small glide bomb made by Raytheon. Developed from 2006, it is meant to identify and strike moving targets from a distance in all weather, including in dust.\n\nIt flies to the target area using GPS and inertial navigation, with updates sent over a data link. Its seeker combines a millimetre-wave radar, an infrared sensor and a laser receiver. Its small size lets an aircraft carry many: an F-15E can take 28. The US Air Force approved it for operational use in 2020."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-53/B_StormBreaker"
+  ],
+  "note": "Portée : 60 milles marins (40 contre cible mobile)."
+ },
+ {
+  "name": "GBU-54 Laser JDAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Boeing",
+  "service_year": 2008,
+  "mass_kg": 261,
+  "range_km": 24,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe de 227 kg à double guidage, GPS et laser",
+   "en": "500 lb bomb with dual GPS and laser guidance"
+  },
+  "history": {
+   "fr": "La GBU-54 ajoute à la GBU-38 un autodirecteur laser placé dans le nez, mis au point par Boeing avec la firme israélienne Elbit. L'avion ou un tiers illumine la cible, ce qui permet d'atteindre un véhicule en mouvement. Sans désignation laser, la bombe conserve le guidage inertiel et GPS du JDAM.\n\nCette évolution répond aux besoins apparus en Afghanistan et en Irak. Elle a été employée pour la première fois en août 2008, quand un F-16 a frappé un véhicule en marche dans la province irakienne de Diyala.",
+   "en": "The GBU-54 adds a nose-mounted laser seeker, developed by Boeing with the Israeli firm Elbit, to the GBU-38. The aircraft or a third party lights up the target, which makes it possible to hit a moving vehicle. Without laser designation, the bomb keeps the JDAM's inertial and GPS guidance.\n\nThe upgrade answered needs that emerged in Afghanistan and Iraq. It was first used in August 2008, when an F-16 struck a moving vehicle in Iraq's Diyala province."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GBU-57 MOP",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Boeing",
+  "service_year": 2011,
+  "mass_kg": 13600,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe américaine géante guidée contre les abris enterrés",
+   "en": "Giant American guided bomb against buried bunkers"
+  },
+  "history": {
+   "fr": "La GBU-57 MOP est une bombe guidée d'environ 13 600 kg conçue par Boeing pour atteindre des installations profondément enfouies. Le projet, relancé après les frappes de 2003 en Irak où des bombes antiabris avaient échoué, aboutit aux premières livraisons en 2011. Elle perce le sol grâce à son corps en acier très résistant et se guide par satellite et navigation inertielle.\n\nSeul le B-2 est équipé pour l'emporter en opération. Elle est employée pour la première fois le 22 juin 2025, contre les sites nucléaires iraniens de Fordo et Natanz, puis pendant la guerre d'Iran de 2026.",
+   "en": "The GBU-57 MOP is a guided bomb of about 13,600 kg designed by Boeing to reach deeply buried facilities. The project, revived after bunker-busting bombs failed in Iraq in 2003, led to first deliveries in 2011. Its very strong steel case drives it into the ground, and it is guided by satellite and inertial navigation.\n\nOnly the B-2 is equipped to carry it operationally. It was first used on 22 June 2025 against Iran's nuclear sites at Fordow and Natanz, and again in the 2026 Iran war."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-57A/B_MOP"
+  ],
+  "note": "Classe 30 000 lb ; 27 125 lb (12 300 kg) pour le corps BLU-127. 14 bombes le 22 juin 2025 (12 et 2), l'infobox dit au moins 20 livrées."
+ },
+ {
+  "name": "GBU-58 Paveway II",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Texas Instruments",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe guidée laser Paveway II sur corps Mk 81 de 113 kg",
+   "en": "Small Paveway II laser-guided bomb on the 113 kg Mk 81 body"
+  },
+  "history": {
+   "fr": "La GBU-58 est la plus légère des bombes Paveway II : un kit de guidage laser monté sur une bombe Mk 81 d'environ 113 kg. Un désignateur éclaire la cible, le chercheur capte la lumière réfléchie et de petites gouvernes à l'avant ramènent la bombe vers le point visé.\n\nLa famille Paveway est née chez Texas Instruments à partir de 1964 et ses premiers exemplaires ont été essayés au combat au Vietnam en 1968. La Paveway II, apparue au début des années 1970, apporte un chercheur simplifié et plus fiable ainsi que des ailettes arrière déployables qui améliorent son plané.",
+   "en": "The GBU-58 is the lightest of the Paveway II bombs: a laser guidance kit fitted to a Mk 81 bomb of about 113 kg. A designator illuminates the target, the seeker picks up the reflected light and small forward control surfaces steer the bomb towards the aim point.\n\nThe Paveway family was developed by Texas Instruments from 1964, and early examples were combat tested in Vietnam in 1968. Paveway II, introduced in the early 1970s, brought a simpler and more reliable seeker and pop-out rear wings that improve its glide."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paveway"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GBU-8 HOBOS",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Rockwell",
+  "service_year": 1969,
+  "mass_kg": 953,
+  "range_km": 24.5,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe de 2 000 livres à autodirecteur optique, employée au Vietnam",
+   "en": "2,000 lb bomb with an electro-optical seeker, used in Vietnam"
+  },
+  "history": {
+   "fr": "La GBU-8 HOBOS est une bombe Mk 84 munie par Rockwell d'un autodirecteur optique et de gouvernes. Le chercheur, placé dans le nez, accroche le contraste de la cible avant le largage, puis la bombe s'y dirige seule. L'armée de l'air américaine la demanda en 1967 pour disposer d'une charge plus forte que celle du missile Walleye.\n\nDéployée en Thaïlande en janvier 1969 et employée dès février, elle servit contre les ponts nord-vietnamiens en 1972, puis pendant la guerre du Kippour et au Liban en 1982. Elle a préparé la GBU-15.",
+   "en": "The GBU-8 HOBOS is a Mk 84 bomb fitted by Rockwell with an electro-optical seeker and control surfaces. The seeker in the nose locks on to the contrast of the target before release, and the bomb then steers itself there. The US Air Force asked for it in 1967 to obtain a heavier warhead than that of the Walleye missile.\n\nDeployed to Thailand in January 1969 and used from February, it was employed against North Vietnamese bridges in 1972, then in the Yom Kippur War and in Lebanon in 1982. It paved the way for the GBU-15."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GBU-8"
+  ],
+  "note": "Portée dépendant de l'altitude : 1 650 à 26 750 yards."
+ },
+ {
+  "name": "GCS-1",
+  "name_en": null,
+  "country": "JPN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit japonais de guidage infrarouge pour bombes d'usage général",
+   "en": "Japanese infrared guidance kit for general-purpose bombs"
+  },
+  "history": {
+   "fr": "La GCS-1 est le nom que prend au Japon une bombe d'usage général, Mk 82 ou M117, lorsqu'elle reçoit un kit de guidage infrarouge. Ce kit en fait une arme de précision.\n\nElle se dirige vers la chaleur émise par sa cible, qu'il s'agisse d'un objectif en mer, comme un navire, ou d'une cible terrestre. Elle figure parmi les armements de l'avion d'attaque japonais Mitsubishi F-1.",
+   "en": "GCS-1 is the name taken in Japan by a general-purpose bomb, either the Mk 82 or the M117, once it is fitted with an infrared guidance kit. The kit turns it into a precision weapon.\n\nIt homes on the heat radiated by its target, whether that is an objective at sea, such as a ship, or a target on land. It is listed among the weapons of the Japanese Mitsubishi F-1 attack aircraft."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mitsubishi_F-1"
+  ],
+  "note": "Aucune source dédiée ; texte limité à l'article Mitsubishi F-1. Désignation « type 91 » vue seulement sur des forums."
+ },
+ {
+  "name": "Griffin LGB",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Israel Aerospace Industries",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit israélien de guidage laser pour bombes lisses",
+   "en": "Israeli laser guidance kit for unguided bombs"
+  },
+  "history": {
+   "fr": "Le Griffin est un kit israélien d'Israel Aerospace Industries qui transforme des bombes lisses, comme les Mk 82, Mk 83 et Mk 84, en bombes guidées par laser, avec un guidage GPS en option. Il se compose d'une section avant portant le chercheur et d'un empennage orientable.\n\nSa mise au point initiale s'est achevée en 1990. La bombe peut suivre différentes trajectoires, depuis une arrivée rasante jusqu'à une attaque à la verticale, et son constructeur annonce une précision de cinq mètres. L'armée israélienne l'a employée au Liban, et il a été vendu à l'Inde et à la Colombie.",
+   "en": "Griffin is an Israel Aerospace Industries kit that turns unguided bombs such as the Mk 82, Mk 83 and Mk 84 into laser-guided bombs, with optional GPS guidance. It consists of a front section carrying the seeker and a steerable tail.\n\nInitial development was completed in 1990. The bomb can follow a range of trajectories, from a shallow approach to a vertical attack from above, and the maker claims an accuracy of five metres. The Israeli forces have used it in Lebanon, and it has been sold to India and Colombia."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Griffin_LGB"
+  ],
+  "note": "La source date l'emploi israélien de 1988, avant la fin de la mise au point (1990) : date non reprise."
+ },
+ {
+  "name": "H-2 SOW",
+  "name_en": null,
+  "country": "PAK",
+  "maker": "NESCOM",
+  "service_year": 2003,
+  "mass_kg": null,
+  "range_km": 60,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante guidée pakistanaise tirée à distance de sécurité",
+   "en": "Pakistani guided standoff glide bomb"
+  },
+  "history": {
+   "fr": "La H-2 est une bombe planante guidée produite au Pakistan par l'organisme NESCOM et mise en service dans l'armée de l'air pakistanaise en 2003. Larguée loin de l'objectif, elle permet à l'avion de rester hors de portée d'une partie des défenses et pourrait échapper aux radars.\n\nDans la phase finale, un capteur à imagerie infrarouge identifie la cible ; une version à guidage télévisuel existe aussi. En avril 2010, des Mirage III et 5 en ont tiré une sur une cible factice distante de 60 km. Selon une source pakistanaise, elle serait une version allégée de la H-4.",
+   "en": "The H-2 is a guided glide bomb produced in Pakistan by the NESCOM organisation and in Pakistan Air Force service since 2003. Released far from the objective, it lets the aircraft stay out of reach of some defences and may be able to evade radar.\n\nIn the final phase, an imaging infrared sensor identifies the target; a television-guided version also exists. In April 2010, Mirage III and 5 fighters launched one at a mock target 60 km away. According to a Pakistani source, it is a lighter version of the H-4."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/H-2_SOW"
+  ],
+  "note": ""
+ },
+ {
+  "name": "H-4 SOW",
+  "name_en": null,
+  "country": "PAK",
+  "maker": "NESCOM",
+  "service_year": 2003,
+  "mass_kg": null,
+  "range_km": 120,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante guidée pakistanaise tirée à distance de sécurité",
+   "en": "Pakistani precision glide bomb released from stand-off range"
+  },
+  "history": {
+   "fr": "La H-4 est une arme planante de précision produite par l'organisme pakistanais NESCOM. Elle est conçue pour frapper jusqu'à 120 km sans que l'avion approche de la cible, avec un propulseur d'appoint à poudre et un autodirecteur infrarouge qui reconnaît l'objectif en fin de vol.\n\nMise en service après un dernier essai en 2003, d'abord sur Mirage III et V, elle a une version allégée, la H-2, de 60 km de portée. Le 27 février 2019, des Mirage pakistanais l'ont employée contre des objectifs indiens au Cachemire.",
+   "en": "The H-4 is a precision glide weapon produced by Pakistan's NESCOM. It is designed to strike out to 120 km without the aircraft closing on the target, with a solid-fuel booster and an infrared seeker that picks out the objective at the end of flight.\n\nFielded after a final test in 2003, first on Mirage III and V, it has a lighter version, the H-2, with a 60 km range. On 27 February 2019 Pakistani Mirages used it against Indian targets in Kashmir."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/H-4_SOW"
+  ],
+  "note": ""
+ },
+ {
+  "name": "HGK",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "TÜBİTAK-SAGE",
+  "service_year": 2004,
+  "mass_kg": null,
+  "range_km": 28,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit turc de guidage GPS et inertiel pour bombes de la série Mk 80",
+   "en": "Turkish GPS and inertial guidance kit for Mk 80 series bombs"
+  },
+  "history": {
+   "fr": "Le HGK, sigle turc signifiant kit de guidage de précision, a été développé par l'institut TÜBİTAK-SAGE. Fixé sur des bombes classiques Mk 82, Mk 83 ou Mk 84, il les guide par GPS et navigation inertielle, par tous les temps. Un autodirecteur laser peut y être ajouté.\n\nEn service depuis 2004 dans l'armée de l'air turque, il donne aux bombes une précision de quelques mètres et permet de les larguer à une vingtaine de kilomètres de l'objectif. Il est aussi intégré à des appareils turcs, avions et drones.",
+   "en": "The HGK, a Turkish abbreviation for precision guidance kit, was developed by the TÜBİTAK-SAGE institute. Fitted to conventional Mk 82, Mk 83 or Mk 84 bombs, it guides them by GPS and inertial navigation in all weather. A laser seeker can be added.\n\nIn service with the Turkish Air Force since 2004, it gives bombs an accuracy of a few metres and lets them be released some twenty kilometres from the target. It has also been integrated on Turkish aircraft and drones."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/HGK_(bomb)"
+  ],
+  "note": "Portée : 28 km (infobox), jusqu'à 24 km (texte)."
+ },
+ {
+  "name": "JDAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "McDonnell Douglas",
+  "service_year": 1999,
+  "mass_kg": null,
+  "range_km": 24,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit de guidage inertiel et GPS transformant une bombe lisse en arme de précision",
+   "en": "Inertial and GPS guidance kit turning unguided bombs into precision weapons"
+  },
+  "history": {
+   "fr": "Le JDAM n'est pas une bombe mais un kit monté sur des bombes ordinaires de 227 à 907 kg. Des gouvernes arrière et un guidage inertiel recalé par GPS les conduisent vers des coordonnées, par tous les temps et sans assistance après le largage.\n\nConçu conjointement par l'US Air Force et l'US Navy après la guerre du Golfe, il est entré en service en 1999 et a servi la même année contre la Yougoslavie. Peu coûteux et produit à des centaines de milliers d'exemplaires, il a depuis reçu des variantes à guidage laser ou à voilure qui allonge la portée.",
+   "en": "JDAM is not a bomb but a kit fitted to ordinary bombs from 500 to 2,000 lb. Tail control surfaces and GPS-corrected inertial guidance take them to set coordinates, in any weather and with no help after release.\n\nDeveloped jointly by the US Air Force and Navy after the Gulf War, it entered service in 1999 and was used against Yugoslavia that year. Cheap and built by the hundreds of thousands, it has since gained variants with laser guidance or a wing kit that extends its range."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition"
+  ],
+  "note": "Portée publiée 24 km (versions sans voilure)."
+ },
+ {
+  "name": "KAB-1500Kr",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée par télévision de la classe des 1 500 kg",
+   "en": "Television-guided bomb in the 1,500 kg class"
+  },
+  "history": {
+   "fr": "La KAB-1500Kr est une bombe guidée russe de la classe des 1 500 kg, établie sur la bombe lisse FAB-1500. Elle reprend la technique de la KAB-500Kr, mise au point par l'Union soviétique dans les années 1980 : une caméra de télévision placée derrière un dôme vitré observe la cible.\n\nLe guidage compare l'image de la zone visée à une scène de référence, ce qui permet d'atteindre un objectif peu contrasté en s'appuyant sur les repères voisins. Après le largage, la bombe se dirige seule et l'avion peut s'éloigner.",
+   "en": "The KAB-1500Kr is a Russian guided bomb in the 1,500 kg class, based on the FAB-1500 unguided bomb. It uses the technology of the KAB-500Kr, developed by the Soviet Union in the 1980s: a television camera behind a glass dome watches the target.\n\nThe guidance system compares the image of the target area with a reference scene, so that even a low-contrast objective can be hit by relying on nearby features. Once released, the bomb steers itself and the aircraft is free to turn away."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KAB-500KR"
+  ],
+  "note": "La page KAB-1500L ne traite pas de la version TV : source = article KAB-500KR."
+ },
+ {
+  "name": "KAB-1500L",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "GNPP Region",
+  "service_year": null,
+  "mass_kg": 1500,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée laser de 1 500 kg contre les objectifs fortifiés ou étendus",
+   "en": "1,500 kg laser-guided bomb for hardened or large targets"
+  },
+  "history": {
+   "fr": "La KAB-1500L est une bombe russe guidée par laser, conçue dans les années 1980 par le bureau GNPP Region. Elle est présentée comme l'équivalent des bombes américaines Paveway. Elle vise les ponts, les dépôts de munitions, les gares, les installations militaires ou industrielles et les navires.\n\nPlusieurs versions existent selon l'effet recherché, dont l'explosion ou la pénétration, et la fusée d'impact offre trois réglages de retard. L'arme a été employée en Tchétchénie et en Syrie, et son usage a été rapporté pendant la guerre russo-ukrainienne.",
+   "en": "The KAB-1500L is a Russian laser-guided bomb designed in the 1980s by the GNPP Region bureau. It is presented as the counterpart of the American Paveway bombs. Its targets include bridges, ammunition depots, rail terminals, military or industrial facilities and ships.\n\nSeveral versions exist for different effects, including blast and penetration, and the impact fuze offers three delay settings. The weapon has been used in Chechnya and Syria, and its use has been reported during the Russo-Ukrainian war."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KAB-1500L"
+  ],
+  "note": "Source : production à partir de 1995 ; année de mise en service non donnée."
+ },
+ {
+  "name": "KAB-250",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 2020,
+  "mass_kg": 256,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée russe de la classe 250 kg, guidage laser ou satellite",
+   "en": "Russian 250 kg class guided bomb, laser or satellite guided"
+  },
+  "history": {
+   "fr": "La KAB-250 est une famille de bombes russes de précision mise au point dans les années 2000. Le sigle KAB désigne en russe une bombe d'aviation à correction de trajectoire. Elle existe en deux variantes : la KAB-250LG-E, guidée par laser, et la KAB-250S-E, guidée par satellite. Les sources russes lui attribuent une précision de 3 à 5 mètres.\n\nReconnaissable à sa forme ovoïde, elle entre en service dans l'armée de l'air russe à partir de 2020. Des Su-34 l'ont larguée en Syrie contre des objectifs de l'organisation État islamique.",
+   "en": "The KAB-250 is a family of Russian precision bombs developed in the 2000s. The initials KAB stand in Russian for corrected aircraft bomb. It comes in two variants: the laser-guided KAB-250LG-E and the satellite-guided KAB-250S-E. Russian sources credit it with an accuracy of 3 to 5 metres.\n\nRecognisable by its egg-like shape, it has been entering service with the Russian Air Force since 2020. Su-34s dropped it in Syria on Islamic State targets."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KAB-250"
+  ],
+  "note": ""
+ },
+ {
+  "name": "KAB-500Kr",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 520,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe guidée par télévision de 500 kg contre les objectifs protégés",
+   "en": "500 kg television-guided bomb for protected targets"
+  },
+  "history": {
+   "fr": "La KAB-500Kr est une bombe guidée par télévision mise au point en Union soviétique dans les années 1980. Une caméra placée sous un dôme à l'avant compare la scène observée à celle de la zone désignée. Cette méthode permet de viser un objectif peu contrasté en s'appuyant sur le terrain ou les objets voisins.\n\nUne fois larguée, l'arme n'a plus besoin du pilote. Sa lourde charge perforante peut traverser environ 1,5 mètre de béton armé. D'autres versions existent, à charge à effet de souffle renforcé ou à guidage par satellite, et la bombe reste en service en Russie et à l'étranger.",
+   "en": "The KAB-500Kr is a television-guided bomb developed in the Soviet Union in the 1980s. A camera under a glass dome in the nose compares the scene it sees with that of the designated area. This method allows a low-contrast target to be attacked by using the surrounding terrain or objects.\n\nOnce released, the weapon needs no further help from the pilot. Its heavy armour-piercing warhead can penetrate about 1.5 metres of reinforced concrete. Other versions have an enhanced blast warhead or satellite guidance, and the bomb remains in service in Russia and abroad."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KAB-500KR"
+  ],
+  "note": ""
+ },
+ {
+  "name": "KAB-500L",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1975,
+  "mass_kg": 525,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe soviétique de 500 kg guidée par laser",
+   "en": "Soviet 500 kg laser-guided bomb"
+  },
+  "history": {
+   "fr": "La KAB-500L est une bombe guidée par laser développée pour l'aviation soviétique et entrée en service en 1975. Elle mesure 3,05 m, pèse 525 kg, et sa tête militaire en représente 450. Elle suit la tache laser projetée sur l'objectif, avec un écart circulaire probable que les sources russes évaluent à 7 m.\n\nSa technique a été étendue à des bombes plus lourdes, comme la famille KAB-1500L. Elle reste en service en Russie et dans d'anciennes républiques soviétiques, et a aussi été adoptée par l'Inde et la Malaisie.",
+   "en": "The KAB-500L is a laser-guided bomb developed for the Soviet Air Force, which entered service in 1975. It is 3.05 m long and weighs 525 kg, of which the warhead accounts for 450 kg. It homes on the laser spot placed on the target, with a circular error probable that Russian sources put at 7 m.\n\nIts technology was extended to heavier bombs such as the KAB-1500L family. It remains in service in Russia and other post-Soviet states, and was also adopted by India and Malaysia."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KAB-500L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "KAB-500S-E",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "KTRV",
+  "service_year": 2019,
+  "mass_kg": 560,
+  "range_km": 40,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe russe guidée par satellite de la classe des 500 kg",
+   "en": "Russian satellite-guided bomb of the 500 kg class"
+  },
+  "history": {
+   "fr": "La KAB-500S-E est la première bombe russe guidée par satellite, à l'aide du système GLONASS. Elle est l'équivalent russe des bombes américaines JDAM : une fois les coordonnées fournies, elle n'exige aucun éclairage de la cible. Essayée dès 2000 et exposée en 2003, elle vise des ports, des installations industrielles et des dépôts.\n\nLargable entre 500 et 5 000 m d'altitude, elle porte jusqu'à 40 km avec un écart circulaire probable de 7 à 12 m. Son premier emploi au combat a eu lieu pendant l'intervention russe en Syrie.",
+   "en": "The KAB-500S-E is Russia's first satellite-guided bomb, using the GLONASS system. It is the Russian counterpart of the American JDAM: once given coordinates, it needs no illumination of the target. Trialled from 2000 and displayed in 2003, it is aimed at harbours, industrial sites and depots.\n\nReleased between 500 and 5,000 m, it reaches up to 40 km with a circular error probable of 7 to 12 m. It was first used in combat during Russia's intervention in Syria."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KAB-500S-E"
+  ],
+  "note": "Service « depuis 2019 » (infobox) mais premier emploi en Syrie dès septembre 2015 (article KAB-500L)."
+ },
+ {
+  "name": "KAYI-30",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "TÜBİTAK SAGE",
+  "service_year": null,
+  "mass_kg": 24,
+  "range_km": 25,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite munition guidée turque de 24 kg pour drones",
+   "en": "Small 24 kg Turkish guided munition for drones"
+  },
+  "history": {
+   "fr": "La KAYI-30 est une petite munition guidée turque de l'institut TÜBİTAK SAGE, destinée aux drones armés. D'environ 24 kg et un mètre de long, c'est une version agrandie de la BOZOK. Sans moteur, elle est guidée par laser, complété par les satellites et une centrale inertielle, et sa portée dépend de l'altitude de largage : jusqu'à environ 25 km depuis une grande hauteur.\n\nElle peut recevoir plusieurs types de tête militaire. Des essais de tir réel ont été menés depuis le Bayraktar TB2 puis, en décembre 2025, depuis le Bayraktar Akıncı.",
+   "en": "KAYI-30 is a small Turkish guided munition from the TÜBİTAK SAGE institute, intended for armed drones. About 24 kg and one metre long, it is an enlarged version of BOZOK. It has no motor and is guided by laser, backed by satellite and inertial navigation, so its range depends on release altitude: up to about 25 km from high altitude.\n\nIt can take several types of warhead. Live-fire tests have been carried out from the Bayraktar TB2 and then, in December 2025, from the Bayraktar Akıncı."
+  },
+  "sources": [
+   "https://www.sage.tubitak.gov.tr/en/uav-munition/kayi/",
+   "https://turdef.com/article/bayraktar-tb2-drops-bozok-and-kayi-30-guided-munitions",
+   "https://aerohaber.com/flawless-integration-of-domestic-and-national-munitions-with-akinci-targets-hit-with-full-accuracy/"
+  ],
+  "note": "24 kg (le « 30 » du nom n'est pas la masse)."
+ },
+ {
+  "name": "KGGB",
+  "name_en": null,
+  "country": "ROK",
+  "maker": "LIG Nex1",
+  "service_year": 2013,
+  "mass_kg": 316,
+  "range_km": 111,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit coréen qui transforme une bombe Mk 82 en bombe planante guidée",
+   "en": "Korean kit turning a Mk 82 bomb into a guided glide bomb"
+  },
+  "history": {
+   "fr": "La KGGB est un kit de guidage sud-coréen, conçu par l'Agence pour le développement de la défense et LIG Nex1, qui transforme une bombe ordinaire Mk 82 en bombe planante de précision, en service depuis 2013.\n\nElle combine navigation par satellite et inertielle et déploie une voilure qui l'amène à grande distance de l'avion, lequel peut rester hors de portée des défenses. Le pilote programme les coordonnées depuis un boîtier portatif ; la bombe peut contourner un relief avant de frapper.",
+   "en": "The KGGB is a South Korean guidance kit, designed by the Agency for Defense Development and LIG Nex1, that turns an ordinary Mk 82 bomb into a precision glide bomb, in service since 2013.\n\nIt combines satellite and inertial navigation and deploys wings that carry it far from the aircraft, which can stay outside enemy defences. The pilot enters target coordinates through a portable display unit; the bomb can fly around terrain before striking."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KGGB"
+  ],
+  "note": "Portée annoncée 47 à 111 km."
+ },
+ {
+  "name": "KGK-82",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "TÜBİTAK SAGE",
+  "service_year": null,
+  "mass_kg": 336,
+  "range_km": 111,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit d'ailes et de guidage turc pour bombe Mk 82",
+   "en": "Turkish wing and guidance kit for the Mk 82 bomb"
+  },
+  "history": {
+   "fr": "Le KGK-82 est un kit développé par l'institut turc TÜBİTAK SAGE pour transformer la bombe lisse Mk 82 en bombe planante guidée. Des ailes augmentent la distance parcourue, et une navigation par centrale inertielle et GPS conduit l'arme vers sa cible.\n\nL'ensemble pèse environ 336 kg dans la version destinée aux drones. La portée dépend de la vitesse et de l'altitude du largage : le fabricant annonce jusqu'à 60 milles marins à haute altitude pour le kit, et plus de 30 km depuis un drone. Des essais ont été menés depuis le Bayraktar Akıncı.",
+   "en": "The KGK-82 is a kit developed by the Turkish institute TÜBİTAK SAGE to turn the Mk 82 iron bomb into a guided glide bomb. Wings increase the distance it travels, and inertial and GPS navigation take the weapon to its target.\n\nThe assembly weighs about 336 kg in the version intended for drones. Range depends on the speed and altitude at release: the maker states up to 60 nautical miles from high altitude for the kit, and more than 30 km from a drone. Tests have been carried out from the Bayraktar Akıncı."
+  },
+  "sources": [
+   "https://www.sage.tubitak.gov.tr/en/guidance-kits/kgk/",
+   "https://www.sage.tubitak.gov.tr/en/uav-munition/kgk-82-siha/"
+  ],
+  "note": "Portée : 111 km (haute altitude, kit général), 37 km (basse altitude), 30 km et plus depuis un drone."
+ },
+ {
+  "name": "LGK-82",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Aselsan",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit turc de guidage laser pour bombes Mk 82 et Mk 84",
+   "en": "Turkish laser guidance kit for Mk 82 and Mk 84 bombs"
+  },
+  "history": {
+   "fr": "Le LGK-82 est un kit de guidage laser mis au point par la société turque Aselsan, qui transforme une bombe lisse Mk 82, d'environ 227 kg, en arme guidée. La bombe se dirige vers la tache laser posée sur l'objectif.\n\nLe 1er juillet 2022, elle a été larguée pour la première fois depuis un drone, le Bayraktar Akıncı, et a atteint une cible éclairée par le laser d'un Bayraktar TB2 volant sous les nuages. D'autres essais sur l'Akıncı ont suivi.",
+   "en": "The LGK-82 is a laser guidance kit developed by the Turkish company Aselsan that turns an unguided Mk 82 bomb of about 227 kg into a guided weapon. The bomb homes on the laser spot placed on the target.\n\nOn 1 July 2022 it was released from a drone for the first time, the Bayraktar Akıncı, and hit a target illuminated by the laser of a Bayraktar TB2 flying below the clouds. Further tests on the Akıncı followed."
+  },
+  "sources": [
+   "https://baykartech.com/en/press/turkiyes-ucav-aknc-test-fires-with-aselsans-laser-guidance-kit",
+   "https://www.turdef.com/article/akinci-hit-target-with-lgk-82"
+  ],
+  "note": ""
+ },
+ {
+  "name": "LS-500J",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 570,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe chinoise de 500 kg guidée par laser",
+   "en": "Chinese 500 kg laser-guided bomb"
+  },
+  "history": {
+   "fr": "La LS-500J est une bombe chinoise guidée par laser de la classe des 500 kg, connue aussi sous le nom de LT-2, et désignée K/YGB500 dans l'armée de l'air. Elle repose sur un kit de guidage que l'on monte sur une bombe d'usage général de ce calibre.\n\nLa cible est illuminée par un désignateur laser et la bombe se dirige vers la lumière réfléchie, ce qui permet de frapper un objectif ponctuel avec bien plus de précision qu'une bombe lisse. Elle est la première de la série chinoise LT.",
+   "en": "The LS-500J is a Chinese laser-guided bomb in the 500 kg class, also known as the LT-2 and designated K/YGB500 in the air force. It relies on a guidance kit fitted to a general-purpose bomb of that size.\n\nThe target is marked with a laser designator and the bomb steers towards the reflected light, allowing it to hit a point target far more precisely than a free-fall bomb. It was the first of the Chinese LT series."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/LT_PGB"
+  ],
+  "note": "Concepteur : Luoyang (Wikipedia) ou Harbin Jiancheng (forum) ; non renseigné. Portée 15 km sur un seul site, non retenue."
+ },
+ {
+  "name": "LS-6",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "LOETDC",
+  "service_year": 2006,
+  "mass_kg": 500,
+  "range_km": 60,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit chinois de guidage et de vol plané pour bombes lisses",
+   "en": "Chinese guidance and glide kit for unguided bombs"
+  },
+  "history": {
+   "fr": "La LS-6 est un kit chinois développé par le centre optoélectronique de Luoyang, qui transforme une bombe lisse en munition guidée tirée à distance. Dévoilée au salon de Zhuhai en 2006, elle ajoute à la bombe des ailes repliables, des gouvernes et un guidage inertiel et satellitaire, parfois complété par un autodirecteur.\n\nElle existe pour des bombes de 50 à 500 kg. La version de 500 kg, larguée à 11 km d'altitude, porte à 60 km ; un petit turboréacteur permettrait d'aller beaucoup plus loin.",
+   "en": "The LS-6 is a Chinese kit developed by the Luoyang optoelectronics centre that turns an unguided bomb into a stand-off guided weapon. Revealed at the 2006 Zhuhai air show, it adds folding wings, control surfaces and inertial and satellite guidance, sometimes with an additional seeker.\n\nIt exists for bombs from 50 to 500 kg. The 500 kg version, released at an altitude of 11 km, reaches 60 km; a small turbojet is said to extend this considerably."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/LS_PGB"
+  ],
+  "note": "Caractéristiques de la version 500 kg."
+ },
+ {
+  "name": "LT-2",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 570,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe chinoise de 500 kg guidée par laser",
+   "en": "Chinese 500 kg laser-guided bomb"
+  },
+  "history": {
+   "fr": "La LT-2 est une bombe chinoise à guidage laser semi-actif de la classe des 500 kg, d'abord désignée LS-500J avant de recevoir son nom d'exportation. Elle prend la forme d'un ensemble de guidage monté sur une bombe d'usage général, qui lui permet de rejoindre le point éclairé par un désignateur laser.\n\nElle est considérée comme l'une des bombes guidées les plus produites pour l'armée chinoise. La Chine l'a ensuite fait évoluer vers un modèle, la LT-3, associant laser et guidage par satellite.",
+   "en": "The LT-2 is a Chinese semi-active laser-guided bomb in the 500 kg class, first designated LS-500J before receiving its export name. It takes the form of a guidance kit fitted to a general-purpose bomb, allowing it to home on the spot lit by a laser designator.\n\nIt is regarded as one of the most widely produced guided bombs of the Chinese military. China later developed it into the LT-3, which combines laser and satellite guidance."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/LT_PGB"
+  ],
+  "note": "Wikitexte fourni = KAB-500L. Masse 570 kg (Wikipedia LT PGB) contre 500 kg (GlobalMilitary). Article signalé comme peu sourcé."
+ },
+ {
+  "name": "LVB-250F",
+  "name_en": null,
+  "country": "SRB",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 250,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe serbe à guidage laser de la classe des 250 kg",
+   "en": "Serbian laser-guided bomb, 250 kg class"
+  },
+  "history": {
+   "fr": "La LVB-250F est une bombe à guidage laser de fabrication serbe, de la classe des 250 kg. Elle se dirige vers un point désigné par un faisceau laser, ce qui la rend bien plus précise qu'une bombe lisse.\n\nElle fait partie des armes envisagées pour la modernisation de l'avion d'attaque J-22 Orao, aux côtés d'autres matériels serbes. Le quotidien serbe Novosti la présentait comme un prototype appelé à rejoindre l'armement de l'Orao. Les sources consultées ne confirment pas officiellement sa mise en service.",
+   "en": "The LVB-250F is a Serbian-made laser-guided bomb in the 250 kg class. It homes on a point marked by a laser beam, which makes it far more accurate than an unguided bomb.\n\nIt is one of the weapons considered for the modernisation of the J-22 Orao attack aircraft, alongside other Serbian equipment. The Serbian daily Novosti described it as a prototype expected to join the Orao's armament. The sources consulted give no official confirmation that it has entered service."
+  },
+  "sources": [
+   "https://www.novosti.rs/drustvo/vesti/1306076/srpska-pametna-bomba-ispod-krila-orla-imace-lasersko-vodjenje-unistavace-sve-precniku-120-metara-foto-video",
+   "https://www.altair.com.pl/wiadomosci/pdf/31039"
+  ],
+  "note": "Sources secondaires ; une source écrit LV-250F."
+ },
+ {
+  "name": "Lizard",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Elbit Systems",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit israélien de guidage laser pour bombes lisses",
+   "en": "Israeli laser guidance kit for unguided bombs"
+  },
+  "history": {
+   "fr": "Lizard est une famille de kits de guidage laser mise au point par la société israélienne Elbit Systems. Montés sur des bombes lisses, ils les transforment en armes de précision qui se dirigent vers la tache laser posée sur l'objectif.\n\nEn 2001, l'armée de l'air italienne a commandé des bombes Lizard pour ses avions AMX. En 2007, Elbit a annoncé avoir été retenu pour équiper l'armée de l'air israélienne. Certaines variantes ajoutent un guidage par satellite, absent de la version alors destinée à Israël.",
+   "en": "Lizard is a family of laser guidance kits developed by the Israeli company Elbit Systems. Fitted to unguided bombs, they turn them into precision weapons that steer towards the laser spot placed on the target.\n\nIn 2001 the Italian Air Force ordered Lizard bombs for its AMX aircraft. In 2007 Elbit announced that it had been selected to equip the Israeli Air Force. Some variants add satellite guidance, which was absent from the version then intended for Israel."
+  },
+  "sources": [
+   "https://aviationweek.com/elbit-provide-italian-air-force-lizard-laser-guided-bombs",
+   "https://en.globes.co.il/en/article-1000258667",
+   "https://www.flightglobal.com/picture-israeli-air-force-receives-first-lizard-guided-bombs/76480.article",
+   "https://elbitsystems.com/product/lizard/"
+  ],
+  "note": "Fichier local = article « lézard » ; sources lues via résumé de recherche."
+ },
+ {
+  "name": "MAM-C",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Roketsan",
+  "service_year": null,
+  "mass_kg": 6.5,
+  "range_km": 8,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite munition guidée laser turque pour drones",
+   "en": "Small Turkish laser-guided munition for drones"
+  },
+  "history": {
+   "fr": "La MAM-C est la plus petite des « munitions intelligentes » MAM de Roketsan, conçues pour des appareils à faible capacité d'emport, au premier rang desquels les drones. Elle pèse 6,5 kg, dérive de la roquette guidée Cirit et n'a pas de propulsion. Un autodirecteur la conduit vers le point désigné au laser, à environ 8 km au plus, sur des cibles fixes ou mobiles.\n\nLa famille MAM a été employée au combat en Syrie, en Libye, au Haut-Karabakh et en Ukraine.",
+   "en": "The MAM-C is the smallest of Roketsan's MAM smart micro munitions, designed for platforms with a low payload capacity, drones above all. It weighs 6.5 kg, is derived from the Cirit guided rocket and is unpowered. A seeker steers it to the point marked by a laser, at ranges of up to about 8 km, against stationary or moving targets.\n\nThe MAM family has seen combat in Syria, Libya, Nagorno-Karabakh and Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mini_Ak%C4%B1ll%C4%B1_M%C3%BChimmat"
+  ],
+  "note": "Emploi au combat donné pour la famille MAM, pas pour la MAM-C seule."
+ },
+ {
+  "name": "MAM-L",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Roketsan",
+  "service_year": null,
+  "mass_kg": 22,
+  "range_km": 15,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Munition guidée laser turque de 22 kg pour drones",
+   "en": "Turkish 22 kg laser-guided munition for drones"
+  },
+  "history": {
+   "fr": "La MAM-L est une munition guidée de Roketsan conçue pour les drones et les avions d'attaque légers. Longue d'un mètre et lourde de 22 kg, elle reprend la base du missile antichar L-UMTAS. Un autodirecteur laser la guide jusqu'à environ 15 km, et plusieurs têtes militaires permettent de viser blindés, personnels ou abris.\n\nElle est surtout associée au drone Bayraktar TB2. La famille MAM a combattu en Syrie, en Libye, au Haut-Karabakh, en Éthiopie et en Ukraine.",
+   "en": "The MAM-L is a Roketsan guided munition designed for drones and light attack aircraft. One metre long and weighing 22 kg, it is based on the L-UMTAS anti-tank missile. A laser seeker guides it out to about 15 km, and several warhead options cover armour, personnel or shelters.\n\nIt is closely associated with the Bayraktar TB2 drone. The MAM family has fought in Syria, Libya, Nagorno-Karabakh, Ethiopia and Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mini_Ak%C4%B1ll%C4%B1_M%C3%BChimmat"
+  ],
+  "note": "Une version à autodirecteur infrarouge dépasse 25 km."
+ },
+ {
+  "name": "MAM-T",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Roketsan",
+  "service_year": null,
+  "mass_kg": 94,
+  "range_km": 30,
+  "caliber_mm": 230,
+  "fire_rate": null,
+  "description": {
+   "fr": "Munition guidée turque de 94 kg à longue portée",
+   "en": "Turkish 94 kg long-range guided munition"
+  },
+  "history": {
+   "fr": "La MAM-T est le plus grand modèle de la famille MAM de Roketsan, présenté en 2021. Elle pèse 94 kg et mesure 1,40 m. Elle associe un guidage laser semi-actif à une navigation par satellite et inertielle.\n\nSa portée dépend de l'avion lanceur : plus de 30 km depuis un drone de combat, plus de 60 km depuis un avion d'attaque léger et plus de 80 km depuis un chasseur. Elle prolonge ainsi vers des distances bien plus grandes la formule des petites munitions pour drones.",
+   "en": "The MAM-T is the largest member of Roketsan's MAM family, unveiled in 2021. It weighs 94 kg and is 1.40 m long, combining semi-active laser guidance with satellite and inertial navigation.\n\nIts reach depends on the launch aircraft: more than 30 km from a combat drone, more than 60 km from a light attack aircraft and more than 80 km from a fighter. It thus carries the small drone munition concept to far greater distances."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mini_Ak%C4%B1ll%C4%B1_M%C3%BChimmat"
+  ],
+  "note": "Année 2021 tirée des références de l'article (premier tir par l'Akıncı). Version IIR : 100 kg, plus de 50 km."
+ },
+ {
+  "name": "Opher",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Elbit Systems",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit de guidage terminal israélien pour bombes lisses, à autodirecteur infrarouge",
+   "en": "Israeli terminal guidance kit for unguided bombs, with infrared seeker"
+  },
+  "history": {
+   "fr": "L'Opher est un kit d'Elbit Systems qui transforme une bombe lisse en arme guidée. Il réunit un autodirecteur à imagerie infrarouge ou laser, un calculateur d'image capable de reconnaître la cible, des gouvernes avant et un empennage. En version infrarouge, la bombe se dirige seule après le largage, sans désignation depuis l'avion.\n\nL'Italie et la Roumanie l'ont retenu. L'aviation italienne l'a employé sur ses chasseurs-bombardiers AMX pendant la campagne aérienne de l'OTAN au Kosovo en 1999. En changeant d'autodirecteur, l'Opher devient la bombe Lizard.",
+   "en": "Opher is an Elbit Systems kit that turns an unguided bomb into a guided weapon. It combines an imaging infrared or laser seeker, an image processor able to recognise the target, forward control surfaces and a tail unit. In infrared form the bomb homes on its own after release, without designation from the aircraft.\n\nItaly and Romania selected it. The Italian Air Force used it on its AMX fighter-bombers during the 1999 NATO air campaign over Kosovo. With a different seeker, Opher becomes the Lizard bomb."
+  },
+  "sources": [
+   "https://www.flightglobal.com/romanian-opher/26316.article",
+   "https://www.flightglobal.com/italy-signs-for-opher/3350.article",
+   "https://www.flightglobal.com/opher-bomb-deployed-in-kosovo/27130.article"
+  ],
+  "note": "Aucune source ne lie explicitement l'Opher à l'IAR-99."
+ },
+ {
+  "name": "PGM 2000",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Alenia Marconi Systems",
+  "service_year": 1992,
+  "mass_kg": null,
+  "range_km": 50,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Arme guidée à propulsion-fusée de 909 kg de charge",
+   "en": "Rocket-assisted guided weapon with a 909 kg warhead"
+  },
+  "history": {
+   "fr": "La PGM 2000 est la grande version d'une famille d'armes guidées née en 1984 d'un programme destiné aux Émirats arabes unis, lancé par la société américaine ISC puis poursuivi par les britanniques Ferranti et GEC-Marconi. Sa tête militaire est de 909 kg.\n\nDeux moteurs-fusées lui donnent une portée d'environ 15 km à basse altitude et 50 km en altitude. L'autodirecteur est interchangeable : laser, télévision ou infrarouge, ces deux derniers demandant une liaison de données avec l'avion lanceur.",
+   "en": "The PGM 2000 is the larger version of a family of guided weapons that began in 1984 as a programme for the United Arab Emirates, launched by the American company ISC and carried on by Britain's Ferranti and GEC-Marconi. It has a 909 kg warhead.\n\nTwo rocket motors give it a range of about 15 km at low level and 50 km from altitude. The seeker is interchangeable: laser, television or infrared, the last two requiring a data link with the launch aircraft."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PGM_500"
+  ],
+  "note": "Origine multinationale (ISC américaine puis groupes britanniques), GBR retenu. Commercialisée ensuite par MBDA. Année 1992 donnée pour les versions laser et TV."
+ },
+ {
+  "name": "PGM 500",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Alenia Marconi Systems",
+  "service_year": 1992,
+  "mass_kg": null,
+  "range_km": 50,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Arme guidée à propulsion-fusée de 227 kg de charge",
+   "en": "Rocket-assisted guided weapon with a 227 kg warhead"
+  },
+  "history": {
+   "fr": "La PGM 500 est une arme guidée issue d'un programme destiné aux Émirats arabes unis, commencé en 1984 par la société américaine ISC et repris par les britanniques Ferranti puis GEC-Marconi. Elle porte une tête de 227 kg et un moteur-fusée placé sous le corps.\n\nSa portée va d'environ 15 km à basse altitude à 50 km en altitude, avec un autodirecteur laser, télévision ou infrarouge. Entrée en service en 1992 dans l'aviation émirienne, où elle est appelée Hakim, elle a été employée au Yémen.",
+   "en": "The PGM 500 is a guided weapon that came out of a programme for the United Arab Emirates, begun in 1984 by the American company ISC and taken over by Britain's Ferranti and then GEC-Marconi. It has a 227 kg warhead and a rocket motor slung under the body.\n\nRange runs from about 15 km at low level to 50 km from altitude, with a laser, television or infrared seeker. It entered service in 1992 with the Emirati air force, where it is known as Hakim, and has been used in Yemen."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PGM_500"
+  ],
+  "note": "Origine multinationale, GBR retenu. Commercialisée ensuite par MBDA."
+ },
+ {
+  "name": "Paveway IV",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Raytheon UK",
+  "service_year": 2008,
+  "mass_kg": 227,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe britannique de 227 kg à guidage GPS, inertiel et laser",
+   "en": "British 227 kg bomb with GPS, inertial and laser guidance"
+  },
+  "history": {
+   "fr": "La Paveway IV est la dernière née de la famille Paveway, produite par Raytheon UK. Elle associe un corps de bombe Mk 82 modifié pour mieux pénétrer à un kit guidé par inertie et GPS, avec un autodirecteur laser pour la phase finale. Elle peut aussi exploser au-dessus du sol.\n\nEntrée en service en 2008, elle a été employée par les Britanniques en Afghanistan, en Libye, contre le groupe État islamique en Irak et en Syrie, puis au Yémen contre les Houthis. L'Arabie saoudite, premier client à l'exportation, l'a également utilisée au combat.",
+   "en": "Paveway IV is the latest member of the Paveway family, produced by Raytheon UK. It combines a Mk 82 bomb body modified for better penetration with a kit guided by inertial navigation and GPS, plus a laser seeker for the final phase. It can also burst above the ground.\n\nIn service since 2008, it has been used by British forces in Afghanistan, Libya, against the Islamic State in Iraq and Syria, and against the Houthis in Yemen. Saudi Arabia, the first export customer, has also used it in combat."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paveway_IV"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Qaem",
+  "name_en": null,
+  "country": "IRN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petite bombe planante guidée iranienne pour drones",
+   "en": "Small Iranian guided glide bomb for drones"
+  },
+  "history": {
+   "fr": "Qaem désigne en Iran deux armes sans rapport entre elles : un missile sol-air à courte portée dérivé d'un missile antichar, et une petite bombe planante guidée. C'est cette dernière qui arme des drones, notamment les Mohajer-6 et les Hamaseh.\n\nElle existe en quatre variantes. La Qaem 1 recevrait un autodirecteur infrarouge et le modèle de base un guidage laser, sans que cela soit établi avec certitude. Les versions plus grosses, Qaem-5 et Qaem-9, utilisent un guidage par télévision. La bombe est apparentée à la Sadid-345, avec des ailes et des dimensions différentes.",
+   "en": "In Iran, the name Qaem covers two unrelated weapons: a short-range surface-to-air missile derived from an anti-tank missile, and a small guided glide bomb. It is the latter that arms drones, notably the Mohajer-6 and Hamaseh.\n\nIt exists in four variants. The Qaem 1 is thought to have an infrared seeker and the basic model laser guidance, though neither is firmly established. The larger Qaem-5 and Qaem-9 use television guidance. The bomb is related to the Sadid-345, with different wings and dimensions."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Qaem"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Raptor",
+  "name_en": null,
+  "country": "ZAF",
+  "maker": "Kentron",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 60,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante sud-africaine à guidage télévisuel",
+   "en": "South African television-guided glide bomb"
+  },
+  "history": {
+   "fr": "Le Raptor I est une bombe planante guidée par télévision, développée en Afrique du Sud par Kentron, devenu Denel Dynamics. Larguée à distance, elle permet à l'avion de rester à l'écart de la défense de l'objectif, avec une portée d'environ 60 km.\n\nElle serait l'arme désignée H2 par l'aviation sud-africaine, qu'un Buccaneer employa pour détruire un pont à Cuito, dans le sud de l'Angola, en janvier 1988. Une version à propulsion additionnelle, le Raptor II, porte plus loin.",
+   "en": "Raptor I is a television-guided glide bomb developed in South Africa by Kentron, later Denel Dynamics. Released at a distance, it lets the aircraft stay clear of the target's defences, with a range of about 60 km.\n\nIt is believed to be the weapon the South African Air Force called H2, which a Buccaneer used to destroy a bridge at Cuito, in southern Angola, in January 1988. A rocket-boosted version, Raptor II, reaches farther."
+  },
+  "sources": [
+   "https://www.flightglobal.com/kentron-aims-raptor-at-export-market/20170.article",
+   "https://mail.saairforce.co.za/the-airforce/weapons/59/raptor-1-glide-bomb-h-2",
+   "https://en.wikipedia.org/wiki/Denel_Dynamics"
+  ],
+  "note": "Identité Raptor 1 / H2 non confirmée."
+ },
+ {
+  "name": "SAAW",
+  "name_en": null,
+  "country": "IND",
+  "maker": "DRDO",
+  "service_year": null,
+  "mass_kg": 125,
+  "range_km": 100,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante guidée indienne contre les aérodromes",
+   "en": "Indian precision glide bomb designed to attack airfields"
+  },
+  "history": {
+   "fr": "La SAAW (Smart Anti-Airfield Weapon) est une bombe planante guidée de 125 kg développée par l'organisme indien de recherche de défense, le DRDO, pour détruire pistes, hangars et abris. Dépourvue de moteur, elle coûte bien moins cher qu'un missile et peut être tirée à environ 100 km de l'objectif.\n\nEn route, elle suit sa navigation inertielle et satellitaire ; des autodirecteurs optique ou infrarouge peuvent la guider en fin de course. Le projet, approuvé en 2013, a connu ses premiers essais en 2016 et son acquisition a été autorisée en 2020.",
+   "en": "The SAAW (Smart Anti-Airfield Weapon) is a 125 kg precision glide bomb developed by India's Defence Research and Development Organisation to destroy runways, hangars and shelters. Having no motor, it is much cheaper than a missile and can be released about 100 km from the target.\n\nOn the way it follows inertial and satellite navigation; electro-optical or infrared seekers can guide it in the final phase. The project, approved in 2013, was first tested in 2016 and its procurement was cleared in 2020."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Smart_Anti-Airfield_Weapon"
+  ],
+  "note": ""
+ },
+ {
+  "name": "SMKB",
+  "name_en": null,
+  "country": "BRA",
+  "maker": "AEQ / Mectron",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 50,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit brésilien qui transforme une bombe lisse en bombe guidée",
+   "en": "Brazilian kit that turns an unguided bomb into a guided one"
+  },
+  "history": {
+   "fr": "Le SMKB est un kit de guidage brésilien qui transforme les bombes lisses Mk 82 et Mk 83 en armes de précision. Développé à partir de 2009 par les entreprises AEQ et Mectron, avec l'armée de l'air brésilienne, il a été largué en vol pour la première fois en 2010.\n\nLe guidage associe une centrale inertielle à trois réseaux de satellites, GPS, GLONASS et Galileo, dont les données sont recoupées pour résister au brouillage. La précision annoncée est inférieure à 5 mètres. Avec un propulseur d'appoint, la portée annoncée atteint 50 kilomètres. Fin 2012, la version de 500 livres était autorisée sur plusieurs avions.",
+   "en": "SMKB is a Brazilian guidance kit that turns unguided Mk 82 and Mk 83 bombs into precision weapons. Developed from 2009 by the companies AEQ and Mectron with the Brazilian Air Force, it was first dropped in flight in 2010.\n\nGuidance combines an inertial system with three satellite networks, GPS, GLONASS and Galileo, whose data are cross-checked to resist jamming. Its stated accuracy is better than 5 metres. With a booster, the advertised range reaches 50 kilometres. By late 2012 the 500 lb version had been cleared for several aircraft."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/SMKB"
+  ],
+  "note": "Portée 16 à 24 km seul, 35 à 40 km avec ailes, 50 km avec propulseur."
+ },
+ {
+  "name": "Spice",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Rafael",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 125,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Famille israélienne de bombes guidées par comparaison d'images",
+   "en": "Israeli family of glide bombs guided by scene matching"
+  },
+  "history": {
+   "fr": "SPICE est une famille d'armes de précision de Rafael. Les versions 1000 et 2000 sont des kits qui transforment des bombes lisses d'environ 450 et 900 kg en armes guidées planantes ; la SPICE 250, de 113 kg, est une bombe complète.\n\nEn fin de course, une caméra compare l'image observée avec des images de référence chargées avant la mission, ce qui permet d'atteindre la cible même sans GPS. L'armée de l'air israélienne l'a largement employée au combat, et d'autres pays l'ont adoptée. La portée annoncée varie de 60 à 125 km selon le modèle.",
+   "en": "SPICE is a family of precision weapons from Rafael. The 1000 and 2000 versions are kits that turn unguided bombs of about 1,000 and 2,000 lb into guided glide weapons, while the SPICE 250, weighing 113 kg, is a complete bomb.\n\nIn the final phase a camera compares what it sees with reference images loaded before the mission, allowing the target to be reached even without GPS. The Israeli Air Force has used it extensively in combat, and other countries have adopted it. Advertised range varies from 60 to 125 km depending on the model."
+  },
+  "sources": [
+   "https://www.rafael.co.il/wp-content/uploads/2024/09/spice-1000-and-spice-2000.pdf",
+   "https://en.wikipedia.org/wiki/Spice_(bomb)"
+  ],
+  "note": "Fichier local = article « épice » ; sources lues via résumé de recherche. Portées divergentes (SPICE 1000 : 100 ou 125 km)."
+ },
+ {
+  "name": "Sudarshan",
+  "name_en": null,
+  "country": "IND",
+  "maker": "DRDO (Aeronautical Development Establishment)",
+  "service_year": 2013,
+  "mass_kg": 450,
+  "range_km": 9,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit indien de guidage laser pour bombe de 450 kg",
+   "en": "Indian laser guidance kit for 450 kg bombs"
+  },
+  "history": {
+   "fr": "Sudarshan est le premier kit indien de guidage laser pour bombes. Étudié à partir de 2006 par un laboratoire de l'organisme de recherche de défense DRDO, avec l'institut de technologie de Delhi, il est produit par Bharat Electronics et améliore la précision de bombes lisses de la classe des 450 kg.\n\nUn capteur placé dans le nez détecte la lumière d'un désignateur laser renvoyée par la cible, et des gouvernes corrigent la chute. L'erreur circulaire annoncée est d'environ 10 mètres et la portée d'environ 9 kilomètres. Après des essais menés en 2010, il est entré en service dans l'armée de l'air indienne.",
+   "en": "Sudarshan is India's first home-grown laser guidance kit for bombs. Developed from 2006 by a laboratory of the defence research organisation DRDO together with IIT Delhi, it is produced by Bharat Electronics and improves the accuracy of unguided bombs in the 450 kg class.\n\nA seeker in the nose detects the laser light from a designator reflected off the target, and control surfaces correct the fall. The stated circular error is about 10 metres and the range about 9 kilometres. After trials in 2010 it entered service with the Indian Air Force."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sudarshan_laser-guided_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "TOGAN",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "TÜBİTAK SAGE",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Obus de mortier turc de 81 mm guidé, largué par drone",
+   "en": "Turkish guided 81 mm mortar round dropped from drones"
+  },
+  "history": {
+   "fr": "TOGAN est une munition développée par l'institut turc TÜBİTAK SAGE à partir d'un obus de mortier de 81 mm, pour être larguée par des drones. Elle offre une solution air-sol peu coûteuse, compatible avec les obus de mortier au standard de l'OTAN, auxquels s'ajoute un guidage par GPS et centrale inertielle.\n\nElle est montée sur des lance-munitions à une, deux ou quatre places. Elle a été présentée en 2021 sur le petit drone Songar, et vise aussi des drones de taille moyenne, à voilure fixe ou à décollage vertical.",
+   "en": "TOGAN is a munition developed by the Turkish institute TÜBİTAK SAGE from an 81 mm mortar round, to be dropped by drones. It offers a low-cost air-to-surface solution compatible with NATO-standard mortar rounds, to which GPS and inertial guidance is added.\n\nIt is mounted on racks holding one, two or four rounds. It was shown in 2021 on the small Songar drone, and is also aimed at mid-size drones, whether fixed-wing or vertical take-off."
+  },
+  "sources": [
+   "https://www.sage.tubitak.gov.tr/en/uav-munition/togan/",
+   "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2021/idef-2021-tubitak-sage-displays-togan-air-launched-mortar-munition-2",
+   "https://www.oryxspioenkop.com/2022/10/lethal-innovation-complete-overview-of.html"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Teber",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Roketsan",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit turc transformant une bombe lisse en bombe guidée",
+   "en": "Turkish kit turning an unguided bomb into a guided one"
+  },
+  "history": {
+   "fr": "Teber est un kit de guidage du fabricant turc Roketsan, qui transforme des bombes d'usage général Mk 81 et Mk 82 en armes de précision. Il associe une centrale inertielle, la navigation par satellite et un autodirecteur laser, ce dernier permettant aussi d'atteindre des cibles mobiles. Le kit peut être monté sur la bombe par l'utilisateur.\n\nDe nouvelles livraisons aux forces turques de la version destinée à la Mk 82 sont annoncées en 2020. Le Bangladesh est le premier client à l'exportation.",
+   "en": "Teber is a guidance kit from the Turkish maker Roketsan that turns general-purpose Mk 81 and Mk 82 bombs into precision weapons. It combines an inertial unit, satellite navigation and a laser seeker, the latter also allowing moving targets to be hit. The kit can be fitted to the bomb by the user.\n\nNew deliveries to the Turkish forces of the version for the Mk 82 were announced in 2020. Bangladesh is the first export customer."
+  },
+  "sources": [
+   "https://www.c4defence.com/en/roketsan-delivers-teber-82-guidance-kits",
+   "https://www.shephardmedia.com/news/defence-notes/idef-2015-first-view-teber-laser-guidance-kit/",
+   "https://www.turkiyegazetesi.com.tr/turkiye/roketsandan-bangladese-teber-gudum-kiti-ihracati-817443"
+  ],
+  "note": "Masse et portée du Teber-82 (Teber-81 : 155 kg). Article Wikipédia fourni hors sujet."
+ },
+ {
+  "name": "UMPB D-30SN",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 2024,
+  "mass_kg": null,
+  "range_km": 120,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante russe guidée par satellite",
+   "en": "Russian satellite-guided glide bomb"
+  },
+  "history": {
+   "fr": "L'UMPB D-30SN est une bombe planante russe apparue en 2024. Des ailes repliées avant le largage se déploient ensuite, ce qui permet à l'avion de la lâcher loin de la cible, hors de portée de la plupart des défenses antiaériennes ukrainiennes. Elle se guide par navigation inertielle et satellite et peut recevoir un moteur pour allonger sa portée.\n\nSon corps plus profilé la distingue des kits ajoutés aux bombes existantes. Employée dès mars 2024 contre Kharkiv, elle y a causé de nombreuses victimes civiles.",
+   "en": "The UMPB D-30SN is a Russian glide bomb that appeared in 2024. Wings folded before release deploy afterwards, letting the aircraft drop it far from the target, beyond the reach of most Ukrainian air defences. It is guided by inertial and satellite navigation and can be given an engine to extend its range.\n\nIts more streamlined body sets it apart from kits added to existing bombs. Used from March 2024 against Kharkiv, it has caused many civilian casualties there."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/UMPB_D-30SN"
+  ],
+  "note": "Source signalée « peu fiable » sur Wikipedia. Portée 90 à 120 km."
+ },
+ {
+  "name": "Umbani",
+  "name_en": null,
+  "country": "ZAF",
+  "maker": "Denel Dynamics",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Kit de guidage sud-africain pour bombes des séries Mk 81 à Mk 83",
+   "en": "South African guidance kit for Mk 81 to Mk 83 bombs"
+  },
+  "history": {
+   "fr": "Umbani est un kit de bombe guidée développé en Afrique du Sud par Denel Dynamics. Il se fixe sur les bombes lisses au standard de l'OTAN, Mk 81, Mk 82 ou Mk 83, pour en faire des armes de précision sans concevoir une munition entièrement nouvelle.\n\nDenel s'est ensuite associé à l'entreprise émiratie Tawazun au sein d'une société commune, dont la famille de kits Al Tariq dérive d'Umbani. Les Émirats arabes unis l'ont commandée pour leurs Mirage 2000-9, et des variantes à plus longue portée, dotées d'ailes repliables, ont été développées.",
+   "en": "Umbani is a guided bomb kit developed in South Africa by Denel Dynamics. It attaches to NATO-standard iron bombs, Mk 81, Mk 82 or Mk 83, turning them into precision weapons without designing an entirely new munition.\n\nDenel later joined the Emirati company Tawazun in a joint venture, whose Al Tariq family of kits derives from Umbani. The United Arab Emirates ordered it for their Mirage 2000-9s, and longer-range variants with folding wings have been developed."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denel_Dynamics_Umbani"
+  ],
+  "note": "Aucune source ne mentionne l'emport sur BAE Hawk. Portée : 40 km (120 km avec ailes) pour la famille, non attribuée."
+ },
+ {
+  "name": "YJ-1000-1",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 1000,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe chinoise de 1 000 kg guidée par laser",
+   "en": "Chinese 1,000 kg laser-guided bomb"
+  },
+  "history": null,
+  "sources": [
+   "https://armsnet.duckdns.org/equipment/7f0e896f-5434-4b6f-9efe-08decf7cbc1f"
+  ],
+  "note": "Base de données peu fiable (ex-YL-5, 2022) ; pas de texte."
+ },
+ {
+  "name": "Yasin",
+  "name_en": null,
+  "country": "IRN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 50,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe planante guidée iranienne à ailes repliables",
+   "en": "Iranian guided glide bomb with folding wings"
+  },
+  "history": {
+   "fr": "La Yasin est une bombe planante guidée iranienne, présentée par le ministère de la Défense en août 2019 avec d'autres munitions de précision. Sans moteur, elle dispose d'ailes repliables et peut, selon le ministre, être lancée à environ 50 km de sa cible, depuis un avion piloté ou un drone. Elle avait été essayée depuis un chasseur F-7 iranien en 2017. En mai 2026, des Su-30 arméniens ont été vus avec ces bombes lors d'un défilé.",
+   "en": "The Yasin is an Iranian guided glide bomb, presented by the defence ministry in August 2019 along with other precision munitions. It has no engine but has folding wings and, according to the minister, can be released about 50 km from its target, by a crewed aircraft or a drone. It had been test-fired from an Iranian F-7 fighter in 2017. In May 2026, Armenian Su-30s were seen carrying these bombs during a parade."
+  },
+  "sources": [
+   "https://en.radiofarda.com/a/iran-unveils-three-smart-bombs-usable-on-drones/30095401.html",
+   "https://defencesecurityasia.com/en/armenia-su30sm-fighters-iranian-yasin-glide-bombs-russia-defense-pivot-south-caucasus-airpower/"
+  ],
+  "note": "Masse 300 ou 320 kg selon les sources : null. Portée de 120 km évoquée en 2026, non confirmée. Essais sur F-7 signalés en 2017."
+ }
+]

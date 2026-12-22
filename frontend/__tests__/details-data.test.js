@@ -84,6 +84,17 @@ describe('updateSeoMeta — JSON-LD', () => {
 });
 
 describe('updateSeoMeta — balises', () => {
+  test('image de partage composée par le serveur : gardée ; photo brute sinon', () => {
+    const og = () => document.querySelector('meta[property="og:image"]');
+    document.head.innerHTML = '<meta property="og:image" content="https://site.test/partage/sr-71-9.jpg?v=abc">';
+    updateSeoMeta(state, 'SR-71', 'd', '/a.jpg', PAGE);
+    expect(og().content).toBe('https://site.test/partage/sr-71-9.jpg?v=abc');
+    expect(document.querySelector('meta[name="twitter:image"]').content).toBe(og().content);
+    document.head.innerHTML = '<meta property="og:image" content="https://site.test/assets/logo/og.jpg">';
+    updateSeoMeta(state, 'SR-71', 'd', '/a.jpg', PAGE);
+    expect(og().content).toMatch(/\/a\.jpg$/);
+  });
+
   test('SEO-002 : les hreflang ne sont jamais réécrits côté client', () => {
     mountHead(true);
     updateSeoMeta(state, 'SR-71 Blackbird', 'd', '/a.jpg', PAGE);
@@ -310,6 +321,23 @@ describe('loadAircraftDetails / loadRelatedData', () => {
     expect(document.querySelector('#hero-year .skeleton-inline-meta')).not.toBeNull();
     expect(document.querySelector('#stat-status .skeleton-inline-badge')).not.toBeNull();
     expect(document.querySelectorAll('#aircraft-description .skeleton-line')).toHaveLength(3);
+  });
+
+  test('traductions en retard : la fiche attend la langue, sans afficher les clés', async () => {
+    const before = Object.getOwnPropertyDescriptor(window, 'i18n');
+    const lang = Object.assign({}, global.i18n, { isLoaded: false });
+    window.i18n = lang;
+    try {
+      stubModules(() => res(AIRCRAFT));
+      window.VH.details.data.loadAircraftDetails({ aircraftId: '30' });
+      await flush();
+      expect(render.renderAircraftDetails).not.toHaveBeenCalled();
+      window.dispatchEvent(new window.CustomEvent('i18nReady'));
+      await flush();
+      expect(render.renderAircraftDetails).toHaveBeenCalledTimes(1);
+    } finally {
+      if (before) Object.defineProperty(window, 'i18n', before); else delete window.i18n;
+    }
   });
 
   test('contenu déjà écrit par le serveur : pas de squelette (PERF-004, SEO-001)', () => {

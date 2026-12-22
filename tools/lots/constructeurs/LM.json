@@ -1,0 +1,27 @@
+{
+  "code": "LM",
+  "founded": 1995,
+  "ended": null,
+  "place": {
+    "fr": "Bethesda (Maryland), États-Unis",
+    "en": "Bethesda, Maryland, United States"
+  },
+  "fate": {
+    "fr": "Toujours en activité ; sa branche aéronautique produit notamment le F-35.",
+    "en": "Still in business; its aeronautics division builds the F-35, among other aircraft."
+  },
+  "history": {
+    "fr": "Lockheed Martin naît le 15 mars 1995, quand les actionnaires de Lockheed et de Martin Marietta approuvent leur fusion, annoncée l'été précédent et évaluée à 10 milliards de dollars. Le groupe réunit des avions, des missiles, des satellites et de l'électronique de défense. En 1998, il doit renoncer à absorber Northrop Grumman, l'État américain jugeant l'ensemble trop puissant.\n\nIl hérite des usines de Lockheed, dont celle de Fort Worth, au Texas, venue de General Dynamics avec le F-16, et du bureau d'études Skunk Works. Le F-22 Raptor, issu du prototype YF-22 de Lockheed, fait son premier vol à Marietta en septembre 1997. Le démonstrateur X-35 vole en 2000 et l'emporte le 26 octobre 2001 sur le X-32 de Boeing. Il donne naissance au F-35 Lightning II, qui vole en décembre 2006 : trois versions, dont une à décollage court et atterrissage vertical, assemblées aux États-Unis, en Italie et au Japon. Plus de 1 400 exemplaires étaient construits fin 2026.\n\nLe groupe achète en 2015 l'hélicoptériste Sikorsky. Les Skunk Works, installés à Palmdale, en Californie, poursuivent les avions expérimentaux : le X-59 QueSST, conçu avec la NASA pour voler en supersonique sans bang gênant au sol, a décollé pour la première fois le 28 octobre 2025.",
+    "en": "Lockheed Martin was born on 15 March 1995, when the shareholders of Lockheed and Martin Marietta approved a merger announced the previous summer and valued at $10 billion. The group brought together aircraft, missiles, satellites and defence electronics. In 1998 it had to give up its planned merger with Northrop Grumman, which the US government considered would make it too powerful.\n\nIt inherited Lockheed's plants, including Fort Worth, Texas, which had come from General Dynamics along with the F-16, and the Skunk Works design office. The F-22 Raptor, developed from Lockheed's YF-22 prototype, first flew at Marietta in September 1997. The X-35 demonstrator flew in 2000 and beat Boeing's X-32 on 26 October 2001. It led to the F-35 Lightning II, which flew in December 2006: three versions, one of them capable of short take-off and vertical landing, assembled in the United States, Italy and Japan. More than 1,400 had been built by late 2026.\n\nThe group bought the helicopter maker Sikorsky in 2015. The Skunk Works, now in Palmdale, California, still builds experimental aircraft: the X-59 QueSST, designed with NASA to fly supersonically without a disruptive boom on the ground, first took off on 28 October 2025."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lockheed_Martin",
+    "https://www.georgiaencyclopedia.org/articles/business-economy/lockheed-martin",
+    "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+    "https://en.wikipedia.org/wiki/Lockheed_Corporation",
+    "https://en.wikipedia.org/wiki/Skunk_Works",
+    "https://en.wikipedia.org/wiki/History_of_Boeing",
+    "https://www.nasa.gov/centers-and-facilities/armstrong/nasas-x-59-completes-first-flight-prepares-for-more-flight-testing"
+  ],
+  "note": "Siège : Bethesda ou North Bethesda selon les passages de Wikipédia. Attribution à vérifier dans le catalogue : l'EP-3 (1969) est un avion de Lockheed, antérieur à Lockheed Martin ; non cité dans le texte."
+}

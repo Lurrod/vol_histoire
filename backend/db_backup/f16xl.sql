@@ -54,13 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-16XL'), (SELECT id FROM tech WHERE name = 'Aile delta')),
 ((SELECT id FROM airplanes WHERE name = 'F-16XL'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-16XL'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'F-16XL'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-16XL'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'F-16XL'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-16XL'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

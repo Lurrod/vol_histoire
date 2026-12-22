@@ -49,10 +49,6 @@ INSERT INTO airplanes (
     'In development'
 );
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Anduril YFQ-44A Fury'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Anduril YFQ-44A Fury'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne'));

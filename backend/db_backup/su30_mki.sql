@@ -53,20 +53,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques')),
 ((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'GSh-30-1')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'R-73')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'R-77')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'R-27R')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'Kh-29L')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'Kh-31A')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'KAB-500L')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'KAB-1500L')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'FAB-500')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'Astra Mk1')),
-((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM armement WHERE name = 'BrahMos-A'));
-
 -- Insertion des missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Su-30MKI'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

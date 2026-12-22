@@ -55,11 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-47 Stratojet'), (SELECT id FROM tech WHERE name = 'Perche de ravitaillement en vol')),
 ((SELECT id FROM airplanes WHERE name = 'B-47 Stratojet'), (SELECT id FROM tech WHERE name = 'Système de navigation semi-automatique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'B-47 Stratojet'), (SELECT id FROM armement WHERE name = 'B28')),
-((SELECT id FROM airplanes WHERE name = 'B-47 Stratojet'), (SELECT id FROM armement WHERE name = 'B43'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-47 Stratojet'), (SELECT id FROM missions WHERE name = 'Frappe stratégique')),

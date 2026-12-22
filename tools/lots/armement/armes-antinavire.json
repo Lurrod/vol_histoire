@@ -1,0 +1,761 @@
+[
+ {
+  "name": "AGM-119 Penguin",
+  "name_en": null,
+  "country": null,
+  "maker": "Kongsberg",
+  "service_year": 1972,
+  "mass_kg": 370,
+  "range_km": 55,
+  "caliber_mm": 280,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire norvégien à guidage infrarouge passif",
+   "en": "Norwegian anti-ship missile with passive infrared guidance"
+  },
+  "history": {
+   "fr": "Le Penguin est un missile antinavire mis au point à partir du début des années 1960 par l'institut norvégien de recherche de défense et la firme Kongsberg, avec l'aide financière des États-Unis et de l'Allemagne de l'Ouest. Ce fut le premier missile antinavire de l'OTAN à chercher sa cible à l'infrarouge au lieu d'employer un radar actif, ce qui ne trahit pas son approche.\n\nProduit en série depuis 1972, il a d'abord armé des patrouilleurs, puis des avions et des hélicoptères. Après le tir, il rejoint la zone visée par navigation inertielle. La version Mk 3, destinée aux avions, peut planer avant d'allumer son moteur.",
+   "en": "The Penguin is an anti-ship missile developed from the early 1960s by the Norwegian Defence Research Establishment and Kongsberg, with financial support from the United States and West Germany. It was the first NATO anti-ship missile to find its target by infrared instead of active radar, so its approach gives no warning emission.\n\nIn series production since 1972, it first armed patrol boats, then aircraft and helicopters. After launch it flies to the target area by inertial navigation. The Mk 3, meant for aircraft, can glide before lighting its motor."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Penguin_(missile)"
+  ],
+  "note": "Pays : la source dit Norvège, qui n'est pas dans la liste des codes (null). Chiffres de la version Mk 3 (aviation)."
+ },
+ {
+  "name": "AGM-158C LRASM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Lockheed Martin",
+  "service_year": 2018,
+  "mass_kg": 1250,
+  "range_km": 370,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire furtif à longue portée capable de chercher sa cible seul",
+   "en": "Long-range stealthy anti-ship missile able to find its target on its own"
+  },
+  "history": {
+   "fr": "Le LRASM est né d'un programme de la DARPA lancé en 2009 pour dépasser le missile Harpoon. Dérivé du missile de croisière furtif JASSM-ER, il est conçu pour repérer des navires et choisir sa cible avec peu d'aide extérieure, même sans GPS ni liaison de données, grâce à des capteurs passifs et à une caméra infrarouge.\n\nIl approche à moyenne altitude puis descend au ras des flots pour échapper aux défenses. Lors d'un essai en 2013, il a atteint le bon navire parmi trois. Il est en service depuis 2018.",
+   "en": "The LRASM grew out of a DARPA programme launched in 2009 to go beyond the Harpoon missile. Derived from the stealthy JASSM-ER cruise missile, it is designed to locate ships and select its target with little outside help, even without GPS or a data link, using passive sensors and an infrared imager.\n\nIt approaches at medium altitude, then drops to skim the sea to evade defences. In a 2013 test it hit the intended ship out of three. It has been in service since 2018."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-158C_LRASM"
+  ],
+  "note": "Portée : plus de 370 km (200 milles nautiques, chiffre Lockheed) ; l'infobox estime 500 milles. Masse estimée."
+ },
+ {
+  "name": "AGM-84 Harpoon",
+  "name_en": null,
+  "country": "USA",
+  "maker": "McDonnell Douglas",
+  "service_year": 1977,
+  "mass_kg": null,
+  "range_km": 222,
+  "caliber_mm": 343,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire américain à longue portée volant au ras de la mer",
+   "en": "American long-range sea-skimming anti-ship missile"
+  },
+  "history": {
+   "fr": "Le Harpoon est né en 1965 d'un projet de missile contre les sous-marins en surface. La destruction du destroyer israélien Eilat par un missile soviétique en 1967 convainquit l'US Navy d'en faire une véritable arme antinavire, livrée à partir de 1977.\n\nUn turboréacteur le porte au ras des vagues au-delà de l'horizon, puis son radar actif trouve la cible. Décliné pour avions, navires, sous-marins et batteries côtières, il a été adopté par de nombreux pays et a servi dans la guerre Iran-Irak puis en Ukraine.",
+   "en": "The Harpoon grew out of a 1965 project for a missile against surfaced submarines. The sinking of the Israeli destroyer Eilat by a Soviet missile in 1967 persuaded the US Navy to turn it into a full anti-ship weapon, delivered from 1977.\n\nA turbojet carries it just above the waves beyond the horizon, then its active radar finds the target. Built in versions for aircraft, ships, submarines and coastal batteries, it was adopted by many countries and has seen use in the Iran-Iraq War and in Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harpoon_(missile)"
+  ],
+  "note": "Portée : 222 km (120 nmi, Block IC aéroporté) ; l'ancienne description donnait 124 km (67 nmi, Block II naval). Masse de l'infobox (691 kg) avec accélérateur, non retenue."
+ },
+ {
+  "name": "AM39 Exocet",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Aérospatiale",
+  "service_year": 1979,
+  "mass_kg": null,
+  "range_km": 70,
+  "caliber_mm": 348,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version aéroportée du missile antinavire français Exocet, à vol rasant",
+   "en": "Air-launched version of the French sea-skimming Exocet anti-ship missile"
+  },
+  "history": {
+   "fr": "L'AM39 est la version aéroportée de l'Exocet, missile antinavire français né d'un projet de Nord Aviation puis repris par Aérospatiale. Il vole à un ou deux mètres au-dessus de la mer, guidé par inertie puis par son propre radar en fin de course, ce qui laisse à la cible très peu de temps pour réagir. Il porte entre 50 et 70 km selon l'altitude et la vitesse du porteur.\n\nMis en service dans la marine française en 1979, il s'est fait connaître en 1982 aux Malouines : des Super Étendard argentins coulèrent le destroyer HMS Sheffield et touchèrent le navire marchand Atlantic Conveyor, qui sombra à son tour.",
+   "en": "The AM39 is the air-launched version of the Exocet, a French anti-ship missile begun by Nord Aviation and continued by Aérospatiale. It flies one or two metres above the sea, guided by inertial navigation and then by its own radar in the final stage, which leaves the target very little time to react. Its range is 50 to 70 km depending on the launch aircraft's height and speed.\n\nIn service with the French Navy from 1979, it became widely known in the 1982 Falklands War, when Argentine Super Étendards sank the destroyer HMS Sheffield and hit the merchant ship Atlantic Conveyor, which also sank."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Exocet"
+  ],
+  "note": "Masse non retenue : les 780 kg de l'encadré ne sont pas rattachés à l'AM39."
+ },
+ {
+  "name": "AS.34 Kormoran",
+  "name_en": null,
+  "country": "DEU",
+  "maker": "Messerschmitt-Bölkow-Blohm",
+  "service_year": null,
+  "mass_kg": 600,
+  "range_km": 23,
+  "caliber_mm": 344,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire allemand à autoguidage radar",
+   "en": "German anti-ship missile with radar homing"
+  },
+  "history": {
+   "fr": "Le Kormoran est un missile antinavire allemand étudié à partir de 1962, puis repris en 1967 par Messerschmitt-Bölkow-Blohm. Conçu surtout pour les eaux côtières, il garde une capacité secondaire contre des cibles terrestres. Une centrale inertielle le conduit à proximité de l'objectif, puis son radar actif prend le relais pour l'attaque finale.\n\nLa première version, produite à 350 exemplaires, porte à environ 23 km. Le Kormoran 2, en service dans la marine allemande à partir de 1991, reçoit une charge plus lourde, une électronique numérique, une meilleure résistance au brouillage et une portée de 35 km.",
+   "en": "The Kormoran is a German anti-ship missile whose development began in 1962 and was taken over in 1967 by Messerschmitt-Bölkow-Blohm. Designed mainly for coastal waters, it keeps a secondary ability against land targets. An inertial system takes it close to the objective, then its active radar takes over for the final attack.\n\nThe first version, of which 350 were built, has a range of about 23 km. The Kormoran 2, in German Navy service from 1991, has a heavier warhead, digital electronics, better resistance to jamming and a range of 35 km."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS.34_Kormoran"
+  ],
+  "note": "Masse et portée : Kormoran 1. L'année de mise en service de la première version n'est pas donnée (production 1973)."
+ },
+ {
+  "name": "ASM-1",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Heavy Industries",
+  "service_year": 1980,
+  "mass_kg": 600,
+  "range_km": 50,
+  "caliber_mm": 350,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire aéroporté japonais à autodirecteur radar actif (Type 80)",
+   "en": "Japanese air-launched anti-ship missile with active radar homing (Type 80)"
+  },
+  "history": {
+   "fr": "L'ASM-1, ou missile Type 80, a été développé par Mitsubishi pour la défense des côtes japonaises. Propulsé par un moteur-fusée à poudre, il vole à une vitesse subsonique, se dirige par inertie puis termine sa course au radar actif. Il peut aussi viser des objectifs terrestres comme des bâtiments ou des ponts.\n\nEntré en service en 1980, il a servi de base à une famille complète : batteries côtières, missiles embarqués sur navires et modèles aéroportés ultérieurs. L'ASM-3 lui succède sans l'avoir entièrement remplacé.",
+   "en": "The ASM-1, or Type 80 missile, was developed by Mitsubishi to defend Japan's coasts. Driven by a solid-fuel rocket motor, it flies at subsonic speed, steers by inertial guidance and finishes its run on active radar. It can also attack land targets such as buildings and bridges.\n\nEntering service in 1980, it became the basis of a whole family: coastal batteries, ship-launched missiles and later air-launched models. The ASM-3 is succeeding it without having fully replaced it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_80_air-to-ship_missile"
+  ],
+  "note": ""
+ },
+ {
+  "name": "ASM-2",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Heavy Industries",
+  "service_year": 1995,
+  "mass_kg": 530,
+  "range_km": 170,
+  "caliber_mm": 350,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire japonais aéroporté à guidage infrarouge",
+   "en": "Japanese air-launched anti-ship missile with infrared guidance"
+  },
+  "history": {
+   "fr": "L'ASM-2, ou missile air-mer de type 93, est un missile antinavire japonais construit par Mitsubishi Heavy Industries. Il reprend des technologies du missile côtier de type 88 et se distingue par son autodirecteur à imagerie infrarouge, associé à une navigation inertielle. Propulsé par un turboréacteur, il pèse environ 530 kg et sa portée est donnée à 170 km. En service depuis 1995 dans la force aérienne d'autodéfense, il équipe notamment le F-2 et le F-4EJ Kai. L'ASM-3 doit le remplacer.",
+   "en": "The ASM-2, or Type 93 air-to-ship missile, is a Japanese anti-ship missile built by Mitsubishi Heavy Industries. It reuses technology from the Type 88 coastal missile and stands out for its imaging infrared seeker, combined with inertial navigation. Powered by a turbojet, it weighs about 530 kg and its range is given as 170 km. In service since 1995 with the Air Self-Defense Force, it notably arms the F-2 and the F-4EJ Kai. The ASM-3 is due to replace it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Type_93_air-to-ship_missile"
+  ],
+  "note": "Ancienne description : radar actif et 100 km ; la source dit infrarouge et 170 km. Variante ASM-2B : GPS."
+ },
+ {
+  "name": "ASM-3",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Heavy Industries",
+  "service_year": 2021,
+  "mass_kg": 940,
+  "range_km": 400,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire supersonique japonais à statoréacteur",
+   "en": "Japanese supersonic ramjet anti-ship missile"
+  },
+  "history": {
+   "fr": "L'ASM-3, développé par Mitsubishi Heavy Industries pour succéder aux missiles ASM-1 et ASM-2, est un antinavire propulsé par statoréacteur qui dépasse Mach 3. Il se dirige par navigation inertielle et satellitaire, puis par radar en fin de course.\n\nAchevé en 2017, le modèle initial n'a pas été déployé : sa portée de 200 km a été jugée insuffisante face aux défenses antiaériennes des navires chinois. Une version allongée, l'ASM-3A, portant à environ 300 à 400 km, est entrée en service à partir de 2021.",
+   "en": "The ASM-3, developed by Mitsubishi Heavy Industries to succeed the ASM-1 and ASM-2 missiles, is a ramjet-powered anti-ship weapon that exceeds Mach 3. It uses inertial and satellite navigation, then radar guidance in the final phase.\n\nCompleted in 2017, the original model was not deployed because its 200 km range was judged too short against the air defences of Chinese ships. An extended version, the ASM-3A, reaching about 300 to 400 km, began to be deployed in 2021."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/ASM-3"
+  ],
+  "note": "Chiffres : ASM-3A (400 km) ; modèle initial 200 km. Masse de l'infobox."
+ },
+ {
+  "name": "C-601",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": 1986,
+  "mass_kg": 2440,
+  "range_km": 110,
+  "caliber_mm": 760,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière antinavire air-surface, version export du YJ-6",
+   "en": "Air-launched anti-ship cruise missile, export version of the YJ-6"
+  },
+  "history": {
+   "fr": "Le C-601 est la désignation à l'exportation du YJ-6, premier missile antinavire aéroporté chinois mis en service à grande échelle. Il dérive du missile côtier HY-2, avec une cellule plus compacte adaptée à l'emport sous avion et un autodirecteur radar actif plus récent. L'OTAN le désigne CH-AS-1 Kraken.\n\nSubsonique, propulsé par un moteur à carburant liquide et doté d'une charge lourde héritée du HY-2, il est entré en service en 1986.",
+   "en": "C-601 is the export designation of the YJ-6, China's first air-launched anti-ship missile to enter large-scale service. It was derived from the land-based HY-2, with a more compact airframe for carriage under an aircraft and a newer active radar seeker. NATO calls it CH-AS-1 Kraken.\n\nSubsonic, powered by a liquid-fuel motor and carrying a heavy warhead inherited from the HY-2, it entered service in 1986."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-6"
+  ],
+  "note": ""
+ },
+ {
+  "name": "C-701",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": null,
+  "mass_kg": 117,
+  "range_km": 25,
+  "caliber_mm": 180,
+  "fire_rate": null,
+  "description": {
+   "fr": "Petit missile antinavire chinois, variante d'exportation du YJ-7",
+   "en": "Small Chinese anti-ship missile, export version of the YJ-7"
+  },
+  "history": {
+   "fr": "Le C-701 est un petit missile antinavire subsonique conçu par la troisième académie de la CASIC, dans les années 1990. L'emploi britannique du Sea Skua contre des patrouilleurs argentins aux Malouines avait convaincu les industriels chinois de l'intérêt de ce type d'arme.\n\nPrésenté au salon de Zhuhai en 1996, il reçoit des autodirecteurs interchangeables, à caméra, radar ou infrarouge. D'abord destiné au tir depuis des bateaux, il peut aussi être tiré d'aéronefs, avec une portée de 25 km. L'armée chinoise ne l'a pas adopté, mais l'Iran l'emploie et en a tiré le missile Kowsar.",
+   "en": "The C-701 is a small subsonic anti-ship missile designed by CASIC's Third Academy in the 1990s. British use of the Sea Skua against Argentinian patrol boats in the Falklands had persuaded Chinese industry of the value of such a weapon.\n\nShown at the Zhuhai air show in 1996, it takes interchangeable television, radar or infrared seekers. First intended for launch from boats, it can also be fired from aircraft, with a range of 25 km. China did not adopt it, but Iran uses it and derived the Kowsar missile from it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-7"
+  ],
+  "note": "Catégorie passée d'air-sol à antinavire. La source se contredit sur l'adoption par la marine chinoise."
+ },
+ {
+  "name": "C-704",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": 2006,
+  "mass_kg": 360,
+  "range_km": 38,
+  "caliber_mm": 280,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire léger chinois, aussi employable contre des cibles au sol",
+   "en": "Light Chinese anti-ship missile, also usable against land targets"
+  },
+  "history": {
+   "fr": "Le C-704 a été développé par le groupe aérospatial chinois CASIC à partir du petit missile C-701, dont il est une version agrandie. Les industriels chinois avaient retenu de la guerre des Malouines l'intérêt des petits missiles tirés d'hélicoptère contre des patrouilleurs.\n\nPropulsé par un moteur-fusée et volant à basse altitude, il peut recevoir un autodirecteur radar, infrarouge ou télévision, et attaquer des navires comme des objectifs terrestres. Il est en service avant 2006. La marine du Bangladesh en a tiré quatre avec succès lors d'un exercice en 2013, et plusieurs autres pays l'ont adopté.",
+   "en": "The C-704 was developed by the Chinese aerospace group CASIC as an enlarged version of its small C-701 missile. Chinese designers had drawn from the Falklands War the value of small helicopter-launched missiles against patrol craft.\n\nRocket powered and flying low, it can carry a radar, infrared or television seeker and attack both ships and land targets. It was in service before 2006. The Bangladeshi Navy fired four successfully during a 2013 exercise, and several other countries have adopted it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/C-704"
+  ],
+  "note": "Année : « avant 2006 »."
+ },
+ {
+  "name": "C-705",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 170,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Dérivé à turboréacteur du C-704, à plus longue portée",
+   "en": "Turbojet-powered, longer-ranged derivative of the C-704"
+  },
+  "history": {
+   "fr": "Le C-705 est un développement direct du C-704 chinois. Il ressemble à une version miniature du missile C-602 et ajoute un petit turboréacteur au moteur-fusée, ce qui accroît nettement la portée : environ 75 km, et jusqu'à 170 km avec un propulseur d'appoint. Une variante air-sol, le C-705KD, existe aussi, avec plusieurs types d'autodirecteurs et une liaison permettant de corriger la trajectoire.\n\nL'Indonésie l'a acheté en 2016. Deux tirs de démonstration y échouèrent la même année, puis le missile fut employé contre des cibles terrestres en 2026.",
+   "en": "The C-705 is a direct development of the Chinese C-704. It resembles a miniature C-602 and adds a small turbojet to the rocket motor, which greatly extends its range: about 75 km, and up to 170 km with a booster. An air-to-surface variant, the C-705KD, also exists, with several seeker options and a data link for course corrections.\n\nIndonesia bought it in 2016. Two demonstration firings there failed that year, and the missile was later used against land targets in 2026."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/C-704"
+  ],
+  "note": ""
+ },
+ {
+  "name": "C-802A",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 180,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version d'exportation du missile antinavire chinois YJ-83",
+   "en": "Export version of the Chinese YJ-83 anti-ship missile"
+  },
+  "history": {
+   "fr": "Le C-802A est la version d'exportation du YJ-83, un missile antinavire subsonique chinois ; sa variante aéroportée porte le nom de C-802AK. Il vole au ras des flots sous l'impulsion d'un petit turboréacteur et porte jusqu'à 180 km environ.\n\nLa famille du C-802 a été employée au combat : en juillet 2006, le Hezbollah a touché la corvette israélienne Hanit avec un missile C-802 doté d'un autodirecteur iranien modifié, tuant quatre marins.",
+   "en": "The C-802A is the export version of the YJ-83, a Chinese subsonic anti-ship missile; its air-launched variant is called the C-802AK. Powered by a small turbojet, it skims the sea and reaches about 180 km.\n\nThe C-802 family has seen combat: in July 2006 Hezbollah hit the Israeli corvette Hanit with a C-802 fitted with an upgraded Iranian radar seeker, killing four sailors."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-83"
+  ],
+  "note": "Le missile de 2006 et de 2016 est un C-802, pas spécifiquement un C-802A."
+ },
+ {
+  "name": "Hsiung Feng II",
+  "name_en": null,
+  "country": "TWN",
+  "maker": "NCSIST",
+  "service_year": null,
+  "mass_kg": 685,
+  "range_km": 160,
+  "caliber_mm": 400,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire taïwanais tiré de navires, de la côte ou d'avions",
+   "en": "Taiwanese anti-ship missile launched from ships, shore or aircraft"
+  },
+  "history": {
+   "fr": "Le Hsiung Feng II est un missile antinavire mis au point par l'institut taïwanais Chung-Shan (NCSIST). Sa navigation inertielle le mène jusqu'à proximité de la cible, puis il termine sa course avec deux autodirecteurs, radar actif et infrarouge, ce qui le rend plus difficile à leurrer.\n\nConçu pour les navires et les batteries côtières, il a reçu au début des années 1990 une version aéroportée, sans le propulseur d'appoint. Il équipe les frégates de la marine taïwanaise ainsi que des rampes fixes et mobiles. Une version à portée allongée, annoncée à 250 km, a été mise au point dans les années 2010.",
+   "en": "The Hsiung Feng II is an anti-ship missile developed by Taiwan's Chung-Shan institute (NCSIST). Inertial navigation takes it near the target, and it completes its flight with two seekers, active radar and infrared, which makes it harder to decoy.\n\nDesigned for ships and coastal batteries, it gained an air-launched version without the rocket booster in the early 1990s. It equips Taiwanese navy frigates as well as fixed and mobile launchers. An extended-range version, quoted at 250 km, was developed in the 2010s."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hsiung_Feng_II"
+  ],
+  "note": "Masse et portée (Block 1, 160 km) de la version à propulseur ; la version aéroportée est plus légère."
+ },
+ {
+  "name": "K-10S",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "MKB Raduga",
+  "service_year": 1961,
+  "mass_kg": 4533,
+  "range_km": 350,
+  "caliber_mm": 1000,
+  "fire_rate": null,
+  "description": {
+   "fr": "Gros missile antinavire soviétique supersonique, souvent à charge nucléaire",
+   "en": "Large Soviet supersonic anti-ship missile, usually nuclear-armed"
+  },
+  "history": {
+   "fr": "Étudié à partir de 1955 par le bureau Raduga, le K-10S est un missile d'environ 4,5 tonnes, à peu près de la taille d'un petit chasseur. Le Tu-16K-10 le portait à demi encastré dans sa soute. Sa portée permettait en théorie de tirer hors d'atteinte de la défense antiaérienne des navires.\n\nIl volait d'abord à haute altitude, guidé par inertie et recalé par radio, puis descendait et terminait avec son propre radar. Le plus souvent armé d'une charge nucléaire, il reste en service de 1961 à 1994 sans jamais avoir été tiré au combat.",
+   "en": "Developed from 1955 by the Raduga bureau, the K-10S weighed about 4.5 tonnes and was roughly the size of a small fighter. The Tu-16K-10 carried it semi-recessed in the bomb bay. Its range allowed it in theory to be launched from beyond reach of shipboard air defences.\n\nIt cruised at high altitude at first, on inertial guidance with radio updates, then descended and homed with its own radar. Usually nuclear-armed, it served from 1961 to 1994 and was never fired in combat."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/K-10S"
+  ],
+  "note": "OTAN : AS-2 Kipper. Portée 260 à 350 km."
+ },
+ {
+  "name": "KS-1 Komet",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": 1955,
+  "mass_kg": 3000,
+  "range_km": 100,
+  "caliber_mm": 1200,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière antinavire soviétique à turboréacteur, tiré par bombardier",
+   "en": "Soviet turbojet anti-ship cruise missile launched by bombers"
+  },
+  "history": {
+   "fr": "Le KS-1 Komet, AS-1 Kennel pour l'OTAN, est un missile soviétique conçu surtout contre les navires. Il ressemble à un MiG-15 en réduction, sans cockpit ni train, propulsé par un turboréacteur. Après une phase de navigation inertielle, il se guide par radar semi-actif jusqu'à sa cible et porte environ 100 km.\n\nÉtudié à partir de 1947, il aurait été mis en service en 1955 sur Tu-4 puis sur Tu-16, et a été exporté en Égypte et en Indonésie. Il a été retiré en 1969, largement remplacé par des missiles plus récents.",
+   "en": "The KS-1 Komet, NATO's AS-1 Kennel, was a Soviet missile designed mainly against ships. It looked like a scaled-down MiG-15 without cockpit or undercarriage and was driven by a turbojet. After an inertial cruise phase it homed by semi-active radar, with a range of about 100 km.\n\nDevelopment began in 1947. It is believed to have entered service in 1955 on the Tu-4 and then the Tu-16, and was exported to Egypt and Indonesia. It was withdrawn in 1969, largely replaced by newer missiles."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KS-1_Komet"
+  ],
+  "note": "Service 1955 (texte) contre 1953 (encadré). Portée 90 à 100 km."
+ },
+ {
+  "name": "KSR-2",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": 1962,
+  "mass_kg": 4077,
+  "range_km": 200,
+  "caliber_mm": 1000,
+  "fire_rate": null,
+  "description": {
+   "fr": "Gros missile de croisière soviétique aéroporté, antinavire",
+   "en": "Large Soviet air-launched anti-ship cruise missile"
+  },
+  "history": {
+   "fr": "Le KSR-2, AS-5 Kelt pour l'OTAN, a été conçu en 1958 pour succéder au KS-1 Komet et mis en service en 1962. Ce missile de près de neuf mètres à moteur-fusée était emporté par le bombardier Tu-16. Guidé par inertie, il utilisait un radar actif pour finir sa course sur un navire. Sa charge était généralement classique, mais il pouvait recevoir une charge nucléaire. Une variante, le KSR-11, visait les radars. En 1973, pendant la guerre du Kippour, les Tu-16 égyptiens auraient tiré 13 KSR-2 et 12 KSR-11.",
+   "en": "The KSR-2, AS-5 Kelt to NATO, was designed in 1958 to succeed the KS-1 Komet and entered service in 1962. Nearly nine metres long and rocket-powered, it was carried by the Tu-16 bomber. Inertially guided, it used an active radar for the final run onto a ship. Its warhead was usually conventional, although it could take a nuclear one. A variant, the KSR-11, attacked radars. In 1973, during the Yom Kippur War, Egyptian Tu-16s reportedly fired 13 KSR-2 and 12 KSR-11 missiles."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KSR-2"
+  ],
+  "note": ""
+ },
+ {
+  "name": "KSR-5",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1969,
+  "mass_kg": 4500,
+  "range_km": 400,
+  "caliber_mm": 920,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière soviétique supersonique, surtout antinavire",
+   "en": "Soviet supersonic cruise missile, mainly for use against ships"
+  },
+  "history": {
+   "fr": "Le KSR-5, ou Kh-26, appelé AS-6 Kingfish par l'OTAN, est un missile de croisière soviétique à longue portée, sorte de version réduite du Kh-22. Plus petit et moins visible au radar, il permettait aux bombardiers de frapper hors de portée de la défense antiaérienne.\n\nEntré en service en 1969 et porté surtout par le Tu-16, il existait en versions conventionnelle antinavire, nucléaire et antiradar. Sa portée atteignait 400 km à haute altitude, à environ Mach 3. Après le retrait du Tu-16, beaucoup ont été transformés en cibles d'entraînement.",
+   "en": "The KSR-5, or Kh-26, known to NATO as AS-6 Kingfish, was a Soviet long-range cruise missile, essentially a scaled-down Kh-22. Smaller and harder to detect on radar, it allowed bombers to strike from beyond the reach of air defences.\n\nIn service from 1969 and carried mainly by the Tu-16, it came in conventional anti-ship, nuclear and anti-radiation versions. Its range reached 400 km from high altitude, at about Mach 3. After the Tu-16 was retired, many were converted into training targets."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/KSR-5"
+  ],
+  "note": "Conception attribuée aux bureaux Tupolev et Mikoyan (Jane's)."
+ },
+ {
+  "name": "Kh-22",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": 1968,
+  "mass_kg": 5820,
+  "range_km": 600,
+  "caliber_mm": 920,
+  "fire_rate": null,
+  "description": {
+   "fr": "Gros missile de croisière soviétique supersonique contre les porte-avions",
+   "en": "Large Soviet supersonic cruise missile aimed at carrier groups"
+  },
+  "history": {
+   "fr": "Le Kh-22 « Bourya », AS-4 « Kitchen » pour l'OTAN, est un grand missile conçu par le bureau Raduga pour frapper à distance les porte-avions et leur escorte, avec une charge classique ou nucléaire. Propulsé par un moteur-fusée à ergols liquides, il atteint environ Mach 4,6, en montant très haut avant de plonger ou en suivant un profil plus bas. Il est guidé par pilote automatique puis par radar.\n\nEntré en service en 1968 avec le bombardier Tu-22K, il a connu son premier emploi au combat en 2022 en Ukraine, y compris contre des cibles terrestres où son imprécision a causé de lourdes pertes civiles.",
+   "en": "The Kh-22 \"Burya\", AS-4 \"Kitchen\" to NATO, is a large missile designed by the Raduga bureau to strike aircraft carriers and their escorts from a distance, with a conventional or nuclear warhead. Powered by a liquid-fuel rocket, it reaches about Mach 4.6, either climbing very high before diving or following a lower profile. It is guided by autopilot and then by radar.\n\nIn service from 1968 with the Tu-22K bomber, it was first used in combat in Ukraine in 2022, including against land targets, where its inaccuracy caused heavy civilian losses."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-22"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Kh-31A",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Zvezda",
+  "service_year": 1989,
+  "mass_kg": 610,
+  "range_km": 70,
+  "caliber_mm": 360,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire supersonique à statoréacteur et autodirecteur radar actif",
+   "en": "Supersonic ramjet anti-ship missile with an active radar seeker"
+  },
+  "history": {
+   "fr": "Le Kh-31A, AS-17 Krypton pour l'OTAN, est la version antinavire du Kh-31, présenté comme le premier missile antinavire supersonique pouvant être tiré par un avion tactique. Un accélérateur à poudre le lance, puis son enveloppe vide devient la chambre de combustion d'un statoréacteur.\n\nGuidé par inertie puis par radar actif, il rase la mer à l'approche de la cible et vise des bâtiments allant jusqu'à 4 500 tonnes. Développé par Zvezda, il est entré en service en 1989 et a notamment été acheté par l'Inde.",
+   "en": "The Kh-31A, NATO's AS-17 Krypton, is the anti-ship version of the Kh-31, described as the first supersonic anti-ship missile that tactical aircraft could launch. A solid booster gets it going, then its empty casing becomes the combustion chamber of a ramjet.\n\nSteered by inertial guidance and then active radar, it skims the sea as it closes and targets vessels of up to 4,500 tons. Developed by Zvezda, it entered service in 1989 and was bought by India among others."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-31"
+  ],
+  "note": "Portée 70 km dans la source ; ancienne description : 110 km (chiffre du Kh-31P)."
+ },
+ {
+  "name": "Kh-35",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Zvezda",
+  "service_year": 2003,
+  "mass_kg": 520,
+  "range_km": 130,
+  "caliber_mm": 420,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire subsonique volant au ras des flots",
+   "en": "Subsonic sea-skimming anti-ship missile"
+  },
+  "history": {
+   "fr": "Le Kh-35 répondait au besoin soviétique d'un missile antinavire petit, peu coûteux et facile à installer, à l'image du Harpoon américain. Étudié par Zvezda à partir des années 1970 ou 1980, il connut des difficultés avec son radar miniaturisé. L'Inde en commanda la version d'exportation en 1994, ce qui relança le programme ; la Russie ne l'adopta qu'en 2003.\n\nUn turboréacteur le propulse à vitesse subsonique. Guidé d'abord par inertie puis par son propre radar, il termine sa course à environ 4 mètres au-dessus de la mer. Il existe en versions lancées d'avion, d'hélicoptère, de navire et de batterie côtière.",
+   "en": "The Kh-35 met a Soviet need for a small, cheap and easily installed anti-ship missile comparable to the American Harpoon. Designed by Zvezda from the 1970s or 1980s, it ran into trouble with its miniaturised radar. India ordered the export version in 1994, which revived the programme; Russia adopted it only in 2003.\n\nA turbofan drives it at subsonic speed. Guided first by inertial navigation and then by its own radar, it finishes its flight about 4 metres above the sea. Aircraft, helicopter, ship and coastal battery versions exist."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-35"
+  ],
+  "note": "Début d'étude : 1972 ou 1977 selon les sources."
+ },
+ {
+  "name": "Kh-35U",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Zvezda",
+  "service_year": null,
+  "mass_kg": 550,
+  "range_km": 260,
+  "caliber_mm": 420,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version modernisée du Kh-35, à portée doublée",
+   "en": "Upgraded Kh-35 with twice the range"
+  },
+  "history": {
+   "fr": "Le Kh-35U est la modernisation du missile antinavire Kh-35. Il en conserve la silhouette, le diamètre et la charge militaire, mais sa portée passe de 130 à 260 km. Le guidage gagne aussi en souplesse : à la navigation inertielle s'ajoutent le positionnement par satellite et un autodirecteur capable d'écouter les émissions de la cible autant que de l'illuminer, avec une détection à environ 50 km.\n\nComme son prédécesseur, il vole au ras de la mer pour échapper aux radars des navires visés. La version d'exportation Kh-35UE avait achevé ses essais en 2021.",
+   "en": "The Kh-35U is the upgraded form of the Kh-35 anti-ship missile. It keeps the same shape, diameter and warhead, but its range rises from 130 to 260 km. Guidance is also more flexible: satellite positioning is added to inertial navigation, and the seeker can home passively on the target's emissions as well as illuminate it, with detection at about 50 km.\n\nLike its predecessor, it skims the sea to avoid the radars of the ships under attack. The export version, the Kh-35UE, had completed testing by 2021."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kh-35"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Kh-41",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Raduga",
+  "service_year": null,
+  "mass_kg": 4500,
+  "range_km": 250,
+  "caliber_mm": 800,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version aéroportée du missile antinavire supersonique P-270 Moskit",
+   "en": "Air-launched version of the P-270 Moskit supersonic anti-ship missile"
+  },
+  "history": {
+   "fr": "Le Kh-41 est la version aéroportée, apparue en 1993, du P-270 Moskit, missile antinavire supersonique conçu par le bureau Raduga dans les années 1970 d'abord pour les navires. Propulsé par statoréacteur, il vole à très basse altitude, navigue à l'inertie et termine sa course avec un radar actif, tout en manœuvrant fortement pour déjouer les défenses. Sa vitesse, de Mach 2 à 3, laisse peu de temps au navire visé. Depuis un avion, la portée annoncée atteint 250 km. Son emploi sur Su-33 n'est rapporté qu'avec réserve.",
+   "en": "The Kh-41 is the air-launched version, which appeared in 1993, of the P-270 Moskit, a supersonic anti-ship missile designed by the Raduga bureau in the 1970s, first for warships. Ramjet-powered, it flies very low, navigates inertially and finishes with an active radar, manoeuvring hard to defeat defences. Its speed of Mach 2 to 3 leaves the target ship little time. Launched from an aircraft, its quoted range reaches 250 km. Its use on the Su-33 is only reported with caution."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/P-270_Moskit"
+  ],
+  "note": "Masse 4 500 kg (famille). Portée aéroportée 250 km, infobox 120-250 km."
+ },
+ {
+  "name": "Marte Mk2A",
+  "name_en": null,
+  "country": "ITA",
+  "maker": "Sistel",
+  "service_year": 1987,
+  "mass_kg": 310,
+  "range_km": 30,
+  "caliber_mm": 316,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire italien rasant à autodirecteur radar actif",
+   "en": "Italian sea-skimming anti-ship missile with active radar homing"
+  },
+  "history": {
+   "fr": "Le Marte Mk2 est la version aéroportée à autodirecteur radar actif de la famille italienne Sea Killer. Subsonique, propulsé par un moteur-fusée à poudre, il vole au ras des flots avec une charge semi-perforante d'environ 70 kg et atteint une trentaine de kilomètres.\n\nLa famille est née dans les années 1960 chez Contraves Italiana, puis Sistel, comme arme navale. Une première version pour hélicoptères est entrée dans la marine italienne en 1977. Le Mk2, qui remplace le guidage par faisceau radar, a suivi en 1987.",
+   "en": "The Marte Mk2 is the air-launched, active radar homing version of the Italian Sea Killer family. Subsonic and driven by a solid-fuel rocket, it skims the waves with a semi-armour-piercing warhead of about 70 kg and reaches some 30 km.\n\nThe family was born in the 1960s at Contraves Italiana, then Sistel, as a naval weapon. A first helicopter version joined the Italian Navy in 1977. The Mk2, which replaced beam-riding guidance, followed in 1987."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_Killer_/_Marte"
+  ],
+  "note": "La source ne cite pas la sous-version Mk2A ; chiffres du Marte Mk2."
+ },
+ {
+  "name": "Martel AJ-168",
+  "name_en": null,
+  "country": null,
+  "maker": "Hawker Siddeley et Matra",
+  "service_year": null,
+  "mass_kg": 550,
+  "range_km": 60,
+  "caliber_mm": 400,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire franco-britannique guidé par télévision",
+   "en": "Anglo-French television-guided anti-ship missile"
+  },
+  "history": {
+   "fr": "Le Martel est un programme commun au Royaume-Uni et à la France, mené par Hawker Siddeley et Matra. Son nom contracte les mots missile, antiradar et télévision, les deux modes de guidage proposés. La version AJ 168, guidée par une caméra, sert contre les navires et n'a été employée que par les Britanniques.\n\nAvec sa grande portée pour l'époque et sa lourde charge, il répondait à l'absence d'un missile antinavire à radar actif. Sa cellule a ensuite servi de base au Sea Eagle, propulsé par un turboréacteur pour aller plus loin.",
+   "en": "The Martel was a joint British and French programme run by Hawker Siddeley and Matra. Its name contracts the words missile, anti-radiation and television, referring to its two guidance options. The AJ 168 version, guided by a camera, was meant for use against ships and was used only by the British.\n\nWith a long range for its time and a heavy warhead, it made up for the lack of an anti-ship missile with an active radar. Its airframe later formed the basis of the Sea Eagle, which used a turbojet to reach farther."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Martel_(missile)"
+  ],
+  "note": "Masse et portée données pour la famille. Année de mise en service absente (production 1972). Programme franco-britannique : pays null."
+ },
+ {
+  "name": "Rb 04E",
+  "name_en": null,
+  "country": "SWE",
+  "maker": "Saab",
+  "service_year": null,
+  "mass_kg": 600,
+  "range_km": 32,
+  "caliber_mm": 500,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire suédois à autoguidage radar pour le Viggen",
+   "en": "Swedish radar-homing anti-ship missile for the Viggen"
+  },
+  "history": {
+   "fr": "La Suède demande en 1949 un missile antinavire aéroporté guidé par radar. Saab développe alors le Rb 04, tiré pour la première fois en 1955 et mis en service sur l'avion d'attaque Lansen. Le missile vole à ras des flots et cherche seul sa cible une fois lancé.\n\nLa version Rb 04E est adaptée au nouveau Viggen, avec une envergure réduite et un autodirecteur amélioré, très résistant au brouillage. Sa portée est d'environ 32 km. Jamais employé au combat, il fut mis en alerte en 1981 lorsqu'un sous-marin soviétique s'échoua près de la base navale de Karlskrona.",
+   "en": "In 1949 Sweden asked for a radar-guided, air-launched anti-ship missile. Saab developed the Rb 04, first fired in 1955 and put into service on the Lansen attack aircraft. The missile skims the sea and finds its target on its own once launched.\n\nThe Rb 04E version was adapted to the new Viggen, with a shorter wingspan and an improved seeker highly resistant to jamming. Its range is about 32 km. Never used in combat, it was placed on alert in 1981 when a Soviet submarine ran aground near the Karlskrona naval base."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/RB_04"
+  ],
+  "note": "L'infobox date le Rb 04E de 1962, avant le Viggen ; année laissée vide (Rb 04C en 1959)."
+ },
+ {
+  "name": "Rb 15F",
+  "name_en": null,
+  "country": "SWE",
+  "maker": "Saab Bofors Dynamics",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 70,
+  "caliber_mm": 500,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version aéroportée du missile antinavire suédois RBS 15",
+   "en": "Air-launched version of the Swedish RBS 15 anti-ship missile"
+  },
+  "history": {
+   "fr": "Préféré en 1979 au Harpoon américain, le RBS 15 est un missile antinavire suédois à turboréacteur, issu d'une évolution du missile aéroporté RB 04. Conçu d'abord pour les vedettes lance-missiles de la marine à partir de 1985, il a été décliné pour l'aviation sous le nom de RBS 15F, livré deux ans plus tard environ. Il navigue à l'inertie au ras de l'eau, puis trouve le navire avec son radar. La première génération porte à environ 70 km. Il a armé le Viggen puis le Gripen.",
+   "en": "Chosen in 1979 over the American Harpoon, the RBS 15 is a Swedish turbojet anti-ship missile that grew out of a development of the air-launched RB 04. First built for the navy's missile boats from 1985, it was adapted for the air force as the RBS 15F, delivered about two years later. It flies inertially just above the sea, then finds the ship with its radar. The first generation has a range of about 70 km. It armed the Viggen and later the Gripen."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/RBS_15"
+  ],
+  "note": "Ancienne description : 200 km (valeur du Mk III) ; Mk I-II 70 km (infobox Mk II : 100 km). Masses données avec accélérateurs : null. « Two years » : source dit « a couple of years »."
+ },
+ {
+  "name": "Sea Eagle",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "BAe Dynamics",
+  "service_year": 1985,
+  "mass_kg": 580,
+  "range_km": 110,
+  "caliber_mm": 400,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire britannique volant au ras des flots",
+   "en": "British sea-skimming anti-ship missile"
+  },
+  "history": {
+   "fr": "Le Sea Eagle succède à la version antinavire du missile Martel, dont le guidage par télévision imposait à l'équipage de piloter l'arme jusqu'à la cible. Développé par BAe à partir de 1976, il reprend l'allure générale du Martel avec un turboréacteur, une portée accrue et un radar actif : après le tir, il se débrouille seul, en volant très bas pour échapper à la détection.\n\nEntré en service en 1985 sur le Buccaneer de la RAF, il fut conçu pour mettre hors de combat de grands navires, jusqu'au porte-avions. L'Inde et l'Arabie saoudite l'ont aussi adopté.",
+   "en": "The Sea Eagle succeeded the anti-ship version of the Martel missile, whose television guidance required the crew to steer the weapon to the target. Developed by BAe from 1976, it keeps the general look of the Martel but has a turbojet, longer range and an active radar: after launch it finds its own way, flying very low to avoid detection.\n\nIn service from 1985 on the RAF Buccaneer, it was designed to disable large ships, up to aircraft carriers. India and Saudi Arabia also adopted it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sea_Eagle_(missile)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "YJ-12",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": 2011,
+  "mass_kg": null,
+  "range_km": 500,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire supersonique chinois à statoréacteur",
+   "en": "Chinese supersonic ramjet anti-ship missile"
+  },
+  "history": {
+   "fr": "Le YJ-12 est un missile de croisière antinavire supersonique chinois, construit par le groupe CASIC. Son allure rappelle celle d'un Kh-31 allongé. Un statoréacteur lui donne une vitesse annoncée entre Mach 2,5 et 4. Guidé par satellite BeiDou avec recalages en vol, puis par radar actif en fin de course, il peut manœuvrer pour échapper aux défenses.\n\nSa présence au défilé de 2015 a indiqué sa mise en service. La version aéroportée a été suivie de variantes tirées de navires et de batteries côtières, et d'un modèle d'exportation, le CM-302, à portée plus courte.",
+   "en": "The YJ-12 is a Chinese supersonic anti-ship cruise missile built by the CASIC group. It looks like a lengthened Kh-31. A ramjet gives it a reported speed of Mach 2.5 to 4. Guided by BeiDou satellite navigation with mid-course updates, then by active radar in the final stage, it can manoeuvre to evade defences.\n\nIts appearance at the 2015 parade indicated that it was in service. The air-launched version was followed by ship-launched and coastal variants, and by an export model, the CM-302, with a shorter range."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-12"
+  ],
+  "note": "Année « vers 2011 ». Portée : 270 milles nautiques selon les États-Unis (environ 500 km) ; CM-302 export : 280 km."
+ },
+ {
+  "name": "YJ-15",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": 2025,
+  "mass_kg": null,
+  "range_km": 1200,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire supersonique chinois à statoréacteur",
+   "en": "Chinese supersonic ramjet anti-ship missile"
+  },
+  "history": {
+   "fr": "Le YJ-15 est un missile de croisière antinavire chinois propulsé par statoréacteur, un moteur qui utilise la vitesse du vol pour comprimer l'air et soutient une allure très supersonique. Il semble dériver du YJ-12, déjà en service dans la marine, et se reconnaît à ses quatre entrées d'air.\n\nAperçu pendant les répétitions du défilé de 2025, il a été présenté officiellement le 3 septembre à Pékin. Ses performances ne sont connues que par des estimations. Il est associé aux destroyers Type 055 et au chasseur embarqué J-15.",
+   "en": "The YJ-15 is a Chinese anti-ship cruise missile powered by a ramjet, an engine that uses the speed of flight to compress air and sustains a very high supersonic pace. It appears to derive from the YJ-12, already in naval service, and is recognisable by its four air intakes.\n\nSeen during rehearsals for the 2025 parade, it was officially shown on 3 September in Beijing. Its performance is known only through estimates. It is associated with Type 055 destroyers and the J-15 carrier fighter."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-15"
+  ],
+  "note": "Portée estimée 1 200 à 1 800 km ; bas de fourchette retenu."
+ },
+ {
+  "name": "YJ-21",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": 2022,
+  "mass_kg": null,
+  "range_km": 1500,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile balistique antinavire hypersonique chinois",
+   "en": "Chinese hypersonic anti-ship ballistic missile"
+  },
+  "history": {
+   "fr": "Le YJ-21 est un missile balistique antinavire chinois à vitesse hypersonique, destiné à frapper des navires à très grande distance. La portée avancée est d'environ 1 500 km et la vitesse de Mach 6 à 10, chiffres non vérifiés.\n\nTiré par les destroyers de type 055, il existe aussi en version aéroportée, appelée KD-21, portée par le bombardier H-6K, qui peut en emporter quatre. L'armée de l'air chinoise a montré cette version en 2025, et une variante d'exportation plus petite est proposée.",
+   "en": "The YJ-21 is a Chinese hypersonic anti-ship ballistic missile meant to strike ships at very long range. The claimed range is about 1,500 km and the speed Mach 6 to 10, figures that have not been verified.\n\nFired by Type 055 destroyers, it also exists in an air-launched version, called KD-21, carried by the H-6K bomber, which can take four. The Chinese air force displayed this version in 2025, and a smaller export variant is being offered."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-21"
+  ],
+  "note": "L'article signale un débat sur l'identité du missile naval de 2022 (YJ-20 ou YJ-21)."
+ },
+ {
+  "name": "YJ-81",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire chinois aéroporté dérivé du YJ-8",
+   "en": "Chinese air-launched anti-ship missile derived from the YJ-8"
+  },
+  "history": {
+   "fr": "Le YJ-81 est la version aéroportée du YJ-8, missile de croisière antinavire subsonique du groupe chinois CASIC. Par rapport au modèle tiré depuis un navire, il est dépourvu de l'accélérateur de départ.\n\nLe YJ-8, approuvé en 1976, est fondé sur l'Exocet français ou en est largement copié. Bien plus petit et léger que les premiers missiles antinavires chinois, inspirés du P-15 soviétique, il conserve une portée et une vitesse comparables. Il vole à quelques mètres au-dessus de la mer, guidé par une centrale inertielle puis par un radar actif. Sa version d'exportation aéroportée est le C-801K.",
+   "en": "The YJ-81 is the air-launched version of the YJ-8, a subsonic anti-ship cruise missile from the Chinese group CASIC. Unlike the ship-launched model, it has no booster.\n\nThe YJ-8, approved in 1976, is based on the French Exocet or largely copied from it. Much smaller and lighter than China's first anti-ship missiles, derived from the Soviet P-15, it keeps a comparable range and speed. It flies a few metres above the sea, guided by an inertial system and then by active radar. Its air-launched export version is the C-801K."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-8"
+  ],
+  "note": "Chiffres de la source (815 kg, 42 km) propres au YJ-8 avec accélérateur : laissés vides."
+ },
+ {
+  "name": "YJ-83",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CASIC",
+  "service_year": 1998,
+  "mass_kg": 800,
+  "range_km": 180,
+  "caliber_mm": 360,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile antinavire subsonique chinois à guidage radar actif",
+   "en": "Chinese subsonic anti-ship missile with active radar homing"
+  },
+  "history": {
+   "fr": "Le YJ-83 est un missile antinavire subsonique chinois, entré en service en 1998 dans la marine. Une électronique et une centrale inertielle plus compactes que celles des missiles précédents lui ont permis d'atteindre environ 180 km.\n\nIl rejoint sa cible au ras de la mer, propulsé par un turboréacteur, puis la recherche avec son radar. La version aéroportée YJ-83K est le missile antinavire standard de l'aéronavale chinoise ; la YJ-83KH reçoit un autodirecteur à imagerie infrarouge et porte à 230 km.",
+   "en": "The YJ-83 is a Chinese subsonic anti-ship missile that entered naval service in 1998. More compact electronics and inertial equipment than on earlier missiles allowed it to reach about 180 km.\n\nIt flies low over the sea on turbojet power, then finds its target with its own radar. The air-launched YJ-83K is the standard anti-ship missile of Chinese naval aviation; the YJ-83KH has an imaging infrared seeker and reaches 230 km."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/YJ-83"
+  ],
+  "note": ""
+ }
+]

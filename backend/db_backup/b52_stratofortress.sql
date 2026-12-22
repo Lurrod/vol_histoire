@@ -50,14 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-52 Stratofortress'), (SELECT id FROM tech WHERE name = 'Moteurs à turbofan')),
 ((SELECT id FROM airplanes WHERE name = 'B-52 Stratofortress'), (SELECT id FROM tech WHERE name = 'Système de ravitaillement en vol automatique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'B-52 Stratofortress'), (SELECT id FROM armement WHERE name = 'B61')),
-((SELECT id FROM airplanes WHERE name = 'B-52 Stratofortress'), (SELECT id FROM armement WHERE name = 'B83')),
-((SELECT id FROM airplanes WHERE name = 'B-52 Stratofortress'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'B-52 Stratofortress'), (SELECT id FROM armement WHERE name = 'Mk 84')),
-((SELECT id FROM airplanes WHERE name = 'B-52 Stratofortress'), (SELECT id FROM armement WHERE name = 'AGM-86 ALCM'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-52 Stratofortress'), (SELECT id FROM wars WHERE name = 'Guerre du Vietnam')),

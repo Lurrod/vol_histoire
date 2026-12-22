@@ -54,13 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Vautour II'), (SELECT id FROM tech WHERE name = 'Aile en flèche')),
 ((SELECT id FROM airplanes WHERE name = 'Vautour II'), (SELECT id FROM tech WHERE name = 'Système de navigation semi-automatique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Vautour II'), (SELECT id FROM armement WHERE name = 'DEFA 552')),
-((SELECT id FROM airplanes WHERE name = 'Vautour II'), (SELECT id FROM armement WHERE name = 'Matra R530')),
-((SELECT id FROM airplanes WHERE name = 'Vautour II'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg')),
-((SELECT id FROM airplanes WHERE name = 'Vautour II'), (SELECT id FROM armement WHERE name = 'SNEB 68 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Vautour II'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

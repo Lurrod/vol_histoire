@@ -55,11 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'BAC TSR-2'), (SELECT id FROM tech WHERE name = 'Radar de suivi de terrain')),
 ((SELECT id FROM airplanes WHERE name = 'BAC TSR-2'), (SELECT id FROM tech WHERE name = 'Système de navigation attaque à basse altitude'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'BAC TSR-2'), (SELECT id FROM armement WHERE name = 'WE.177')),
-((SELECT id FROM airplanes WHERE name = 'BAC TSR-2'), (SELECT id FROM armement WHERE name = 'Bombe lisse 1000 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'BAC TSR-2'), (SELECT id FROM missions WHERE name = 'Frappe stratégique')),

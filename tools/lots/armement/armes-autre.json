@@ -1,0 +1,25 @@
+[
+ {
+  "name": "Laser chimique oxygène-iode (COIL)",
+  "name_en": "Chemical oxygen iodine laser (COIL)",
+  "country": "USA",
+  "maker": "Air Force Weapons Laboratory",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Laser chimique infrarouge de grande puissance, essayé contre les missiles",
+   "en": "High-power infrared chemical laser, tested against missiles"
+  },
+  "history": {
+   "fr": "Le laser chimique oxygène-iode tire son énergie d'une réaction chimique qui excite de l'oxygène ; celui-ci transfère son énergie à des atomes d'iode, qui émettent un faisceau infrarouge invisible. Sa puissance peut atteindre le mégawatt en continu.\n\nInventé par l'US Air Force à partir de 1975 et démontré en 1977, il a été retenu pour le programme de laser aéroporté. Le 11 février 2010, un Boeing 747 ainsi équipé a détruit un missile au large de la Californie lors d'un essai.",
+   "en": "The chemical oxygen iodine laser draws its energy from a chemical reaction that produces excited oxygen, which passes its energy to iodine atoms that emit an invisible infrared beam. Its power can reach the megawatt level in continuous operation.\n\nInvented at the US Air Force from 1975 and first demonstrated in 1977, it was chosen for the airborne laser programme. On 11 February 2010 a Boeing 747 fitted with it destroyed a missile off the Californian coast during a test."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chemical_oxygen_iodine_laser"
+  ],
+  "note": ""
+ }
+]

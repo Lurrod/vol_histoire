@@ -73,7 +73,7 @@ recreer vh_lots_migr
 installer vh_lots_migr "$TMP/backend/db_backup" "$SORTIE/head.log"
 psql -q -v ON_ERROR_STOP=1 -d vh_lots_migr -f backend/migrations/001_mise_a_niveau.sql >"$SORTIE/migr.log" 2>&1
 DB_NAME=vh_lots_migr node backend/migrations/charger-fiches.js >>"$SORTIE/migr.log" 2>&1
-for zz in zz_backfill_relations zz_conflits zz_specs_strate7; do  # ordre de la production
+for zz in zz_backfill_relations zz_conflits zz_specs_strate7 zz_constructeurs zz_armement; do  # ordre de la production
   psql -q -d vh_lots_migr -f "backend/db_backup/$zz.sql" >>"$SORTIE/migr.log" 2>&1
 done
 

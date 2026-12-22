@@ -1,0 +1,25 @@
+{
+  "code": "ANT",
+  "founded": 1946,
+  "ended": null,
+  "place": {
+    "fr": "Kyiv, Ukraine",
+    "en": "Kyiv, Ukraine"
+  },
+  "fate": {
+    "fr": "Toujours en activité : société publique ukrainienne, transformée en société par actions en 2024.",
+    "en": "Still active: a Ukrainian state-owned company, converted into a joint-stock company in 2024."
+  },
+  "history": {
+    "fr": "Le 31 mai 1946, l'État soviétique confie à Oleg Antonov, ancien concepteur de planeurs passé par l'équipe de Yakovlev, un nouveau bureau d'études à Novossibirsk, en Sibérie : l'OKB-153. Son premier avion, le biplan Antonov An-2, vole en août 1947. Le bureau déménage à Kyiv en 1952.\n\nAntonov se fait surtout un nom dans le transport militaire. L'Antonov An-12, essayé en 1957, reste jusqu'à la fin de la guerre froide le transport moyen standard de l'armée de l'air soviétique ; l'URSS en construit 1 248, et la Chine en tire le Y-8. L'Antonov An-22 Antei, présenté au Bourget en 1965, puis l'Antonov An-124 Ruslan, qui vole en 1982, emportent des charges bien plus lourdes. L'Antonov An-225 Mriya, dérivé du précédent, vole en 1988 ; un seul exemplaire est achevé.\n\nOleg Antonov meurt en 1984 et le bureau prend son nom. À l'indépendance de l'Ukraine, en 1991, l'entreprise demeure publique. Elle absorbe l'usine Aviant de Kyiv en 2009 ; après l'annexion de la Crimée, en 2014, l'Ukraine annule les contrats avec la Russie. Le 24 février 2022, l'attaque russe contre Hostomel, son aérodrome d'essais, entraîne la destruction de l'An-225. Rattachée au groupe public de défense ukrainien, Antonov est devenue une société par actions en 2024.",
+    "en": "On 31 May 1946 the Soviet state gave Oleg Antonov, a former glider designer who had worked in Yakovlev's team, a new design bureau in Novosibirsk, Siberia: OKB-153. Its first aircraft, the Antonov An-2 biplane, flew in August 1947. The bureau moved to Kyiv in 1952.\n\nAntonov made its name above all in military transport. The Antonov An-12, first flown in 1957, remained the Soviet air force's standard medium transport until the end of the Cold War; the USSR built 1,248 of them, and China derived its Y-8 from the design. The Antonov An-22 Antei, shown at the 1965 Paris Air Show, and then the Antonov An-124 Ruslan, which flew in 1982, carried far heavier loads. The Antonov An-225 Mriya, developed from the An-124, flew in 1988; only one was completed.\n\nOleg Antonov died in 1984 and the bureau was named after him. When Ukraine became independent in 1991, the company stayed in state hands. It absorbed the Aviant factory in Kyiv in 2009; after the annexation of Crimea in 2014, Ukraine cancelled its contracts with Russia. On 24 February 2022 the Russian attack on Hostomel, its test airfield, led to the destruction of the An-225. Now part of Ukraine's state defence group, Antonov became a joint-stock company in 2024."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Antonov",
+    "https://encyclopedia.com/books/politics-and-business-magazines/antonov-design-bureau",
+    "https://www.ukrinform.net/rubric-economy/3851704-antonov-becomes-jointstock-company.html",
+    "https://en.wikipedia.org/wiki/Antonov_An-12",
+    "https://en.wikipedia.org/wiki/Antonov_An-124_Ruslan"
+  ],
+  "note": "L'Antonov An-196 Liutyi n'est pas cité dans le texte : l'article consulté (Euromaidan Press) l'attribue à Ukroboronprom, la maison mère, sans nommer Antonov ; attribution du catalogue à vérifier. Wikipédia EN mentionne une liquidation en 2017 : elle vise le groupement d'État Antonov, pas l'entreprise."
+}

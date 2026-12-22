@@ -56,15 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM tech WHERE name = 'Pod désignateur laser'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM armement WHERE name = 'GAU-12 Equalizer')),
-((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AV-8B Harrier II'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

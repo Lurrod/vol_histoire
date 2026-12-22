@@ -54,11 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Supermarine Swift'), (SELECT id FROM tech WHERE name = 'Aile en flèche')),
 ((SELECT id FROM airplanes WHERE name = 'Supermarine Swift'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Supermarine Swift'), (SELECT id FROM armement WHERE name = 'ADEN 30 mm')),
-((SELECT id FROM airplanes WHERE name = 'Supermarine Swift'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Supermarine Swift'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

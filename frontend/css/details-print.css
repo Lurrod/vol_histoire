@@ -179,6 +179,9 @@
   .page-details .capability-count::before { content: ' ('; }
   .page-details .capability-count::after { content: ')'; }
   .page-details .capability-column ul, .page-details .capability-column ol { display: block !important; margin: 0 !important; padding-left: 5mm !important; list-style: disc !important; }
+  .page-details .capability-family h4 { margin: 1mm 0 0.5mm !important; font-size: 9.5pt !important; color: var(--print-grey-555) !important; break-after: avoid; }
+  .page-details .is-long .capability-list, .page-details .capability-family ul { columns: auto !important; }
+  .page-details .is-long .capability-list { padding-left: 0 !important; list-style: none !important; }
   .page-details .capability-item { display: list-item !important; margin: 0 0 0.6mm !important; padding: 0 !important; break-inside: avoid; }
   .page-details .capability-name { display: inline !important; font-size: 10pt !important; font-weight: 600 !important; }
   .page-details .capability-desc { display: inline !important; font-size: 9.5pt !important; color: var(--print-grey-444) !important; }

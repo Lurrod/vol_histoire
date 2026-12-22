@@ -1,0 +1,28 @@
+{
+  "code": "AERO",
+  "founded": 1919,
+  "ended": null,
+  "place": {
+    "fr": "Odolena Voda, Tchéquie",
+    "en": "Odolena Voda, Czech Republic"
+  },
+  "fate": {
+    "fr": "Toujours en activité, propriété de la société hongroise HSC Aerojet depuis 2021.",
+    "en": "Still active, owned by the Hungarian company HSC Aerojet since 2021."
+  },
+  "history": {
+    "fr": "Aero est fondée le 25 février 1919, quelques mois après l'indépendance de la Tchécoslovaquie. Installée en 1923 dans sa propre usine de Vysočany, à Prague, elle construit notamment des biplans militaires. Sous l'occupation allemande, elle doit produire des avions allemands en série.\n\nEn 1953, l'entreprise quitte Prague pour Vodochody, dont elle porte aujourd'hui le nom. Elle y fabrique sous licence soviétique environ 3 600 MiG. Elle s'impose surtout par l'avion-école à réaction. L'Aero L-29 Delfín, qui vole en 1959, l'emporte en 1961 sur des concurrents polonais et soviétique et équipe la plupart des pays du pacte de Varsovie ; 3 665 exemplaires sont construits, dont près de la moitié à Kunovice. L'Aero L-39 Albatros prend la suite en 1968 et approche les 3 000 exemplaires.\n\nLes ventes reculent dans les années 1990. L'Aero L-159 ALCA, avion de combat léger essayé en 1997, est construit à 72 exemplaires pour l'armée tchèque, qui n'en garde que 24 ; l'Irak en achète une partie. Boeing est partenaire de 1998 à 2004, le groupe Penta reprend la société lors de sa privatisation en 2006, puis la cède en 2021 au hongrois HSC Aerojet. L'Aero L-39NG Skyfox, qui a volé en 2018, est aujourd'hui produit en série.",
+    "en": "Aero was founded on 25 February 1919, a few months after Czechoslovakia became independent. In 1923 it moved into its own factory in Vysočany, Prague, where its output included military biplanes. Under German occupation it was made to mass-produce German aircraft.\n\nIn 1953 the company left Prague for Vodochody, whose name it bears today. There it built about 3,600 MiGs under Soviet licence. Above all, it made its name with jet trainers. The Aero L-29 Delfín, first flown in 1959, beat Polish and Soviet rivals in 1961 and equipped most Warsaw Pact countries; 3,665 were built, almost half of them in Kunovice. The Aero L-39 Albatros followed in 1968, and nearly 3,000 were produced.\n\nSales fell in the 1990s. The Aero L-159 ALCA, a light combat aircraft first flown in 1997, was built in 72 examples for the Czech forces, which kept only 24; Iraq bought some of the others. Boeing was a partner from 1998 to 2004. The Penta group took over the company when it was privatised in 2006 and sold it in 2021 to Hungary's HSC Aerojet. The Aero L-39NG Skyfox, which flew in 2018, is now in series production."
+  },
+  "sources": [
+    "https://www.aero.cz/en/company/history",
+    "https://defence-industry.eu/aero-vodochody-105-years-of-development-and-production-of-czech-training-aircraft/",
+    "https://en.wikipedia.org/wiki/Aero_Vodochody",
+    "https://www.pentainvestments.com/en/penta-has-sold-aero-vodochody/",
+    "https://www.vg.hu/nemzetkozi-gazdasag/2026/06/repulogepgyarto-aero-vodochody-cseh-hadiipar-magyar",
+    "https://en.wikipedia.org/wiki/Aero_L-29_Delf%C3%ADn",
+    "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
+    "https://en.wikipedia.org/wiki/Aero_L-159_Alca"
+  ],
+  "note": "Actionnariat : HSC Aerojet possède 100 % d'Aero (presse hongroise de juin 2026, d'après le rapport annuel 2024). Wikipédia EN attribue 75 % à 4iG, peut-être par confusion avec sa participation dans N7 Defence ; non repris. MiG sous licence : 3 608 (15, 19 et 21) selon defence-industry.eu ; Aero compte 3 405 MiG-15 et 103 MiG-19. L-159 : premier vol le 2 ou le 4 août 1997. Date d'adoption du nom « Aero Vodochody » non trouvée. Pays de liste.txt : Tchécoslovaquie ; place donne le pays actuel."
+}

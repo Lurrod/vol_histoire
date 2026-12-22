@@ -55,11 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'L3Harris OA-1K Skyraider II'), (SELECT id FROM tech WHERE name = 'Système de caméra intégré')),
 ((SELECT id FROM airplanes WHERE name = 'L3Harris OA-1K Skyraider II'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'L3Harris OA-1K Skyraider II'), (SELECT id FROM armement WHERE name = 'AGM-114 Hellfire')),
-((SELECT id FROM airplanes WHERE name = 'L3Harris OA-1K Skyraider II'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'L3Harris OA-1K Skyraider II'), (SELECT id FROM missions WHERE name = 'Reconnaissance armée')),

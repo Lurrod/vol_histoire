@@ -56,12 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-21 Raider'), (SELECT id FROM tech WHERE name = 'Fusion de capteurs')),
 ((SELECT id FROM airplanes WHERE name = 'B-21 Raider'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'B-21 Raider'), (SELECT id FROM armement WHERE name = 'B61')),
-((SELECT id FROM airplanes WHERE name = 'B-21 Raider'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'B-21 Raider'), (SELECT id FROM armement WHERE name = 'AGM-158 JASSM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'B-21 Raider'), (SELECT id FROM missions WHERE name = 'Frappe stratégique')),

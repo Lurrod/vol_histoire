@@ -1,0 +1,25 @@
+{
+  "code": "SUP",
+  "founded": 1913,
+  "ended": 1960,
+  "place": {
+    "fr": "Southampton, Royaume-Uni",
+    "en": "Southampton, United Kingdom"
+  },
+  "fate": {
+    "fr": "Marque de Vickers-Armstrongs, abandonnée quand celle-ci rejoint British Aircraft Corporation en 1960.",
+    "en": "A Vickers-Armstrongs brand, dropped when its parent joined the British Aircraft Corporation in 1960."
+  },
+  "history": {
+    "fr": "Noel Pemberton Billing lance en 1913 une fabrique d'hydravions à Woolston, un quartier de Southampton. Quand il cède ses parts en 1916, Hubert Scott-Paine et les autres dirigeants la rebaptisent Supermarine Aviation Works. Vickers la rachète en 1928 mais garde la marque. Sous la direction technique de R. J. Mitchell, elle gagne trois fois de suite la coupe Schneider, puis crée le Spitfire. Après les bombardements de 1940, les ingénieurs s'installent au manoir de Hursley, près de Winchester.\n\nAprès la guerre, Supermarine cherche sa place dans la chasse à réaction. Le Supermarine Attacker, essayé en juillet 1946, reprend l'aile d'un chasseur à hélice pour gagner du temps ; en août 1951, il devient le premier chasseur à réaction en service opérationnel dans l'aéronavale britannique, et le Pakistan l'achète aussi. Le Supermarine Swift bat le record du monde de vitesse en septembre 1953, mais des accidents le font retirer de la chasse au profit du Hunter. Seule sa version de reconnaissance trouve son emploi. Le Supermarine Scimitar, biréacteur embarqué qui vole en 1956, sert à l'attaque à basse altitude et peut emporter une bombe nucléaire. Les 76 avions de série sortent de l'usine de South Marston.\n\nC'est le dernier avion de la marque. En 1960, Vickers-Armstrongs apporte ses activités aéronautiques à British Aircraft Corporation et le nom Supermarine est abandonné.",
+    "en": "Noel Pemberton Billing started a seaplane works in 1913 at Woolston, a district of Southampton. When he sold his shares in 1916, Hubert Scott-Paine and the other directors renamed it Supermarine Aviation Works. Vickers bought it in 1928 but kept the brand. With R. J. Mitchell as its designer, it won the Schneider Trophy three times running and then created the Spitfire. After the bombing of 1940 the design team moved to Hursley House, near Winchester.\n\nAfter the war Supermarine sought a place among jet fighter builders. The Supermarine Attacker, first flown in July 1946, reused the wing of a propeller-driven fighter to save time; in August 1951 it became the first jet fighter in operational service with the Fleet Air Arm, and Pakistan bought it too. The Supermarine Swift broke the world speed record in September 1953, but accidents led to its replacement as a fighter by the Hunter. Only its reconnaissance version found a useful role. The Supermarine Scimitar, a twin-engined carrier jet that flew in 1956, was used for low-level strike and could carry a nuclear bomb. The 76 production aircraft came from the South Marston factory.\n\nIt was the last aircraft to bear the name. In 1960 Vickers-Armstrongs brought its aircraft business into the British Aircraft Corporation, and the Supermarine name was dropped."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Supermarine",
+    "https://www.gracesguide.co.uk/Supermarine_Aviation_Works",
+    "https://en.wikipedia.org/wiki/Supermarine_Attacker",
+    "https://en.wikipedia.org/wiki/Supermarine_Swift",
+    "https://en.wikipedia.org/wiki/Supermarine_Scimitar"
+  ],
+  "note": "Fondation : activité lancée en 1913, société Pemberton-Billing Ltd enregistrée le 27 juin 1914, nom Supermarine en 1916 ; 1913 retenu. Depuis 1928, Supermarine n'est plus une société indépendante mais une marque de Vickers. Retrait du Swift : 1961 ou 1967 selon les passages de Wikipédia, non cité."
+}

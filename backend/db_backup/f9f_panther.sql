@@ -54,12 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F9F Panther'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'F9F Panther'), (SELECT id FROM tech WHERE name = 'Système navalisé'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F9F Panther'), (SELECT id FROM armement WHERE name = 'Hispano-Suiza HS.404')),
-((SELECT id FROM airplanes WHERE name = 'F9F Panther'), (SELECT id FROM armement WHERE name = 'HVAR 127 mm')),
-((SELECT id FROM airplanes WHERE name = 'F9F Panther'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F9F Panther'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

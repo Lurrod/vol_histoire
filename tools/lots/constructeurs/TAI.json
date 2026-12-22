@@ -1,0 +1,25 @@
+{
+  "code": "TAI",
+  "founded": 1973,
+  "ended": null,
+  "place": {
+    "fr": "Ankara (Kahramankazan), Turquie",
+    "en": "Ankara (Kahramankazan), Turkey"
+  },
+  "fate": {
+    "fr": "Toujours en activité, détenue par la Fondation des forces armées turques et l'agence publique des industries de défense.",
+    "en": "Still in business, owned by the Turkish Armed Forces Foundation and the state Defence Industry Agency."
+  },
+  "history": {
+    "fr": "L'entreprise d'État TUSAŞ est créée le 28 juin 1973 pour réduire la dépendance de la Turquie envers ses fournisseurs d'armement étrangers. Elle prend corps en 1984, lorsque Ankara choisit le chasseur F-16 : une société commune turco-américaine, TAI, est fondée pour 25 ans afin de le construire sur place. La production commence en 1987. En 2012, TAI a livré 308 de ces avions conçus par General Dynamics, la plupart à l'armée turque, les autres à l'Égypte.\n\nEn 2005, avant le terme prévu, les actionnaires turcs rachètent les parts étrangères, et TAI fusionne avec TUSAŞ. L'entreprise, qui se présente désormais sous le nom de Turkish Aerospace, entreprend alors de concevoir ses propres appareils. Le drone de reconnaissance TAI Anka vole en 2010, suivi en 2013 par l'avion d'entraînement à turbopropulseur TAI Hürkuş, puis en 2019 par le TAI Aksungur, drone bimoteur dérivé de l'Anka.\n\nLa décennie 2020 marque le passage au réacteur. Le TAI Hürjet, avion d'entraînement et d'attaque légère, vole en avril 2023 et l'Espagne en commande 30 fin 2025. Le TAI Kaan, chasseur destiné à remplacer les F-16 turcs, effectue son premier vol le 21 février 2024 ; ses premiers exemplaires utilisent un moteur américain F110, en attendant un moteur national.",
+    "en": "The state company TUSAŞ was set up on 28 June 1973 to reduce Turkey's dependence on foreign arms suppliers. It took shape in 1984, when Ankara chose the F-16 fighter and a Turkish-American joint venture, TAI, was formed for 25 years to build it locally. Production began in 1987. By 2012 TAI had delivered 308 of these General Dynamics-designed aircraft, most of them to the Turkish air force and the rest to Egypt.\n\nIn 2005, ahead of schedule, the Turkish shareholders bought out the foreign partners and TAI merged with TUSAŞ. The company, which now trades as Turkish Aerospace, then set about designing aircraft of its own. The TAI Anka reconnaissance drone flew in 2010. It was followed in 2013 by the TAI Hürkuş turboprop trainer and in 2019 by the TAI Aksungur, a twin-engined drone derived from the Anka.\n\nThe 2020s brought the move to jets. The TAI Hürjet, a trainer and light attack aircraft, flew in April 2023, and Spain ordered 30 at the end of 2025. The TAI Kaan, a fighter intended to replace Turkey's F-16s, made its first flight on 21 February 2024. Early examples use an American F110 engine until a Turkish one is ready."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Turkish_Aerospace_Industries",
+    "https://tusas.com/en/corporate/about-us",
+    "https://flightglobal.com/picture-tai-completes-turkish-f-16-deliveries/108248.article",
+    "https://en.wikipedia.org/wiki/TAI_H%C3%BCrjet",
+    "https://en.wikipedia.org/wiki/TAI_TF_Kaan"
+  ],
+  "note": "Deux dates de création : 1973 (TUSAŞ, retenue par l'entreprise elle-même) et 1984 (société commune TAI). F-16 pour l'Égypte : 46 selon Wikipédia, 38 par soustraction des chiffres de FlightGlobal (308 au total, 270 pour la Turquie) ; seul le total est cité. Hürjet espagnol : 45 appareils approuvés en octobre 2025, 30 commandés en décembre 2025 selon Wikipédia."
+}

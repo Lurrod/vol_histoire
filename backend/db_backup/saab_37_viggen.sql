@@ -51,18 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM tech WHERE name = 'Système de navigation et d''attaque intégré')),
 ((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'ADEN 30 mm')),
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'Skyflash')),
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'M/71 120 kg')),
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'M/71 500 kg')),
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'Bofors 135 mm')),
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'Rb 04E')),
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'Rb 05A')),
-((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM armement WHERE name = 'Rb 15F'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Saab 37 Viggen'), (SELECT id FROM wars WHERE name = 'Guerre froide'));

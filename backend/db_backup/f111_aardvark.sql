@@ -51,14 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-111 Aardvark'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion' )),
 ((SELECT id FROM airplanes WHERE name = 'F-111 Aardvark'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-111 Aardvark'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'F-111 Aardvark'), (SELECT id FROM armement WHERE name = 'AGM-69 SRAM')),
-((SELECT id FROM airplanes WHERE name = 'F-111 Aardvark'), (SELECT id FROM armement WHERE name = 'Mk 84')),
-((SELECT id FROM airplanes WHERE name = 'F-111 Aardvark'), (SELECT id FROM armement WHERE name = 'GBU-10 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'F-111 Aardvark'), (SELECT id FROM armement WHERE name = 'CBU-87'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-111 Aardvark'), (SELECT id FROM wars WHERE name = 'Guerre du Vietnam')),

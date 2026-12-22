@@ -55,16 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM tech WHERE name = 'Aile en flèche légère')),
 ((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM tech WHERE name = 'Moteurs à turbofan'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM armement WHERE name = 'AGM-114 Hellfire')),
-((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM armement WHERE name = 'GBU-39 SDB')),
-((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM armement WHERE name = 'GBU-38 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM armement WHERE name = 'GBU-16 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM armement WHERE name = 'GBU-32 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MQ-20 Avenger'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

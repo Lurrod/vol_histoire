@@ -102,4 +102,29 @@ function applyRelated(html, aircraft, lang) {
       () => `<div class="related-grid" id="related-grid">${cards}</div>`);
 }
 
-module.exports = { applyDescription, descriptionBody, applyRelated, relatedCards };
+/**
+ * « Fiche suivante » : successeur dans la lignée, en bas de page. Même
+ * structure que frontend/js/details/next-sheet.js, qui y remet ensuite la
+ * <picture> AVIF / WebP. Sans successeur, la section reste masquée.
+ */
+function applyNextSheet(html, aircraft, lang) {
+  const id = Number(aircraft.successor_id);
+  const frName = aircraft.successor_name;
+  if (!id || !frName) return html;
+  const isEn = lang === 'en';
+  const s = strings(isEn ? 'en' : 'fr');
+  const name = (isEn && aircraft.successor_name_en) || frName;
+  const href = `/details/${slugify(frName)}-${id}${isEn ? '?lang=en' : ''}`;
+  const img = aircraft.successor_image || `/assets/logo/placeholder-airplane-${isEn ? 'en' : 'fr'}.svg`;
+  const body = `<a class="next-sheet-link" href="${escapeHtml(href)}" data-morph-id="${id}" data-morph-from="next">`
+    + `<div class="next-sheet-photo" data-morph="photo"><img src="${escapeHtml(img)}" alt="" loading="lazy" width="640" height="400"></div>`
+    + '<div class="next-sheet-text">'
+    + `<span class="next-sheet-label">${escapeHtml(s.next_sheet || (isEn ? 'Next aircraft' : 'Fiche suivante'))}</span>`
+    + `<span class="next-sheet-name">${escapeHtml(name)}</span>`
+    + `<span class="next-sheet-note">${escapeHtml(s.next_sheet_note || (isEn ? 'Its successor' : 'Son successeur'))} <i class="fas fa-arrow-right" aria-hidden="true"></i></span>`
+    + '</div></a>';
+  return html.replace(/(<section class="next-sheet" id="next-sheet"[^>]*?) hidden><\/section>/,
+    (_, open) => `${open}>${body}</section>`);
+}
+
+module.exports = { applyDescription, descriptionBody, applyRelated, relatedCards, applyNextSheet };

@@ -55,12 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tu-142'), (SELECT id FROM tech WHERE name = 'Réacteur Kuznetsov NK-12')),
 ((SELECT id FROM airplanes WHERE name = 'Tu-142'), (SELECT id FROM tech WHERE name = 'Système de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Tu-142'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Tu-142'), (SELECT id FROM armement WHERE name = 'APR-3')),
-((SELECT id FROM airplanes WHERE name = 'Tu-142'), (SELECT id FROM armement WHERE name = 'Kh-35'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tu-142'), (SELECT id FROM missions WHERE name = 'Reconnaissance stratégique')),

@@ -1,0 +1,25 @@
+{
+  "code": "HAL",
+  "founded": 1940,
+  "ended": null,
+  "place": {
+    "fr": "Bangalore, Inde",
+    "en": "Bengaluru, India"
+  },
+  "fate": {
+    "fr": "Toujours en activité, société cotée détenue à environ 71 % par l'État indien.",
+    "en": "Still active, a listed company about 71% owned by the Indian government."
+  },
+  "history": {
+    "fr": "Hindustan Aircraft Limited est fondée à Bangalore en décembre 1940 par l'industriel Walchand Hirachand, avec l'aide du royaume de Mysore. Le gouvernement en prend le contrôle en 1942, et l'usine sert surtout, jusqu'à la fin de la guerre, à réparer les avions alliés. Le nom actuel, Hindustan Aeronautics Limited, date du 1er octobre 1964, lorsque la société est réunie avec le dépôt de fabrication de Kanpur et le groupe chargé de produire le MiG-21 sous licence.\n\nSon premier avion de série de conception propre est un appareil d'entraînement, le HAL HT-2, qui vole en 1951. Vient ensuite le HAL HF-24 Marut, dessiné sous la direction de l'ingénieur allemand Kurt Tank et mis en vol en juin 1961 : c'est le premier avion de combat à réaction développé en Inde. Faute de moteurs assez puissants, il ne dépasse pas Mach 1, et 147 exemplaires seulement sont construits.\n\nL'essentiel de l'activité repose longtemps sur la production sous licence, du MiG-21 au Jaguar et au Su-30MKI, à côté d'avions d'entraînement maison comme le HAL HJT-16 Kiran. Le retour au chasseur national passe par le HAL Tejas Mk1, conçu par l'agence publique ADA et fabriqué par HAL, qui vole en 2001. Sa version améliorée, le HAL Tejas Mk1A, prend l'air en mars 2024.",
+    "en": "Hindustan Aircraft Limited was founded in Bangalore in December 1940 by the industrialist Walchand Hirachand, with help from the kingdom of Mysore. The government took it over in 1942, and until the end of the war the factory mostly repaired Allied aircraft. The present name, Hindustan Aeronautics Limited, dates from 1 October 1964, when the company was combined with the manufacturing depot at Kanpur and the group set up to build the MiG-21 under licence.\n\nThe first aircraft of its own design to reach production was a trainer, the HAL HT-2, which flew in 1951. Next came the HAL HF-24 Marut, designed under the German engineer Kurt Tank and first flown in June 1961. It was the first jet fighter developed in India, but for want of powerful enough engines it never exceeded Mach 1, and only 147 were built.\n\nFor decades most of the work was licensed production, from the MiG-21 to the Jaguar and the Su-30MKI, alongside home-grown trainers such as the HAL HJT-16 Kiran. The return to a national fighter came with the HAL Tejas Mk1, designed by the government agency ADA and built by HAL, which flew in 2001. An improved version, the HAL Tejas Mk1A, first flew in March 2024."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hindustan_Aeronautics_Limited",
+    "https://en.wikipedia.org/wiki/HAL_HF-24_Marut",
+    "https://en.wikipedia.org/wiki/HAL_HT-2",
+    "https://en.wikipedia.org/wiki/HAL_Tejas",
+    "https://www.omanobserver.om/ampArticle/53162"
+  ],
+  "note": "Fondation le 22 ou le 23 décembre 1940 selon les passages de Wikipédia : seul le mois est donné. Prise de contrôle publique en avril 1942 (Wikipédia) ou nationalisation en 1943 (Oman Observer). Immatriculation de la société actuelle le 16 août 1963, fusion effective le 1er octobre 1964. Marut : 17 ou 24 juin 1961 selon les passages, seul le mois est donné. Site de HAL inaccessible pendant la recherche."
+}

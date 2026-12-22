@@ -1,0 +1,26 @@
+{
+  "code": "CAC",
+  "founded": 1958,
+  "ended": null,
+  "place": {
+    "fr": "Chengdu, Chine",
+    "en": "Chengdu, China"
+  },
+  "fate": {
+    "fr": "Toujours en activité, filiale du groupe public AVIC, intégrée à une société cotée à Shenzhen.",
+    "en": "Still active, a subsidiary of the state group AVIC, held through a company listed in Shenzhen."
+  },
+  "history": {
+    "fr": "L'usine 132 est prévue par un accord de coopération signé avec l'Union soviétique en 1956. Le chantier s'ouvre à Chengdu en octobre 1958 et s'achève pour l'essentiel en 1964, année où vole le premier J-5 sorti de ses ateliers. Placée sous contrôle militaire de 1966 à 1972, pendant la Révolution culturelle, l'usine se consacre ensuite au Chengdu J-7. Ce dérivé du MiG-21 avait été lancé à Shenyang, mais c'est Chengdu qui en développe les versions suivantes et les exporte dans plus de dix pays.\n\nL'usine se présente à l'étranger sous le nom de Chengdu Aircraft Company à partir de 1979. Elle fabrique aussi des motos dans les années 1980, puis des éléments d'avions de ligne pour McDonnell Douglas, Boeing et Airbus. Le Chengdu J-10, qui vole en 1998, la fait passer de la copie à la conception d'un chasseur moderne. Le Chengdu FC-1/JF-17, mis en vol en 2003, est développé avec le Pakistan.\n\nEn 2011, le Chengdu J-20 fait son premier vol. Livré à l'armée de l'air chinoise à partir de 2017, il est le premier avion de combat furtif du pays. L'entreprise reste une filiale d'AVIC. Un rapprochement annoncé en 2023 l'a fait entrer dans une société cotée du groupe, rebaptisée AVIC Chengdu Aircraft en janvier 2025.",
+    "en": "Factory 132 was planned under a cooperation agreement signed with the Soviet Union in 1956. Construction began in Chengdu in October 1958 and was largely complete in 1964, the year the first J-5 built there took to the air. Placed under military control from 1966 to 1972, during the Cultural Revolution, the plant then concentrated on the Chengdu J-7. This MiG-21 derivative had been started at Shenyang, but it was Chengdu that developed the later versions and exported them to more than ten countries.\n\nThe plant presented itself abroad as Chengdu Aircraft Company from 1979. It also made motorcycles in the 1980s, then airliner components for McDonnell Douglas, Boeing and Airbus. The Chengdu J-10, which flew in 1998, took it from copying to designing a modern fighter. The Chengdu FC-1/JF-17, first flown in 2003, was developed with Pakistan.\n\nThe Chengdu J-20 made its first flight in 2011. Delivered to the Chinese air force from 2017, it is the country's first stealth combat aircraft. The company remains a subsidiary of AVIC. A deal announced in 2023 brought it into one of the group's listed companies, which was renamed AVIC Chengdu Aircraft in January 2025."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chengdu_Aircraft_Corporation",
+    "https://en.wikipedia.org/wiki/Chengdu_J-7",
+    "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+    "https://idsa.in/?p=92783",
+    "https://www.yicaiglobal.com/news/chinese-fighter-jet-pioneer-caig-prepares-for-backdoor-listing-via-zhonghang",
+    "https://stockanalysis.com/quote/she/302132/company/"
+  ],
+  "note": "J-7 : le catalogue le classe chez Chengdu avec un premier vol en 1966, or la production a commencé à l'usine de Shenyang ; le texte le dit. À vérifier au regard de la règle du premier vol. J-10 : premier vol en 1998 (Wikipédia), IDSA écrit « développé en 1997 ». La date exacte de clôture du rapprochement boursier n'est pas confirmée par une source ouverte ; seul le changement de nom de janvier 2025 l'est."
+}

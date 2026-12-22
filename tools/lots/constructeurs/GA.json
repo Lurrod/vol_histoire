@@ -1,0 +1,30 @@
+{
+  "code": "GA",
+  "founded": 1955,
+  "ended": null,
+  "place": {
+    "fr": "San Diego (Californie), États-Unis",
+    "en": "San Diego, California, United States"
+  },
+  "fate": {
+    "fr": "Toujours en activité, entreprise privée de la famille Blue ; ses drones sont produits par sa société sœur GA-ASI.",
+    "en": "Still in business and privately owned by the Blue family; its drones are built by its affiliate GA-ASI."
+  },
+  "history": {
+    "fr": "General Atomics naît en juillet 1955 à San Diego comme division de General Dynamics consacrée aux usages pacifiques de l'atome. Vendue à Gulf Oil en 1967, elle passe à Chevron en 1984, puis aux frères Neal et Linden Blue en 1986.\n\nEn 1990, elle rachète les actifs de Leading Systems, la société en faillite de l'ingénieur Abraham Karem, et embauche une partie de son équipe. Au début des années 1990, elle confie ses drones à une société spécialisée, General Atomics Aeronautical Systems (GA-ASI), établie à Poway, près de San Diego. Le MQ-1 Predator, dérivé du Gnat 750 de Karem, vole en juillet 1994 et surveille la Bosnie dès 1995. Équipé de missiles Hellfire, il effectue en octobre 2001, en Afghanistan, un tir considéré comme le premier emploi opérationnel réussi d'une arme guidée de précision depuis un drone.\n\nLe MQ-9 Reaper, plus grand, vole en 2001 et entre en opérations en 2007 ; plusieurs armées européennes l'achètent, dont celles du Royaume-Uni, de l'Italie et de la France. L'armée de Terre américaine reçoit de son côté le MQ-1C Gray Eagle. L'entreprise passe aussi au réacteur avec le MQ-20 Avenger, en 2009. En août 2025, elle fait voler le General Atomics YFQ-42A Dark Merlin, l'un des deux prototypes de drones de combat évalués par l'US Air Force pour accompagner ses chasseurs.",
+    "en": "General Atomics began in San Diego in July 1955 as a division of General Dynamics devoted to the peaceful uses of atomic energy. It was sold to Gulf Oil in 1967, passed to Chevron in 1984 and was bought by the brothers Neal and Linden Blue in 1986.\n\nIn 1990 it bought the assets of Leading Systems, the bankrupt company of the engineer Abraham Karem, and hired part of his team. In the early 1990s it placed its drones in a specialised company, General Atomics Aeronautical Systems (GA-ASI), based in Poway, near San Diego. The MQ-1 Predator, derived from Karem's Gnat 750, flew in July 1994 and was watching over Bosnia by 1995. Armed with Hellfire missiles, it made a strike in Afghanistan in October 2001 that is considered the first successful operational use of a precision-guided weapon from a drone.\n\nThe larger MQ-9 Reaper flew in 2001 and entered operations in 2007. Several European forces bought it, including those of the United Kingdom, Italy and France. The US Army, for its part, received the MQ-1C Gray Eagle. The company also moved to jet power with the MQ-20 Avenger in 2009. In August 2025 it flew the General Atomics YFQ-42A Dark Merlin, one of two combat drone prototypes that the US Air Force is evaluating to accompany its fighters."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/General_Atomics",
+    "https://www.ga.com/about/history",
+    "http://www.fundinguniverse.com/company-histories/general-atomics-history/",
+    "https://sandiegoairandspace.org/hall-of-fame/honoree/general-atomics-aeronautical-systems-inc",
+    "https://en.wikipedia.org/wiki/General_Atomics_Aeronautical_Systems",
+    "https://en.wikipedia.org/wiki/Abraham_Karem",
+    "https://airandspace.si.edu/collection-objects/x/nasm_A20040180000",
+    "https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator",
+    "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+    "https://www.flightglobal.com/military-uavs/general-atomics-yfq-42a-logs-first-flight-in-collaborative-combat-aircraft-effort/164287.article"
+  ],
+  "note": "founded = maison mère (1955). Création de GA-ASI : 1992 (FundingUniverse, The Defense Post) ou 1993 (San Diego Air & Space Museum, Wikipédia), devenue société sœur en 1994, d'où « au début des années 1990 ». Reaper : premier vol du prototype le 2 février 2001 (Wikipédia) ; le site de GA ne cite que le premier appareil de présérie, en janvier 2004. Surnom du YFQ-42A : la page Wikipédia de GA-ASI donne à la fois « Dark Merlin » et « Vengeance » ; nom de liste.txt conservé."
+}

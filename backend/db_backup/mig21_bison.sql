@@ -50,15 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle')),
 ((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM armement WHERE name = 'R-73')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM armement WHERE name = 'R-77')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM armement WHERE name = 'R-27R')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM armement WHERE name = 'FAB-250')),
-((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM armement WHERE name = 'FAB-500'));
-
 -- Insertion des missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-21 Bison'), (SELECT id FROM missions WHERE name = 'Interception')),

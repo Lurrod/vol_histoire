@@ -1,0 +1,24 @@
+{
+  "code": "CVR",
+  "founded": 1943,
+  "ended": 1996,
+  "place": {
+    "fr": "San Diego (Californie), États-Unis",
+    "en": "San Diego, California, United States"
+  },
+  "fate": {
+    "fr": "Division de General Dynamics à partir de 1954, vendue par morceaux puis dissoute en 1996.",
+    "en": "A division of General Dynamics from 1954, sold off in parts and then closed down in 1996."
+  },
+  "history": {
+    "fr": "Convair naît en 1943 de la fusion de deux constructeurs américains, Consolidated Aircraft, l'auteur du bombardier B-24, et Vultee Aircraft. Le nom contracte celui de Consolidated Vultee. Installée à San Diego, avec une grande usine à Fort Worth, au Texas, l'entreprise fait voler dès 1946 le B-36 Peacemaker, bombardier stratégique construit à 384 exemplaires. General Dynamics en prend le contrôle en 1953 et en fait officiellement une division en avril 1954.\n\nSa marque dans l'aviation militaire est l'aile delta, de forme triangulaire. Essayée sur le Convair XF-92 en 1948, elle passe sur l'intercepteur F-102 Delta Dagger, premier avion à aile delta en service dans l'armée de l'Air américaine, puis sur le F-106 Delta Dart. Le B-58 Hustler, qui vole en 1956, est le premier bombardier supersonique opérationnel de cette armée ; 116 exemplaires seulement sont produits. Convair explore aussi des voies sans suite, comme le F2Y Sea Dart, un chasseur à réaction posé sur l'eau.\n\nL'entreprise conçoit également le missile intercontinental Atlas, mais ses avions de ligne 880 et 990 lui coûtent 425 millions de dollars. En 1965, General Dynamics concentre la construction d'avions complets à Fort Worth. Convair continue avec les fusées, les missiles et les fuselages, jusqu'à la vente de ses activités en 1994 et sa dissolution en 1996.",
+    "en": "Convair was created in 1943 by the merger of two American manufacturers, Consolidated Aircraft, builder of the B-24 bomber, and Vultee Aircraft. The name is a contraction of Consolidated Vultee. Based in San Diego, with a large plant in Fort Worth, Texas, the company flew the B-36 Peacemaker in 1946, a strategic bomber of which 384 were built. General Dynamics took control in 1953 and formally made it a division in April 1954.\n\nIts mark on military aviation was the triangular delta wing. Tested on the Convair XF-92 in 1948, it was carried over to the F-102 Delta Dagger interceptor, the first delta-wing aircraft in U.S. Air Force service, and then to the F-106 Delta Dart. The B-58 Hustler, first flown in 1956, was that service's first operational supersonic bomber, though only 116 were produced. Convair also explored paths that led nowhere, such as the F2Y Sea Dart, a jet fighter that operated from water.\n\nThe company also designed the Atlas intercontinental missile, but its 880 and 990 airliners lost 425 million dollars. In 1965 General Dynamics decided to build all its complete aircraft at Fort Worth. Convair carried on with rockets, missiles and fuselages until its businesses were sold in 1994 and the division was closed in 1996."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Convair",
+    "https://centennialofflight.net/essay/Aerospace/convair/Aero36.htm",
+    "https://en.wikipedia.org/wiki/Convair_XF-92",
+    "http://www.fundinguniverse.com/company-histories/general-dynamics-corporation-history/"
+  ],
+  "note": "founded = 1943, année de la fusion ; l'ancêtre Consolidated remonte à 1923. Prise de contrôle par General Dynamics : achat d'actions en 1953, division officielle en avril 1954. Fin : l'unité de structures est vendue à McDonnell Douglas en 1994, les dernières entités sont dissoutes en 1996 (Wikipédia et Centennial of Flight d'accord sur 1996)."
+}

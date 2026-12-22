@@ -49,12 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Embraer EMB-326 Xavante'), (SELECT id FROM tech WHERE name = 'Réacteur Rolls-Royce Viper')),
 ((SELECT id FROM airplanes WHERE name = 'Embraer EMB-326 Xavante'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Embraer EMB-326 Xavante'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Embraer EMB-326 Xavante'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'Embraer EMB-326 Xavante'), (SELECT id FROM armement WHERE name = 'SNEB 68 mm'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

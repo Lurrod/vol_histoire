@@ -53,10 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'CASC CH-4 Rainbow'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'CASC CH-4 Rainbow'), (SELECT id FROM armement WHERE name = 'AR-1'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'CASC CH-4 Rainbow'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

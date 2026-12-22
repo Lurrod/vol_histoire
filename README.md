@@ -29,7 +29,7 @@
 
 ## Fonctionnalites
 
-**Visiteurs** — Hangar avec filtres (nation, generation, type, conflit, mission, tri), recherche full-text PostgreSQL avec saisie partielle (« mira » trouve les Mirage), page par conflit (`/conflits/<slug>`) listant les appareils engages, fiches detaillees enrichies (specs dimensionnelles, motorisation, production, appareils lies, chaine de filiation complete, liens externes Wikipedia / YouTube), éphéméride « Ce jour-là » et appareil du jour sur l'accueil, carte des nations de conception sur l'accueil et comme filtre du hangar, comparateur de trois appareils partageable par lien, frise chronologique interactive, statistiques globales, export PDF.
+**Visiteurs** — Hangar avec filtres (nation, generation, type, conflit, mission, tri), recherche full-text PostgreSQL avec saisie partielle (« mira » trouve les Mirage), page par conflit (`/conflits/<slug>`) listant les appareils engages, page par constructeur (`/constructeurs/<slug>`) avec son histoire et la frise de ses modeles, page par arme (`/armement/<slug>`) avec ses chiffres et les avions qui l'ont portee, fiches detaillees enrichies (specs dimensionnelles, motorisation, production, appareils lies, chaine de filiation complete, liens externes Wikipedia / YouTube), éphéméride « Ce jour-là » et appareil du jour sur l'accueil, carte des nations de conception sur l'accueil et comme filtre du hangar, comparateur de trois appareils partageable par lien, glossaire des termes techniques dans les recits, frise chronologique interactive, statistiques globales, export PDF.
 
 **Membres** — Favoris personnels, preferences cookies, parametres de compte (nom, email, mot de passe, suppression).
 
@@ -72,6 +72,9 @@ vol_histoire/
 │   │   ├── monitoring.js          Endpoint status protege
 │   │   ├── stats.js               Stats (cache 5 min + invalidation)
 │   │   ├── conflicts-ssr.js       SSR des pages conflit (langue du visiteur)
+│   │   ├── manufacturers-ssr.js   pages constructeurs, rendues par le serveur
+│   │   ├── weapons-ssr.js         pages armement, rendues par le serveur
+│   │   ├── share-image.js         image de partage des fiches (/partage/…)
 │   │   └── sitemap.js             Sitemap XML (cache Redis 24h)
 │   ├── repositories/              Requetes SQL par domaine (pool en parametre, lignes en retour)
 │   ├── utils/
@@ -133,7 +136,7 @@ vol_histoire/
 │   ├── locales/                   fr.json, en.json (parite 100%)
 │   ├── partials/                  header.html, footer.html (inclus par serveHtml au demarrage)
 │   ├── __tests__/                 Suites Jest + jsdom (couverture mesuree sur tout js/**)
-│   └── *.html                     15 pages
+│   └── *.html                     17 pages
 │
 ├── e2e/                           Tests Playwright
 │   ├── tests/

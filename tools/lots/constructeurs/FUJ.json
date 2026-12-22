@@ -1,0 +1,27 @@
+{
+  "code": "FUJ",
+  "founded": 1953,
+  "ended": 2017,
+  "place": {
+    "fr": "Tokyo, Japon",
+    "en": "Tokyo, Japan"
+  },
+  "fate": {
+    "fr": "Rebaptisée Subaru Corporation le 1er avril 2017 ; sa branche aéronautique reste en activité.",
+    "en": "Renamed Subaru Corporation on 1 April 2017; its aerospace division remains active."
+  },
+  "history": {
+    "fr": "Fuji Heavy Industries est l'héritière de Nakajima, l'un des grands avionneurs japonais de la Seconde Guerre mondiale, issu d'un laboratoire fondé en 1917 par Chikuhei Nakajima. Rebaptisée Fuji Sangyo en 1945 et privée d'aviation, l'entreprise est divisée en douze sociétés en 1950. Cinq d'entre elles créent Fuji Heavy Industries en juillet 1953. Le grand public la connaît surtout pour ses automobiles Subaru, lancées en 1958.\n\nElle revient à l'aviation en construisant sous licence 176 avions d'entraînement Beechcraft T-34 Mentor. Elle en tire un appareil de liaison à quatre places, le Fuji LM-1 Nikko, en 1955. Le Fuji T-1, qui vole en janvier 1958, est le premier avion à réaction conçu au Japon depuis la guerre. Il n'est construit qu'à 66 exemplaires, mais sert jusqu'en 2006.\n\nL'entreprise reste ensuite fidèle à l'avion d'école à hélice : le Fuji T-3, le Fuji T-5 de la marine et le Fuji T-7 descendent tous du Mentor. Elle construit aussi des hélicoptères sous licence et, depuis 1970, des appareils sans pilote, dont le Fuji TACOM. Elle fournit enfin des éléments de voilure à Boeing et aux avions Kawasaki P-1 et C-2. Le 1er avril 2017, elle prend le nom de sa marque la plus connue et devient Subaru Corporation.",
+    "en": "Fuji Heavy Industries was the heir to Nakajima, one of Japan's main aircraft makers of the Second World War, which grew out of a laboratory founded in 1917 by Chikuhei Nakajima. Renamed Fuji Sangyo in 1945 and barred from aviation, the company was split into twelve firms in 1950. Five of them set up Fuji Heavy Industries in July 1953. The general public knows it mainly for its Subaru cars, launched in 1958.\n\nIt returned to aviation by building 176 Beechcraft T-34 Mentor trainers under licence. From the Mentor it derived a four-seat liaison aircraft, the Fuji LM-1 Nikko, in 1955. The Fuji T-1, which flew in January 1958, was the first jet designed in Japan since the war. Only 66 were built, but it served until 2006.\n\nThe company then stayed with propeller-driven trainers: the Fuji T-3, the navy's Fuji T-5 and the Fuji T-7 all descend from the Mentor. It also built helicopters under licence and, from 1970, unmanned aircraft, including the Fuji TACOM. It supplies wing structures to Boeing and for the Kawasaki P-1 and C-2 as well. On 1 April 2017 it took the name of its best-known brand and became Subaru Corporation."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Subaru_Corporation",
+    "https://media.subaru.com/pressrelease/947/1/fuji-heavy-industries-ltd-change-company-name-subaru",
+    "https://subaru.co.jp/en/outline/about/aerospace",
+    "https://en.wikipedia.org/wiki/Fuji_T-1",
+    "https://en.wikipedia.org/wiki/Fuji_LM-1_Nikko",
+    "https://en.wikipedia.org/wiki/Fuji_T-5",
+    "https://en.wikipedia.org/wiki/Fuji_T-7"
+  ],
+  "note": "Fin fixée à 2017 par changement de nom : la société elle-même continue sous le nom de Subaru Corporation. T-7 : premier vol en 1998 dans le catalogue et dans la liste de Wikipédia sur Subaru, 2002 dans les catégories de la page T-7 ; date non citée."
+}

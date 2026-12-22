@@ -1,0 +1,27 @@
+{
+  "code": "GD",
+  "founded": 1952,
+  "ended": null,
+  "place": {
+    "fr": "Reston (Virginie), États-Unis",
+    "en": "Reston, Virginia, United States"
+  },
+  "fate": {
+    "fr": "Toujours en activité dans la défense et les jets d'affaires ; avions de combat vendus à Lockheed en 1993.",
+    "en": "Still active in defence and business jets; its combat aircraft business was sold to Lockheed in 1993."
+  },
+  "history": {
+    "fr": "General Dynamics vient de la construction navale. En février 1952, Electric Boat, fabricant de sous-marins depuis 1899, se réorganise en société mère et prend ce nom, plus conforme à ses activités élargies : elle possède déjà l'avionneur canadien Canadair. Le rachat de Convair, conclu en 1954, lui ouvre les contrats de l'aviation militaire américaine. Les appareils de cette division gardent le nom de Convair.\n\nEn 1965, le groupe concentre la construction d'avions complets à Fort Worth, au Texas. Deux programmes y dominent. Le F-111 Aardvark, qui vole en décembre 1964, est le premier avion de série à géométrie variable, c'est-à-dire dont la flèche des ailes se règle en vol ; 563 exemplaires sont construits, mais la marine abandonne sa version, le F-111B, en 1968. Le F-16 Fighting Falcon, qui vole en 1974, est retenu par l'armée de l'Air en janvier 1975, puis par la Belgique, le Danemark, les Pays-Bas et la Norvège. Ses commandes de vol électriques en font un chasseur de série novateur.\n\nLe 1er mars 1993, General Dynamics vend sa division de Fort Worth, et le F-16 avec elle, à Lockheed pour 1,5 milliard de dollars. Le groupe fabrique aujourd'hui des sous-marins, des navires, des chars Abrams et, depuis l'achat de Gulfstream en 1999, des avions d'affaires.",
+    "en": "General Dynamics came out of shipbuilding. In February 1952 Electric Boat, a submarine maker since 1899, reorganised itself as a parent company and took this name to reflect a wider business: it already owned the Canadian aircraft builder Canadair. The purchase of Convair, completed in 1954, opened the door to American military aircraft contracts. Aircraft from that division kept the Convair name.\n\nIn 1965 the group decided to build all its complete aircraft at Fort Worth, Texas. Two programmes dominated there. The F-111 Aardvark, first flown in December 1964, was the first production aircraft with variable-sweep wings, whose angle can be changed in flight; 563 were built, but the Navy dropped its version, the F-111B, in 1968. The F-16 Fighting Falcon, first flown in 1974, was chosen by the U.S. Air Force in January 1975, then by Belgium, Denmark, the Netherlands and Norway. Its electronic flight controls, known as fly-by-wire, were new on a production fighter.\n\nOn 1 March 1993 General Dynamics sold its Fort Worth division, and the F-16 with it, to Lockheed for 1.5 billion dollars. Today the group builds submarines, ships, Abrams tanks and, since buying Gulfstream in 1999, business jets."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/General_Dynamics",
+    "http://www.fundinguniverse.com/company-histories/general-dynamics-corporation-history/",
+    "https://www.gd.com/about-gd/our-history",
+    "https://www.airandspaceforces.com/this-day-in-airpower/march-01-1993",
+    "https://centennialofflight.net/essay/Aerospace/convair/Aero36.htm",
+    "https://en.wikipedia.org/wiki/General_Dynamics_F-111_Aardvark",
+    "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+  ],
+  "note": "founded = 1952, création sous ce nom ; l'ancêtre Electric Boat date de 1899. Rachat de Convair : 1953 (achat d'actions) ou 1954 (fusion officielle). Premier vol du YF-16 : le 2 février 1974, après un décollage involontaire le 20 janvier. place = siège actuel ; les avions étaient construits à Fort Worth (Texas)."
+}

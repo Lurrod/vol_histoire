@@ -50,6 +50,8 @@ const PAGE_OPTIONS = {
   login: { current: 'login', active: '/login' },
   settings: { current: 'settings', active: '/settings' },
   conflits: { active: '/conflits' },
+  constructeurs: { active: '/constructeurs' },
+  armement: { active: '/armement' },
 };
 
 /* Opt-in des transitions entre pages (frontend/css/shared-morph.css),

@@ -1,0 +1,29 @@
+{
+  "code": "DOR",
+  "founded": 1922,
+  "ended": 2002,
+  "place": {
+    "fr": "Friedrichshafen, Allemagne",
+    "en": "Friedrichshafen, Germany"
+  },
+  "fate": {
+    "fr": "Branche avions vendue à Fairchild en 1996, insolvable en 2002 ; les activités de défense sont allées à EADS.",
+    "en": "Aircraft business sold to Fairchild in 1996, insolvent in 2002; the defence activities went to EADS."
+  },
+  "history": {
+    "fr": "Claude Dornier travaille pour le comte Zeppelin, qui lui confie son propre service au bord du lac de Constance. De ce service, actif à partir de 1914, naît en 1922 la société Dornier Metallbauten, connue pour ses avions métalliques et ses hydravions. Dornier en devient l'unique propriétaire en 1932.\n\nAprès 1945, la construction d'avions est interdite en Allemagne et le bureau d'études travaille en Espagne. Il y met au point le Do 25, dont dérive le Dornier Do 27, petit avion à décollage court qui vole en 1955 et devient le premier avion construit en grande série en Allemagne après la guerre. Dornier assemble aussi les Fiat G.91 produits sous licence pour la Luftwaffe. Il étudie le décollage vertical avec le Dornier Do 31, avion de transport à réaction expérimental dont le programme s'arrête en 1970. L'entreprise s'associe ensuite à Dassault pour l'Alpha Jet, puis fait voler en 1981 le Dornier 228, également fabriqué en Inde par HAL.\n\nDaimler-Benz prend la majorité du capital en 1985 et intègre Dornier à sa filiale aérospatiale, la DASA, en 1989. L'essentiel de la branche avions est cédé en 1996 à l'américain Fairchild. Fairchild Dornier devient insolvable en 2002. Les activités militaires et spatiales, passées chez EADS, appartiennent aujourd'hui à Airbus Defence and Space.",
+    "en": "Claude Dornier worked for Count Zeppelin, who gave him his own department on Lake Constance. That department, active from 1914, gave rise in 1922 to the company Dornier Metallbauten, known for its metal aircraft and flying boats. Dornier became its sole owner in 1932.\n\nAfter 1945 aircraft production was banned in Germany and the design team worked in Spain. There it developed the Do 25, from which came the Dornier Do 27, a small short take-off aircraft that flew in 1955 and became the first aircraft mass-produced in Germany after the war. Dornier also assembled the Fiat G.91s built under licence for the Luftwaffe. It studied vertical take-off with the Dornier Do 31, an experimental jet transport whose programme ended in 1970. The company then joined Dassault on the Alpha Jet, and in 1981 flew the Dornier 228, also manufactured in India by HAL.\n\nDaimler-Benz took a majority stake in 1985 and placed Dornier in its aerospace subsidiary, DASA, in 1989. Most of the aircraft business was sold to the American firm Fairchild in 1996. Fairchild Dornier became insolvent in 2002. The military and space activities passed to EADS and now belong to Airbus Defence and Space."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dornier_Flugzeugwerke",
+    "https://de.wikipedia.org/wiki/Dornier-Werke",
+    "https://www.dorniermuseum.de/en/claude-dornier",
+    "https://en.wikipedia.org/wiki/DASA",
+    "https://en.wikipedia.org/wiki/Dornier_Do_27",
+    "https://en.wikipedia.org/wiki/Dornier_Do_31",
+    "https://en.wikipedia.org/wiki/Fiat_G.91",
+    "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+    "https://en.wikipedia.org/wiki/Dornier_228"
+  ],
+  "note": "Fondation : 1922 (Dornier Metallbauten, Wikipédia DE) ; Wikipédia EN donne 1914, début du service Dornier chez Zeppelin. Fin : 2002, insolvabilité de la branche avions (Fairchild Dornier) ; la société Dornier GmbH elle-même n'est intégrée à EADS qu'en 2004. Production du Do 27 incohérente selon les passages (571 ou 468), non citée. L'Alpha Jet Allemand est classé chez Airbus Defence and Space dans le catalogue."
+}

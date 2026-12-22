@@ -55,11 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'YF-22'), (SELECT id FROM tech WHERE name = 'Moteurs à poussée vectorielle')),
 ((SELECT id FROM airplanes WHERE name = 'YF-22'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'YF-22'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'YF-22'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'YF-22'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

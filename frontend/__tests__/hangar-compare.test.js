@@ -32,6 +32,9 @@ function boot(search = '', cardsHtml = card(1) + card(2)) {
   window.VH = { shared: {}, hangar: {} };
   require('../js/shared/motion');
   loadMotion(); // odomètre + confirmation sur place de la barre
+  require('../js/shared/aircraft-figures');
+  require('../js/shared/capability-profile');
+  require('../js/shared/compare-view');
   store = require('../js/shared/compare');
   require('../js/hangar/compare');
   state = { compareIds: [] };

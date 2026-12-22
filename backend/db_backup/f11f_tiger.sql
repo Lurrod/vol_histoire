@@ -55,12 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F11F Tiger'), (SELECT id FROM tech WHERE name = 'Système navalisé')),
 ((SELECT id FROM airplanes WHERE name = 'F11F Tiger'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F11F Tiger'), (SELECT id FROM armement WHERE name = 'Colt Mk 12')),
-((SELECT id FROM airplanes WHERE name = 'F11F Tiger'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F11F Tiger'), (SELECT id FROM armement WHERE name = 'FFAR Mighty Mouse'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F11F Tiger'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

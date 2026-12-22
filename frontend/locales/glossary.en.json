@@ -1,0 +1,521 @@
+[
+  {
+    "id": "afterburner",
+    "term": "Afterburner",
+    "match": [
+      "afterburners",
+      "afterburner",
+      "afterburning",
+      "reheat"
+    ],
+    "definition": "Extra fuel burned in the jet pipe, behind the turbine, for more thrust. Fuel consumption soars, so it is used for only a few minutes, at take-off or in combat."
+  },
+  {
+    "id": "supercruise",
+    "term": "Supercruise",
+    "match": [
+      "supercruises",
+      "supercruising",
+      "supercruise"
+    ],
+    "definition": "Sustained supersonic flight without afterburner. The aircraft goes fast and far without draining its tanks."
+  },
+  {
+    "id": "delta",
+    "term": "Delta wing",
+    "match": [
+      "delta wings",
+      "delta wing",
+      "delta-winged",
+      "delta-wing"
+    ],
+    "definition": "A triangular wing. Thin and stiff, it suits high speeds and holds a lot of fuel, but needs a nose-high attitude, and so more speed, to land."
+  },
+  {
+    "id": "swept",
+    "term": "Swept wing",
+    "match": [
+      "swept wings",
+      "swept wing",
+      "swept-wing"
+    ],
+    "definition": "A wing angled backwards. It delays the onset of shock waves, so the aircraft can approach the speed of sound with less drag."
+  },
+  {
+    "id": "variable",
+    "term": "Variable-geometry wing",
+    "match": [
+      "variable-geometry",
+      "variable geometry",
+      "variable-sweep",
+      "swing-wing"
+    ],
+    "definition": "A wing whose sweep changes in flight: spread to take off, land and loiter, folded back to dash."
+  },
+  {
+    "id": "canard",
+    "term": "Canard",
+    "match": [
+      "canard foreplanes",
+      "canards",
+      "canard"
+    ],
+    "definition": "A small lifting surface ahead of the main wing. It improves agility and shortens take-off and landing runs."
+  },
+  {
+    "id": "flyingwing",
+    "term": "Flying wing",
+    "match": [
+      "flying wings",
+      "flying-wing",
+      "flying wing"
+    ],
+    "definition": "An aircraft with no separate fuselage or tail: the wing alone carries crew, engines and load. Little drag and a small radar echo, but tricky stability."
+  },
+  {
+    "id": "arearule",
+    "term": "Area rule",
+    "match": [
+      "area ruling",
+      "area-ruled",
+      "area rule"
+    ],
+    "definition": "Near the speed of sound, drag depends on the aircraft’s total cross-section. The fuselage is therefore pinched where the wings join it, giving a “wasp waist”."
+  },
+  {
+    "id": "tail",
+    "term": "Tailplane",
+    "match": [
+      "tailplanes",
+      "tailplane"
+    ],
+    "definition": "The horizontal surface at the tail that keeps the aircraft stable and lets it pitch up or down."
+  },
+  {
+    "id": "slats",
+    "term": "Leading-edge slats",
+    "match": [
+      "leading-edge slats"
+    ],
+    "definition": "Movable panels along the front of the wing. Extended, they delay the stall and allow slower flight."
+  },
+  {
+    "id": "stall",
+    "term": "Stall",
+    "match": [
+      "stall"
+    ],
+    "definition": "A sudden loss of lift when the wing meets the air at too steep an angle. The aircraft sinks, whatever its power."
+  },
+  {
+    "id": "turbojet",
+    "term": "Turbojet",
+    "match": [
+      "turbojets",
+      "turbojet"
+    ],
+    "definition": "A jet engine in which all the air goes through the combustion chamber. Efficient at high speed, thirsty and loud at low speed."
+  },
+  {
+    "id": "turbofan",
+    "term": "Turbofan",
+    "match": [
+      "turbofans",
+      "turbofan"
+    ],
+    "definition": "A jet engine in which part of the air bypasses the hot core. It burns less fuel and is quieter than a plain turbojet."
+  },
+  {
+    "id": "turboprop",
+    "term": "Turboprop",
+    "match": [
+      "turboprops",
+      "turboprop"
+    ],
+    "definition": "A gas turbine driving a propeller. Frugal at moderate speed and happy on short runways, it is the usual choice for transports and patrol aircraft."
+  },
+  {
+    "id": "ramjet",
+    "term": "Ramjet",
+    "match": [
+      "ramjets",
+      "ramjet"
+    ],
+    "definition": "A jet engine with no rotating parts, which compresses air through forward speed alone. It gives no thrust at rest, so something else must get it moving."
+  },
+  {
+    "id": "rocket",
+    "term": "Rocket engine",
+    "match": [
+      "rocket engines",
+      "rocket engine"
+    ],
+    "definition": "An engine that carries its own oxidiser as well as its fuel. It pushes hard and works where air is thin, but only for a few minutes."
+  },
+  {
+    "id": "radial",
+    "term": "Radial engine",
+    "match": [
+      "radial engines",
+      "radial engine"
+    ],
+    "definition": "A piston engine whose cylinders radiate from the crankshaft. Air-cooled and sturdy, it takes damage well."
+  },
+  {
+    "id": "nozzle",
+    "term": "Nozzle",
+    "match": [
+      "nozzles",
+      "nozzle"
+    ],
+    "definition": "The outlet of a jet engine, where the gases speed up and produce thrust. Its width can often be adjusted."
+  },
+  {
+    "id": "nacelle",
+    "term": "Nacelle",
+    "match": [
+      "nacelles",
+      "nacelle"
+    ],
+    "definition": "A streamlined housing, on or under the wing, that holds an engine or equipment."
+  },
+  {
+    "id": "vectoring",
+    "term": "Thrust vectoring",
+    "match": [
+      "thrust-vectoring",
+      "thrust vectoring"
+    ],
+    "definition": "Steering the engine exhaust in flight. It helps the aircraft manoeuvre at very low speed or, turned downwards, take off vertically."
+  },
+  {
+    "id": "vtol",
+    "term": "Vertical take-off (VTOL)",
+    "match": [
+      "vertical take-off",
+      "vertical takeoff",
+      "vtol"
+    ],
+    "definition": "Taking off with no ground run, on thrust directed downwards. The aircraft needs no runway but carries less, over a shorter distance."
+  },
+  {
+    "id": "flybywire",
+    "term": "Fly-by-wire",
+    "match": [
+      "fly-by-wire"
+    ],
+    "definition": "The stick no longer pulls cables: it sends a signal to computers, which move the control surfaces and keep the aircraft within its limits."
+  },
+  {
+    "id": "hotas",
+    "term": "HOTAS",
+    "match": [
+      "hotas"
+    ],
+    "definition": "“Hands On Throttle And Stick”: combat controls are grouped on the throttle and the stick, so the pilot never has to let go."
+  },
+  {
+    "id": "hmd",
+    "term": "Helmet-mounted display",
+    "match": [
+      "helmet-mounted display",
+      "helmet-mounted sight"
+    ],
+    "definition": "A device that shows firing information in the pilot’s line of sight and lets them designate a target by looking at it."
+  },
+  {
+    "id": "avionics",
+    "term": "Avionics",
+    "match": [
+      "avionics"
+    ],
+    "definition": "All the electronics on board: navigation, communications, radar, displays, fire control."
+  },
+  {
+    "id": "ejection",
+    "term": "Ejection seat",
+    "match": [
+      "ejection seats",
+      "ejection seat"
+    ],
+    "definition": "A seat fired out of the aircraft by a charge or a rocket, then slowed by a parachute, to escape at high speed."
+  },
+  {
+    "id": "stealth",
+    "term": "Stealth",
+    "match": [
+      "stealthy",
+      "stealth"
+    ],
+    "definition": "Shapes and materials that send little energy back to an enemy radar. The aircraft is not invisible: it is detected later, and from closer in."
+  },
+  {
+    "id": "rcs",
+    "term": "Radar signature",
+    "match": [
+      "radar cross-section",
+      "radar cross section",
+      "radar signature"
+    ],
+    "definition": "How big an aircraft looks to a radar. It depends far more on shape and materials than on actual size."
+  },
+  {
+    "id": "aesa",
+    "term": "Active-array radar (AESA)",
+    "match": [
+      "active electronically scanned array",
+      "active electronically scanned",
+      "aesa"
+    ],
+    "definition": "A radar whose fixed antenna groups hundreds of small transmitters. The beam moves with no mechanical motion and tracks several targets at once."
+  },
+  {
+    "id": "radome",
+    "term": "Radome",
+    "match": [
+      "radomes",
+      "radome"
+    ],
+    "definition": "A cover transparent to radio waves that protects a radar antenna, often the nose of the aircraft."
+  },
+  {
+    "id": "rotodome",
+    "term": "AWACS",
+    "match": [
+      "awacs",
+      "rotodome"
+    ],
+    "definition": "An aircraft carrying a large radar, often in a rotating disc, that watches the sky for hundreds of kilometres and directs fighters."
+  },
+  {
+    "id": "infrared",
+    "term": "Infrared",
+    "match": [
+      "infrared"
+    ],
+    "definition": "Radiation given off by anything warm. It makes night vision possible and guides missiles towards engine heat."
+  },
+  {
+    "id": "ew",
+    "term": "Electronic warfare",
+    "match": [
+      "electronic warfare"
+    ],
+    "definition": "Listening to, jamming and deceiving enemy radars and communications, while protecting one’s own."
+  },
+  {
+    "id": "jamming",
+    "term": "Jamming",
+    "match": [
+      "jamming",
+      "jammers",
+      "jammer"
+    ],
+    "definition": "Sending out interfering signals to blind a radar or cut a radio link."
+  },
+  {
+    "id": "decoys",
+    "term": "Decoys",
+    "match": [
+      "decoys",
+      "decoy",
+      "chaff"
+    ],
+    "definition": "Objects released or launched to fool radars and missiles: hot flares, metal strips, sometimes a small drone."
+  },
+  {
+    "id": "datalink",
+    "term": "Data link",
+    "match": [
+      "data links",
+      "data link",
+      "datalink"
+    ],
+    "definition": "Automatic exchange of information between aircraft, ships and the ground. Each one sees what the others detect."
+  },
+  {
+    "id": "fusion",
+    "term": "Sensor fusion",
+    "match": [
+      "sensor fusion"
+    ],
+    "definition": "A computer merges radar, infrared and electronic listening into a single picture, instead of one screen per sensor."
+  },
+  {
+    "id": "inertial",
+    "term": "Inertial navigation",
+    "match": [
+      "inertial navigation"
+    ],
+    "definition": "Working out position from accelerations measured on board, with no outside signal to receive or to jam."
+  },
+  {
+    "id": "terrain",
+    "term": "Terrain following",
+    "match": [
+      "terrain-following",
+      "terrain following"
+    ],
+    "definition": "Automatic flight at very low level, hugging the ground by radar, to slip under enemy detection."
+  },
+  {
+    "id": "mad",
+    "term": "Magnetic anomaly detector",
+    "match": [
+      "magnetic anomaly detector",
+      "magnetic anomaly detection"
+    ],
+    "definition": "A sensor, often in a tail boom, that picks up the disturbance a submarine causes in the Earth’s magnetic field."
+  },
+  {
+    "id": "refuel",
+    "term": "In-flight refuelling",
+    "match": [
+      "in-flight refuelling",
+      "in-flight refueling",
+      "aerial refuelling",
+      "aerial refueling",
+      "refuelling probe",
+      "refueling probe"
+    ],
+    "definition": "Passing fuel from one aircraft to another, through a hose and probe or a rigid boom. Endurance is then limited only by the crew."
+  },
+  {
+    "id": "hardpoint",
+    "term": "Hardpoint",
+    "match": [
+      "hardpoints",
+      "hardpoint"
+    ],
+    "definition": "A mounting under the wing or fuselage that takes a bomb, a missile, a fuel tank or equipment."
+  },
+  {
+    "id": "droptank",
+    "term": "Drop tank",
+    "match": [
+      "drop tanks",
+      "drop tank",
+      "external tanks"
+    ],
+    "definition": "A fuel tank hung under the aircraft to extend its range, and released once empty or when combat begins."
+  },
+  {
+    "id": "bay",
+    "term": "Weapons bay",
+    "match": [
+      "weapons bays",
+      "weapons bay",
+      "bomb bay"
+    ],
+    "definition": "A closed compartment in the fuselage for bombs and missiles. It avoids the drag and the radar echo of weapons hung under the wing."
+  },
+  {
+    "id": "pod",
+    "term": "Pod",
+    "match": [
+      "pods",
+      "pod"
+    ],
+    "definition": "A streamlined container hung under the aircraft with equipment inside: a camera, a laser designator, a jammer, a gun."
+  },
+  {
+    "id": "cruise",
+    "term": "Cruise missile",
+    "match": [
+      "cruise missiles",
+      "cruise missile"
+    ],
+    "definition": "A jet-powered missile that flies like an aeroplane, long and low, to a target set in advance."
+  },
+  {
+    "id": "cas",
+    "term": "Close air support",
+    "match": [
+      "close air support"
+    ],
+    "definition": "Attacking ground targets very close to friendly troops, in contact with them."
+  },
+  {
+    "id": "hook",
+    "term": "Arrester hook",
+    "match": [
+      "arrestor hook",
+      "arrester hook",
+      "arresting hook",
+      "tailhook"
+    ],
+    "definition": "A hook lowered under the tail to catch one of the cables stretched across a carrier’s deck."
+  },
+  {
+    "id": "catapult",
+    "term": "Catapult",
+    "match": [
+      "catapults",
+      "catapult"
+    ],
+    "definition": "A steam or electromagnetic rail that launches an aircraft from a carrier’s deck in a few seconds."
+  },
+  {
+    "id": "soundbarrier",
+    "term": "Sound barrier",
+    "match": [
+      "sound barrier"
+    ],
+    "definition": "The sharp rise in drag near the speed of sound. It was thought impassable until the Bell X-1 flew in 1947."
+  },
+  {
+    "id": "mach",
+    "term": "Mach",
+    "match": [
+      "mach"
+    ],
+    "definition": "The ratio of the aircraft’s speed to that of sound. Mach 1 is about 1,225 km/h at sea level and 1,060 km/h at altitude, where the air is colder."
+  },
+  {
+    "id": "transonic",
+    "term": "Transonic",
+    "match": [
+      "transonic"
+    ],
+    "definition": "Around the speed of sound, from about Mach 0.8 to 1.2: part of the air flowing along the aircraft is already supersonic, part is not."
+  },
+  {
+    "id": "gload",
+    "term": "Load factor",
+    "match": [
+      "load factors",
+      "load factor",
+      "g-forces"
+    ],
+    "definition": "Apparent weight in a manoeuvre, counted in “g”. At 9 g, an 80 kg pilot weighs 720 kg."
+  },
+  {
+    "id": "radius",
+    "term": "Combat radius",
+    "match": [
+      "combat radius"
+    ],
+    "definition": "How far the aircraft can go, do its job and come back. It is well under half the maximum range, because of the load and the fighting."
+  },
+  {
+    "id": "composite",
+    "term": "Composite materials",
+    "match": [
+      "composite materials",
+      "composites",
+      "composite"
+    ],
+    "definition": "Carbon, glass or Kevlar fibres set in resin: lighter than aluminium for the same strength."
+  },
+  {
+    "id": "demonstrator",
+    "term": "Demonstrator",
+    "match": [
+      "technology demonstrators",
+      "technology demonstrator",
+      "demonstrators",
+      "demonstrator"
+    ],
+    "definition": "An aircraft built to prove that a technique works, with no plan to put it into production as it stands."
+  }
+]

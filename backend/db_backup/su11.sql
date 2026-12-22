@@ -55,10 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Su-11'), (SELECT id FROM tech WHERE name = 'Radar multi-mode')),
 ((SELECT id FROM airplanes WHERE name = 'Su-11'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Su-11'), (SELECT id FROM armement WHERE name = 'R-3S'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Su-11'), (SELECT id FROM missions WHERE name = 'Interception')),

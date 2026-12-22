@@ -54,11 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Pilatus PC-9'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'Pilatus PC-9'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Pilatus PC-9'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'Pilatus PC-9'), (SELECT id FROM armement WHERE name = 'Hydra 70'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Pilatus PC-9'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

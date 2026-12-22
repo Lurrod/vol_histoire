@@ -51,17 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle')),
 ((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM armement WHERE name = 'ADEN 30 mm')),
-((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM armement WHERE name = 'ASRAAM')),
-((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM armement WHERE name = 'Sea Eagle')),
-((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg')),
-((SELECT id FROM airplanes WHERE name = 'Jaguar IS'), (SELECT id FROM armement WHERE name = 'Bombe lisse 1000 kg'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

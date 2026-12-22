@@ -50,14 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Chengdu J-10'), (SELECT id FROM tech WHERE name = 'Réacteur AL-31FN')),
 ((SELECT id FROM airplanes WHERE name = 'Chengdu J-10'), (SELECT id FROM tech WHERE name = 'Radar KLJ-7'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Chengdu J-10'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu J-10'), (SELECT id FROM armement WHERE name = 'PL-8')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu J-10'), (SELECT id FROM armement WHERE name = 'PL-12')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu J-10'), (SELECT id FROM armement WHERE name = 'Kh-31P')),
-((SELECT id FROM airplanes WHERE name = 'Chengdu J-10'), (SELECT id FROM armement WHERE name = 'FAB-500'));
-
 -- Insertion des guerres
 -- Le J-10 n'a pas été engagé dans des conflits majeurs à ce jour, donc pas d'entrée dans airplane_wars
 

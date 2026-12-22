@@ -1,0 +1,1118 @@
+[
+ {
+  "name": "8U69",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire tactique soviétique à chute libre",
+   "en": "Soviet free-fall tactical nuclear bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source fiable (un forum rattache 8U69 à la RDS-4 ; emport sur Su-7 non confirmé)."
+ },
+ {
+  "name": "AGM-129 ACM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Dynamics",
+  "service_year": 1990,
+  "mass_kg": 1680,
+  "range_km": 3700,
+  "caliber_mm": 705,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière nucléaire furtif lancé par avion",
+   "en": "Stealthy air-launched nuclear cruise missile"
+  },
+  "history": {
+   "fr": "L'AGM-129 est un missile de croisière subsonique à charge nucléaire conçu par General Dynamics dans les années 1980, quand l'US Air Force jugea que l'AGM-86B pénétrerait mal les défenses soviétiques modernisées.\n\nSes formes, son entrée d'air encastrée et ses gaz d'échappement refroidis réduisent sa signature radar et infrarouge. Il se guide par navigation inertielle recalée sur le relief. La fin de la guerre froide ramena la production de plus de 1 400 missiles envisagés à environ 460. Coûteux à entretenir, il fut retiré et détruit jusqu'en 2012.",
+   "en": "The AGM-129 is a subsonic nuclear cruise missile designed by General Dynamics in the 1980s, after the US Air Force concluded that the AGM-86B would struggle against modernised Soviet defences.\n\nIts shaping, flush air intake and cooled exhaust reduce its radar and infrared signature. It navigates by inertial guidance corrected against the terrain. The end of the Cold War cut planned production from more than 1,400 missiles to about 460. Costly to maintain, it was withdrawn and destroyed by 2012."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-129_ACM"
+  ],
+  "note": "461 AGM-129A produits (variantes) contre 460 dans le texte."
+ },
+ {
+  "name": "AGM-69 SRAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Boeing",
+  "service_year": 1972,
+  "mass_kg": 1012,
+  "range_km": 200,
+  "caliber_mm": 445,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile nucléaire air-sol à courte portée pour bombardiers stratégiques",
+   "en": "Short-range nuclear air-to-surface missile for strategic bombers"
+  },
+  "history": {
+   "fr": "L'AGM-69 SRAM était un missile nucléaire destiné à ouvrir la route des bombardiers américains en neutralisant les défenses antiaériennes soviétiques, devenues menaçantes avec le missile SA-2. Beaucoup plus petit que l'AGM-28 Hound Dog qu'il remplaçait, il pouvait être emporté en nombre avec d'autres armes. Il volait à environ Mach 3, sur une trajectoire semi-balistique ou en suivi de terrain.\n\nBoeing en a construit environ 1 500. Entré en service en 1972, il fut écarté temporairement en 1990 pour des raisons de sûreté, des fissures ayant été trouvées dans des moteurs, puis retiré en 1993.",
+   "en": "The AGM-69 SRAM was a nuclear missile meant to clear the way for American bombers by neutralising Soviet air defences, which had become a serious threat with the SA-2 missile. Far smaller than the AGM-28 Hound Dog it replaced, it could be carried in numbers alongside other weapons. It flew at about Mach 3, on a semi-ballistic or terrain-following path.\n\nBoeing built about 1,500. It entered service in 1972, was temporarily withdrawn in 1990 over safety concerns, with cracks found in rocket motors, and was retired in 1993."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AGM-69_SRAM"
+  ],
+  "note": "Portée : 110 milles nautiques, soit environ 200 km (l'ancienne description disait 170 km)."
+ },
+ {
+  "name": "AN-11",
+  "name_en": null,
+  "country": "FRA",
+  "maker": null,
+  "service_year": 1964,
+  "mass_kg": 1500,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe nucléaire française, à chute libre",
+   "en": "France's first nuclear bomb, a free-fall weapon"
+  },
+  "history": {
+   "fr": "L'AN-11 est la première arme nucléaire de la France. Bombe à fission au plutonium, larguée en chute libre, elle arma la force de dissuasion à ses débuts. Le Mirage IV en emportait une seule, logée dans un évidement sous les réacteurs, et devait à l'origine attaquer à haute altitude et à vitesse supersonique.\n\nElle entra en service en 1964, année où le premier escadron de Mirage IV fut déclaré opérationnel. À partir de 1967, elle fut remplacée par l'AN-22, plus évoluée.",
+   "en": "The AN-11 was France's first nuclear weapon. A plutonium fission bomb dropped in free fall, it armed the country's deterrent force in its early days. The Mirage IV carried a single one in a recess under the engines, and was originally meant to attack at high altitude and supersonic speed.\n\nIt entered service in 1964, the year the first Mirage IV squadron was declared operational. From 1967 it was replaced by the more advanced AN-22."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AN-11_bomb",
+   "https://en.wikipedia.org/wiki/Dassault_Mirage_IV",
+   "https://fr.wikipedia.org/wiki/AN-11"
+  ],
+  "note": "Puissance : 60 ou 70 kt selon les sources."
+ },
+ {
+  "name": "AN-22",
+  "name_en": null,
+  "country": "FRA",
+  "maker": null,
+  "service_year": 1967,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire française à chute libre pour le Mirage IV",
+   "en": "French free-fall nuclear bomb for the Mirage IV"
+  },
+  "history": {
+   "fr": "L'AN-22 est une bombe nucléaire française à chute libre de la force de dissuasion. À partir de 1967, elle remplaça l'AN-11, première arme des bombardiers Mirage IV, par un modèle plus évolué.\n\nLe Mirage IV en emportait une seule, logée en partie dans un évidement sous le fuselage, entre les réacteurs. Sa puissance est généralement donnée entre 60 et 70 kilotonnes selon les sources. Elle est restée en service jusqu'en 1988.",
+   "en": "The AN-22 is a French free-fall nuclear bomb of the national deterrent force. From 1967 it replaced the AN-11, the first weapon of the Mirage IV bombers, with a more advanced design.\n\nThe Mirage IV carried a single one, partly recessed beneath the fuselage, under the engines. Its yield is usually given as between 60 and 70 kilotons, depending on the source. It remained in service until 1988."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AN-22_bomb",
+   "https://en.wikipedia.org/wiki/Dassault_Mirage_IV"
+  ],
+  "note": "L'article fourni (Antonov An-22) était faux. Puissance 60-70 kt selon les sources."
+ },
+ {
+  "name": "AN-52",
+  "name_en": null,
+  "country": "FRA",
+  "maker": null,
+  "service_year": 1972,
+  "mass_kg": 455,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire tactique française à chute libre",
+   "en": "French tactical free-fall nuclear bomb"
+  },
+  "history": {
+   "fr": "L'AN-52 est une bombe nucléaire tactique française, emportée sous l'avion par des Mirage IIIE et des Jaguar de l'armée de l'air et par des Super Étendard de l'aéronautique navale. Elle pesait environ 455 kg pour 4,2 mètres de long.\n\nDeux puissances existaient, l'une de 6 à 8 kilotonnes, l'autre de 25 kilotonnes. Le premier essai par largage aérien a eu lieu en août 1972, et l'arme a été stockée à partir d'octobre de la même année. On estime sa production entre 80 et 100 exemplaires. Elle a été retirée au début des années 1990, remplacée par le missile ASMP.",
+   "en": "The AN-52 was a French tactical nuclear bomb, carried externally by Mirage IIIE and Jaguar aircraft of the Air Force and by Super Étendards of naval aviation. It weighed about 455 kg and was 4.2 metres long.\n\nIt existed in two yields, one of 6 to 8 kilotons and the other of 25 kilotons. The first air-drop test took place in August 1972, and the weapon entered the stockpile from October that year. Between 80 and 100 are estimated to have been built. It was withdrawn in the early 1990s, replaced by the ASMP missile."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AN-52_bomb",
+   "https://mail.nuclearweaponarchive.org/France/FranceArsenalDev.html"
+  ],
+  "note": "Retrait : septembre 1991 (Nuclear Weapon Archive) ou 1992 (Wikipédia)."
+ },
+ {
+  "name": "ASMP",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Aérospatiale",
+  "service_year": 1986,
+  "mass_kg": 860,
+  "range_km": 300,
+  "caliber_mm": 380,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile de croisière nucléaire français lancé d'avion",
+   "en": "French air-launched nuclear cruise missile"
+  },
+  "history": {
+   "fr": "Le missile air-sol moyenne portée, conçu par Aérospatiale, entre en service en mai 1986. Il remplace les bombes nucléaires à chute libre AN-22 et AN-52 et permet à l'avion de tirer à distance de l'objectif. Un statoréacteur le propulse jusqu'à environ Mach 3.\n\nDans la doctrine française, il relève de la dissuasion dite préstratégique : un ultime avertissement avant l'emploi des armes stratégiques embarquées sur sous-marins. Sa portée exacte est classifiée ; le chiffre d'environ 300 km est une estimation. L'ASMP-A lui a succédé à partir de 2009.",
+   "en": "The Air-Sol Moyenne Portée (medium-range air-to-surface) missile, designed by Aérospatiale, entered service in May 1986. It replaced the AN-22 and AN-52 free-fall nuclear bombs and let the aircraft launch well away from its target. A ramjet drives it to around Mach 3.\n\nIn French doctrine it belongs to the so-called pre-strategic deterrent: a final warning before the use of the strategic weapons carried by submarines. Its exact range is classified, and the figure of about 300 km is an estimate. The ASMP-A succeeded it from 2009."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Air-sol_moyenne_port%C3%A9e"
+  ],
+  "note": "La source donne le missile nucléaire comme « cruise missile » ; portée estimée."
+ },
+ {
+  "name": "ASMP-A",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "MBDA France",
+  "service_year": 2009,
+  "mass_kg": 860,
+  "range_km": 500,
+  "caliber_mm": 380,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version améliorée de l'ASMP, missile de croisière nucléaire",
+   "en": "Improved ASMP nuclear cruise missile"
+  },
+  "history": {
+   "fr": "Lancé en 1997, le programme ASMP amélioré donne au missile français une portée d'environ 500 km, une vitesse pouvant atteindre Mach 3 et une nouvelle tête thermonucléaire. Il entre en service en octobre 2009 sur Mirage 2000N, puis en juillet 2010 sur Rafale. L'armée de l'air et de l'espace en a reçu 54.\n\nUne version rénovée, l'ASMPA-R, a été lancée en 2016 et tirée pour la première fois en essai en décembre 2021. Son successeur prévu est l'ASN4G, un missile hypersonique.",
+   "en": "Launched in 1997, the improved ASMP programme gave the French missile a range extended to about 500 km, a speed of up to Mach 3 and a new thermonuclear warhead. It entered service in October 2009 on the Mirage 2000N and in July 2010 on the Rafale. The French Air and Space Force received 54.\n\nA renovated version, the ASMPA-R, was launched in 2016 and first test-fired in December 2021. Its planned successor is the ASN4G, a hypersonic missile."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Air-sol_moyenne_port%C3%A9e"
+  ],
+  "note": "Date d'entrée en service de l'ASMPA-R selon la source : novembre 2025 dans l'aéronavale."
+ },
+ {
+  "name": "B27",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1958,
+  "mass_kg": 1430,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe thermonucléaire de l'US Navy, aussi appelée Mk 27",
+   "en": "US Navy thermonuclear bomb, also known as the Mk 27"
+  },
+  "history": {
+   "fr": "La B27, ou Mark 27, est une bombe thermonucléaire américaine mise en service par l'US Navy en 1958 pour ses bombardiers embarqués. Une ogive étroitement apparentée, la W27, équipa le missile de croisière Regulus II.\n\nEnviron 700 exemplaires furent produits. Le Vigilante pouvait l'emporter. Sa soute tunnel, où la charge nucléaire, le plus souvent une B28, était liée à des réservoirs éjectés avec elle par l'arrière, se révéla peu fiable. Les sources situent son retrait en 1964 ou 1965.",
+   "en": "The B27, or Mark 27, is an American thermonuclear bomb fielded by the US Navy in 1958 for its carrier-based bombers. A closely related warhead, the W27, armed the Regulus II cruise missile.\n\nAbout 700 were built. The Vigilante could carry it. Its tunnel bay, in which the nuclear weapon, commonly a B28, was joined to fuel tanks and ejected rearwards with them, proved unreliable. Sources place its retirement in 1964 or 1965."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_27_nuclear_bomb",
+   "https://en.wikipedia.org/wiki/North_American_A-5_Vigilante"
+  ],
+  "note": "Puissance divergente (1 à 2 Mt), non citée. Masse 1425 à 1500 kg. Emport A-5 : certaines sources citent la B28."
+ },
+ {
+  "name": "B28",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Los Alamos National Laboratory",
+  "service_year": 1958,
+  "mass_kg": 925,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe thermonucléaire américaine polyvalente à chute libre",
+   "en": "American multipurpose thermonuclear gravity bomb"
+  },
+  "history": {
+   "fr": "La B28, d'abord appelée Mk 28, est une bombe thermonucléaire conçue par le laboratoire de Los Alamos pour les chasseurs-bombardiers, les avions d'attaque et les bombardiers. Produite à partir de 1958, elle repose sur un principe modulaire : un même cœur reçoit différents nez et queues selon l'avion et la mission, en emport interne ou externe, avec ou sans parachute.\n\nSa puissance allait de 70 kilotonnes à 1,45 mégatonne selon les versions. Elle a aussi équipé des pays de l'OTAN, et les Britanniques en ont dérivé une ogive. Environ 4 500 exemplaires ont été construits ; les derniers ont été retirés en 1991.",
+   "en": "The B28, first called Mk 28, was a thermonuclear bomb designed by Los Alamos laboratory for fighter-bombers, attack aircraft and bombers. Produced from 1958, it followed a building-block principle: the same core took different noses and tails depending on the aircraft and mission, for internal or external carriage, with or without a parachute.\n\nIts yield ranged from 70 kilotons to 1.45 megatons depending on the version. It also equipped NATO allies, and the British derived a warhead from it. About 4,500 were built; the last were retired in 1991."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/B28_nuclear_bomb"
+  ],
+  "note": "Masse : version externe B28EX (environ 2 040 lb) ; de 900 à 1 070 kg selon les configurations."
+ },
+ {
+  "name": "B41",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1960,
+  "mass_kg": 4840,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe thermonucléaire américaine, la plus puissante des États-Unis",
+   "en": "American thermonuclear bomb, the most powerful the US built"
+  },
+  "history": {
+   "fr": "La B41, ou Mk 41, est une bombe thermonucléaire du Strategic Air Command. Étudiée par le laboratoire de radiation de l'université de Californie à partir du milieu des années 1950, elle atteignait 25 mégatonnes, la puissance la plus élevée jamais obtenue par une arme américaine.\n\nEnviron 500 exemplaires ont été produits entre 1960 et 1962. Larguée en chute libre ou freinée par parachute, elle a été remplacée par la B53, plus polyvalente, et retirée en 1976.",
+   "en": "The B41, or Mk 41, was a thermonuclear bomb of Strategic Air Command. Studied by the University of California Radiation Laboratory from the mid-1950s, it reached 25 megatons, the highest yield of any American weapon.\n\nAbout 500 were built between 1960 and 1962. Dropped in free fall or slowed by parachute, it gave way to the more versatile B53 and was gone by 1976."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/B41_nuclear_bomb"
+  ],
+  "note": "Année 1960 = début de production. La source évoque aussi un rendement réel de 23 Mt."
+ },
+ {
+  "name": "B43",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Los Alamos National Laboratory",
+  "service_year": 1961,
+  "mass_kg": 935,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe thermonucléaire américaine à puissance variable",
+   "en": "American variable-yield thermonuclear gravity bomb"
+  },
+  "history": {
+   "fr": "La B43 est une bombe thermonucléaire conçue à partir de 1956 par le laboratoire de Los Alamos et mise en service en avril 1961. Sa puissance, réglable selon la version, allait de 70 kilotonnes à 1 mégatonne. Assez compacte pour les chasseurs-bombardiers comme pour les bombardiers, elle pouvait être larguée très bas, certaines versions étant freinées par parachute. Environ 2 000 ont été produites jusqu'en 1965. Jamais employée au combat, elle a été impliquée dans plusieurs accidents, dont la perte en mer d'un A-4 et de sa bombe en 1965. Retirée en 1991.",
+   "en": "The B43 is a thermonuclear bomb designed from 1956 by Los Alamos laboratory and fielded in April 1961. Its yield, selectable depending on the version, ran from 70 kilotons to 1 megaton. Compact enough for fighter-bombers as well as bombers, it could be released very low, some versions being slowed by parachute. About 2,000 were produced until 1965. Never used in combat, it was involved in several accidents, including the loss at sea of an A-4 and its bomb in 1965. It was retired in 1991."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/B43_nuclear_bomb"
+  ],
+  "note": "Masse 935 à 960 kg."
+ },
+ {
+  "name": "B53",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Los Alamos",
+  "service_year": 1962,
+  "mass_kg": 4014,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe thermonucléaire américaine de forte puissance, contre les abris enterrés",
+   "en": "High-yield American thermonuclear bomb intended against buried shelters"
+  },
+  "history": {
+   "fr": "La B53 est une bombe thermonucléaire conçue par le laboratoire de Los Alamos à partir de 1955 et produite de 1962 à 1965, à environ 340 exemplaires. D'une puissance de 9 mégatonnes et pesant environ 4 tonnes, elle visait notamment les abris souterrains profonds des dirigeants soviétiques, par une explosion au sol après une descente sous parachutes.\n\nElle a armé des bombardiers du Strategic Air Command et servi de base à l'ogive du missile Titan II. Retirée puis en partie remise en service, elle a quitté l'arsenal en 1997 ; le dernier exemplaire a été démantelé en 2011.",
+   "en": "The B53 was a thermonuclear bomb developed by the Los Alamos laboratory from 1955 and produced from 1962 to 1965, with about 340 built. With a yield of 9 megatons and a weight of about 4 tonnes, it was notably intended to defeat deep underground Soviet leadership shelters, exploding on the ground after descending by parachute.\n\nIt armed Strategic Air Command bombers and formed the basis of the Titan II missile's warhead. Retired and then partly returned to service, it left the arsenal in 1997, and the last one was dismantled in 2011."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/B53_nuclear_bomb"
+  ],
+  "note": "La source donne 1986 pour un premier retrait, puis remise en service de 50 unités en 1988."
+ },
+ {
+  "name": "B57",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Los Alamos",
+  "service_year": 1963,
+  "mass_kg": 227,
+  "range_km": null,
+  "caliber_mm": 375,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire tactique américaine, aussi grenade anti-sous-marine",
+   "en": "American tactical nuclear bomb, also used as a depth charge"
+  },
+  "history": {
+   "fr": "La B57 est une arme nucléaire tactique étudiée à partir de 1960 au laboratoire de Los Alamos pour deux usages : bombe contre des objectifs terrestres et grenade anti-sous-marine. Sa forme profilée supporte l'emport à vitesse supersonique, et certaines versions reçoivent un parachute qui laisse à l'avion le temps de s'éloigner.\n\nProduite de 1963 à 1967, à 3 100 exemplaires, elle pouvait être emportée par la plupart des avions de combat et de patrouille américains. Des forces canadiennes et britanniques en ont aussi disposé. La dernière a été retirée en juin 1993.",
+   "en": "The B57 is a tactical nuclear weapon developed at Los Alamos from 1960 for two roles: a bomb against ground targets and an anti-submarine depth charge. Its streamlined casing withstood carriage at supersonic speed, and some versions had a parachute that gave the aircraft time to get clear.\n\nProduced from 1963 to 1967, with 3,100 built, it could be carried by most American combat and patrol aircraft. Canadian and British forces also had access to it. The last one was retired in June 1993."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/B57_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "B61",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Los Alamos National Laboratory",
+  "service_year": 1968,
+  "mass_kg": 325,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire à chute libre américaine à puissance réglable",
+   "en": "American variable-yield nuclear gravity bomb"
+  },
+  "history": {
+   "fr": "La B61 est la principale bombe nucléaire à gravité de l'arsenal américain depuis la fin de la guerre froide. Étudiée à partir de 1962 par le laboratoire de Los Alamos pour remplacer des bombes plus lourdes, elle est produite en série à partir de 1968. Sa puissance est réglable selon la version, de 0,3 à 340 kilotonnes, et sa forme profilée permet de l'emporter à des vitesses supersoniques.\n\nQuatorze variantes ont été définies, dont la B61-12, dotée d'un empennage guidé. Des exemplaires sont stationnés en Europe dans le cadre du partage nucléaire de l'OTAN. Elle n'a jamais été employée au combat.",
+   "en": "The B61 has been the main nuclear gravity bomb of the United States arsenal since the end of the Cold War. Designed from 1962 by Los Alamos laboratory to replace heavier weapons, it entered full production in 1968. Its yield can be set, depending on the version, from 0.3 to 340 kilotons, and its streamlined shape allows carriage at supersonic speed.\n\nFourteen variants have been defined, including the B61-12 with a guided tail kit. Some are stationed in Europe under NATO nuclear sharing. It has never been used in combat."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/B61_nuclear_bomb"
+  ],
+  "note": "Masse des premières versions (environ 325 kg ; B61-12 : 374 kg). Infobox : 340 ou 400 kt selon les sources."
+ },
+ {
+  "name": "B83",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Lawrence Livermore National Laboratory",
+  "service_year": 1983,
+  "mass_kg": 1118,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe thermonucléaire américaine à puissance réglable",
+   "en": "American variable-yield thermonuclear gravity bomb"
+  },
+  "history": {
+   "fr": "La B83 est une bombe thermonucléaire non guidée américaine, conçue à la fin des années 1970 par le laboratoire Lawrence Livermore et entrée en service en 1983. Sa puissance est réglable, de quelques kilotonnes jusqu'à 1,2 mégatonne. Un parachute peut la freiner pour permettre un largage à basse altitude, et des dispositifs de sécurité empêchent son emploi sans autorisation.\n\nElle a remplacé plusieurs armes plus anciennes, dont les B28 et B43. Depuis le retrait de la B53 en 2011, c'est la bombe la plus puissante de l'arsenal américain. Environ 650 exemplaires ont été produits, et son remplacement par la B61-13 est prévu.",
+   "en": "The B83 is an American unguided thermonuclear bomb, designed in the late 1970s by Lawrence Livermore National Laboratory and in service since 1983. Its yield can be adjusted from a few kilotons up to 1.2 megatons. A parachute can slow it for low-altitude delivery, and security devices prevent its use without authorisation.\n\nIt replaced several older weapons, including the B28 and B43. Since the B53 was retired in 2011, it has been the most powerful bomb in the American arsenal. About 650 were built, and it is due to be replaced by the B61-13."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/B83_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Blue Danube",
+  "name_en": null,
+  "country": "GBR",
+  "maker": null,
+  "service_year": 1953,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe atomique opérationnelle britannique",
+   "en": "First operational British atomic bomb"
+  },
+  "history": {
+   "fr": "Blue Danube est la première arme nucléaire britannique mise en service. Ses dimensions, fixées dès 1947, ont déterminé celles des soutes des bombardiers V. Sa puissance était de 10 à 12 kilotonnes, et son enveloppe profilée portait quatre ailettes qui se déployaient pour stabiliser la chute.\n\nLivrée aux stocks à partir de novembre 1953, elle n'a pu être emportée que l'année suivante. Le 11 octobre 1956, un Valiant a effectué en Australie le premier largage réel d'une bombe atomique par un avion britannique. Produite à 58 exemplaires, elle a été retirée en 1962 au profit de Red Beard.",
+   "en": "Blue Danube was the first British nuclear weapon to enter service. Its dimensions, set as early as 1947, dictated the size of the V bombers' bomb bays. It yielded 10 to 12 kilotons, and its streamlined casing had four fins that flipped out to steady its fall.\n\nDelivered to the stockpile from November 1953, it had no aircraft able to carry it until the following year. On 11 October 1956 a Valiant made the first live atomic drop by a British aircraft, in Australia. Fifty-eight were built, and it was retired in 1962 in favour of Red Beard."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blue_Danube_(nuclear_weapon)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Blue Steel",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Avro",
+  "service_year": 1963,
+  "mass_kg": 7711,
+  "range_km": 926,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile nucléaire britannique tiré à distance par les bombardiers V",
+   "en": "British stand-off nuclear missile carried by the V bombers"
+  },
+  "history": {
+   "fr": "Commandé à Avro en 1955, le Blue Steel devait permettre aux bombardiers V britanniques de lancer leur charge thermonucléaire sans entrer dans la portée des missiles sol-air soviétiques. Propulsé par un moteur-fusée Stentor et guidé par inertie, il atteignait environ Mach 3 et portait à près de 900 km. Sa puissance était de 1,1 mégatonne. À son entrée en service, en 1963, les progrès des défenses avaient déjà réduit son avantage. Il est resté la principale arme de dissuasion britannique jusqu'à l'arrivée des sous-marins Polaris, et a été retiré en 1970.",
+   "en": "Ordered from Avro in 1955, Blue Steel was meant to let Britain's V bombers launch a thermonuclear warhead without coming within range of Soviet surface-to-air missiles. Powered by a Stentor rocket engine and inertially guided, it reached about Mach 3 and had a range of some 900 km. Its yield was 1.1 megatons. By the time it entered service in 1963, better defences had already eroded its advantage. It remained Britain's main deterrent weapon until the Polaris submarines arrived, and was retired in 1970."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blue_Steel_(missile)"
+  ],
+  "note": "Diamètre minimal 1 220 mm, hors bornes du contrôle (1 200) : null."
+ },
+ {
+  "name": "Bombe nucléaire Mk 12",
+  "name_en": "Mk 12 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1954,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 559,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire américaine légère, de 12 à 14 kilotonnes",
+   "en": "American lightweight nuclear bomb, 12 to 14 kilotons"
+  },
+  "history": {
+   "fr": "La Mk 12 est une bombe nucléaire américaine allégée, construite à partir de 1954. Elle se distingue par sa taille : 56 cm de diamètre contre 76 pour la Mk 7 qui la précède, pour environ 500 à 540 kg et une puissance de 12 à 14 kilotonnes. Un avion embarqué léger comme le FJ-4 Fury pouvait ainsi l'emporter.\n\nPar sécurité, sa matière nucléaire restait hors de la sphère d'implosion ; un mécanisme motorisé, commandé par l'équipage, l'y insérait en vol. Elle a été retirée en 1962.",
+   "en": "The Mk 12 is a lightweight American nuclear bomb, built from 1954. It stands out for its size: 56 cm in diameter, against 76 for the earlier Mk 7, weighing roughly 500 to 540 kg with a yield of 12 to 14 kilotons. A light carrier aircraft such as the FJ-4 Fury could therefore carry it.\n\nFor safety, its nuclear material was kept outside the implosion sphere; a motor-driven mechanism, triggered by the crew, inserted it in flight. It was withdrawn in 1962."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_12_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bombe nucléaire Mk 14",
+  "name_en": "Mk 14 nuclear bomb",
+  "country": "USA",
+  "maker": "Los Alamos National Laboratory",
+  "service_year": 1954,
+  "mass_kg": 13132,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe à hydrogène américaine à combustible solide",
+   "en": "First deployed American hydrogen bomb using solid fuel"
+  },
+  "history": {
+   "fr": "La Mk 14 fut la première bombe à hydrogène à combustible solide mise en service. Arme stratégique expérimentale, elle répondait à l'urgence de disposer d'une bombe thermonucléaire larguable par avion au début de 1954. Cinq exemplaires seulement furent produits, car le matériau nécessaire était alors rare.\n\nUn engin fut essayé en avril 1954 pendant la série Castle, avec une puissance de 6,9 mégatonnes. L'arme, très lourde, descendait sous parachute. Ses composants furent récupérés pour fabriquer des bombes Mk 17 avant la fin de 1956.",
+   "en": "The Mk 14 was the first deployed hydrogen bomb to use solid fuel. An experimental strategic weapon, it met the urgent need for an air-droppable thermonuclear bomb in early 1954. Only five were produced, because the material required was scarce at the time.\n\nA device was tested in April 1954 during the Castle series, yielding 6.9 megatons. The very heavy weapon descended by parachute. Its components were recycled into Mk 17 bombs before the end of 1956."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_14_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bombe nucléaire Mk 15",
+  "name_en": "Mk 15 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1955,
+  "mass_kg": 3447,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe thermonucléaire américaine relativement légère",
+   "en": "First relatively lightweight American thermonuclear bomb"
+  },
+  "history": {
+   "fr": "La Mark 15 est une bombe thermonucléaire américaine des années 1950, la première de ce type à être relativement légère pour les États-Unis, avec environ 3,4 tonnes. Environ 1 200 exemplaires furent produits de 1955 à 1957, en trois versions, et l'arme resta en service jusqu'en 1965.\n\nSa conception fut reprise pour l'ogive W39 et la bombe B39. En février 1958, une Mk 15 transportée par un B-47 fut perdue au large de l'île Tybee, en Géorgie, lors d'un vol d'entraînement.",
+   "en": "The Mark 15 is an American thermonuclear bomb of the 1950s, the first of its kind built by the United States to be relatively light, at about 3.4 tonnes. About 1,200 were produced from 1955 to 1957, in three versions, and the weapon stayed in service until 1965.\n\nIts design was carried over to the W39 warhead and B39 bomb. In February 1958 a Mk 15 carried by a B-47 was lost off Tybee Island, Georgia, during a training flight."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_15_nuclear_bomb"
+  ],
+  "note": "La présence du cœur nucléaire sur la bombe perdue est contestée."
+ },
+ {
+  "name": "Bombe nucléaire Mk 17",
+  "name_en": "Mk 17 nuclear bomb",
+  "country": "USA",
+  "maker": "Los Alamos National Laboratory",
+  "service_year": 1954,
+  "mass_kg": 19050,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe à hydrogène américaine produite en série",
+   "en": "First American mass-produced hydrogen bomb"
+  },
+  "history": {
+   "fr": "La Mk 17 est, avec la Mk 24, la première bombe à hydrogène produite en série par les États-Unis. Proposée par le laboratoire de Los Alamos, elle découle d'un engin essayé en 1954 lors de l'opération Castle et entre en service la même année.\n\nAvec environ 19 tonnes et 15 mégatonnes, elle figure parmi les plus grosses armes nucléaires mises en service par les États-Unis, et seul le B-36 pouvait l'emporter. Un parachute laissait à l'avion le temps de s'éloigner. Environ 200 exemplaires ont été produits. En 1957, l'une d'elles tomba accidentellement près d'Albuquerque, sans réaction nucléaire. Le retrait s'acheva en août 1957.",
+   "en": "The Mk 17 was, with the Mk 24, the first hydrogen bomb mass-produced by the United States. Proposed by Los Alamos laboratory, it derived from a device tested in 1954 during Operation Castle and entered service that year.\n\nAt about 19 tonnes and 15 megatons, it was among the largest nuclear weapons the United States ever put into service, and only the B-36 could carry it. A parachute gave the aircraft time to get away. About 200 were built. In 1957 one fell accidentally near Albuquerque, with no nuclear reaction. Withdrawal was completed in August 1957."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_17_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bombe nucléaire Mk 18",
+  "name_en": "Mk 18 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1953,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe atomique américaine à fission de forte puissance",
+   "en": "High-yield American fission bomb"
+  },
+  "history": {
+   "fr": "La Mk 18, surnommée SOB pour Super Oralloy Bomb, est la bombe à fission la plus puissante produite par les États-Unis, avec 500 kilotonnes prévues. Le physicien Ted Taylor en dirigea la conception. Elle fut essayée avec succès à pleine puissance le 16 novembre 1952, à Eniwetok, dans le Pacifique.\n\nDéployée à partir de mars 1953 et construite à 90 exemplaires, elle posait de sérieux problèmes de sûreté et dut recevoir un dispositif contre le déclenchement accidentel. Les armes thermonucléaires la rendirent vite inutile : en 1956, toutes furent converties en versions moins puissantes de la Mk 6.",
+   "en": "The Mk 18, nicknamed SOB for Super Oralloy Bomb, was the most powerful fission bomb produced by the United States, with a design yield of 500 kilotons. The physicist Ted Taylor led its design. It was tested successfully at full yield on 16 November 1952 at Enewetak in the Pacific.\n\nDeployed from March 1953, with 90 built, it raised serious safety problems and had to be given a device against accidental detonation. Thermonuclear weapons soon made it obsolete: in 1956 all were converted into lower-yield versions of the Mk 6."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_18_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bombe nucléaire Mk 21",
+  "name_en": "Mk 21 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1955,
+  "mass_kg": 7983,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe thermonucléaire américaine des années 1950, larguée par bombardier lourd",
+   "en": "American thermonuclear bomb of the 1950s, carried by heavy bombers"
+  },
+  "history": {
+   "fr": "La Mk 21 est une bombe thermonucléaire à gravité issue du prototype essayé lors du tir Castle Bravo, en 1954. L'objectif était de réduire fortement la taille et le coût de la première génération d'armes de ce type : elle pesait moins de la moitié des Mk 17 et Mk 24 qu'elle remplaçait.\n\nUn grand parachute freinait sa chute, pour une puissance annoncée de 18 à 19 mégatonnes jamais vérifiée par un essai. Produits de décembre 1955 à juillet 1956 à 275 exemplaires, les engins furent convertis à partir de 1957 en bombes Mk 36.",
+   "en": "The Mk 21 was a thermonuclear gravity bomb derived from the prototype fired in the Castle Bravo test of 1954. The aim was to cut sharply the size and cost of the first generation of such weapons: it weighed less than half as much as the Mk 17 and Mk 24 it replaced.\n\nA large parachute slowed its fall, and its claimed yield of 18 to 19 megatons was never verified by a test. Some 275 were built from December 1955 to July 1956, and from 1957 they were converted into Mk 36 bombs."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_21_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bombe nucléaire Mk 24",
+  "name_en": "Mk 24 nuclear bomb",
+  "country": "USA",
+  "maker": "Los Alamos National Laboratory",
+  "service_year": 1954,
+  "mass_kg": 19050,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe à hydrogène américaine, jumelle de la Mk 17",
+   "en": "American hydrogen bomb, sister weapon of the Mk 17"
+  },
+  "history": {
+   "fr": "La Mk 24 est la jumelle de la Mk 17, avec laquelle elle forme la première série de bombes à hydrogène des États-Unis. Les deux modèles ne différaient que par la conception d'une partie de la charge. Essayée en 1954 lors de l'opération Castle, elle entre en service la même année.\n\nLongue de plus de sept mètres et pesant environ 19 tonnes, elle ne pouvait être emportée que par le B-36. On en produisit 105 exemplaires. L'arrivée d'armes plus petites et plus légères, ainsi que le retrait prévu du B-36, conduisirent à la retirer dès octobre 1956.",
+   "en": "The Mk 24 was the sister weapon of the Mk 17, and together they formed the first series of American hydrogen bombs. The two models differed only in the design of part of the charge. Tested in 1954 during Operation Castle, it entered service that year.\n\nMore than seven metres long and weighing about 19 tonnes, it could be carried only by the B-36. A total of 105 were built. The arrival of smaller, lighter weapons, together with the planned retirement of the B-36, led to its withdrawal as early as October 1956."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_17_nuclear_bomb"
+  ],
+  "note": "L'article dit que les deux bombes différaient par l'enrichissement du lithium du secondaire, puis qu'elles différaient par la conception du primaire."
+ },
+ {
+  "name": "Bombe nucléaire Mk 36",
+  "name_en": "Mk 36 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1956,
+  "mass_kg": 7938,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Lourde bombe thermonucléaire américaine des années 1950",
+   "en": "Heavy American thermonuclear bomb of the 1950s"
+  },
+  "history": {
+   "fr": "La Mk 36 est une bombe thermonucléaire lourde développée par les États-Unis dans les années 1950, perfectionnement de la Mk 21 issue de l'essai Castle Bravo de 1954. Produite à partir d'avril 1956, elle pesait près de 8 tonnes et sa puissance pouvait atteindre une dizaine de mégatonnes ou davantage selon la version. En comptant les Mk 21 converties, 920 exemplaires ont été fabriqués. Toutes les Mk 36 ont été retirées entre août 1961 et janvier 1962, remplacées par la B41, plus puissante.",
+   "en": "The Mk 36 was a heavy thermonuclear bomb developed by the United States in the 1950s, a refinement of the Mk 21 that derived from the 1954 Castle Bravo test. In production from April 1956, it weighed nearly 8 tonnes, and its yield could reach around ten megatons or more depending on the version. Counting converted Mk 21s, 920 were built. All Mk 36 bombs were retired between August 1961 and January 1962, replaced by the more powerful B41."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_36_nuclear_bomb"
+  ],
+  "note": "Puissance divergente : « environ 10 Mt » en introduction, 19 Mt maximum selon Hansen (6 Mt pour la version « propre »). Masse 17 500 ou 17 700 lb. Nom anglais adapté."
+ },
+ {
+  "name": "Bombe nucléaire Mk 39",
+  "name_en": "Mk 39 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1957,
+  "mass_kg": 3000,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe thermonucléaire américaine en service de 1957 à 1966",
+   "en": "American thermonuclear bomb in service from 1957 to 1966"
+  },
+  "history": {
+   "fr": "La Mk 39 est une bombe thermonucléaire américaine d'environ 3 tonnes et 3,8 mégatonnes, version améliorée de la Mk 15, première bombe thermonucléaire légère des États-Unis. Environ 700 exemplaires ont été produits entre 1957 et 1959, et une ogive dérivée a équipé des missiles.\n\nElle est surtout connue pour plusieurs accidents, dont celui de Goldsboro en 1961, lorsqu'un B-52 s'est disloqué en vol avec deux de ces bombes. Ces incidents ont conduit à renforcer les dispositifs de sécurité. Son retrait s'est achevé en 1966.",
+   "en": "The Mk 39 was an American thermonuclear bomb of about 3 tonnes and 3.8 megatons, an improved version of the Mk 15, the first lightweight American thermonuclear bomb. About 700 were produced between 1957 and 1959, and a derived warhead equipped missiles.\n\nIt is best known for several accidents, including the 1961 Goldsboro crash, when a B-52 broke up in flight with two of these bombs aboard. Such incidents led to stronger safety devices. Its retirement was completed in 1966."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_39_nuclear_bomb"
+  ],
+  "note": "Masse : 2 950 à 3 060 kg."
+ },
+ {
+  "name": "Bombe nucléaire Mk 4",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Los Alamos",
+  "service_year": 1949,
+  "mass_kg": 4900,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première arme nucléaire américaine produite en série",
+   "en": "First American nuclear weapon to be mass-produced"
+  },
+  "history": {
+   "fr": "La Mark 4 dérive de la Mark 3, la bombe « Fat Man » larguée sur Nagasaki. Celle-ci demandait un montage à la main par des techniciens très qualifiés ; la division Z de Los Alamos chercha à en faire une munition utilisable en pratique, plus facile à assembler et à surveiller en soute.\n\nElle entre en stock en mars 1949 et reste en service jusqu'en 1953. Environ 550 exemplaires sont produits, ce qui en fait la première arme nucléaire fabriquée en série. Son cœur fissile pouvait être conservé à part jusqu'au moment du largage, par mesure de sécurité. La Mark 6 lui succède.",
+   "en": "The Mark 4 was derived from the Mark 3, the \"Fat Man\" bomb dropped on Nagasaki. That weapon had to be assembled by hand by highly trained technicians; Los Alamos's Z Division set out to turn it into a practical piece of ordnance, easier to assemble and to monitor in the bomb bay.\n\nIt entered the stockpile in March 1949 and remained until 1953. About 550 were produced, making it the first mass-produced nuclear weapon. As a safety measure, its fissile core could be kept separate until shortly before release. The Mark 6 succeeded it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_4_nuclear_bomb"
+  ],
+  "note": "Masse convertie de 10 800 à 10 900 lb."
+ },
+ {
+  "name": "Bombe nucléaire Mk 5",
+  "name_en": "Mk 5 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1952,
+  "mass_kg": 1372,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire à fission américaine du début des années 1950",
+   "en": "American fission bomb of the early 1950s"
+  },
+  "history": {
+   "fr": "La Mk 5 est une bombe nucléaire à fission conçue aux États-Unis au début des années 1950, avec une tête apparentée, la W5. Elle fut la première arme nucléaire américaine de série nettement plus compacte que la bombe Fat Man de 1945, ce qui la rendait emportable par davantage d'avions. Plusieurs puissances ont existé, de 6 à 120 kilotonnes.\n\nRestée en service de 1952 à 1963, elle fut produite à 140 exemplaires, dont environ 72 mis à la disposition des bombardiers de la Royal Air Force sous contrôle américain. Elle a aussi servi d'amorce à Ivy Mike, premier essai thermonucléaire de l'histoire.",
+   "en": "The Mk 5 is a fission bomb designed in the United States in the early 1950s, with a related warhead, the W5. It was the first American production nuclear weapon significantly smaller than the 1945 Fat Man bomb, which let more aircraft carry it. Several yields existed, from 6 to 120 kilotons.\n\nIt served from 1952 to 1963, and 140 were built, about 72 of them made available to Royal Air Force bombers under American control. It was also used as the trigger of Ivy Mike, the first thermonuclear test in history."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_5_nuclear_bomb"
+  ],
+  "note": "Masse : 1 372 à 1 440 kg selon les versions."
+ },
+ {
+  "name": "Bombe nucléaire Mk 6",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1951,
+  "mass_kg": 3450,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe atomique américaine dérivée de la bombe de Nagasaki",
+   "en": "American atomic bomb derived from the Nagasaki bomb design"
+  },
+  "history": {
+   "fr": "La Mk 6 est une bombe atomique américaine à fission, évolution de la Mk 4, elle-même issue de la Mk 3 « Fat Man » larguée sur Nagasaki. Elle garde les dimensions de la Mk 4 mais pèse environ 25 % de moins. Plusieurs versions ont offert des puissances allant de 18 à 160 kilotonnes.\n\nProduite de 1951 à 1955 à environ 1 100 exemplaires, toutes versions confondues, elle appartient à la première génération d'armes nucléaires fabriquées en série au début de la guerre froide. Elle est restée en service jusqu'en 1962.",
+   "en": "The Mark 6 was an American fission bomb developed from the Mark 4, itself derived from the Mark 3 Fat Man dropped on Nagasaki. It kept the dimensions of the Mark 4 but was about 25% lighter. Its versions offered yields from 18 to 160 kilotons.\n\nAbout 1,100 of all models were produced between 1951 and 1955, making it part of the first generation of nuclear weapons built in quantity at the start of the Cold War. It remained in service until 1962."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb"
+  ],
+  "note": "Fin de service : 1962 dans le texte, 1955 dans l'infobox. Masse de 7 600 à 8 500 lb, valeur basse retenue."
+ },
+ {
+  "name": "Bombe nucléaire Mk 7",
+  "name_en": "Mk 7 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1952,
+  "mass_kg": 726,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe nucléaire tactique américaine",
+   "en": "First American tactical nuclear bomb"
+  },
+  "history": {
+   "fr": "La Mk 7, surnommée Thor, est la première bombe nucléaire tactique adoptée par les forces américaines, en service de 1952 à la fin des années 1960. Assez fine et légère pour passer sous un chasseur-bombardier, avec une dérive escamotable pour la garde au sol, elle étend l'arme atomique bien au-delà des grands bombardiers. Sa puissance pouvait être choisie entre 8 et 61 kilotonnes.\n\nElle est aussi la première larguée en bombardement à la ressource, manœuvre qui laisse à l'avion le temps de s'éloigner. La Royal Air Force l'a emportée sur ses Canberra en Allemagne, sous accord avec les États-Unis.",
+   "en": "The Mk 7, nicknamed Thor, was the first tactical nuclear bomb adopted by the US armed forces, serving from 1952 to the late 1960s. Slim and light enough to fit under a fighter-bomber, with a retractable fin for ground clearance, it spread the atomic weapon well beyond large bombers. Its yield could be chosen between 8 and 61 kilotons.\n\nIt was also the first weapon delivered by toss bombing, a manoeuvre that gives the aircraft time to get away. The Royal Air Force carried it on its Canberras in Germany under an agreement with the United States."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_7_nuclear_bomb"
+  ],
+  "note": "Masse 1 600 lb (726 kg) contre 1 680 lb (762 kg). Retrait 1967 ou 1968."
+ },
+ {
+  "name": "Bombe nucléaire Mk 8",
+  "name_en": "Mk 8 nuclear bomb",
+  "country": "USA",
+  "maker": "Los Alamos",
+  "service_year": 1952,
+  "mass_kg": 1465,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe atomique américaine pénétrante du début de la guerre froide",
+   "en": "American earth-penetrating atomic bomb of the early Cold War"
+  },
+  "history": {
+   "fr": "La Mark 8 est une bombe nucléaire américaine conçue à la fin des années 1940 et au début des années 1950. C'était l'une des premières bombes capables de s'enfoncer dans le sol avant d'exploser, pour atteindre des objectifs enterrés ou protégés par du béton.\n\nEn service de 1952 à 1957, elle ne fut produite qu'à 40 exemplaires, en deux versions : l'une à nez arrondi pour l'emport en soute, l'autre à nez profilé pour l'emport externe. La puissance annoncée était de 25 à 30 kilotonnes. Elle fut remplacée par la Mark 11, version améliorée.",
+   "en": "The Mark 8 was an American nuclear bomb designed in the late 1940s and early 1950s. It was one of the first bombs able to bury itself in the ground before exploding, to reach targets that were underground or protected by concrete.\n\nIn service from 1952 to 1957, only 40 were produced, in two versions: a blunt-nosed one for internal carriage and one with a streamlined nose for external carriage. Its stated yield was 25 to 30 kilotons. It was succeeded by the improved Mark 11."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_8_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bombe nucléaire Mk 90",
+  "name_en": "Mk 90 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 564,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Grenade sous-marine nucléaire américaine larguée par avion",
+   "en": "American air-dropped nuclear depth charge"
+  },
+  "history": {
+   "fr": "La Mk 90, surnommée Betty, était une grenade sous-marine nucléaire mise au point par les États-Unis en 1952 pour la lutte contre les sous-marins. Elle emportait une ogive d'environ 32 kilotonnes. Un essai sous-marin eut lieu en 1955, lors de l'opération Wigwam. Environ 225 exemplaires furent produits, tous retirés en 1960.\n\nEn septembre 1959, un hydravion P5M-2 Marlin contraint d'amerrir dans le Pacifique perdit une enveloppe de Mk 90, jamais retrouvée. Elle ne contenait pas d'ogive active et les dix membres d'équipage furent secourus.",
+   "en": "The Mk 90, nicknamed Betty, was a nuclear depth charge developed by the United States in 1952 for anti-submarine warfare. It carried a warhead of about 32 kilotons. An underwater test took place in 1955 during Operation Wigwam. About 225 were produced, all withdrawn by 1960.\n\nIn September 1959 a P5M-2 Marlin flying boat forced to ditch in the Pacific lost a Mk 90 casing, which was never recovered. It held no active warhead, and the ten crew members were rescued."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_90_nuclear_bomb"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bombe nucléaire Mk 91",
+  "name_en": "Mk 91 nuclear bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": 1956,
+  "mass_kg": 1590,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire perforante de l'US Navy",
+   "en": "US Navy earth-penetrating nuclear bomb"
+  },
+  "history": {
+   "fr": "La Mk 91 est le nom donné par l'US Navy à la bombe nucléaire Mark 11. Elle était conçue pour s'enfoncer dans le sol avant d'exploser, afin d'atteindre des objectifs enterrés ou protégés. Elle reposait sur le principe dit du canon.\n\nVersion améliorée de la Mark 8, qu'elle remplaça un pour un, elle fut produite à une quarantaine d'exemplaires et conservée en stock de 1956 à 1960.",
+   "en": "Mk 91 was the US Navy name for the Mark 11 nuclear bomb. It was designed to bury itself in the ground before exploding, in order to reach buried or hardened targets. It relied on the gun-type principle.\n\nAn improved version of the Mark 8, which it replaced one for one, it was built in about forty examples and stockpiled from 1956 to 1960."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_11_nuclear_bomb",
+   "https://designation-systems.net/usmilav/nuke.html"
+  ],
+  "note": "Masse 1460 à 1590 kg ; 1590 = liste de désignation de la Navy."
+ },
+ {
+  "name": "JL-1",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 8000,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile balistique chinois à capacité nucléaire lancé par bombardier",
+   "en": "Chinese nuclear-capable air-launched ballistic missile"
+  },
+  "history": {
+   "fr": "Le JL-1, pour Jinglei-1, est un missile balistique à capacité nucléaire lancé par avion, que la Chine a montré au défilé du 3 septembre 2025 à Pékin. Il est associé au bombardier H-6N, ravitaillable en vol, et constitue la composante aérienne de la nouvelle triade nucléaire chinoise. Les médias d'État lui attribueraient une portée d'environ 8 000 km, un chiffre non vérifié. Il ne faut pas le confondre avec l'ancien missile JL-1 lancé par sous-marin.",
+   "en": "The JL-1, short for Jinglei-1, is a nuclear-capable air-launched ballistic missile that China showed at its 3 September 2025 parade in Beijing. It is associated with the H-6N bomber, which can be refuelled in flight, and forms the air leg of China's new nuclear triad. State media reportedly credit it with a range of about 8,000 km, an unverified figure. It should not be confused with the retired JL-1 submarine-launched missile."
+  },
+  "sources": [
+   "https://www.twz.com/air/chinas-jl-1-air-launched-ballistic-missiles-official-debut-is-a-big-deal"
+  ],
+  "note": "L'article fourni (SLBM JL-1) traite d'une autre arme : remplacé par le missile aéroporté. 8 000 km non officiel. URL « article » du lot à corriger."
+ },
+ {
+  "name": "Kuangbiao-1",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Neuvième Institut",
+  "service_year": null,
+  "mass_kg": 1000,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe nucléaire tactique chinoise pour avion de combat",
+   "en": "China's first tactical nuclear bomb for a combat jet"
+  },
+  "history": {
+   "fr": "La Kuangbiao-1, « ouragan », est une bombe nucléaire tactique chinoise. Elle naît des tensions de la crise frontalière de 1969 avec l'Union soviétique, qui avait massé des milliers de chars face à la Chine, et vise à détruire des colonnes blindées.\n\nPlus compacte que les armes chinoises précédentes, elle pèse environ 1 000 kg et peut être emportée par le Q-5, avion supersonique, à demi encastrée sous le fuselage. Elle est essayée le 7 janvier 1972 à Lop Nor, après une première tentative manquée qui obligea le pilote à revenir avec la bombe et provoqua la mise à l'abri de la base.",
+   "en": "The Kuangbiao-1, meaning \"hurricane\", is a Chinese tactical nuclear bomb. It arose from the 1969 border crisis with the Soviet Union, which had massed thousands of tanks facing China, and was intended to destroy armoured columns.\n\nMore compact than earlier Chinese weapons, it weighs about 1,000 kg and could be carried by the supersonic Q-5, half recessed under the fuselage. It was tested on 7 January 1972 at Lop Nur, after a first attempt failed, forcing the pilot to land with the bomb while the base took shelter."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kuangbiao-1"
+  ],
+  "note": "Puissance 8 kt, ou 8 à 20 kt selon le même article."
+ },
+ {
+  "name": "Little Boy",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Laboratoire de Los Alamos",
+  "service_year": 1945,
+  "mass_kg": 4400,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe atomique américaine larguée sur Hiroshima en 1945",
+   "en": "American atomic bomb dropped on Hiroshima in 1945"
+  },
+  "history": {
+   "fr": "Little Boy est la bombe à uranium mise au point à Los Alamos dans le cadre du projet Manhattan. Le 6 août 1945, le B-29 Enola Gay la largue sur Hiroshima : c'est la première arme nucléaire employée à la guerre. Sa puissance, d'environ 15 kilotonnes, provoque une destruction et des pertes humaines massives dans la ville. Jugé presque certain de fonctionner, son principe n'avait pas été essayé auparavant, contrairement à celui de la bombe de Nagasaki. Après la guerre, au moins cinq autres exemplaires furent assemblés, avant le retrait du type en novembre 1950.",
+   "en": "Little Boy was the uranium bomb developed at Los Alamos under the Manhattan Project. On 6 August 1945 the B-29 Enola Gay dropped it on Hiroshima, making it the first nuclear weapon used in war. With a yield of about 15 kilotons, it caused massive destruction and loss of life in the city. Judged almost certain to work, its design had not been tested beforehand, unlike that of the Nagasaki bomb. After the war at least five more were assembled before the type was retired in November 1950."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Little_Boy"
+  ],
+  "note": "Puissance 13 à 16 kt. Le porteur catalogue (P-2 Neptune) n'est pas évoqué."
+ },
+ {
+  "name": "Mk 101 Lulu",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Los Alamos",
+  "service_year": 1958,
+  "mass_kg": 544,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Charge de profondeur nucléaire américaine larguée d'avion",
+   "en": "American air-dropped nuclear depth charge"
+  },
+  "history": {
+   "fr": "La Mk 101 Lulu est une charge de profondeur nucléaire larguée d'avion, mise au point dans les années 1950 par la marine américaine et la commission de l'énergie atomique pour la lutte contre les sous-marins. Sa puissance était d'environ 11 kilotonnes. Environ 2 000 exemplaires ont été produits de 1958 à 1962.\n\nEn service de 1958 à 1971, elle fut aussi stockée chez des alliés de l'OTAN, sous garde américaine, à l'usage de leurs avions de patrouille maritime, britanniques et néerlandais notamment. La bombe polyvalente B57 la remplaça à partir du milieu des années 1960. Aucune arme de ce type n'a servi au combat.",
+   "en": "The Mk 101 Lulu was an air-dropped nuclear depth charge developed in the 1950s by the US Navy and the Atomic Energy Commission for anti-submarine warfare. Its yield was about 11 kilotons. Around 2,000 were produced from 1958 to 1962.\n\nIn service from 1958 to 1971, it was also stockpiled with NATO allies, under American guard, for use by their maritime patrol aircraft, notably British and Dutch ones. The multipurpose B57 bomb began replacing it in the mid-1960s. No weapon of this kind was ever used in combat."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mk_101_Lulu"
+  ],
+  "note": ""
+ },
+ {
+  "name": "RDS-1",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe nucléaire soviétique, testée en 1949",
+   "en": "First Soviet nuclear bomb, tested in 1949"
+  },
+  "history": {
+   "fr": "La RDS-1 est la première arme nucléaire soviétique. Son essai à Semipalatinsk, le 29 août 1949, avec une puissance de 22 kilotonnes, mit fin au monopole américain et précipita la course à la bombe à hydrogène.\n\nConçue à partir de 1946, elle s'inspirait largement de la bombe américaine Fat Man, connue grâce à l'espionnage. Les Occidentaux l'appelèrent Joe-1. Le même nom désigne la bombe aérienne de série qui en fut tirée, dont 29 exemplaires étaient en stock en 1951.",
+   "en": "The RDS-1 was the first Soviet nuclear weapon. Its test at Semipalatinsk on 29 August 1949, with a yield of 22 kilotons, ended the American monopoly and spurred the race to the hydrogen bomb.\n\nDesigned from 1946, it drew heavily on the American Fat Man bomb, known through espionage. The West called it Joe-1. The same name covers the production air-dropped bomb derived from it, of which 29 were stockpiled by 1951."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/RDS-1"
+  ],
+  "note": ""
+ },
+ {
+  "name": "RDS-3",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1953,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe atomique soviétique, première arme nucléaire du pays produite en série",
+   "en": "Soviet atomic bomb, basis of the country's first mass-produced nuclear weapon"
+  },
+  "history": {
+   "fr": "La RDS-3, appelée Marya par les militaires, est la troisième bombe atomique mise au point par l'Union soviétique, après les RDS-1 et RDS-2. Le 18 octobre 1951, elle est larguée par un bombardier Tu-4 : c'est le premier essai soviétique d'un engin nucléaire lâché depuis un avion, que l'Occident désigne sous le nom de Joe-3.\n\nL'explosion, à environ 400 mètres d'altitude, atteint 41,2 kilotonnes. La version modernisée RDS-3T devient la première arme nucléaire soviétique produite en série et est affectée en 1953 à l'aviation à long rayon d'action.",
+   "en": "The RDS-3, called Marya by the military, was the third atomic bomb developed by the Soviet Union, after the RDS-1 and RDS-2. On 18 October 1951 it was dropped by a Tu-4 bomber: this was the first Soviet test of a nuclear device released from an aircraft, known in the West as Joe-3.\n\nThe explosion, at about 400 metres, reached 41.2 kilotons. The modernised RDS-3T became the first Soviet nuclear weapon produced in series and was assigned to Long Range Aviation in 1953."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/RDS-3"
+  ],
+  "note": ""
+ },
+ {
+  "name": "RDS-5",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe atomique soviétique essayée en 1953",
+   "en": "Soviet atomic bomb tested in 1953"
+  },
+  "history": {
+   "fr": "La RDS-5 est une bombe atomique soviétique, déclinée en deux versions. Elles ont été essayées lors d'une série de trois tirs, les 3, 8 et 10 septembre 1953, sur le polygone de Semipalatinsk.\n\nLes puissances obtenues sont restées modestes : le premier tir aurait dégagé 5,8 kilotonnes, au lieu des 9,2 attendues, et le deuxième 1,6 kilotonne. La source disponible ne dit rien de sa carrière opérationnelle.",
+   "en": "The RDS-5 was a Soviet atomic bomb made in two versions. They were tested in a series of three shots on 3, 8 and 10 September 1953 at the Semipalatinsk test site.\n\nThe yields were modest: the first shot is thought to have released 5.8 kilotons rather than the expected 9.2, and the second 1.6 kilotons. The available source says nothing about its operational career."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/RDS-5"
+  ],
+  "note": ""
+ },
+ {
+  "name": "RN-24",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire tactique soviétique",
+   "en": "Soviet tactical nuclear bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Sources trop maigres pour un texte ; puissance 5 ou 10 kt selon les sources."
+ },
+ {
+  "name": "RN-28",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire tactique soviétique à chute libre",
+   "en": "Soviet free-fall tactical nuclear bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Seulement citée comme emport du Yak-38."
+ },
+ {
+  "name": "RN-40",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire tactique soviétique à chute libre",
+   "en": "Soviet tactical nuclear gravity bomb"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Seules des sources de forums et de copies de Wikipédia (emport sur MiG-23, 30 kt) : trop fragiles pour un récit."
+ },
+ {
+  "name": "Red Beard",
+  "name_en": null,
+  "country": "GBR",
+  "maker": null,
+  "service_year": 1961,
+  "mass_kg": 794,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe nucléaire tactique britannique",
+   "en": "First British tactical nuclear bomb"
+  },
+  "history": {
+   "fr": "Red Beard fut la première arme nucléaire tactique britannique. Essayée en 1956 lors de l'opération Buffalo, elle a armé les Canberra et les bombardiers V de la RAF ainsi que les Buccaneer, Sea Vixen et Scimitar de la Royal Navy.\n\nDéclinée en deux versions d'environ 15 et 25 kilotonnes, elle pesait près de 800 kg et fut stockée notamment à Chypre et à Singapour. En service à partir du début des années 1960, elle a été remplacée au début de la décennie suivante par la WE.177, nettement plus légère.",
+   "en": "Red Beard was the first British tactical nuclear weapon. Tested in 1956 during Operation Buffalo, it armed the RAF's Canberras and V bombers as well as the Royal Navy's Buccaneers, Sea Vixens and Scimitars.\n\nProduced in two versions of about 15 and 25 kilotons, it weighed close to 800 kg and was stored notably in Cyprus and Singapore. In service from the early 1960s, it was replaced at the start of the following decade by the WE.177, a much lighter weapon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Red_Beard_(nuclear_weapon)",
+   "https://en.wikipedia.org/wiki/WE.177"
+  ],
+  "note": "Fichier local = film de Kurosawa ; source lue via résumé de recherche. Masse 750 à 900 kg et mise en service 1961 ou 1962 selon les sources."
+ },
+ {
+  "name": "SK-1",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1964,
+  "mass_kg": 1600,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Grenade nucléaire anti-sous-marine soviétique pour hydravion",
+   "en": "Soviet nuclear depth bomb for flying boats"
+  },
+  "history": {
+   "fr": "La SK-1, aussi désignée 5F48 et surnommée Skalp, est une bombe nucléaire anti-sous-marine soviétique, sans guidage et freinée par parachute. Larguée d'un avion, elle devait exploser sous l'eau, entre 200 et 400 mètres de profondeur.\n\nLe besoin est formulé en 1960 et des exemplaires passent les essais en usine en 1961. Adoptée en 1964, cette bombe d'environ 1 600 kg avait pour porteur une version particulière de l'hydravion Beriev Be-12, le Be-12SK, qui n'en emportait qu'une.",
+   "en": "The SK-1, also designated 5F48 and nicknamed Skalp, is a Soviet nuclear anti-submarine bomb, unguided and slowed by parachute. Dropped from an aircraft, it was meant to explode under water, at a depth of 200 to 400 metres.\n\nThe requirement was set in 1960 and sample bombs underwent factory tests in 1961. Adopted in 1964, the bomb of about 1,600 kg was carried by a special version of the Beriev Be-12 flying boat, the Be-12SK, which could take only one."
+  },
+  "sources": [
+   "https://en.topwar.ru/164908-jadernye-glubinnyj-bomby-holodnoj-vojny.html",
+   "https://ru.wikipedia.org/wiki/%D0%91%D0%B5-12",
+   "https://www.redstar.gr/en/russian-aerial-means/aircraft/beriev/be-12sk-chaika-anti-submarine-aircraft.html"
+  ],
+  "note": "Source secondaire unique, lue via résultats de recherche."
+ },
+ {
+  "name": "Violet Club",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Atomic Weapons Research Establishment",
+  "service_year": null,
+  "mass_kg": 4082,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première bombe britannique de forte puissance, solution d'attente",
+   "en": "First British high-yield bomb, an interim solution"
+  },
+  "history": {
+   "fr": "Violet Club est la première arme britannique de forte puissance mise en service, conçue en urgence en attendant une véritable bombe thermonucléaire. C'est une bombe à fission, logée dans une enveloppe dérivée de la Blue Danube. Elle n'a jamais été essayée sous sa forme complète, et sa puissance réelle a été revue à la baisse.\n\nJugée très peu satisfaisante pour la sécurité et lourde à entretenir, elle n'est produite qu'à cinq exemplaires, réservés aux Vulcan. Tous sont retirés en 1960 et leurs têtes transférées dans la Yellow Sun Mk.1.",
+   "en": "Violet Club was the first British high-yield weapon to enter service, rushed through while a true thermonuclear bomb was still awaited. It was a fission bomb in a casing derived from that of Blue Danube. It was never tested in its complete form, and estimates of its yield were later revised downwards.\n\nConsidered very unsatisfactory on safety grounds and burdensome to maintain, only five were produced, for the Vulcan. All were withdrawn by 1960 and their warheads transferred to the Yellow Sun Mk.1."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Violet_Club"
+  ],
+  "note": "Masse : 9 000 lb (désignation RAF). Année exacte d'entrée en service non donnée (vers 1958-1959)."
+ },
+ {
+  "name": "WE.177",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Atomic Weapons Research Establishment",
+  "service_year": 1966,
+  "mass_kg": 272,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Bombe nucléaire britannique à chute libre, en trois versions",
+   "en": "British nuclear gravity bomb built in three versions"
+  },
+  "history": {
+   "fr": "La WE.177 a été la principale bombe nucléaire aéroportée du Royaume-Uni de la fin des années 1960 aux années 1990. Conçue par le centre d'Aldermaston, elle a existé en trois versions : la A, petite, d'environ 0,5 ou 10 kilotonnes, utilisable aussi contre les sous-marins, et les B et C, plus lourdes, de 450 et environ 200 kilotonnes. Des parachutes permettaient un largage à très basse altitude.\n\nLa version B entra la première en service en 1966. La marine retira les siennes en 1992 et la Royal Air Force en 1998. Aucune n'a été employée au combat.",
+   "en": "The WE.177 was Britain's main air-dropped nuclear weapon from the late 1960s into the 1990s. Designed at Aldermaston, it existed in three versions: the small A model, of about 0.5 or 10 kilotons, which could also be used against submarines, and the heavier B and C models, of 450 and about 200 kilotons. Parachutes allowed release at very low level.\n\nThe B version entered service first, in 1966. The Royal Navy retired its weapons in 1992 and the Royal Air Force in 1998. None was used in combat."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/WE.177"
+  ],
+  "note": "Masse : 272 kg (A), 457 kg (B, C). Puissance C : 200 kt (infobox), 190 kt (texte) ; ancienne description « 10-400 kt »."
+ },
+ {
+  "name": "Yellow Sun",
+  "name_en": null,
+  "country": "GBR",
+  "maker": null,
+  "service_year": 1959,
+  "mass_kg": 3289,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Première arme stratégique britannique de forte puissance en service",
+   "en": "First British high-yield strategic weapon to enter operational service"
+  },
+  "history": {
+   "fr": "Yellow Sun désigne l'enveloppe de la première arme nucléaire stratégique britannique de forte puissance, destinée aux bombardiers V. La version Mk 1, en service à partir de 1959, remplaça la massive Blue Danube ; la Mk 2, à partir de 1961, reçut une ogive thermonucléaire d'origine américaine.\n\nSon nez plat la distinguait : il freinait la chute sans parachute, laissant au bombardier le temps de s'éloigner, et facilitait la mesure barométrique de l'altitude. Elle a été progressivement remplacée par la WE.177 à partir de 1966.",
+   "en": "Yellow Sun was the casing of Britain's first high-yield strategic nuclear weapon, intended for the V bombers. The Mk 1 version, in service from 1959, replaced the massive Blue Danube; the Mk 2, from 1961, received a thermonuclear warhead of American origin.\n\nIts flat nose set it apart: it slowed the fall without a parachute, giving the bomber time to get away, and made barometric height sensing easier. It was gradually replaced by the WE.177 from 1966."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yellow_Sun_(nuclear_weapon)"
+  ],
+  "note": "Masse : 7 250 lb. Puissance Mk 1 annoncée 500 kt puis révisée à 400 kt."
+ }
+]

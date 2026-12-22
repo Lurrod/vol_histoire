@@ -49,13 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-5 Freedom Fighter'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'F-5 Freedom Fighter'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-5 Freedom Fighter'), (SELECT id FROM armement WHERE name = 'M39')),
-((SELECT id FROM airplanes WHERE name = 'F-5 Freedom Fighter'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-5 Freedom Fighter'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'F-5 Freedom Fighter'), (SELECT id FROM armement WHERE name = 'Hydra 70'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-5 Freedom Fighter'), (SELECT id FROM wars WHERE name = 'Guerre du Vietnam')),

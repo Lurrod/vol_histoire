@@ -49,13 +49,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL HF-24 Marut'), (SELECT id FROM tech WHERE name = 'Réacteur Rolls-Royce Orpheus')),
 ((SELECT id FROM airplanes WHERE name = 'HAL HF-24 Marut'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'HAL HF-24 Marut'), (SELECT id FROM armement WHERE name = 'ADEN 30 mm')),
-((SELECT id FROM airplanes WHERE name = 'HAL HF-24 Marut'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg')),
-((SELECT id FROM airplanes WHERE name = 'HAL HF-24 Marut'), (SELECT id FROM armement WHERE name = 'Bombe lisse 1000 kg')),
-((SELECT id FROM airplanes WHERE name = 'HAL HF-24 Marut'), (SELECT id FROM armement WHERE name = 'SNEB 68 mm'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'HAL HF-24 Marut'), (SELECT id FROM wars WHERE name = 'Guerre Indo-Pakistanaise de 1971'));

@@ -54,10 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Martin AM Mauler'), (SELECT id FROM tech WHERE name = 'Moteur à pistons en étoile')),
 ((SELECT id FROM airplanes WHERE name = 'Martin AM Mauler'), (SELECT id FROM tech WHERE name = 'Système navalisé'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Martin AM Mauler'), (SELECT id FROM armement WHERE name = 'HVAR 127 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Martin AM Mauler'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

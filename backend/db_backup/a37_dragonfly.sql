@@ -54,13 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'A-37 Dragonfly'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'A-37 Dragonfly'), (SELECT id FROM tech WHERE name = 'Poste de pilotage côte à côte'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'A-37 Dragonfly'), (SELECT id FROM armement WHERE name = 'M39')),
-((SELECT id FROM airplanes WHERE name = 'A-37 Dragonfly'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'A-37 Dragonfly'), (SELECT id FROM armement WHERE name = 'Hydra 70')),
-((SELECT id FROM airplanes WHERE name = 'A-37 Dragonfly'), (SELECT id FROM armement WHERE name = 'Mk 82'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'A-37 Dragonfly'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

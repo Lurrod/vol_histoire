@@ -55,13 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Yak-141'), (SELECT id FROM tech WHERE name = 'Système navalisé')),
 ((SELECT id FROM airplanes WHERE name = 'Yak-141'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Yak-141'), (SELECT id FROM armement WHERE name = 'GSh-30-1')),
-((SELECT id FROM airplanes WHERE name = 'Yak-141'), (SELECT id FROM armement WHERE name = 'R-73')),
-((SELECT id FROM airplanes WHERE name = 'Yak-141'), (SELECT id FROM armement WHERE name = 'R-77')),
-((SELECT id FROM airplanes WHERE name = 'Yak-141'), (SELECT id FROM armement WHERE name = 'Kh-31A'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Yak-141'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

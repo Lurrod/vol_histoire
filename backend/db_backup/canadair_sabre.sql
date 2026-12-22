@@ -53,12 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Canadair Sabre'), (SELECT id FROM tech WHERE name = 'Aile en flèche'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Canadair Sabre'), (SELECT id FROM armement WHERE name = 'M3 Browning 12,7 mm')),
-((SELECT id FROM airplanes WHERE name = 'Canadair Sabre'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Canadair Sabre'), (SELECT id FROM armement WHERE name = 'SNEB 68 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Canadair Sabre'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

@@ -24,6 +24,8 @@ const LIMITER_DEFS = [
   { key: 'code',          max: 15,  msg: 'Trop de tentatives, réessayez dans 15 minutes.' },
   { key: 'email',         max: 3,   msg: 'Trop de demandes, réessayez dans 15 minutes.' },
   { key: 'contact',       max: 5,   msg: 'Trop de messages envoyés, réessayez dans 15 minutes.' },
+  // Image de partage : du calcul à chaque image nouvelle (routes/share-image.js).
+  { key: 'shareImage',    max: 120, msg: 'Trop de requêtes, réessayez plus tard.' },
   // Une page en défaut peut envoyer plusieurs rapports CSP par chargement.
   { key: 'cspReport',     max: 60,  msg: 'Trop de rapports, réessayez plus tard.' },
   // Export des données personnelles (LEGAL-011) : requête rare et coûteuse.

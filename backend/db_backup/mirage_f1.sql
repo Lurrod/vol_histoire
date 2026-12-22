@@ -51,14 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage F1'), (SELECT id FROM tech WHERE name = 'Perche de ravitaillement en vol')),
 ((SELECT id FROM airplanes WHERE name = 'Mirage F1'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mirage F1'), (SELECT id FROM armement WHERE name = 'DEFA 553')),
-((SELECT id FROM airplanes WHERE name = 'Mirage F1'), (SELECT id FROM armement WHERE name = 'Matra R550 Magic')),
-((SELECT id FROM airplanes WHERE name = 'Mirage F1'), (SELECT id FROM armement WHERE name = 'Matra Super 530F')),
-((SELECT id FROM airplanes WHERE name = 'Mirage F1'), (SELECT id FROM armement WHERE name = 'AS-30')),
-((SELECT id FROM airplanes WHERE name = 'Mirage F1'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mirage F1'), (SELECT id FROM wars WHERE name = 'Guerre Iran-Irak')),

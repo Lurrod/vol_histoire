@@ -217,12 +217,12 @@ const i18n = (() => {
     // qui affiche du contenu DB (hangar, details, favorites, timeline, index),
     // on recharge pour refetch /api/* avec le bon ?lang=.
     // Les pages sans données DB (login, settings, legal) peuvent être exclues
-    // pour éviter les reloads inutiles. /conflits recharge aussi : son titre
-    // d'onglet et son h1 sont écrits par le serveur dans la langue de l'URL.
+    // pour éviter les reloads inutiles. /conflits, /constructeurs et
+    // /armement rechargent aussi : leur contenu ou leur titre est écrit par le serveur dans la langue de l'URL.
     if (previous && previous !== lang) {
       const switchDur = playSwitch();
       const path = window.location.pathname;
-      const needsReload = /^\/$|^\/(hangar|details|favorites|timeline|conflits)/.test(path);
+      const needsReload = /^\/$|^\/(hangar|details|favorites|timeline|conflits|constructeurs|armement)/.test(path);
       if (needsReload) {
         // Délai : l'event langChanged est traité, le localStorage écrit, et
         // le bouton a le temps de montrer le changement (globe qui tourne,

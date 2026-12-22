@@ -1,0 +1,26 @@
+{
+  "code": "DOU",
+  "founded": 1921,
+  "ended": 1967,
+  "place": {
+    "fr": "Santa Monica (Californie), États-Unis",
+    "en": "Santa Monica, California, United States"
+  },
+  "fate": {
+    "fr": "Fusionnée le 28 avril 1967 avec McDonnell Aircraft pour former McDonnell Douglas.",
+    "en": "Merged with McDonnell Aircraft on 28 April 1967 to form McDonnell Douglas."
+  },
+  "history": {
+    "fr": "Donald Douglas fonde la Douglas Company en juillet 1921 à Santa Monica, en Californie, après une première association, Davis-Douglas. Ses avions accomplissent en 1924 le premier tour du monde aérien. La société prend le nom de Douglas Aircraft Company en 1928. L'avion de ligne DC-3 et sa version militaire C-47, produite à environ 10 000 exemplaires, en font un géant : près de 30 000 avions sortent de ses usines pendant la guerre.\n\nAprès 1945, Douglas devient un grand fournisseur de l'US Navy, avec les avions de l'ingénieur en chef Ed Heinemann. L'A-1 Skyraider, à moteur à pistons, l'A-3 Skywarrior et surtout l'A-4 Skyhawk, petit avion d'attaque construit à près de 3 000 exemplaires jusqu'en 1979, équipent ses porte-avions. L'US Air Force reçoit de son côté le gros transport C-124 Globemaster II à partir de 1950. L'avion de recherche D-558-2 Skyrocket est le premier à dépasser Mach 2, le 20 novembre 1953.\n\nDans les années 1960, le coût et les retards des avions de ligne DC-8 et DC-9 épuisent la trésorerie. Douglas accepte en janvier 1967 l'offre de McDonnell, et McDonnell Douglas naît le 28 avril. Le nom Douglas subsiste dans la branche civile de Long Beach jusqu'à la fusion avec Boeing, en 1997.",
+    "en": "Donald Douglas founded the Douglas Company in Santa Monica, California, in July 1921, after a first partnership, Davis-Douglas. In 1924 its aircraft completed the first flight around the world. The firm became the Douglas Aircraft Company in 1928. The DC-3 airliner and its military version, the C-47, of which about 10,000 were built, made it a giant: almost 30,000 aircraft left its plants during the war.\n\nAfter 1945 Douglas became a major supplier to the US Navy, with aircraft designed by chief engineer Ed Heinemann. The piston-engined A-1 Skyraider, the A-3 Skywarrior and above all the A-4 Skyhawk, a small attack aircraft of which nearly 3,000 were built up to 1979, equipped its carriers. The US Air Force, meanwhile, received the large C-124 Globemaster II transport from 1950. The D-558-2 Skyrocket research aircraft was the first to exceed Mach 2, on 20 November 1953.\n\nIn the 1960s the cost and delays of the DC-8 and DC-9 airliners drained the company's cash. Douglas accepted McDonnell's offer in January 1967, and McDonnell Douglas came into being on 28 April. The Douglas name survived in the civil division at Long Beach until the merger with Boeing in 1997."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Douglas_Aircraft_Company",
+    "https://centennialofflight.net/essay/Aerospace/Douglas_later/Aero30.htm",
+    "https://en.wikipedia.org/wiki/McDonnell_Douglas",
+    "https://en.wikipedia.org/wiki/Ed_Heinemann",
+    "https://en.wikipedia.org/wiki/Douglas_D-558-2_Skyrocket",
+    "https://www.boeing.com/features/2026/04/3-california-companies-that-helped-shape-boeing"
+  ],
+  "note": "Davis-Douglas date de 1920 ; founded = 1921, création de la Douglas Company. Acceptation de l'offre McDonnell : décembre 1966 (Wikipédia, page McDonnell Douglas) ou 13 janvier 1967 (Centennial of Flight, retenu). Le total de près de 3 000 Skyhawk comprend la production poursuivie sous McDonnell Douglas après 1967."
+}

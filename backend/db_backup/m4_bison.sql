@@ -54,13 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Myasishchev M-4'), (SELECT id FROM tech WHERE name = 'Aile en flèche')),
 ((SELECT id FROM airplanes WHERE name = 'Myasishchev M-4'), (SELECT id FROM tech WHERE name = 'Système de ravitaillement en vol'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Myasishchev M-4'), (SELECT id FROM armement WHERE name = 'NR-23')),
-((SELECT id FROM airplanes WHERE name = 'Myasishchev M-4'), (SELECT id FROM armement WHERE name = 'FAB-1500')),
-((SELECT id FROM airplanes WHERE name = 'Myasishchev M-4'), (SELECT id FROM armement WHERE name = 'FAB-3000')),
-((SELECT id FROM airplanes WHERE name = 'Myasishchev M-4'), (SELECT id FROM armement WHERE name = 'FAB-5000'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Myasishchev M-4'), (SELECT id FROM missions WHERE name = 'Frappe stratégique')),

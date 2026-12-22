@@ -53,10 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Martin P4M Mercator'), (SELECT id FROM tech WHERE name = 'Moteur à pistons en étoile'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Martin P4M Mercator'), (SELECT id FROM armement WHERE name = 'M3 Browning 12,7 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Martin P4M Mercator'), (SELECT id FROM missions WHERE name = 'Reconnaissance stratégique')),

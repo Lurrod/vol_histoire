@@ -56,16 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM tech WHERE name = 'Perche de ravitaillement en vol')),
 ((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM tech WHERE name = 'Système navalisé'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM armement WHERE name = 'AGM-45 Shrike')),
-((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM armement WHERE name = 'AGM-88 HARM')),
-((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick')),
-((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM armement WHERE name = 'GBU-10 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM armement WHERE name = 'Zuni 127 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'A-7 Corsair II'), (SELECT id FROM missions WHERE name = 'Frappe tactique')),

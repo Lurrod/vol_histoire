@@ -22,6 +22,7 @@ function boot(lang = 'fr', labels = {}) {
   rafQueue = [];
   global.requestAnimationFrame = (fn) => { rafQueue.push(fn); return rafQueue.length; };
   window.VH = {};
+  require('../js/shared/capability-profile');
   require('../js/details/radar');
   return window.VH.details.radar;
 }
@@ -72,13 +73,14 @@ describe('radar.render — SVG', () => {
     expect(svg.getAttribute('focusable')).toBe('false');
   });
 
-  test('5 niveaux de grille, 5 axes, 5 points et 5 libellés', () => {
+  test('5 niveaux de grille, 5 axes, un point par valeur connue et 5 libellés', () => {
     const radar = boot();
     radar.render({ aircraftId: 30, aircraftData: { max_speed: 1912 } }, [], [], []);
     const svg = document.querySelector('#radar-chart svg');
     expect(svg.querySelectorAll('polygon:not(.radar-polygon)')).toHaveLength(5);
     expect(svg.querySelectorAll('line')).toHaveLength(5);
-    expect(svg.querySelectorAll('circle')).toHaveLength(5);
+    // Portée inconnue ici : aucun point pour elle, pas un faux zéro.
+    expect(svg.querySelectorAll('circle')).toHaveLength(4);
     expect(svg.querySelectorAll('text')).toHaveLength(5);
   });
 
@@ -119,7 +121,7 @@ describe('radar.render — légende', () => {
     const radar = boot();
     radar.render(
       { aircraftId: 1, aircraftData: { max_speed: 7058, max_range: 3750 } },
-      items(5), items(20), items(2),
+      items(10), items(20), items(2),
     );
     expect(legend().map((l) => l.pct)).toEqual(['100 %', '25 %', '50 %', '25 %', '100 %']);
     expect(legend().map((l) => l.target)).toEqual(['100.0', '25.0', '50.0', '25.0', '100.0']);

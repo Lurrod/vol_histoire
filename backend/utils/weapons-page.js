@@ -1,0 +1,93 @@
+'use strict';
+
+/**
+ * Contenu HTML des pages armement, écrit entièrement par le serveur
+ * (routes/weapons-ssr.js) : liste par famille d'armes, puis récit, chiffres et
+ * frise des appareils porteurs de chaque arme.
+ */
+const { escapeHtml } = require('./ssr-head');
+const { slugify } = require('./url');
+const { translator } = require('./locale-strings');
+const CATEGORIES = require('./weapon-categories');
+const {
+  isEn, suffix, num, prose, localName, countLabel, decadeRange, sparkline, friezeHtml, sourcesHtml, blockHtml,
+} = require('./catalogue-page');
+
+const SECTION = 'weapons';
+
+const pageHref = (row, lang) => `/armement/${slugify(row.name)}${suffix(lang)}`;
+const categoryKey = (row) => `cat_${CATEGORIES.includes(row.category) ? row.category.replace('-', '_') : 'autre'}`;
+
+/** Nombre avec deux décimales au plus (« 0,45 », « 18 »). */
+function decimal(value, lang) {
+  return new Intl.NumberFormat(isEn(lang) ? 'en' : 'fr', { maximumFractionDigits: 2 })
+    .format(Number(value)).replace(/\u202f/g, '\u00a0');
+}
+
+// ── Liste ─────────────────────────────────────────────────────────────────
+
+function cardHtml(row, range, lang) {
+  const meta = [localName(row, lang, 'country_name'), row.service_year].filter(Boolean).join(' · ');
+  return `<li><a class="mf-card" href="${escapeHtml(pageHref(row, lang))}">
+      <span class="mf-card-period">${escapeHtml(meta)}</span>
+      <span class="mf-card-name">${escapeHtml(localName(row, lang))}</span>
+      ${sparkline(row.decades, range)}
+      <span class="mf-card-count">${escapeHtml(countLabel(row.count, lang))}</span>
+    </a></li>`;
+}
+
+/** @param {object[]} rows - repositories/weapons.js, listWithPages */
+function listHtml(rows, lang) {
+  const t = translator(lang, SECTION);
+  if (rows.length === 0) return `<p class="mf-note">${escapeHtml(t('empty'))}</p>`;
+  const range = decadeRange(rows.flatMap((r) => Object.keys(r.decades)));
+  const groups = [...new Set(CATEGORIES.map((c) => categoryKey({ category: c })))]
+    .map((key) => [key, rows.filter((r) => categoryKey(r) === key)]).filter(([, list]) => list.length);
+  const links = groups.map(([key, list]) =>
+    `<li><a href="#${key}">${escapeHtml(t(key))} <span>${list.length}</span></a></li>`).join('');
+  const note = t('list_note', { from: range[0], to: range[range.length - 1] });
+  return `<p class="mf-note">${escapeHtml(note)}</p>
+    <nav class="mf-families" aria-label="${escapeHtml(t('families_label'))}"><ul>${links}</ul></nav>${groups.map(([key, list]) => `
+    <section class="mf-country" id="${key}">
+      <h2>${escapeHtml(t(key))}</h2>
+      <ul class="mf-grid">${list.map((row) => cardHtml(row, range, lang)).join('')}</ul>
+    </section>`).join('')}`;
+}
+
+// ── Une arme ──────────────────────────────────────────────────────────────
+
+/** Chiffres connus : [libellé, valeur]. */
+function figures(weapon, lang) {
+  const t = translator(lang, SECTION);
+  return [
+    ['service', weapon.service_year],
+    ['origin', localName(weapon, lang, 'country_name')],
+    ['maker', weapon.maker],
+    ['caliber', weapon.caliber_mm && `${decimal(weapon.caliber_mm, lang)} mm`],
+    ['fire_rate', weapon.fire_rate && t('per_minute', { n: num(weapon.fire_rate, lang) })],
+    ['mass', weapon.mass_kg && `${decimal(weapon.mass_kg, lang)} kg`],
+    ['range', weapon.range_km && `${decimal(weapon.range_km, lang)} km`],
+  ].filter(([, value]) => value).map(([key, value]) => [t(key), value]);
+}
+
+/**
+ * @param {object} weapon - ligne de listWithPages
+ * @param {object} content - findContent
+ * @param {object[]} airplanes - findAirplanes
+ * @param {'fr'|'en'} lang
+ */
+function detailHtml(weapon, content, airplanes, lang) {
+  const t = translator(lang, SECTION);
+  const history = prose(content, 'history', lang).split(/\n{2,}/).map((p) => `<p>${p}</p>`).join('');
+  const rows = figures(weapon, lang)
+    .map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`).join('');
+  return [
+    blockHtml('history', t('section_history'), `<div class="mf-history"><div class="mf-prose">${history}</div>
+      <dl class="mf-identity">${rows}</dl></div>`),
+    blockHtml('models', t('section_models'), friezeHtml(airplanes, lang)),
+    blockHtml('sources', t('section_sources'), `<ol class="mf-sources">${sourcesHtml(content.sources)}</ol>`),
+    `<p class="mf-back"><a class="btn btn-ghost" href="/armement${suffix(lang)}"><i class="fas fa-arrow-left" aria-hidden="true"></i> ${escapeHtml(t('all'))}</a></p>`,
+  ].join('');
+}
+
+module.exports = { listHtml, detailHtml, figures, categoryKey, pageHref, num, localName };

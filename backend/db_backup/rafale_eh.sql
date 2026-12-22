@@ -53,18 +53,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'GIAT 30M791')),
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'MICA IR')),
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'MICA EM')),
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'Meteor')),
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'SCALP EG')),
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'AASM Hammer')),
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'AM39 Exocet')),
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM armement WHERE name = 'ASMP-A'));
-
 -- Insertion des missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Rafale EH'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

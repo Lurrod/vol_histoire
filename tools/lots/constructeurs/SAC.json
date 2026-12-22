@@ -1,0 +1,27 @@
+{
+  "code": "SAC",
+  "founded": 1951,
+  "ended": null,
+  "place": {
+    "fr": "Shenyang, Chine",
+    "en": "Shenyang, China"
+  },
+  "fate": {
+    "fr": "Toujours en activité, filiale du groupe public AVIC, cotée à Shanghai depuis 2018.",
+    "en": "Still active, a subsidiary of the state group AVIC, listed in Shanghai since 2018."
+  },
+  "history": {
+    "fr": "Fondée en 1951 sous le nom d'usine 112, d'abord tenue secrète, l'entreprise de Shenyang est le plus ancien avionneur de la République populaire de Chine. Elle apprend son métier avec les Soviétiques : le Shenyang J-5, un MiG-17F construit sous licence, vole le 19 juillet 1956. Le Shenyang J-6, tiré du MiG-19, prend sa suite.\n\nLa rupture avec Moscou oblige ensuite les ingénieurs chinois à travailler seuls. Le Shenyang J-8, intercepteur biréacteur qui agrandit la formule du MiG-21, vole en juillet 1969. La Révolution culturelle désorganise le programme, et l'avion n'entre en service qu'en 1980. En 1996, un accord avec la Russie ouvre une nouvelle période : Shenyang assemble le Su-27 sous le nom de Shenyang J-11, puis en développe ses propres versions.\n\nDe cette lignée vient le Shenyang J-15, premier vol en 2009, avion embarqué mis au point à partir du J-11 et d'un prototype de Su-33 acheté à l'Ukraine. L'entreprise travaille aussi sur les avions furtifs : le démonstrateur FC-31, à l'origine du Shenyang J-35, vole en octobre 2012. Filiale du groupe public AVIC, elle entre à la Bourse de Shanghai en janvier 2018, après un regroupement avec une autre filiale déjà cotée, et AVIC la présente alors comme le premier constructeur d'avions militaires coté en Chine.",
+    "en": "Founded in 1951 as Factory 112, at first a classified site, the Shenyang company is the oldest aircraft manufacturer in the People's Republic of China. It learned its trade from the Soviets: the Shenyang J-5, a MiG-17F built under licence, flew on 19 July 1956. The Shenyang J-6, based on the MiG-19, followed.\n\nThe break with Moscow then left Chinese engineers to work alone. The Shenyang J-8, a twin-engined interceptor that scaled up the MiG-21 layout, flew in July 1969. The Cultural Revolution disrupted the programme, and the aircraft did not enter service until 1980. In 1996 an agreement with Russia opened a new period: Shenyang assembled the Su-27 as the Shenyang J-11, then developed versions of its own.\n\nThat line led to the Shenyang J-15, first flown in 2009, a carrier-based aircraft developed from the J-11 and from an Su-33 prototype bought from Ukraine. The company has also worked on stealth aircraft: the FC-31 demonstrator, from which the Shenyang J-35 derives, flew in October 2012. A subsidiary of the state group AVIC, it joined the Shanghai stock exchange in January 2018 after a merger with another AVIC company that was already listed. AVIC described it at the time as the first military aircraft maker to go public in China."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shenyang_Aircraft_Corporation",
+    "https://en.wikipedia.org/wiki/Shenyang_J-5",
+    "https://en.wikipedia.org/wiki/Shenyang_J-8",
+    "https://en.wikipedia.org/wiki/Shenyang_J-15",
+    "https://en.wikipedia.org/wiki/Shenyang_J-35",
+    "https://idsa.in/?p=92783",
+    "https://www.chinadaily.com.cn/a/201801/16/WS5a5d35c6a3102c394518f60c.html"
+  ],
+  "note": "Création en 1951 dans le texte de Wikipédia et chez IDSA, mais Wikipédia range aussi l'entreprise parmi les créations de 1953. Fin de production du J-5 : mai 1959 (IDSA) ou 1969 (Wikipédia), non citée. J-35 : le vol d'octobre 2012 retenu par le catalogue est celui du démonstrateur FC-31 ; le J-35 proprement dit vole en octobre 2021 selon Wikipédia. Le premier vol du J-7 (catalogue : Chengdu) concerne un avion lancé à Shenyang."
+}

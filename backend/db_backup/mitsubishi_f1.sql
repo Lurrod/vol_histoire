@@ -50,14 +50,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-1'), (SELECT id FROM tech WHERE name = 'Système de navigation et d''attaque intégré')),
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-1'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-1'), (SELECT id FROM armement WHERE name = 'JM61A1')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-1'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-1'), (SELECT id FROM armement WHERE name = 'ASM-1')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-1'), (SELECT id FROM armement WHERE name = 'Bombe lisse 500 kg')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-1'), (SELECT id FROM armement WHERE name = 'Mk 82'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

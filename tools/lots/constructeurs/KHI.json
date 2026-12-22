@@ -1,0 +1,26 @@
+{
+  "code": "KHI",
+  "founded": 1896,
+  "ended": null,
+  "place": {
+    "fr": "Tokyo, Japon",
+    "en": "Tokyo, Japan"
+  },
+  "fate": {
+    "fr": "Toujours en activité, groupe industriel dont une branche construit avions et hélicoptères militaires.",
+    "en": "Still active, an industrial group with a division building military aircraft and helicopters."
+  },
+  "history": {
+    "fr": "Kawasaki est d'abord un chantier naval, ouvert à Tokyo en 1878 par Shōzō Kawasaki, déplacé près de Kobe et constitué en société en 1896. Un service d'aviation y est créé en 1918, puis une usine s'ouvre en 1922 à Kakamigahara, dans la préfecture de Gifu. Devenue en 1937 une société distincte, Kawasaki Aircraft, cette branche fournit surtout l'armée de terre japonaise, avec notamment le chasseur Hien.\n\nLa production d'avions est interdite après 1945. Kawasaki Aircraft renaît en 1954, l'année où vole l'avion d'entraînement Kawasaki KAT-1, et fabrique sous licence des appareils américains. De l'un d'eux, le Neptune de Lockheed, elle tire le Kawasaki P-2J de patrouille maritime, qui vole en 1966. En 1969, la société fusionne avec le chantier naval et le constructeur ferroviaire du groupe pour former Kawasaki Heavy Industries dans sa forme actuelle.\n\nL'entreprise devient alors le spécialiste japonais du transport et de la patrouille. Le Kawasaki C-1, en 1970, est le premier avion de transport à réaction développé au Japon. Le Kawasaki T-4, en 1985, équipe les écoles de pilotage à 212 exemplaires. Le Kawasaki P-1, en 2007, et le Kawasaki C-2, en 2010, ont été conçus ensemble et partagent une partie de leurs composants, ce qui a réduit leur coût de développement.",
+    "en": "Kawasaki began as a shipyard, opened in Tokyo in 1878 by Shōzō Kawasaki, moved to the Kobe area and incorporated in 1896. An aircraft department was set up in 1918, and a factory opened in 1922 at Kakamigahara, in Gifu Prefecture. This branch became a separate company, Kawasaki Aircraft, in 1937 and mainly supplied the Japanese army, notably with the Hien fighter.\n\nAircraft production was banned after 1945. Kawasaki Aircraft was revived in 1954, the year the Kawasaki KAT-1 trainer flew, and built American aircraft under licence. From one of them, Lockheed's Neptune, it derived the Kawasaki P-2J maritime patrol aircraft, which flew in 1966. In 1969 the company merged with the group's shipyard and its rolling stock builder to form Kawasaki Heavy Industries as it exists today.\n\nIt then became Japan's specialist in transport and patrol aircraft. The Kawasaki C-1 of 1970 was the first jet transport developed in Japan. The Kawasaki T-4 of 1985 went to the flying schools, with 212 delivered. The Kawasaki P-1 of 2007 and the Kawasaki C-2 of 2010 were designed together and share some of their components, which reduced their development cost."
+  },
+  "sources": [
+    "https://global.kawasaki.com/en/history/business/aero.html",
+    "https://global.kawasaki.com/en/corp/profile/division/aero/history.html",
+    "https://global.kawasaki.com/en/corp/history/02.html",
+    "https://en.wikipedia.org/wiki/Kawasaki_Heavy_Industries",
+    "https://en.wikipedia.org/wiki/Kawasaki_Aerospace_Systems_Company",
+    "https://en.wikipedia.org/wiki/Kawasaki_KAT-1"
+  ],
+  "note": "Date de création ambiguë : 1878 (premier chantier naval), 1896 (constitution en société, retenue), 1918 (aviation), 1937 (Kawasaki Aircraft), 1969 (fusion). Le site de Kawasaki donne 1918 ou 1919 pour le service d'aviation selon la page. Siège à Tokyo selon Wikipédia, avec un siège historique à Kobe ; le principal site aéronautique est à Kakamigahara (Gifu)."
+}

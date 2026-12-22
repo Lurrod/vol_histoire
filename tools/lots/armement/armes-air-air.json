@@ -1,0 +1,1751 @@
+[
+ {
+  "name": "A-Darter",
+  "name_en": null,
+  "country": null,
+  "maker": "Denel Dynamics",
+  "service_year": null,
+  "mass_kg": 89,
+  "range_km": 10,
+  "caliber_mm": 166,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à courte portée et guidage infrarouge, sud-africain et brésilien",
+   "en": "South African and Brazilian short-range infrared air-to-air missile"
+  },
+  "history": {
+   "fr": "L'A-Darter est un missile air-air à courte portée développé par l'Afrique du Sud, avec Denel Dynamics, et le Brésil, avec Mectron, devenu SIATT, et d'autres industriels. Son autodirecteur infrarouge à deux bandes peut être pointé par le viseur de casque, et la poussée orientable lui permet de virer très serré, jusqu'à engager une cible située derrière l'avion tireur.\n\nLe programme, lancé en 1995, a connu de longs retards liés au financement puis aux difficultés de Denel. Des missiles d'entraînement ont commencé à être livrés à l'armée de l'air sud-africaine en 2024.",
+   "en": "The A-Darter is a short-range air-to-air missile developed by South Africa, through Denel Dynamics, and Brazil, through Mectron, now SIATT, and other firms. Its two-colour infrared seeker can be cued by a helmet-mounted sight, and thrust vectoring lets it turn very tightly, even to engage a target behind the launch aircraft.\n\nThe programme, started in 1995, suffered long delays caused by funding and later by Denel's financial trouble. Practice missiles began to be delivered to the South African Air Force in 2024."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/A-Darter"
+  ],
+  "note": "Programme commun ZAF/BRA : pays null. Missiles opérationnels annoncés pour 2025, livraison non confirmée par la source."
+ },
+ {
+  "name": "AAM-1",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Heavy Industries",
+  "service_year": 1969,
+  "mass_kg": 80,
+  "range_km": 5,
+  "caliber_mm": 150,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air japonais à courte portée, guidage infrarouge",
+   "en": "Japanese short-range infrared air-to-air missile"
+  },
+  "history": {
+   "fr": "L'AAM-1 est un missile air-air japonais à courte portée, guidé par la chaleur dégagée par la cible. Mitsubishi l'a développé à partir de l'AIM-9B Sidewinder américain et l'a produit à partir de 1969, à environ 400 exemplaires.\n\nUn peu plus court et plus léger que l'AIM-9E, qui arrivait alors au Japon, il offrait des performances inférieures tout en coûtant nettement plus cher que le Sidewinder acheté aux États-Unis. Les commandes ont cessé en 1972 et les derniers exemplaires ont été retirés en 1986.",
+   "en": "The AAM-1 is a Japanese short-range air-to-air missile that homes on the heat given off by its target. Mitsubishi developed it from the American AIM-9B Sidewinder and produced about 400 from 1969 onwards.\n\nSlightly shorter and lighter than the AIM-9E, which was then entering Japanese service, it performed less well while costing considerably more than a Sidewinder bought from the United States. Procurement stopped in 1972 and the last examples were withdrawn in 1986."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AAM-1_(Japanese_missile)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AAM-3",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Heavy Industries",
+  "service_year": 1991,
+  "mass_kg": 91,
+  "range_km": 13,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile japonais à courte portée, guidage infrarouge et ultraviolet",
+   "en": "Japanese short-range missile with infrared and ultraviolet homing"
+  },
+  "history": {
+   "fr": "L'AAM-3, ou missile Type 90, est le missile japonais de combat rapproché destiné à succéder à l'AIM-9 Sidewinder. Étudié à partir de 1974, il n'entre en développement complet qu'en 1986 et en service en 1991.\n\nSon autodirecteur conçu par NEC observe la cible dans deux longueurs d'onde, infrarouge et ultraviolet, ce qui le rend très résistant aux leurres. De grands plans canard échancrés améliorent sa manœuvrabilité. Son prix, près du double de celui du Sidewinder, l'a empêché de le remplacer complètement.",
+   "en": "The AAM-3, or Type 90 missile, is Japan's dogfight missile, developed to succeed the AIM-9 Sidewinder. Studied from 1974, it entered full development only in 1986 and service in 1991.\n\nIts NEC seeker watches the target in two wavebands, infrared and ultraviolet, which makes it highly resistant to decoys. Large notched canards improve manoeuvrability. Costing nearly twice as much as a Sidewinder, it could not replace it completely."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AAM-3"
+  ],
+  "note": "Portée : 13 km (fiche) / 7-13 km (tableau de l'article)."
+ },
+ {
+  "name": "AAM-4",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Electric",
+  "service_year": 1999,
+  "mass_kg": 222,
+  "range_km": 85,
+  "caliber_mm": 203,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air japonais à moyenne portée, guidage radar actif",
+   "en": "Japanese medium-range air-to-air missile with active radar homing"
+  },
+  "history": {
+   "fr": "L'AAM-4, ou missile air-air de type 99, est une arme japonaise conçue pour combattre au-delà de la portée visuelle et remplacer l'AIM-7 Sparrow à guidage semi-actif. En service depuis 1999, il est guidé à mi-course par centrale inertielle et liaison de données, puis par son propre radar. Il peut aussi intercepter des missiles de croisière, mais seulement de face.\n\nLa version AAM-4B, produite à partir de 2010, a été le premier missile air-air au monde équipé d'un autodirecteur à antenne active à balayage électronique. Elle porte plus loin que le modèle d'origine.",
+   "en": "The AAM-4, or Type 99 air-to-air missile, is a Japanese weapon designed for combat beyond visual range and to replace the semi-active AIM-7 Sparrow. In service since 1999, it is guided in mid-course by inertial navigation and a datalink, then by its own radar. It can also intercept cruise missiles, but only head-on.\n\nThe AAM-4B variant, in production from 2010, was the world's first air-to-air missile with an active electronically scanned array seeker. It reaches farther than the original model."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AAM-4"
+  ],
+  "note": "Maître d'œuvre : l'encadré cite Mitsubishi Heavy Industries, le texte Mitsubishi Electric (retenu). La source dit AAM-4B portée x1,2, mais 120 km dans l'encadré (85 km pour l'AAM-4)."
+ },
+ {
+  "name": "AAM-5",
+  "name_en": null,
+  "country": "JPN",
+  "maker": "Mitsubishi Heavy Industries",
+  "service_year": 2004,
+  "mass_kg": 95,
+  "range_km": 35,
+  "caliber_mm": 130,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air japonais à courte portée, guidage infrarouge à imagerie",
+   "en": "Japanese short-range air-to-air missile with imaging infrared guidance"
+  },
+  "history": {
+   "fr": "L'AAM-5, ou missile Type 04, est un missile air-air à courte portée développé par Mitsubishi pour la force aérienne d'autodéfense japonaise. Étudié à partir de 1991 pour remplacer l'AAM-3, il est en service depuis 2004.\n\nIl se dirige grâce à un autodirecteur à imagerie infrarouge et à une centrale inertielle, qui permet d'accrocher la cible après le tir. Le pilote peut aussi désigner avec son viseur de casque un adversaire situé loin de l'axe de l'avion. La poussée orientable lui donne une grande agilité. La version AAM-5B améliore l'autodirecteur et sa résistance aux leurres.",
+   "en": "The AAM-5, or Type 04 missile, is a short-range air-to-air missile developed by Mitsubishi for the Japan Air Self-Defense Force. Work began in 1991 to replace the AAM-3, and it has been in service since 2004.\n\nIt is guided by an imaging infrared seeker and an inertial system that allows it to lock on after launch. The pilot can also use a helmet-mounted sight to designate an opponent well off the aircraft's axis. Thrust vectoring gives it great agility. The AAM-5B version improves the seeker and its resistance to decoys."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AAM-5_(missile)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AIM-120 AMRAAM",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Hughes Aircraft",
+  "service_year": 1991,
+  "mass_kg": 161.5,
+  "range_km": 90,
+  "caliber_mm": 178,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à moyenne et longue portée, guidage radar actif",
+   "en": "Medium to long-range air-to-air missile with active radar homing"
+  },
+  "history": {
+   "fr": "L'AMRAAM succède à l'AIM-7 Sparrow comme principal missile américain de combat au-delà de la portée visuelle. Il emporte son propre radar : après un vol guidé par inertie, avec d'éventuelles mises à jour transmises par l'avion, il termine seul vers sa cible, et le pilote n'a plus à l'illuminer.\n\nEn service depuis 1991, il remporte sa première victoire en décembre 1992 contre un MiG-25 irakien. Il a ensuite été utilisé au-dessus de la Bosnie, du Kosovo, de la Syrie et du sous-continent indien. Les versions successives, jusqu'à l'AIM-120D, ont surtout allongé sa portée.",
+   "en": "AMRAAM replaced the AIM-7 Sparrow as the main American missile for combat beyond visual range. It carries its own radar: after flying on inertial guidance, with optional updates sent by the aircraft, it homes on the target by itself, and the pilot no longer has to illuminate it.\n\nIn service since 1991, it scored its first victory in December 1992 against an Iraqi MiG-25. It was later used over Bosnia, Kosovo, Syria and the Indian subcontinent. Successive versions, up to the AIM-120D, have mainly extended its range."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-120_AMRAAM"
+  ],
+  "note": "Chiffres de la version C (Raytheon produit depuis 1997)."
+ },
+ {
+  "name": "AIM-174B",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Raytheon",
+  "service_year": null,
+  "mass_kg": 830,
+  "range_km": 240,
+  "caliber_mm": 343,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à très longue portée dérivé du missile surface-air SM-6",
+   "en": "Very long-range air-to-air missile derived from the SM-6 surface-to-air missile"
+  },
+  "history": {
+   "fr": "L'AIM-174B, surnommé Gunslinger, est la version tirée d'avion du missile naval antiaérien SM-6 de Raytheon, privée de son accélérateur de lancement. Il associe un guidage inertiel à un autodirecteur radar en fin de course. L'US Navy l'a révélé en 2024 et l'emploie sur le F/A-18E/F.\n\nIl comble un manque ouvert par le retrait de l'AIM-54 Phoenix en 2004 et doit permettre d'atteindre de loin des cibles comme des ravitailleurs ou des avions radar. La marine confirme environ 240 km de portée, certaines estimations allant bien au-delà. Aucun emploi au combat n'est documenté.",
+   "en": "The AIM-174B, nicknamed Gunslinger, is the air-launched version of Raytheon's SM-6 naval air defence missile, without its launch booster. It combines inertial guidance with a radar seeker for the final phase. The US Navy revealed it in 2024 and uses it on the F/A-18E/F.\n\nIt fills a gap left by the retirement of the AIM-54 Phoenix in 2004 and is meant to reach distant targets such as tankers or airborne early warning aircraft. The Navy confirms a range of about 240 km, with some estimates going well beyond. No combat use is documented."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-174B_Gunslinger"
+  ],
+  "note": "Masse : 830 kg (infobox), environ 862 kg dans le texte."
+ },
+ {
+  "name": "AIM-26 Falcon",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Hughes",
+  "service_year": 1961,
+  "mass_kg": 92,
+  "range_km": 9.7,
+  "caliber_mm": 290,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air Falcon agrandi, à tête nucléaire ou classique",
+   "en": "Enlarged Falcon air-to-air missile, nuclear or conventional"
+  },
+  "history": {
+   "fr": "L'AIM-26 est une version agrandie du missile Falcon de Hughes. Destiné à l'interception des bombardiers lourds soviétiques, à une époque où les missiles manquaient de précision, il recevait une petite charge nucléaire. C'est le seul missile air-air guidé américain à tête nucléaire produit en série. Il se guide sur l'écho du radar du chasseur.\n\nEntré en service en 1961 sur le F-102, il est complété par une version à charge classique, pour éviter d'employer l'arme atomique au-dessus d'un territoire ami. Retiré aux États-Unis en 1972, l'AIM-26B classique a poursuivi sa carrière en Suisse, en Suède sous le nom de Rb 27 et en Finlande.",
+   "en": "The AIM-26 is an enlarged version of Hughes' Falcon missile. Meant to intercept Soviet heavy bombers at a time when missiles lacked accuracy, it was given a small nuclear warhead. It is the only guided American air-to-air missile with a nuclear warhead to be produced. It homes on the reflection of the fighter's radar.\n\nIt entered service in 1961 on the F-102, and a conventional version followed to avoid using a nuclear weapon over friendly territory. Retired by the United States in 1972, the conventional AIM-26B served on in Switzerland, in Sweden as the Rb 27 and in Finland."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-26_Falcon"
+  ],
+  "note": "Chiffres de la version AIM-26A (203 lb, 6 miles, 11,4 pouces)."
+ },
+ {
+  "name": "AIM-4 Falcon",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Hughes Aircraft",
+  "service_year": 1956,
+  "mass_kg": 54,
+  "range_km": 9.7,
+  "caliber_mm": 163,
+  "fire_rate": null,
+  "description": {
+   "fr": "Premier missile air-air guidé de l'US Air Force",
+   "en": "The US Air Force's first guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Développé par Hughes à partir de 1946, le Falcon devait d'abord défendre les bombardiers avant de devenir l'arme des intercepteurs chargés d'abattre ceux de l'adversaire. Il entre en service en 1956, en versions à guidage radar semi-actif ou infrarouge.\n\nDépourvu de fusée de proximité, il n'explose qu'au contact. Contre les chasseurs agiles du Viêt Nam, son autodirecteur lent à refroidir le rend très décevant : cinq victoires seulement, et les F-4D reviennent au Sidewinder. Sur les intercepteurs F-102 et F-106, il reste en service jusqu'en 1988.",
+   "en": "Developed by Hughes from 1946, the Falcon was first meant to defend bombers before becoming the weapon of interceptors tasked with shooting down enemy ones. It entered service in 1956 with either semi-active radar or infrared guidance.\n\nWithout a proximity fuze, it exploded only on contact. Against agile fighters over Vietnam, its slow-cooling seeker made it very disappointing: only five kills, and F-4D crews went back to the Sidewinder. On F-102 and F-106 interceptors it served until 1988."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-4_Falcon"
+  ],
+  "note": "Chiffres des GAR-1D / AIM-4C."
+ },
+ {
+  "name": "AIM-47 Falcon",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Hughes",
+  "service_year": null,
+  "mass_kg": 371,
+  "range_km": 161,
+  "caliber_mm": 343,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air expérimental à très longue portée pour intercepteurs Mach 3",
+   "en": "Experimental very long-range air-to-air missile for Mach 3 interceptors"
+  },
+  "history": {
+   "fr": "Développé par Hughes à partir de la fin des années 1950 sous le nom de GAR-9, l'AIM-47 Falcon devait armer l'intercepteur XF-108 avec le radar AN/ASG-18. Après l'abandon de cet avion, le programme passa au Lockheed YF-12, qui l'emportait en soute. Le missile combinait un guidage radar semi-actif et un guidage infrarouge terminal.\n\nLors des essais, six cibles furent atteintes en sept tirs. Il n'a jamais été mis en service : le F-12 fut annulé en 1966. Ses travaux ont servi de base à l'AIM-54 Phoenix du F-14 Tomcat.",
+   "en": "Developed by Hughes from the late 1950s as the GAR-9, the AIM-47 Falcon was meant to arm the XF-108 interceptor together with the AN/ASG-18 radar. After that aircraft was cancelled, the programme moved to the Lockheed YF-12, which carried it internally. The missile combined semi-active radar guidance with terminal infrared homing.\n\nIn trials, seven firings produced six kills. It never entered service: the F-12 was cancelled in 1966. The work served as a basis for the AIM-54 Phoenix of the F-14 Tomcat."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-47_Falcon"
+  ],
+  "note": "Source signalée comme peu référencée. Masse du XAIM-47A (818 lb) ; le GAR-9B pesait 365 kg."
+ },
+ {
+  "name": "AIM-54 Phoenix",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Hughes",
+  "service_year": 1974,
+  "mass_kg": 443,
+  "range_km": 135,
+  "caliber_mm": 381,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à très longue portée, guidage radar actif en phase finale",
+   "en": "Very long-range air-to-air missile with active radar terminal homing"
+  },
+  "history": {
+   "fr": "Le Phoenix fut conçu dans les années 1960 pour défendre les porte-avions américains contre les raids de bombardiers soviétiques armés de missiles de croisière. Prévu pour le F-111B, abandonné en 1968, il passa au F-14 Tomcat, dont le radar permettait d'engager plusieurs cibles à la fois. En fin de course, son propre radar prenait le relais.\n\nLa marine américaine ne l'a que très peu tiré, sans destruction confirmée. L'Iran, seul client étranger, l'a en revanche employé contre l'Irak, avec de nombreuses victoires revendiquées. Les États-Unis l'ont retiré en 2004.",
+   "en": "The Phoenix was designed in the 1960s to defend US carriers against raids by Soviet bombers armed with cruise missiles. Intended for the F-111B, cancelled in 1968, it moved to the F-14 Tomcat, whose radar could engage several targets at once. In the final phase the missile's own radar took over.\n\nThe US Navy fired it very rarely, with no confirmed kill. Iran, the only foreign customer, used it against Iraq and claimed many victories. The United States retired it in 2004."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-54_Phoenix"
+  ],
+  "note": "Chiffres AIM-54A (AIM-54C : 460 kg, 184 km ; ancienne description : 190 km). Victoires iraniennes : 62 ou 78 selon les sources."
+ },
+ {
+  "name": "AIM-7 Sparrow",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Raytheon",
+  "service_year": 1958,
+  "mass_kg": 231,
+  "range_km": 70,
+  "caliber_mm": 203,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à moyenne portée, guidage radar semi-actif",
+   "en": "Medium-range air-to-air missile with semi-active radar homing"
+  },
+  "history": {
+   "fr": "Le Sparrow fut, de la fin des années 1950 aux années 1990, le principal missile occidental de combat au-delà de la portée visuelle. La version à guidage radar semi-actif de Raytheon, en service à partir de 1958, suit l'écho du radar de l'avion tireur, qui doit garder la cible éclairée.\n\nAu Vietnam, sa fiabilité fut décevante : moins d'un tir sur dix aboutit à une victoire. Les versions F et M corrigèrent beaucoup de ces défauts. Il a aussi servi dans la guerre du Golfe et, depuis le sol, en Ukraine.",
+   "en": "From the late 1950s to the 1990s the Sparrow was the West's main air-to-air missile for combat beyond visual range. Raytheon's semi-active radar version, in service from 1958, homes on the echo of the launch aircraft's radar, which must keep the target illuminated.\n\nIn Vietnam its reliability was disappointing: fewer than one shot in ten brought a victory. The F and M versions fixed many of these faults. It also saw use in the Gulf War and, launched from the ground, in Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-7_Sparrow"
+  ],
+  "note": "Bilan Vietnam : l'article donne à la fois 59 et 56 victoires pour 612 tirs."
+ },
+ {
+  "name": "AIM-9 Sidewinder",
+  "name_en": null,
+  "country": "USA",
+  "maker": "US Naval Weapons Center",
+  "service_year": 1956,
+  "mass_kg": 85,
+  "range_km": 35,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air américain à courte portée, guidage infrarouge",
+   "en": "American short-range air-to-air missile, infrared guidance"
+  },
+  "history": {
+   "fr": "Conçu à partir de la fin des années 1940 par le centre d'essais de la marine américaine à China Lake, le Sidewinder entre en service en 1956. Son autodirecteur suit la chaleur de la cible. Les premières versions ne pouvaient attaquer que par l'arrière ; à partir de l'AIM-9L, le missile engage aussi de face.\n\nLe 24 septembre 1958, des F-86 de Taïwan obtiennent avec lui la première victoire aérienne par missile. Un exemplaire non explosé permit aux Soviétiques d'en tirer le K-13. Peu efficace au Vietnam, il réussit bien mieux aux Malouines en 1982. Plus de 110 000 exemplaires ont été produits et la version AIM-9X reste en service.",
+   "en": "Designed from the late 1940s at the US Navy's China Lake weapons centre, the Sidewinder entered service in 1956. Its seeker follows the heat of the target. Early versions could attack only from behind; from the AIM-9L onwards, the missile can also engage head-on.\n\nOn 24 September 1958, Taiwanese F-86s used it to score the first air victory by a missile. One unexploded example let the Soviets derive the K-13 from it. It performed poorly in Vietnam and far better in the Falklands in 1982. More than 110,000 have been built and the AIM-9X version remains in service."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  ],
+  "note": "Portée de 1 à 35 km selon les versions (marquée non vérifiée dans la source)."
+ },
+ {
+  "name": "AIM-92 Stinger",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 16,
+  "range_km": 8,
+  "caliber_mm": 70,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version air-air du missile portatif Stinger, à guidage infrarouge",
+   "en": "Air-to-air version of the shoulder-launched Stinger, with infrared homing"
+  },
+  "history": {
+   "fr": "L'AIM-92, ou Air-to-Air Stinger, adapte le missile antiaérien portatif FIM-92 à l'emport par des hélicoptères et des drones. Le missile est celui du fantassin : léger, il se guide seul sur la chaleur de la cible après le tir et vise les objectifs volant à basse altitude, jusqu'à environ 8 km.\n\nLes drones Predator en ont été armés au-dessus de l'Irak. Le 23 décembre 2002, l'un d'eux a tiré un Stinger sur un MiG-25 irakien, l'a manqué et a été abattu : c'est le premier combat aérien entre un drone et un avion classique.",
+   "en": "The AIM-92, or Air-to-Air Stinger, adapts the FIM-92 shoulder-launched anti-aircraft missile for helicopters and drones. The missile is the infantry one: light, it homes on the target's heat by itself after launch and is meant for low-flying targets out to about 8 km.\n\nPredator drones carried it over Iraq. On 23 December 2002 one of them fired a Stinger at an Iraqi MiG-25, missed and was shot down, in the first air combat between a drone and a conventional aircraft."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Air-to-Air_Stinger"
+  ],
+  "note": "Année de mise en service non donnée."
+ },
+ {
+  "name": "AIR-2 Genie",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Douglas",
+  "service_year": 1957,
+  "mass_kg": 373,
+  "range_km": null,
+  "caliber_mm": 445,
+  "fire_rate": null,
+  "description": {
+   "fr": "Roquette air-air américaine non guidée à charge nucléaire",
+   "en": "American unguided air-to-air rocket with a nuclear warhead"
+  },
+  "history": {
+   "fr": "La Genie répondait à la crainte de raids massifs de bombardiers soviétiques, que canons et roquettes classiques n'auraient pu arrêter. Cette roquette de Douglas, sans guidage, comptait sur le rayon d'action d'une charge nucléaire de 1,5 kilotonne pour se passer de précision. Elle volait à environ Mach 3,3, et l'avion tireur devait virer aussitôt pour s'éloigner. En service à partir de 1957, elle n'a été tirée qu'une fois avec sa charge, au Nevada, le 19 juillet 1957. Plus de 3 000 exemplaires ont été construits ; le Canada en a aussi mis en œuvre.",
+   "en": "The Genie answered fears of massed Soviet bomber raids that guns and conventional rockets could not have stopped. This unguided Douglas rocket relied on the blast radius of a 1.5 kiloton nuclear warhead to make accuracy unnecessary. It flew at about Mach 3.3, and the launching aircraft had to turn away immediately. In service from 1957, it was fired live only once, over Nevada on 19 July 1957. More than 3,000 were built, and Canada also operated it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/AIR-2_Genie"
+  ],
+  "note": "Service : 1957 (texte) ou 1958 (infobox). Production close en 1962 ou 1963."
+ },
+ {
+  "name": "ASRAAM",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "MBDA UK",
+  "service_year": 1998,
+  "mass_kg": 88,
+  "range_km": 25,
+  "caliber_mm": 166,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air britannique à courte portée, à imagerie infrarouge",
+   "en": "British short-range air-to-air missile with imaging infrared seeker"
+  },
+  "history": {
+   "fr": "L'ASRAAM naît dans les années 1980 d'une coopération surtout britannique et allemande, destinée à remplacer le Sidewinder. L'Allemagne quitte le programme en 1989 et le Royaume-Uni poursuit seul. La Royal Air Force le reçoit en 1998.\n\nSon autodirecteur forme une image infrarouge de la cible et peut l'accrocher après le tir. Le moteur, plus gros que celui du Sidewinder, lui permet de dépasser Mach 3 et d'atteindre plus de 25 km, pour frapper avant que l'adversaire ne soit à portée. Il a aussi servi de base à la famille de missiles sol-air CAMM.",
+   "en": "ASRAAM began in the 1980s as a mainly British and German project to replace the Sidewinder. Germany left the programme in 1989 and Britain carried on alone. The Royal Air Force received the missile in 1998.\n\nIts seeker forms an infrared image of the target and can lock on after launch. A rocket motor larger than the Sidewinder's takes it beyond Mach 3 and out to more than 25 km, so that it can strike before the opponent gets within range. It also provided the basis for the CAMM family of surface-to-air missiles."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/ASRAAM"
+  ],
+  "note": "Ancienne description : 50 km ; la source dit plus de 25 km."
+ },
+ {
+  "name": "Aspide",
+  "name_en": null,
+  "country": "ITA",
+  "maker": "Selenia",
+  "service_year": 1977,
+  "mass_kg": 220,
+  "range_km": 40,
+  "caliber_mm": 203,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile italien à moyenne portée, air-air et sol-air, dérivé du Sparrow",
+   "en": "Italian medium-range air-to-air and surface-to-air missile derived from the Sparrow"
+  },
+  "history": {
+   "fr": "L'Aspide est un missile italien à moyenne portée développé dans les années 1970 par Selenia pour remplacer les AIM-7 Sparrow, construits sous licence, qui armaient les intercepteurs F-104S. Proche du Sparrow par son allure, il se guide sur l'écho du radar de tir, avec un autodirecteur bien plus précis et moins sensible au brouillage, une charge et un moteur nouveaux.\n\nIl a aussi été employé comme missile sol-air, depuis la terre ou des navires. La Chine en a tiré sa propre famille, dont le PL-11. En combat aérien, il a depuis cédé la place à l'AIM-120 AMRAAM et au Meteor.",
+   "en": "The Aspide is an Italian medium-range missile developed in the 1970s by Selenia to replace the licence-built AIM-7 Sparrows carried by F-104S interceptors. Similar in appearance to the Sparrow, it homes on the echo of the launch radar, with a far more accurate seeker that is less vulnerable to jamming, and a new warhead and motor.\n\nIt has also been used as a surface-to-air missile, from land and ships. China developed its own family from it, including the PL-11. In air combat it has since given way to the AIM-120 AMRAAM and the Meteor."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aspide"
+  ],
+  "note": "Chiffres de l'Aspide Mk 1 en emploi air-air."
+ },
+ {
+  "name": "Astra Mk1",
+  "name_en": null,
+  "country": "IND",
+  "maker": "DRDO",
+  "service_year": 2019,
+  "mass_kg": 154,
+  "range_km": 110,
+  "caliber_mm": 178,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air indien à longue portée, guidage radar actif",
+   "en": "Indian beyond-visual-range air-to-air missile with active radar homing"
+  },
+  "history": {
+   "fr": "L'Astra est le premier missile air-air à portée au-delà de la vue conçu en Inde, par l'organisme de recherche militaire DRDO, et produit par Bharat Dynamics. Lancé officiellement en 2004, le programme connut des échecs qui imposèrent deux refontes, dont il sortit nettement allégé.\n\nAprès le tir, il navigue par inertie avec des corrections transmises par l'avion, puis son radar embarqué prend le relais pour l'approche finale. Intégré d'abord au Su-30MKI, il est en service depuis 2019. Il a ouvert la voie à des versions Mk2 et Mk3 à plus longue portée.",
+   "en": "Astra is the first beyond-visual-range air-to-air missile designed in India, by the DRDO defence research organisation, and it is built by Bharat Dynamics. Officially launched in 2004, the programme suffered failures that forced two redesigns, from which the missile emerged much lighter.\n\nAfter launch it flies on inertial navigation with updates from the aircraft, then its own radar takes over for the final approach. First integrated on the Su-30MKI, it has been in service since 2019. It paved the way for longer-ranged Mk2 and Mk3 versions."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astra_(missile)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Derby",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Rafael",
+  "service_year": 1998,
+  "mass_kg": 118,
+  "range_km": 50,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air israélien à guidage radar actif",
+   "en": "Israeli air-to-air missile with active radar homing"
+  },
+  "history": {
+   "fr": "Le Derby est un missile air-air au-delà de la portée visuelle développé par la société israélienne Rafael, en service depuis 1998. Il partage le diamètre et le pylône d'emport du Python 4, missile à guidage infrarouge, mais utilise un autodirecteur à radar actif.\n\nLéger, avec environ 118 kg, il s'adapte à de nombreux chasseurs et porte jusqu'à une cinquantaine de kilomètres. Sa version I-Derby ER, présentée en 2015, ajoute une seconde impulsion du moteur et dépasse 100 km.",
+   "en": "The Derby is a beyond-visual-range air-to-air missile developed by the Israeli company Rafael, in service since 1998. It shares the diameter and pylon of the Python 4, an infrared-guided missile, but uses an active radar seeker.\n\nLight at about 118 kg, it fits many fighters and reaches around 50 km. The I-Derby ER version, unveiled in 2015, adds a second motor pulse and goes beyond 100 km."
+  },
+  "sources": [
+   "https://www.flightglobal.com/rafael-unveils-open-secret-derby-missile-a-decade-late/37255.article",
+   "https://www.airforce-technology.com/projects/derby-bvr-air-to-air-missile/",
+   "https://ainonline.com/aviation-news/defense/2015-06-17/rafael-unveils-long-range-derby-missile"
+  ],
+  "note": "L'article fourni (ville de Derby) était faux."
+ },
+ {
+  "name": "EREN",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "Roketsan",
+  "service_year": null,
+  "mass_kg": 35,
+  "range_km": 100,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Munition rôdeuse turque à turboréacteur, capable d'abattre des drones",
+   "en": "Turkish turbojet loitering munition able to destroy drones"
+  },
+  "history": {
+   "fr": "EREN est une munition rôdeuse rapide que la société turque Roketsan a présentée au salon IDEF 2025. Propulsée par un petit turboréacteur, elle peut patienter en vol environ 15 minutes avant d'attaquer. Elle est prévue contre des drones lents et des cibles au sol peu blindées, depuis un aéronef, un véhicule blindé ou un conteneur.\n\nElle pèse environ 35 kg au lancement et sa portée annoncée est de 100 km. En février 2026, Baykar a indiqué qu'un drone Akıncı avait détruit avec elle un drone cible au-dessus de la mer Noire.",
+   "en": "EREN is a fast loitering munition that the Turkish company Roketsan unveiled at the IDEF 2025 exhibition. Powered by a small turbojet, it can wait in flight for about 15 minutes before attacking. It is intended for use against slow drones and lightly armoured ground targets, launched from aircraft, armoured vehicles or containers.\n\nIt weighs about 35 kg at launch and has a stated range of 100 km. In February 2026, Baykar reported that an Akıncı drone had used it to destroy a target drone over the Black Sea."
+  },
+  "sources": [
+   "https://turdef.com/article/idef25-roketsan-unveils-eren-multirole-loitering-munition",
+   "https://www.janes.com/defence-intelligence-insights/defence-news/defence/akinci-uav-shoots-down-aerial-target-with-eren-missile",
+   "https://www.anews.com.tr/world/2026/02/21/bayraktar-akinci-destroys-target-uav-in-air-to-air-test-by-using-eren-munition/amp"
+  ],
+  "note": "Daily Sabah la qualifie de munition planante, contrairement aux autres sources. Classement air-air : munition rôdeuse à usages multiples."
+ },
+ {
+  "name": "Fatir",
+  "name_en": null,
+  "country": "IRN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air iranien à courte portée dérivé du Sidewinder",
+   "en": "Iranian short-range air-to-air missile derived from the Sidewinder"
+  },
+  "history": {
+   "fr": "Le Fatir, aussi transcrit Fatter, est un missile air-air iranien à courte portée et à guidage infrarouge. Il dérive de l'AIM-9 Sidewinder américain, et associe un corps de missile de ce type à une électronique iranienne.\n\nL'armée de l'air iranienne a fait état de tirs d'essai en 2008, et son commandant a annoncé en 2009 le lancement prochain d'une production en série. Peu d'autres informations sont disponibles sur cet engin.",
+   "en": "The Fatir, also spelled Fatter, is an Iranian short-range infrared-guided air-to-air missile. It is derived from the American AIM-9 Sidewinder, and combines a missile body of that type with Iranian avionics.\n\nThe Iranian air force reported test firings in 2008, and in 2009 its commander announced that mass production would soon begin. Little other information is available about the weapon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fatter"
+  ],
+  "note": "L'article fourni (sourate Fatir) était faux. Portée 2,75 à 4,75 km contre 40 km."
+ },
+ {
+  "name": "Firestreak",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "de Havilland Propellers",
+  "service_year": 1957,
+  "mass_kg": 136,
+  "range_km": 6.4,
+  "caliber_mm": 223,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air britannique de première génération, guidage infrarouge",
+   "en": "British first-generation infrared-guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Le Firestreak est un missile à autodirecteur infrarouge passif développé par de Havilland au début des années 1950. Il se tirait depuis l'arrière de la cible, puis se guidait seul sur la chaleur de ses réacteurs. Une fusée de proximité déclenchait sa charge à fragmentation.\n\nMis en service en 1957, il fut le premier missile de ce type de la RAF et de la Fleet Air Arm. Plus lourd que le Sidewinder américain et complexe à mettre en œuvre, car son électronique à lampes devait être refroidie, il est resté jusqu'en 1988, au retrait des derniers Lightning de la RAF.",
+   "en": "Firestreak was a passive infrared homing missile developed by de Havilland in the early 1950s. It was fired from behind the target and then homed by itself on the heat of its engines, with a proximity fuze setting off its fragmentation warhead.\n\nEntering service in 1957, it was the first weapon of its kind for the RAF and the Fleet Air Arm. Heavier than the American Sidewinder and awkward to operate, since its valve electronics needed cooling, it lasted until 1988, when the last RAF Lightnings retired."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/De_Havilland_Firestreak"
+  ],
+  "note": "Portée 4 miles (6,4 km) ; ancienne description : 15 km."
+ },
+ {
+  "name": "Gökdoğan",
+  "name_en": null,
+  "country": "TUR",
+  "maker": "TÜBİTAK SAGE",
+  "service_year": 2024,
+  "mass_kg": null,
+  "range_km": 65,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air turc à guidage radar actif au-delà de la vue",
+   "en": "Turkish active radar air-to-air missile for beyond visual range"
+  },
+  "history": {
+   "fr": "Le Gökdoğan est un missile air-air turc destiné au combat au-delà de la portée visuelle, développé par l'institut public TÜBİTAK SAGE dans le programme Göktuğ, lancé en 2013. Il doit remplacer l'AIM-120 américain sur les avions turcs.\n\nUne liaison de données le recale en vol avant que son propre radar actif ne prenne le relais. Testé à partir de 2018, il est entré en dotation en juillet 2024 et a une portée officielle de plus de 65 km. Il est aussi prévu pour les drones de combat.",
+   "en": "Gökdoğan is a Turkish air-to-air missile for combat beyond visual range, developed by the state institute TÜBİTAK SAGE under the Göktuğ programme launched in 2013. It is meant to replace the American AIM-120 on Turkish aircraft.\n\nA data link updates it in flight before its own active radar takes over. Flight-tested from 2018, it entered the inventory in July 2024 and has an official range of more than 65 km. It is also planned for combat drones."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/G%C3%96KTU%C4%9E"
+  ],
+  "note": ""
+ },
+ {
+  "name": "IRIS-T",
+  "name_en": null,
+  "country": null,
+  "maker": "Diehl Defence",
+  "service_year": 2005,
+  "mass_kg": 87,
+  "range_km": 25,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à courte portée à imagerie infrarouge, programme européen",
+   "en": "European short-range air-to-air missile with imaging infrared guidance"
+  },
+  "history": {
+   "fr": "L'IRIS-T est un missile de combat rapproché issu d'un programme mené par l'Allemagne avec notamment l'Italie, la Suède, la Grèce et la Norvège, pour succéder au Sidewinder. Son autodirecteur forme une image infrarouge de la cible et résiste mieux aux leurres. La poussée orientable lui donne une grande agilité, au point de pouvoir engager un objectif situé derrière le tireur.\n\nL'Allemagne, qui avait découvert les qualités du R-73 soviétique après la réunification, a lancé ce projet dans les années 1990. Le missile est livré depuis 2005 et a donné naissance à des versions sol-air.",
+   "en": "IRIS-T is a dogfight missile from a programme led by Germany with Italy, Sweden, Greece and Norway among the partners, to replace the Sidewinder. Its seeker builds an infrared image of the target and resists decoys better. Thrust vectoring makes it very agile, able even to engage a target behind the launching aircraft.\n\nGermany, which had discovered the qualities of the Soviet R-73 after reunification, started the project in the 1990s. Deliveries began in 2005, and surface-to-air versions followed."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/IRIS-T"
+  ],
+  "note": ""
+ },
+ {
+  "name": "MAA-1 Piranha",
+  "name_en": null,
+  "country": "BRA",
+  "maker": "Mectron",
+  "service_year": 1993,
+  "mass_kg": 88,
+  "range_km": 10,
+  "caliber_mm": 152,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air brésilien à courte portée, guidage infrarouge",
+   "en": "Brazilian short-range infrared-guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Le Piranha est le premier missile air-air mis au point par le Brésil, pour remplacer l'AIM-9 Sidewinder. L'étude commence en 1976 à l'Institut d'aéronautique et d'espace et s'accélère après la guerre des Malouines. La faillite du fabricant de l'autodirecteur la retarde, avant que Mectron la mène à terme dans les années 1990.\n\nIl se dirige vers la chaleur de la cible et n'a plus besoin de l'avion tireur après le lancement. Il a été exporté en Colombie et au Pakistan. Une version MAA-1B améliorée a été développée ensuite.",
+   "en": "The Piranha is the first air-to-air missile developed by Brazil, intended to replace the AIM-9 Sidewinder. Work began in 1976 at the Institute of Aeronautics and Space and picked up after the Falklands War. The bankruptcy of the seeker maker delayed it, until Mectron completed it in the 1990s.\n\nIt homes on the target's heat and needs no further help from the launch aircraft once fired. It has been exported to Colombia and Pakistan. An improved MAA-1B version was developed afterwards."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MAA-1_Piranha"
+  ],
+  "note": "Portée théorique 8 à 10 km. Capacité opérationnelle en 1992-1993."
+ },
+ {
+  "name": "MICA EM",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Matra",
+  "service_year": 1996,
+  "mass_kg": 112,
+  "range_km": 80,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air français à guidage radar actif",
+   "en": "French air-to-air missile with active radar guidance"
+  },
+  "history": {
+   "fr": "Le MICA, développé par Matra à partir de 1982 et mis en service en 1996, sert à la fois au combat rapproché et à l'interception au-delà de la portée visuelle. Il a été conçu pour remplacer le Super 530 et le Magic II.\n\nLa version EM porte un petit radar qui guide seul le missile en fin de course ; auparavant, il suit sa navigation inertielle, mise à jour par liaison de données. Une fois tiré, il n'exige plus que l'avion éclaire la cible. Une tuyère orientable renforce sa manœuvrabilité.",
+   "en": "Developed by Matra from 1982 and in service since 1996, the MICA serves both for close combat and for interception beyond visual range. It was designed to replace the Super 530 and the Magic II.\n\nThe EM version carries a small radar that guides the missile on its own in the final phase; before that it follows inertial navigation, updated by data link. Once fired, it does not need the aircraft to keep illuminating the target. Thrust vectoring increases its agility."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MICA_(missile)"
+  ],
+  "note": "Portée lancée d'avion : 60 à 80 km."
+ },
+ {
+  "name": "MICA IR",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Matra",
+  "service_year": 1996,
+  "mass_kg": 112,
+  "range_km": 80,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air français à autodirecteur infrarouge à imagerie",
+   "en": "French air-to-air missile with an imaging infrared seeker"
+  },
+  "history": {
+   "fr": "Le MICA IR partage le corps et le moteur de la version radar, mais se dirige sur l'image thermique de sa cible. Développé par Matra et mis en service en 1996, il couvre le combat rapproché comme l'interception à moyenne portée et remplace notamment le Magic II.\n\nComme il n'émet aucune onde radar, son approche est discrète. Sur le Rafale, son autodirecteur peut aussi transmettre des images infrarouges au système de l'avion et servir ainsi de capteur supplémentaire avant le tir.",
+   "en": "The MICA IR shares its body and motor with the radar version but homes on the thermal image of its target. Developed by Matra and in service since 1996, it covers both close combat and medium-range interception, replacing the Magic II among others.\n\nOn the Rafale, its seeker can also feed infrared images to the aircraft's systems, acting as an additional sensor before launch. A thrust vectoring unit on the rocket motor makes the missile very agile, and it can lock on after being fired."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MICA_(missile)"
+  ],
+  "note": "Portée lancée d'avion : 60 à 80 km."
+ },
+ {
+  "name": "Matra R530",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Matra",
+  "service_year": 1962,
+  "mass_kg": 192,
+  "range_km": 20,
+  "caliber_mm": 263,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air français à guidage radar semi-actif ou infrarouge",
+   "en": "French air-to-air missile with semi-active radar or infrared guidance"
+  },
+  "history": {
+   "fr": "Le R530 de Matra, en service à partir de 1962, existait avec un guidage radar semi-actif, où le missile suit l'écho du radar de l'avion tireur, ou avec un guidage infrarouge. Il a armé notamment le Mirage III, le Mirage F1 et les Crusader de la marine française.\n\nEn novembre 1966, un Mirage III israélien a abattu avec lui un MiG-19 égyptien. Pendant la guerre des Six Jours, il s'est en revanche montré peu fiable : à basse altitude, les échos du sol gênaient le radar et il n'a obtenu aucune victoire.",
+   "en": "Matra's R530, in service from 1962, came with either semi-active radar guidance, in which the missile follows the echo of the launching aircraft's radar, or infrared guidance. It armed the Mirage III, the Mirage F1 and the French Navy's Crusaders, among others.\n\nIn November 1966 an Israeli Mirage III used it to shoot down an Egyptian MiG-19. During the Six-Day War, however, it proved unreliable: at low altitude ground echoes hampered the radar and it scored no kills."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R.530"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Matra R550 Magic",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Matra",
+  "service_year": 1968,
+  "mass_kg": 89,
+  "range_km": 10,
+  "caliber_mm": 157,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air français à courte portée, guidage infrarouge",
+   "en": "French short-range infrared-guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Matra conçoit le Magic à partir de 1965 pour concurrencer l'AIM-9 Sidewinder, tout en restant compatible avec ses lanceurs. Ce missile léger remplace le lourd R.530 pour le combat rapproché et se guide sur la chaleur de la cible.\n\nLe Magic 2, arrivé en 1986, peut attaquer sous n'importe quel angle, et plus seulement par l'arrière. Environ 11 300 exemplaires des deux versions ont été produits. Il a combattu en Angola avec l'Afrique du Sud, et un Mirage 2000 grec a abattu avec un Magic 2 un F-16 turc en 1996.",
+   "en": "Matra designed the Magic from 1965 to compete with the AIM-9 Sidewinder while remaining compatible with its launchers. This light missile replaced the heavy R.530 for close combat and homes on the target's heat.\n\nThe Magic 2, introduced in 1986, can attack from any angle and no longer only from behind. About 11,300 of both versions were built. It saw combat over Angola with South Africa, and in 1996 a Greek Mirage 2000 used a Magic 2 to shoot down a Turkish F-16."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R.550_Magic"
+  ],
+  "note": "Chiffres du Magic 1 (Magic 2 : 20 km). Date de service 1968 d'après l'infobox."
+ },
+ {
+  "name": "Matra Super 530D",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Matra",
+  "service_year": 1988,
+  "mass_kg": 270,
+  "range_km": 40,
+  "caliber_mm": 263,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air français à moyenne portée, guidage radar semi-actif",
+   "en": "French medium-range air-to-air missile with semi-active radar homing"
+  },
+  "history": {
+   "fr": "Le Super 530D est un missile air-air français à moyenne portée, dérivé amélioré du R.530. Il se guide sur l'écho que la cible renvoie quand le radar du chasseur l'illumine. Par rapport au Super 530F, il reçoit un corps allongé en acier inoxydable, un moteur à deux régimes de poussée plus puissant et un autodirecteur numérique reprogrammable, plus efficace contre les cibles volant bas.\n\nEntré en service en 1988 avec le Mirage 2000, il est annoncé capable d'intercepter à très haute altitude. Le MICA lui succède.",
+   "en": "The Super 530D is a French medium-range air-to-air missile, an improved development of the R.530. It homes on the echo reflected by the target while the fighter's radar illuminates it. Compared with the Super 530F, it has a longer stainless steel body, a more powerful dual-thrust motor and a reprogrammable digital seeker that performs better against low-flying targets.\n\nIt entered service in 1988 with the Mirage 2000 and is credited with interceptions at very high altitude. The MICA is its successor."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Super_530"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Matra Super 530F",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "Matra",
+  "service_year": 1979,
+  "mass_kg": 245,
+  "range_km": 25,
+  "caliber_mm": 263,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air français à moyenne portée du Mirage F1, guidage radar semi-actif",
+   "en": "French medium-range air-to-air missile of the Mirage F1, semi-active radar homing"
+  },
+  "history": {
+   "fr": "Le Super 530F est un missile air-air français à moyenne portée, évolution du R.530. Il suit l'écho de la cible illuminée par le radar de l'avion tireur et emporte une charge à fragmentation d'environ 30 kg. Il est entré en service en 1979 sur le Mirage F1.\n\nL'aviation irakienne l'a employé contre l'Iran pendant la guerre entre les deux pays. En septembre 1983, un Mirage F1 irakien a aussi abattu avec ce missile un F-100F turc entré dans l'espace aérien de l'Irak, un incident révélé trente ans plus tard.",
+   "en": "The Super 530F is a French medium-range air-to-air missile developed from the R.530. It follows the echo of a target illuminated by the launch aircraft's radar and carries a fragmentation warhead of about 30 kg. It entered service in 1979 on the Mirage F1.\n\nThe Iraqi Air Force used it against Iran during the war between the two countries. In September 1983 an Iraqi Mirage F1 also used it to shoot down a Turkish F-100F that had entered Iraqi airspace, an incident revealed thirty years later."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Super_530"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Meteor",
+  "name_en": null,
+  "country": null,
+  "maker": "MBDA",
+  "service_year": 2016,
+  "mass_kg": null,
+  "range_km": 100,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air européen à longue portée propulsé par un statoréacteur",
+   "en": "European long-range air-to-air missile with ramjet propulsion"
+  },
+  "history": {
+   "fr": "Le Meteor est un missile air-air européen à guidage radar actif, destiné au combat au-delà de la portée visuelle. MBDA dirige le partenariat industriel de six pays qui l'a développé pour armer le Rafale, l'Eurofighter Typhoon et le Gripen.\n\nSa particularité est un statoréacteur à propergol solide, un moteur qui utilise l'air ambiant : il permet d'atteindre Mach 4 et fournit encore de la poussée en cours de trajectoire. Sa portée annoncée dépasse 100 kilomètres. L'armée de l'air suédoise a été la première à le mettre en service, sur le Gripen, en juillet 2016.",
+   "en": "Meteor is a European active radar guided air-to-air missile for combat beyond visual range. MBDA leads the six-nation industrial partnership that developed it to arm the Rafale, the Eurofighter Typhoon and the Gripen.\n\nIts distinctive feature is a solid-fuel ramjet, an engine that uses the surrounding air: it allows speeds of up to Mach 4 and still provides thrust in mid-course. Its reported range exceeds 100 kilometres. The Swedish Air Force was the first to bring it into service, on the Gripen, in July 2016."
+  },
+  "sources": [
+   "https://saab.com/newsroom/press-releases/2016/gripen-leads-the-world-with-new-operational-capabilities",
+   "https://en.wikipedia.org/wiki/Meteor_(missile)"
+  ],
+  "note": "Article fourni = astronomie (météore) : sources par recherche web. Portée « plus de 100 km » ; 150 km de l'ancienne description non confirmé."
+ },
+ {
+  "name": "PL-10",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "LOEC",
+  "service_year": 2015,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à courte portée, guidage infrarouge à imagerie",
+   "en": "Chinese short-range air-to-air missile with imaging infrared guidance"
+  },
+  "history": {
+   "fr": "Le PL-10 est le missile air-air chinois à courte portée le plus récent, étudié à partir de 2004 et entré en service en 2015. Son autodirecteur infrarouge forme une image de la cible et résiste mieux aux leurres.\n\nAsservi au viseur de casque, il peut être tiré sur un avion situé très à côté de l'axe du tireur. Des gouvernes et une tuyère orientable lui donnent une grande manœuvrabilité. Des analystes le jugent comparable aux missiles européens ASRAAM et IRIS-T.",
+   "en": "The PL-10 is China's latest short-range air-to-air missile, designed from 2004 and in service since 2015. Its infrared seeker forms an image of the target and is harder to fool with decoys.\n\nSlaved to a helmet sight, it can be fired at an aircraft far off the shooter's nose. Control surfaces and a vectoring nozzle give it great agility. Analysts consider it comparable to the European ASRAAM and IRIS-T missiles."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-10"
+  ],
+  "note": "Constructeur EOTDC de Luoyang ; concepteur en chef rattaché à un institut de Shanghai selon la source. Guidage radar actif pour une variante."
+ },
+ {
+  "name": "PL-11",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à moyenne portée, guidage radar semi-actif",
+   "en": "Chinese medium-range air-to-air missile, semi-active radar guidance"
+  },
+  "history": {
+   "fr": "Le PL-11 est un missile air-air chinois à moyenne portée dérivé de l'Aspide italien. La Chine entendait produire l'Aspide sous licence, mais le fournisseur italien retira son soutien après 1989.\n\nLe missile se guide sur l'écho du radar de l'avion tireur, qui doit éclairer la cible jusqu'à l'impact. Son développement est daté du début des années 1990, et il a armé des versions du chasseur J-8. Des variantes améliorées sont évoquées, dont une à autodirecteur radar actif, mais elles sont mal documentées. Le PL-12 lui a succédé.",
+   "en": "The PL-11 is a Chinese medium-range air-to-air missile derived from the Italian Aspide. China intended to build the Aspide under licence, but the Italian supplier withdrew its support after 1989.\n\nThe missile homes on the echo of the launching aircraft's radar, which must keep illuminating the target until impact. Its development dates from the early 1990s, and it armed versions of the J-8 fighter. Improved variants are mentioned, including one with an active radar seeker, but they are poorly documented. The PL-12 succeeded it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-11_(missile)",
+   "https://ausairpower.net/APA-PLA-AAM.html"
+  ],
+  "note": "Premier tir réel daté de 1992 ou de 2002 selon les copies de Wikipédia. L'article fourni traitait du langage PL-11."
+ },
+ {
+  "name": "PL-12",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": 2005,
+  "mass_kg": 180,
+  "range_km": 100,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à moyenne portée, guidage radar actif",
+   "en": "Chinese medium-range air-to-air missile with active radar homing"
+  },
+  "history": {
+   "fr": "Le PL-12 est un missile air-air chinois destiné au combat au-delà de la portée visuelle. Développé à partir de 1997 avec l'aide de bureaux d'études russes, il est entré en service en 2005.\n\nL'avion lui transmet des corrections à mi-course par liaison de données, puis le missile termine seul son interception grâce à son propre radar. La version nationale porte à environ 70 à 100 km, la version d'exportation SD-10 un peu moins. Il est jugé comparable à l'AIM-120 américain et le PL-15 lui succède.",
+   "en": "The PL-12 is a Chinese air-to-air missile for combat beyond visual range. Developed from 1997 with help from Russian design bureaus, it entered service in 2005.\n\nThe launch aircraft sends it mid-course updates over a data link, then the missile completes the interception on its own with its radar. The domestic version reaches about 70 to 100 km, the SD-10 export version somewhat less. It is considered comparable to the American AIM-120 and is being succeeded by the PL-15."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-12"
+  ],
+  "note": ""
+ },
+ {
+  "name": "PL-15",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "CAMA",
+  "service_year": 2016,
+  "mass_kg": 210,
+  "range_km": 200,
+  "caliber_mm": 203,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à longue portée et autodirecteur radar actif",
+   "en": "Chinese long-range air-to-air missile with active radar homing"
+  },
+  "history": {
+   "fr": "Le PL-15, CH-AA-10 pour l'OTAN, est le principal missile à longue portée de l'aviation de combat chinoise. Conçu à Luoyang par l'académie des missiles aéroportés, il est propulsé par un moteur à poudre à double impulsion, dépasse Mach 5 et se guide au radar actif. Sa portée est estimée entre 200 et 300 km ; la version d'exportation PL-15E est donnée pour environ 145 km.\n\nEn service vers 2016, il a connu le feu en mai 2025 avec le Pakistan contre l'Inde. Le Pakistan affirme avoir ainsi abattu plusieurs avions indiens.",
+   "en": "The PL-15, NATO's CH-AA-10, is the main long-range missile of Chinese combat aircraft. Designed in Luoyang by the China Airborne Missile Academy, it has a dual-pulse solid motor, exceeds Mach 5 and homes by active radar. Its range is estimated at 200 to 300 km, while the PL-15E export version is quoted at about 145 km.\n\nIn service from around 2016, it saw combat in May 2025 with Pakistan against India. Pakistan says it shot down several Indian aircraft with it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-15"
+  ],
+  "note": "Portée très variable selon les sources (150 à 300 km) ; masse 200 à 230 kg."
+ },
+ {
+  "name": "PL-17",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Shanghai Academy of Spaceflight Technology",
+  "service_year": 2024,
+  "mass_kg": null,
+  "range_km": 400,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à très longue portée",
+   "en": "Chinese very-long-range air-to-air missile"
+  },
+  "history": {
+   "fr": "Le PL-17, CH-AA-12 pour l'OTAN, est un missile chinois conçu pour abattre à très grande distance les avions de soutien de grande valeur, ravitailleurs et avions radar. Long d'environ six mètres, bien plus que ses semblables, il emporte davantage de propergol et suit une trajectoire en cloche. Il navigue par inertie et satellite, puis emploie un autodirecteur combinant radar actif et capteurs passifs. Sa portée, non officielle, est généralement donnée à environ 400 km. Repéré sur un J-16 en 2016, il serait en service depuis 2024.",
+   "en": "The PL-17, CH-AA-12 to NATO, is a Chinese missile designed to shoot down high-value support aircraft, such as tankers and radar planes, at very long distance. About six metres long, far more than comparable missiles, it carries more propellant and flies a lofted path. It navigates by inertia and satellite, then uses a seeker combining active radar and passive sensors. Its unofficial range is usually put at about 400 km. First spotted on a J-16 in 2016, it is believed to have entered service in 2024."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-17"
+  ],
+  "note": "La source dit qu'il est trop long pour la soute du J-20, pourtant cité parmi les porteurs (et comme plateforme dans l'infobox)."
+ },
+ {
+  "name": "PL-2",
+  "name_en": null,
+  "country": "CHN",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 10,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à guidage infrarouge, issu du K-13 soviétique",
+   "en": "Chinese infrared-guided air-to-air missile based on the Soviet K-13"
+  },
+  "history": {
+   "fr": "Le PL-2 descend indirectement de l'AIM-9B Sidewinder américain. En 1958, pendant la crise du détroit de Taïwan, un J-5 chinois rentra avec un Sidewinder non explosé planté dans sa cellule. La Chine ne parvint pas à le copier et le transmit à l'URSS, qui en tira le K-13 et partagea ensuite ses données.\n\nLa reproduction du K-13 a commencé en 1962, mais la Révolution culturelle a repoussé la production en série à 1970. Une version PL-2B, inspirée de l'AIM-9E, a suivi au début des années 1980.",
+   "en": "The PL-2 descends indirectly from the American AIM-9B Sidewinder. In 1958, during the Taiwan Strait crisis, a Chinese J-5 returned with an unexploded Sidewinder lodged in its airframe. China failed to copy it and passed it to the USSR, which derived the K-13 and later shared its data.\n\nWork on reproducing the K-13 began in 1962, but the Cultural Revolution delayed series production until 1970. A PL-2B version, based on the AIM-9E, followed in the early 1980s."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-2"
+  ],
+  "note": "Masse et dimensions varient fortement selon la version (60 à 152 kg) : masse laissée vide."
+ },
+ {
+  "name": "PL-5",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "EOTDC de Luoyang",
+  "service_year": null,
+  "mass_kg": 83,
+  "range_km": 16,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à courte portée, guidage infrarouge",
+   "en": "Chinese short-range infrared-guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Le PL-5 succède au PL-2, lui-même issu du K-13 soviétique, proche du Sidewinder américain. Développé à partir de 1966 par le centre électro-optique de Luoyang, il n'entre en production qu'en 1982. Un guidage radar avait d'abord été envisagé, avant le choix de l'infrarouge.\n\nLes versions se succèdent : PL-5B, puis PL-5C au milieu des années 1980, puis PL-5E-II au début des années 1990, avec un autodirecteur amélioré. Les chasseurs chinois récents lui préfèrent des missiles plus modernes, mais il reste utilisé, notamment à l'exportation.",
+   "en": "The PL-5 succeeded the PL-2, itself derived from the Soviet K-13, a relative of the American Sidewinder. Developed from 1966 by the Luoyang electro-optics centre, it did not enter production until 1982. Radar guidance was considered before infrared was chosen.\n\nVersions followed one another: the PL-5B, the PL-5C in the mid-1980s, then the PL-5E-II in the early 1990s with an improved seeker. Recent Chinese fighters favour newer missiles, but it remains in use, notably with export customers."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-5"
+  ],
+  "note": "Masse et diamètre du PL-5E (PL-5B/C : 148 kg). Production à partir de 1982, date de service absente."
+ },
+ {
+  "name": "PL-7",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Factory 331 Zhuzhou",
+  "service_year": null,
+  "mass_kg": 89,
+  "range_km": 14,
+  "caliber_mm": 157,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à courte portée, version du Magic français",
+   "en": "Chinese short-range air-to-air missile, a version of the French Magic"
+  },
+  "history": {
+   "fr": "Le PL-7 est la version chinoise du missile français Matra R.550 Magic. C'est un missile air-air de combat rapproché à guidage infrarouge : son autodirecteur suit la chaleur émise par la cible. Conçu sous la direction de Wu Shendao, il a été produit à l'usine 331 de Zhuzhou, spécialisée dans les moteurs d'aviation.\n\nIl a été exporté, notamment vers l'Iran, qui en aurait reçu au moins 400. Pendant la deuxième guerre du Congo, entre 1998 et 2001, des Hawk zimbabwéens auraient été modifiés pour l'emporter.",
+   "en": "The PL-7 is the Chinese version of the French Matra R.550 Magic. It is a close-combat air-to-air missile with infrared guidance: its seeker follows the heat given off by the target. Designed under Wu Shendao, it was produced at Factory 331 in Zhuzhou, which specialises in aero engines.\n\nIt was exported, notably to Iran, which reportedly received at least 400. During the Second Congo War, between 1998 and 2001, Zimbabwean Hawks were reportedly modified to carry it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-7"
+  ],
+  "note": ""
+ },
+ {
+  "name": "PL-8",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Xi'an Eastern Machinery",
+  "service_year": 1989,
+  "mass_kg": 120,
+  "range_km": 15,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à courte portée, version chinoise du Python 3 israélien",
+   "en": "Short-range air-to-air missile, Chinese licence version of the Israeli Python 3"
+  },
+  "history": {
+   "fr": "Le PL-8 (PiLi-8) est la version chinoise, produite sous licence, du missile israélien Python 3 de Rafael. Impressionnée par les performances de ce dernier, la Chine a lancé le programme en septembre 1983. Le transfert de technologie s'est achevé en 1989 et le missile entièrement fabriqué en Chine a été certifié au printemps de la même année.\n\nIl se guide sur la chaleur dégagée par sa cible et peut l'attaquer sous tous les angles. L'usine Xi'an Eastern Machinery en a été le principal fournisseur.",
+   "en": "The PL-8 (PiLi-8) is the Chinese licence-built version of Rafael's Python 3 missile from Israel. China, impressed by the original's performance, formally started the programme in September 1983. Technology transfer was completed in 1989, and the fully Chinese-built missile received state certification that spring.\n\nIt homes on the heat given off by its target and can attack from any direction. The Xi'an Eastern Machinery Factory was its main supplier."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Python_(missile)"
+  ],
+  "note": "Portée : 15 km (tableau du Python 3) ; l'ancienne description disait 20 km."
+ },
+ {
+  "name": "PL-9",
+  "name_en": null,
+  "country": "CHN",
+  "maker": "Luoyang Electro-Optics Technology Development Centre",
+  "service_year": 1989,
+  "mass_kg": 123,
+  "range_km": 15,
+  "caliber_mm": 157,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air chinois à courte portée, guidage infrarouge",
+   "en": "Chinese short-range infrared air-to-air missile"
+  },
+  "history": {
+   "fr": "Le PL-9 est un missile air-air chinois à courte portée guidé par infrarouge. Le programme, lancé en 1986, a associé la cellule des missiles PL-5 et PL-7 à l'autodirecteur du PL-8. La production en série a débuté en 1989.\n\nSon capteur refroidi peut accrocher une cible située nettement hors de l'axe de l'avion, jusqu'à environ 40 degrés. Des versions améliorées ont suivi, notamment le PL-9C, de portée accrue, et le missile a aussi été décliné en arme sol-air sous le nom de DK-9. Exporté dans plusieurs pays, il a pour successeur le PL-10.",
+   "en": "The PL-9 is a Chinese short-range infrared-guided air-to-air missile. The programme, started in 1986, combined the airframe of the PL-5 and PL-7 with the seeker of the PL-8. Batch production began in 1989.\n\nIts cooled sensor can lock onto a target well off the aircraft's axis, up to about 40 degrees. Improved versions followed, notably the longer-ranged PL-9C, and the missile was also adapted as a surface-to-air weapon called DK-9. Exported to several countries, it was succeeded by the PL-10."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/PL-9"
+  ],
+  "note": "Entrée en production 1989 (l'article dit aussi 1991). Portée du PL-9C : 22 km ; portée de 35 km citée sans référence."
+ },
+ {
+  "name": "Python 3",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Rafael",
+  "service_year": 1978,
+  "mass_kg": 120,
+  "range_km": 15,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air israélien à courte portée et guidage infrarouge",
+   "en": "Israeli short-range infrared-guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Le Python 3 succède aux missiles Shafrir développés par Rafael pour réduire la dépendance d'Israël envers l'étranger. Il apporte une portée et une vitesse accrues, et surtout la capacité d'attaquer une cible sous tous les angles en se guidant sur sa chaleur.\n\nIl s'est illustré au-dessus du Liban en 1982, où il est crédité de 35 avions abattus, certaines sources en comptant 50. La Chine l'a ensuite produit sous licence sous le nom de PL-8.",
+   "en": "The Python 3 followed the Shafrir missiles that Rafael developed to reduce Israel's reliance on foreign suppliers. It brought greater range and speed and, above all, the ability to attack a target from any direction by homing on its heat.\n\nIt proved itself over Lebanon in 1982, where it is credited with 35 aircraft destroyed, although some sources give 50. China later built it under licence as the PL-8."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Python_(missile)"
+  ],
+  "note": "1978 : apparition du nom Python-3 ; l'infobox donne une production de la série Python à partir de 1980."
+ },
+ {
+  "name": "Python 4",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Rafael",
+  "service_year": null,
+  "mass_kg": 120,
+  "range_km": 15,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à courte portée compatible avec le viseur de casque",
+   "en": "Short-range air-to-air missile compatible with a helmet-mounted sight"
+  },
+  "history": {
+   "fr": "Développé par Rafael à partir du milieu des années 1980 et entré en service dans les années 1990, le Python 4 améliore le Python 3. Son autodirecteur infrarouge peut être désigné par un viseur monté sur le casque : le pilote choisit sa cible en la regardant, sans pointer tout l'avion vers elle.\n\nL'autodirecteur est aussi conçu pour mieux résister aux leurres thermiques lancés par l'adversaire. Le missile attaque sous tous les angles et a été exporté dans plusieurs pays, dont la Thaïlande, le Chili et Singapour.",
+   "en": "Developed by Rafael from the mid-1980s and in service in the 1990s, the Python 4 improved on the Python 3. Its infrared seeker can be cued by a helmet-mounted sight, so the pilot selects a target by looking at it, without pointing the whole aircraft towards it.\n\nThe seeker is also designed to better resist the heat decoys released by an opponent. The missile can attack from any direction and has been exported to several countries, including Thailand, Chile and Singapore."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Python_(missile)"
+  ],
+  "note": "Portée : 15 km dans le tableau (ancienne description : 20 km). Année de service précise non donnée."
+ },
+ {
+  "name": "Python 5",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Rafael",
+  "service_year": null,
+  "mass_kg": 105,
+  "range_km": 20,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à imagerie infrarouge, verrouillable après le tir",
+   "en": "Imaging infrared air-to-air missile able to lock on after launch"
+  },
+  "history": {
+   "fr": "Dernier missile à courte portée de la famille Python, mis en chantier par Rafael dans les années 1990 et présenté au salon du Bourget en 2003. Son autodirecteur associe une caméra et un capteur infrarouge à imagerie : il peut s'accrocher à sa cible après le tir, y compris si elle se trouve très loin de l'axe de l'avion, voire derrière lui.\n\nIl a été employé pour la première fois au combat en 2006, lorsque des F-16 israéliens ont abattu deux drones du Hezbollah. En mai 2021, il a aussi détruit un drone du Hamas.",
+   "en": "The latest short-range missile of the Python family, developed by Rafael from the 1990s and displayed at the 2003 Paris Air Show. Its seeker combines electro-optical and imaging infrared sensing: it can lock on to its target after launch, even when the target is far off the aircraft's nose or behind it.\n\nIt was first used in combat in 2006, when Israeli F-16s shot down two Hezbollah drones. In May 2021 it also destroyed a Hamas drone."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Python_(missile)"
+  ],
+  "note": "Portée donnée « plus de 20 km » ; l'infobox indique 103,6 kg."
+ },
+ {
+  "name": "R-13M",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": null,
+  "mass_kg": 90,
+  "range_km": null,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air soviétique à courte portée, guidage infrarouge amélioré",
+   "en": "Soviet short-range air-to-air missile with improved infrared guidance"
+  },
+  "history": {
+   "fr": "Le R-13M, désigné AA-2C « Advanced Atoll » par l'OTAN, est la version modernisée du K-13, missile issu à la fin des années 1950 de la copie de l'AIM-9 Sidewinder américain. Étudié à la fin des années 1960 par le bureau Vympel, il se guide sur la chaleur émise par sa cible.\n\nPar rapport au modèle précédent, il reçoit une fusée de proximité neuve, davantage de propergol pour porter plus loin, une meilleure maniabilité et un chercheur plus sensible refroidi à l'azote. Il équivalait à peu près à l'AIM-9G de la marine américaine et ne permettait pas encore d'attaquer une cible sous tous les angles.",
+   "en": "The R-13M, known to NATO as the AA-2C \"Advanced Atoll\", is the upgraded version of the K-13, a missile reverse engineered from the American AIM-9 Sidewinder in the late 1950s. Developed by the Vympel bureau in the late 1960s, it homes on the heat given off by its target.\n\nCompared with the earlier model it has a new proximity fuze, more propellant for longer range, better manoeuvrability and a more sensitive nitrogen-cooled seeker. It was roughly equivalent to the US Navy's AIM-9G and still could not attack a target from all angles."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/K-13_(missile)"
+  ],
+  "note": "Aucune portée donnée pour le R-13M (l'ancienne valeur de 15 km n'est pas confirmée)."
+ },
+ {
+  "name": "R-23R",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1974,
+  "mass_kg": 222,
+  "range_km": 35,
+  "caliber_mm": 223,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à moyenne portée, guidage radar semi-actif",
+   "en": "Medium-range air-to-air missile with semi-active radar homing"
+  },
+  "history": {
+   "fr": "Développé par Vympel à partir du milieu des années 1960 pour armer le MiG-23, le R-23 devait d'abord combattre des cibles de la taille d'un bombardier, y compris à plus haute altitude que le tireur. La version R-23R suit l'écho du radar de l'avion lanceur sur la cible. Elle entre en service en janvier 1974.\n\nLes Soviétiques avaient entre-temps entrepris de copier un AIM-7 Sparrow américain ; la comparaison fit retenir leur propre missile, jugé meilleur en portée et face au brouillage. Il a servi au Liban en 1982, avec des résultats contestés, puis pendant la guerre entre l'Iran et l'Irak.",
+   "en": "Vympel developed the R-23 from the mid-1960s to arm the MiG-23, initially for use against bomber-sized targets, including ones flying higher than the launch aircraft. The R-23R version homes on the reflections of the launching fighter's radar from the target. It entered service in January 1974.\n\nIn the meantime the Soviets had started copying an American AIM-7 Sparrow; comparing the two, they kept their own design for its better range and resistance to countermeasures. It was used over Lebanon in 1982, with disputed results, and later in the Iran-Iraq War."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-23_(missile)"
+  ],
+  "note": "OTAN : AA-7A Apex."
+ },
+ {
+  "name": "R-23T",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1974,
+  "mass_kg": 215,
+  "range_km": 15,
+  "caliber_mm": 223,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à moyenne portée, guidage infrarouge",
+   "en": "Medium-range air-to-air missile with infrared homing"
+  },
+  "history": {
+   "fr": "Version infrarouge du R-23, le R-23T entre en service en 1974 avec le modèle à guidage radar. Le projet initial prévoyait un autodirecteur unique combinant les deux modes, solution abandonnée faute de pouvoir la réaliser.\n\nSon autodirecteur, refroidi à l'azote liquide, devait accrocher la cible avant le tir, à l'aide du radar ou du capteur infrarouge de l'avion. Extérieurement, seul son nez plus court et plus arrondi le distingue de la version radar. Sa portée dépendait fortement de l'altitude et de la position de la cible.",
+   "en": "The R-23T is the infrared version of the R-23 and entered service in 1974 alongside the radar-guided model. The original plan was a single seeker combining both guidance modes, which proved unfeasible.\n\nIts seeker, cooled by liquid nitrogen, had to lock on to the target before launch, using the aircraft's radar or infrared search and track sensor. Externally, only its shorter, more rounded nose set it apart from the radar version. Its range depended heavily on altitude and on which way the target was facing."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-23_(missile)"
+  ],
+  "note": "Portée : 15 km dans les spécifications de la source (35 km dans l'ancienne description, valeur de la version radar)."
+ },
+ {
+  "name": "R-24R",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1981,
+  "mass_kg": 243,
+  "range_km": 50,
+  "caliber_mm": 223,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version améliorée du R-23, missile air-air à guidage radar semi-actif",
+   "en": "Improved R-23, air-to-air missile with semi-active radar homing"
+  },
+  "history": {
+   "fr": "Mis à l'étude en 1975 pour les MiG-23ML et MLD, le R-24 remplace le R-23 et entre en service en 1981. Plus lourd, doté d'une charge plus puissante et d'un moteur plus grand, il peut aussi viser des chasseurs qui manœuvrent.\n\nLa version R-24R est guidée par l'écho radar et peut accrocher sa cible après le tir, ce qui évite les interférences du radar de l'avion lanceur. Sa portée dépasse d'environ 30 % celle du modèle précédent. Des MiG-23 syriens ont abattu avec lui deux drones jordaniens en juin 2017.",
+   "en": "Development of the R-24 began in 1975 for the MiG-23ML and MLD, and it entered service in 1981 as the successor to the R-23. Heavier, with a larger warhead and a bigger rocket motor, it could also engage manoeuvring fighters.\n\nThe R-24R version homes on radar reflections and can lock on after launch, which avoids interference from the launching aircraft's own radar. Its range is about 30 % greater than that of its predecessor. Syrian MiG-23s used it to shoot down two Jordanian drones in June 2017."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-23_(missile)"
+  ],
+  "note": "OTAN : AA-7C. Fiche technique : 50 km ; le paragraphe de développement donne 35 km à haute altitude contre une cible de face."
+ },
+ {
+  "name": "R-24T",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1981,
+  "mass_kg": 235,
+  "range_km": 15,
+  "caliber_mm": 223,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version améliorée du R-23T, missile air-air à guidage infrarouge",
+   "en": "Improved R-23T, air-to-air missile with infrared homing"
+  },
+  "history": {
+   "fr": "Le R-24T est la version infrarouge du R-24, entré en service en 1981 pour les MiG-23 modernisés. Il reçoit un autodirecteur nettement plus sensible que celui du R-23T, mais doit toujours accrocher sa cible avant le tir.\n\nÀ basse altitude, sa portée reste proche de celle du R-23. À haute altitude, il peut engager une cible qui s'éloigne de beaucoup plus loin. En avril 1985, un R-24T tiré par un MiG-23 cubain en Angola est passé entre deux moteurs d'un C-130 sud-africain sans exploser.",
+   "en": "The R-24T is the infrared version of the R-24, which entered service in 1981 on upgraded MiG-23s. It has a far more sensitive seeker than the R-23T, but still needs to lock on to its target before launch.\n\nAt low altitude its range remains close to that of the R-23. At high altitude it can engage a target flying away from much farther off. In April 1985 an R-24T fired by a Cuban MiG-23 over Angola passed between two engines of a South African C-130 without exploding."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-23_(missile)"
+  ],
+  "note": "Portée : 15 km dans les spécifications ; 20 km (poursuite) à haute altitude dans le texte ; ancienne description 50 km."
+ },
+ {
+  "name": "R-27R",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1983,
+  "mass_kg": 253,
+  "range_km": 73,
+  "caliber_mm": 230,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air soviétique à moyenne portée, guidage radar semi-actif",
+   "en": "Soviet medium-range air-to-air missile with semi-active radar homing"
+  },
+  "history": {
+   "fr": "Le R-27R, AA-10 « Alamo-A » pour l'OTAN, est la version à guidage radar semi-actif d'une famille conçue par Vympel à la fin de la guerre froide pour le combat au-delà de la portée visuelle. Le radar de l'avion tireur éclaire la cible et le missile se dirige sur l'écho.\n\nIl peut être employé par tous les temps et permet de changer de cible en vol. La même cellule existe avec d'autres autodirecteurs et une variante à moteur allongé, le R-27ER. Il a servi dans la guerre entre l'Érythrée et l'Éthiopie et des deux côtés depuis l'invasion de l'Ukraine en 2022.",
+   "en": "The R-27R, AA-10 \"Alamo-A\" to NATO, is the semi-active radar homing version of a family designed by Vympel late in the Cold War for combat beyond visual range. The launch aircraft's radar illuminates the target and the missile homes on the echo.\n\nIt can be used in any weather and allows targets to be redesignated in flight. The same airframe exists with other seekers, and there is an extended-range version, the R-27ER. The R-27 family saw action in the war between Eritrea and Ethiopia and on both sides after the 2022 invasion of Ukraine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-27_(air-to-air_missile)"
+  ],
+  "note": "R-27R1 export : 75 km."
+ },
+ {
+  "name": "R-27T",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1983,
+  "mass_kg": 253,
+  "range_km": 63,
+  "caliber_mm": 230,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version à guidage infrarouge du missile air-air à moyenne portée R-27",
+   "en": "Infrared-guided version of the R-27 medium-range air-to-air missile"
+  },
+  "history": {
+   "fr": "Le R-27T, AA-10 « Alamo-B » pour l'OTAN, reprend la cellule du R-27 avec un autodirecteur infrarouge. Il se guide passivement sur la chaleur de la cible, ce qui permet à un chasseur de tirer sans que son adversaire soit alerté par un radar de guidage.\n\nLe chercheur doit accrocher la cible avant le tir et l'arme ne s'emploie pas dans les nuages ni trop près du soleil. Outre son usage entre avions, les Houthis du Yémen ont adapté des R-27T au tir depuis le sol, notamment contre des appareils de la coalition menée par l'Arabie saoudite en 2018.",
+   "en": "The R-27T, AA-10 \"Alamo-B\" to NATO, combines the R-27 airframe with an infrared seeker. It homes passively on the heat of the target, so a fighter can fire without its opponent being warned by a guidance radar.\n\nThe seeker must lock on before launch, and the weapon cannot be used in cloud or too close to the sun. Besides its air-to-air role, Yemen's Houthis have adapted R-27T missiles for launch from the ground, notably against aircraft of the Saudi-led coalition in 2018."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-27_(air-to-air_missile)"
+  ],
+  "note": "Portée du R-27T : 63 km dans la liste des versions, 40 km dans l'encadré."
+ },
+ {
+  "name": "R-33",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1981,
+  "mass_kg": 490,
+  "range_km": 120,
+  "caliber_mm": 380,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air soviétique à longue portée du MiG-31",
+   "en": "Soviet long-range air-to-air missile of the MiG-31"
+  },
+  "history": {
+   "fr": "Le R-33, AA-9 Amos pour l'OTAN, est l'arme principale de l'intercepteur MiG-31, développé avec lui par le bureau Vympel. Il devait atteindre des cibles rapides et de grande taille, comme le SR-71 ou les bombardiers américains. Après une navigation inertielle, il se guide sur l'écho du radar Zaslon de l'avion, capable de diriger plusieurs missiles sur des cibles distinctes. Les essais d'État s'achèvent en 1980 et il est adopté en 1981. La portée de la version d'origine est de 120 km. Une variante R-33S porte une charge nucléaire.",
+   "en": "The R-33, AA-9 Amos to NATO, is the main weapon of the MiG-31 interceptor, developed alongside it by the Vympel bureau. It was meant to reach large, fast targets such as the SR-71 or American bombers. After inertial midcourse flight, it homes on the echo of the aircraft's Zaslon radar, which can guide several missiles at separate targets. State trials ended in 1980 and it was adopted in 1981. The original version has a range of 120 km. An R-33S variant carries a nuclear warhead."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-33_(missile)"
+  ],
+  "note": "Six missiles (introduction) ou quatre cibles simultanées aux essais. Portée 120 km (1981), 160 km (R-33S/E), 304 km (2012)."
+ },
+ {
+  "name": "R-37",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 2019,
+  "mass_kg": 510,
+  "range_km": 400,
+  "caliber_mm": 380,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air russe à très longue portée et guidage radar actif",
+   "en": "Russian very long-range air-to-air missile with active radar guidance"
+  },
+  "history": {
+   "fr": "Le R-37, AA-13 Axehead pour l'OTAN, dérive du R-33 du MiG-31. Il est destiné à abattre les avions ravitailleurs et les avions radar tout en laissant le tireur hors de portée de leur escorte. Il associe navigation inertielle et radar actif.\n\nConçu au début des années 1980, abandonné vers 1998 puis relancé vers 2006, il a donné le R-37M, en service depuis 2019, dont la portée atteindrait 300 à 400 km à plus de Mach 5. Des MiG-31 l'ont employé contre l'aviation ukrainienne à partir de 2022.",
+   "en": "The R-37, NATO name AA-13 Axehead, was developed from the MiG-31's R-33. It is meant to bring down tankers and radar aircraft while keeping the launching fighter out of reach of their escorts. It combines inertial navigation with active radar homing.\n\nDesigned in the early 1980s, dropped around 1998 and revived around 2006, it led to the R-37M, in service since 2019, with a reported range of 300 to 400 km at more than Mach 5. MiG-31s have used it against Ukrainian aircraft since 2022."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-37_(missile)"
+  ],
+  "note": "Version export RVV-BD limitée à 200 km."
+ },
+ {
+  "name": "R-3R",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1967,
+  "mass_kg": 93,
+  "range_km": 8,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version du K-13 à guidage radar semi-actif pour la haute altitude",
+   "en": "Semi-active radar-guided version of the K-13 for high-altitude use"
+  },
+  "history": {
+   "fr": "Le R-3R, AA-2B puis AA-2D pour l'OTAN selon les versions, est la variante à guidage radar semi-actif du K-13 : le radar de l'avion tireur éclaire la cible et le missile se dirige sur l'écho. Les travaux ont commencé en 1962 pour obtenir une arme utilisable à haute altitude, à la manière de l'AIM-9C de la marine américaine.\n\nLes premiers tirs datent de 1963, mais la mise au point fut plus longue que celle des versions à infrarouge. Le missile n'entra en service qu'en 1967, avec le radar RP-22S qui lui était nécessaire, sur le MiG-21S puis sur les variantes suivantes du MiG-21.",
+   "en": "The R-3R, known to NATO as the AA-2B and later AA-2D depending on the version, is the semi-active radar homing variant of the K-13: the launch aircraft's radar illuminates the target and the missile homes on the echo. Work began in 1962 on a weapon usable at high altitude, similar to the US Navy's AIM-9C.\n\nFirst launches took place in 1963, but development took longer than for the infrared versions. The missile entered service only in 1967, together with the RP-22S radar it required, on the MiG-21S and then on later MiG-21 variants."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/K-13_(missile)"
+  ],
+  "note": "Portée : 8 km dans le texte (sans référence), 7 km maximum dans les caractéristiques."
+ },
+ {
+  "name": "R-3S",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1962,
+  "mass_kg": 75,
+  "range_km": 7,
+  "caliber_mm": 127,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à courte portée à guidage infrarouge, copie du Sidewinder",
+   "en": "Short-range infrared air-to-air missile copied from the Sidewinder"
+  },
+  "history": {
+   "fr": "En 1958, au-dessus du détroit de Taïwan, un Sidewinder américain se ficha sans exploser dans un MiG-17 chinois. Les Soviétiques obtinrent un exemplaire et le copièrent. Le R-3S, ou K-13A, entré en service en 1962, fut la première version produite en grande série. Il suit la chaleur de sa cible et exige environ un kilomètre de distance minimale.\n\nConnu à l'OTAN sous le nom d'AA-2A « Atoll », il a été largement exporté et copié en Chine sous le nom de PL-2. Il a servi au Vietnam, dans la guerre indo-pakistanaise de 1971, en 1973 au Moyen-Orient et entre l'Iran et l'Irak.",
+   "en": "In 1958, over the Taiwan Strait, an American Sidewinder lodged in a Chinese MiG-17 without exploding. The Soviets obtained an example and copied it. The R-3S, or K-13A, in service from 1962, was the first version built in large numbers. It follows the heat of its target and needs a minimum distance of about one kilometre.\n\nCalled AA-2A \"Atoll\" by NATO, it was widely exported and copied in China as the PL-2. The K-13 family saw action over Vietnam, in the 1971 Indo-Pakistani war, in the Middle East in 1973 and between Iran and Iraq."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/K-13_(missile)"
+  ],
+  "note": "Récit d'emploi : la source parle des K-13 sans préciser la version. La piste d'espionnage (Wennerström) pour l'origine n'est pas reprise."
+ },
+ {
+  "name": "R-4",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Bisnovat",
+  "service_year": 1963,
+  "mass_kg": 492.5,
+  "range_km": 25,
+  "caliber_mm": 310,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air lourd soviétique de l'intercepteur Tu-128",
+   "en": "Heavy Soviet air-to-air missile of the Tu-128 interceptor"
+  },
+  "history": {
+   "fr": "Développé à partir de 1959 sous la désignation K-80, le R-4 forme avec le radar Smertch l'armement unique de l'intercepteur Tu-128. Il entre en service vers 1963 en deux versions, l'une à guidage radar semi-actif, l'autre infrarouge, que la doctrine soviétique faisait tirer par paire pour augmenter les chances de coup au but.\n\nIl pouvait partir jusqu'à 8 km sous la cible, atout précieux pour un avion qui montait lentement. Modernisé en 1973, il reste en service jusqu'en 1990.",
+   "en": "Developed from 1959 as the K-80, the R-4 and the Smerch radar formed the sole armament of the Tu-128 interceptor. It entered service around 1963 in two versions, one with semi-active radar homing and the other infrared, which Soviet doctrine had fired in pairs to improve the chance of a hit.\n\nIt could be launched from as much as 8 km below the target, a valuable asset for a slow-climbing aircraft. Upgraded in 1973, it stayed in service until 1990."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-4_(missile)"
+  ],
+  "note": "Chiffres du R-4R. OTAN : AA-5 Ash."
+ },
+ {
+  "name": "R-40R",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1970,
+  "mass_kg": 475,
+  "range_km": 80,
+  "caliber_mm": 310,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air soviétique à longue portée, guidage radar semi-actif",
+   "en": "Soviet long-range air-to-air missile, semi-active radar guidance"
+  },
+  "history": {
+   "fr": "Le R-40, AA-6 Acrid pour l'OTAN, fut conçu à partir de 1962 par le bureau Bisnovat pour armer l'intercepteur MiG-25, destiné à contrer le bombardier américain XB-70. La version R-40R se guide sur l'écho du radar de l'avion tireur et peut attaquer une cible sous tous les angles.\n\nC'est l'un des plus gros missiles air-air produits en série, avec de grandes gouvernes pour manœuvrer en haute altitude. La défense aérienne soviétique prévoyait de le tirer par paire avec la version infrarouge. L'Irak l'a employé au combat : en 1991, un MiG-25 abattit un F/A-18 américain avec un R-40.",
+   "en": "The R-40, AA-6 Acrid to NATO, was developed from 1962 by the Bisnovat bureau to arm the MiG-25 interceptor, which was meant to counter the American XB-70 bomber. The R-40R version homes on the echo of the launching aircraft's radar and can attack a target from any aspect.\n\nIt is one of the largest production air-to-air missiles, with big control fins for manoeuvring at high altitude. Soviet air defence procedure was to fire it as a pair with the infrared version. Iraq used it in combat: in 1991 a MiG-25 shot down an American F/A-18 with an R-40."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-40_(missile)"
+  ],
+  "note": "Masse 475 kg : version R-40RD. Portée 50 à 80 km pour la famille. Fin de production : 1995 (infobox) ou 1991 (texte)."
+ },
+ {
+  "name": "R-40T",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1970,
+  "mass_kg": 475,
+  "range_km": null,
+  "caliber_mm": 310,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air soviétique à longue portée, guidage infrarouge",
+   "en": "Soviet long-range air-to-air missile, infrared guidance"
+  },
+  "history": {
+   "fr": "Le R-40T est la version à guidage infrarouge du missile soviétique R-40, AA-6 Acrid pour l'OTAN, développé à partir de 1962 pour l'intercepteur MiG-25. Au lieu de suivre un écho radar, il se dirige sur la chaleur dégagée par la cible.\n\nLa défense aérienne soviétique prévoyait de tirer les missiles par deux, d'abord le R-40T puis le R-40R à guidage radar, pour éviter que l'autodirecteur infrarouge ne s'accroche à l'autre missile. Après la défection en 1976 d'un pilote avec son MiG-25, Vympel développa des versions améliorées, mieux protégées contre les leurres.",
+   "en": "The R-40T is the infrared-guided version of the Soviet R-40 missile, AA-6 Acrid to NATO, developed from 1962 for the MiG-25 interceptor. Instead of following a radar echo, it homes on the heat given off by the target.\n\nSoviet air defence procedure was to fire missiles in pairs, first the R-40T and then the radar-guided R-40R, so that the infrared seeker would not lock on to the other missile. After a pilot defected with his MiG-25 in 1976, Vympel developed improved versions with better resistance to countermeasures."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-40_(missile)"
+  ],
+  "note": "La source ne donne qu'une portée de famille (50 à 80 km) : non attribuée à la version infrarouge (ancienne description : 80 km)."
+ },
+ {
+  "name": "R-55",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1967,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à courte portée, évolution du K-5 à autodirecteur",
+   "en": "Short-range air-to-air missile, a K-5 development with a homing seeker"
+  },
+  "history": {
+   "fr": "Le R-55, désigné K-55 au stade du projet, modernise le missile K-5 (AA-1 Alkali). Il abandonne le guidage sur faisceau radar, difficile à exploiter pour un pilote seul, au profit des autodirecteurs du K-13, à radar semi-actif ou à infrarouge.\n\nApparu vers 1967, il est un peu plus lourd que son prédécesseur mais emporte une charge militaire plus petite. Il est resté en service jusque vers 1977, probablement retiré avec les derniers intercepteurs Su-9.",
+   "en": "The R-55, known as K-55 during development, updated the K-5 missile (AA-1 Alkali). It dropped beam-riding guidance, hard to use for a lone pilot, in favour of the semi-active radar or infrared seekers of the K-13.\n\nAppearing around 1967, it is slightly heavier than its predecessor but carries a smaller warhead. It stayed in service until about 1977, probably retired along with the last Su-9 interceptors."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/K-5_(missile)"
+  ],
+  "note": "Masse, portée et diamètre du R-55 non donnés."
+ },
+ {
+  "name": "R-60",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1973,
+  "mass_kg": 44,
+  "range_km": 8,
+  "caliber_mm": 120,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air léger soviétique à courte portée, guidage infrarouge",
+   "en": "Soviet lightweight short-range infrared air-to-air missile"
+  },
+  "history": {
+   "fr": "Le R-60, AA-8 « Aphid » pour l'OTAN, est un petit missile air-air soviétique à guidage infrarouge conçu à la fin des années 1960, d'abord pour le MiG-23. Avec 44 kg seulement, il était l'un des plus légers et des plus maniables de son époque, efficace même à très courte distance.\n\nEn pratique, sa portée utile est d'environ 4 km. En 1978, des R-60 ont été tirés contre un avion de ligne sud-coréen égaré au-dessus de l'URSS. Il a ensuite combattu au Liban, entre l'Iran et l'Irak, en Angola et, en 1999, dans le ciel indien.",
+   "en": "The R-60, AA-8 'Aphid' to NATO, is a small Soviet infrared air-to-air missile designed in the late 1960s, first for the MiG-23. At only 44 kg, it was one of the lightest and most agile of its time, effective even at very short range.\n\nIn practice its useful range is about 4 km. In 1978 R-60s were fired at a South Korean airliner that had strayed over the USSR. It later saw combat over Lebanon, in the Iran-Iraq War, in Angola and, in 1999, over India."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-60_(missile)"
+  ],
+  "note": "Production en série 1973 (infobox : service 1970)."
+ },
+ {
+  "name": "R-73",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1984,
+  "mass_kg": 105,
+  "range_km": 30,
+  "caliber_mm": 165,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air à courte portée, guidage infrarouge, très manœuvrant",
+   "en": "Highly agile short-range infrared air-to-air missile"
+  },
+  "history": {
+   "fr": "Le R-73 a été conçu par le bureau Vympel pour remplacer le R-60 sur les chasseurs soviétiques, avec une mise en service en 1984. Son autodirecteur infrarouge refroidi peut accrocher une cible située loin de l'axe de l'avion, et le pilote la désigne en la regardant grâce à un viseur de casque.\n\nAprès la réunification allemande, l'examen des stocks est-allemands montra que les Occidentaux l'avaient sous-estimé face à leurs Sidewinder, ce qui relança leurs propres programmes. Il a été employé au combat, notamment par des appareils éthiopiens et érythréens, et l'Ukraine l'a adapté au tir depuis le sol ou depuis des drones navals.",
+   "en": "The R-73 was designed by the Vympel bureau to replace the R-60 on Soviet fighters and entered service in 1984. Its cooled infrared seeker can lock on to a target far off the aircraft's nose, and the pilot designates it by looking at it through a helmet-mounted sight.\n\nAfter German reunification, examination of East German stocks showed that the West had underrated it compared with its own Sidewinder, which spurred new programmes. It has been used in combat, notably by Ethiopian and Eritrean aircraft, and Ukraine has adapted it for launch from the ground and from naval drones."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-73_(missile)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "R-74",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": 40,
+  "caliber_mm": 165,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version améliorée du R-73, à plus longue portée",
+   "en": "Improved, longer-ranged version of the R-73"
+  },
+  "history": {
+   "fr": "Le R-74 est l'évolution du missile à courte portée R-73. Son autodirecteur infrarouge couvre un angle plus large, jusqu'à 60 degrés de part et d'autre de l'axe, contre 40 pour le modèle d'origine, et sa portée atteint environ 40 km dans la version d'exportation RVV-MD.\n\nLa famille s'est poursuivie avec le R-74M, à électronique numérique reprogrammable, puis le R-74M2, à ailettes réduites pour tenir dans les soutes du Su-57 et mieux résistant aux contre-mesures. Ce dernier, qui vise à égaler les missiles occidentaux récents comme l'AIM-9X, a achevé ses essais en 2019.",
+   "en": "The R-74 is a development of the R-73 short-range missile. Its infrared seeker covers a wider angle, up to 60 degrees either side of the axis, compared with 40 for the original, and range reaches about 40 km in the RVV-MD export version.\n\nThe family continued with the R-74M, with reprogrammable digital electronics, and then the R-74M2, with smaller fins to fit inside the Su-57's bays and better resistance to countermeasures. The latter, meant to match recent Western missiles such as the AIM-9X, completed trials in 2019."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-73_(missile)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "R-77",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Vympel",
+  "service_year": 1994,
+  "mass_kg": 175,
+  "range_km": 80,
+  "caliber_mm": 200,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air soviétique puis russe à guidage radar actif",
+   "en": "Soviet then Russian active radar homing air-to-air missile"
+  },
+  "history": {
+   "fr": "Le R-77 est un missile air-air à longue allonge, au-delà de la portée visuelle, pendant de l'AIM-120 américain. Après un vol guidé par sa centrale inertielle, avec des mises à jour transmises par le chasseur, son propre radar prend le relais près de la cible. Le pilote peut alors se dégager.\n\nLancé en 1982, le programme a été très long, ralenti par la disparition de l'Union soviétique puis par le manque de crédits. C'est surtout la version d'exportation RVV-AE qui a été vendue, notamment à l'Inde et à la Chine. L'aviation russe a mis en service le R-77-1, de portée accrue, en 2015.",
+   "en": "The R-77 is a beyond-visual-range air-to-air missile, the counterpart of the American AIM-120. After flying on its inertial system, with updates sent by the fighter, its own radar takes over near the target, leaving the pilot free to break away.\n\nStarted in 1982, the programme was very protracted, slowed by the collapse of the Soviet Union and then by lack of funds. It was mainly the export version, RVV-AE, that was sold, notably to India and China. The Russian air force brought the longer-ranged R-77-1 into service in 2015."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-77"
+  ],
+  "note": "Chiffres du R-77 de base. R-77-1 : 190 kg, 110 km (ancienne description : 110 km)."
+ },
+ {
+  "name": "R-8",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air soviétique pour avions intercepteurs",
+   "en": "Soviet air-to-air missile for interceptor aircraft"
+  },
+  "history": {
+   "fr": "Le R-8, désigné K-8 pendant son étude et AA-3 Anab par l'OTAN, est un missile air-air soviétique de moyenne portée destiné aux intercepteurs. Son développement a commencé en 1955.\n\nComme la plupart des missiles soviétiques, il existait avec un autodirecteur infrarouge ou radar semi-actif, ce dernier exigeant que l'avion éclaire la cible avec son radar. La première version était associée au radar du Su-11. Ses évolutions ont conduit au R-98, resté en service jusque dans les années 1980.",
+   "en": "The R-8, called K-8 during development and AA-3 Anab by NATO, is a Soviet medium-range air-to-air missile built for interceptors. Its development began in 1955.\n\nLike most Soviet missiles, it came with either an infrared or a semi-active radar seeker, the latter requiring the launch aircraft to illuminate the target with its radar. The first version was matched to the radar of the Su-11. Its successive upgrades led to the R-98, which stayed in service into the 1980s."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/K-8_(missile)"
+  ],
+  "note": "L'infobox donne une mise en service en 1960, sans préciser la version."
+ },
+ {
+  "name": "R-98",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": 1965,
+  "mass_kg": 292,
+  "range_km": 23,
+  "caliber_mm": 280,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version améliorée à plus longue portée du missile soviétique R-8",
+   "en": "Improved, longer-range version of the Soviet R-8 missile"
+  },
+  "history": {
+   "fr": "Le R-98, désigné R-8M2 à l'origine, est l'aboutissement du missile air-air soviétique R-8. Apparu en 1965, il offre une portée accrue et de meilleurs autodirecteurs, infrarouge ou radar semi-actif, adaptés aux intercepteurs Su-15 et Yak-28P.\n\nSa dernière version, le R-98M1, introduite à partir de 1973, résiste mieux aux contre-mesures. Il a été retiré avec les derniers Su-15. Le 1er septembre 1983, un missile de cette famille tiré par un Su-15 a abattu le vol civil Korean Air Lines 007.",
+   "en": "The R-98, originally designated R-8M2, is the culmination of the Soviet R-8 air-to-air missile. Introduced in 1965, it offers more range and better seekers, infrared or semi-active radar, matched to the Su-15 and Yak-28P interceptors.\n\nIts last version, the R-98M1, introduced from 1973, was better able to resist countermeasures. It was withdrawn with the last Su-15s. On 1 September 1983, a missile of this family fired by a Su-15 brought down the Korean Air Lines civil Flight 007."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/K-8_(missile)"
+  ],
+  "note": "Portée 23 km donnée par l'infobox pour le R-98MR. La source attribue la destruction du vol 007 à un « K-8 »."
+ },
+ {
+  "name": "R-Darter",
+  "name_en": null,
+  "country": "ZAF",
+  "maker": "Kentron",
+  "service_year": 1995,
+  "mass_kg": 118,
+  "range_km": 80,
+  "caliber_mm": 160,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air sud-africain à autodirecteur radar actif",
+   "en": "South African active radar-guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Le R-Darter est un missile sud-africain de combat au-delà de la portée visuelle, conçu par Kentron, devenu Denel Dynamics. Son autodirecteur radar actif le guide seul en fin de course. Il pèse 118 kg et porte à plus de 80 km.\n\nLe programme a bénéficié d'une coopération avec Israël dans les années 1980, et l'engin ressemble beaucoup au Derby israélien. En service à partir de 1995, il arme les Cheetah C sud-africains et quitte le service avec eux en 2008. Son emploi par l'aviation pakistanaise a été signalé en 2010.",
+   "en": "The R-Darter is a South African beyond-visual-range missile designed by Kentron, now Denel Dynamics. An active radar seeker lets it home on its own in the final phase. It weighs 118 kg and has a range of more than 80 km.\n\nThe programme benefited from cooperation with Israel in the 1980s, and the missile closely resembles the Israeli Derby. In service from 1995, it armed South African Cheetah C fighters and was retired with them in 2008. Use by Pakistan's air force was reported in 2010."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/R-Darter"
+  ],
+  "note": ""
+ },
+ {
+  "name": "RS-2US",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 83,
+  "range_km": 6,
+  "caliber_mm": 200,
+  "fire_rate": null,
+  "description": {
+   "fr": "Premier type de missile air-air soviétique guidé sur faisceau radar, évolution du K-5",
+   "en": "Early Soviet beam-riding air-to-air missile, a development of the K-5"
+  },
+  "history": {
+   "fr": "Le RS-2US, ou K-5M, est une version améliorée du K-5, l'un des premiers missiles air-air soviétiques, que l'OTAN appelle AA-1 Alkali. Il suit le faisceau du radar de l'intercepteur, qui doit donc rester pointé sur la cible jusqu'à l'impact.\n\nProduit à partir de 1959 et adapté au radar du Su-9, il atteint environ 6 km. La difficulté de ce guidage, surtout pour un pilote seul, le destinait essentiellement à l'attaque des bombardiers. La Chine a copié la famille sous le nom de PL-1.",
+   "en": "The RS-2US, or K-5M, is an improved K-5, one of the first Soviet air-to-air missiles, known to NATO as AA-1 Alkali. It rides the beam of the interceptor's radar, so the fighter has to keep it pointed at the target until impact.\n\nBuilt from 1959 and matched to the radar of the Su-9, it reaches about 6 km. The difficulty of this form of guidance, especially for a lone pilot, made it mainly a weapon against bombers. China copied the family as the PL-1."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/K-5_(missile)"
+  ],
+  "note": "Année de mise en service propre non donnée (production 1959, famille en service en 1957)."
+ },
+ {
+  "name": "Red Top",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Hawker Siddeley Dynamics",
+  "service_year": 1964,
+  "mass_kg": 154,
+  "range_km": 12,
+  "caliber_mm": 230,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air britannique à guidage infrarouge",
+   "en": "British infrared-guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Le Red Top, troisième missile air-air britannique mis en service, est d'abord une amélioration du Firestreak. Il en double à peu près la portée, reçoit un autodirecteur plus sensible et une charge plus lourde. Il devait permettre aux intercepteurs d'attaquer les nouveaux bombardiers supersoniques soviétiques, y compris de face dans certaines conditions.\n\nEn service de 1964 à 1988, il a équipé la Royal Air Force et l'aéronavale britannique, et a été exporté en Arabie saoudite et au Koweït. Il disparaît avec le retrait des derniers Lightning.",
+   "en": "Red Top, the third British air-to-air missile to enter service, began as an improvement of the Firestreak. It roughly doubled the range and gained a more sensitive seeker and a heavier warhead. It was meant to let interceptors attack new Soviet supersonic bombers, including head-on under some conditions.\n\nIn service from 1964 to 1988, it equipped the Royal Air Force and the Fleet Air Arm and was exported to Saudi Arabia and Kuwait. It went out of service with the retirement of the last Lightnings."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Red_Top_(missile)"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Shafrir 2",
+  "name_en": null,
+  "country": "ISR",
+  "maker": "Rafael",
+  "service_year": null,
+  "mass_kg": 93,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air israélien à courte portée et guidage infrarouge",
+   "en": "Israeli short-range air-to-air missile with infrared homing"
+  },
+  "history": {
+   "fr": "Le Shafrir 2 est un missile de combat rapproché israélien à guidage infrarouge, deuxième modèle de la famille Shafrir, dont descendent les missiles Python de Rafael. Il se dirige vers la chaleur dégagée par l'avion visé.\n\nIl s'est surtout illustré pendant la guerre du Kippour, en 1973. L'aviation israélienne en aurait alors tiré 176 et détruit 89 appareils égyptiens et syriens, soit environ un tir sur deux, un résultat élevé pour un missile de cette époque.",
+   "en": "The Shafrir 2 is an Israeli dogfight missile with infrared homing, the second model of the Shafrir family from which Rafael's Python missiles descend. It steers towards the heat given off by the target aircraft.\n\nIt made its name in the 1973 Yom Kippur War. The Israeli Air Force is reported to have fired 176 of them and destroyed 89 Egyptian and Syrian aircraft, about one hit for every two launches, a high figure for a missile of that period."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Python_(missile)"
+  ],
+  "note": "Masse 90 à 93 kg ; service 1969 ou 1971 ; portée non sourcée (ancienne : 5 km)."
+ },
+ {
+  "name": "Skyflash",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "BAe Dynamics",
+  "service_year": 1978,
+  "mass_kg": 193,
+  "range_km": 45,
+  "caliber_mm": 203,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air britannique à guidage radar semi-actif, dérivé du Sparrow",
+   "en": "British semi-active radar air-to-air missile derived from the Sparrow"
+  },
+  "history": {
+   "fr": "Le Skyflash est un dérivé britannique de l'AIM-7 Sparrow américain, lancé au début des années 1970. Sa principale nouveauté est un autodirecteur Marconi dit monopulse inversé, plus précis, moins sensible au brouillage et capable de distinguer les cibles volant bas. L'avion tireur doit éclairer la cible au radar. Entré en service en 1978 sur les Phantom britanniques, il a ensuite armé le Tornado, ainsi que le Viggen suédois sous le nom de Rb 71. L'AMRAAM, qui permet de tirer et de dégager, l'a remplacé ; il est retiré en 2006.",
+   "en": "The Skyflash is a British derivative of the American AIM-7 Sparrow, launched in the early 1970s. Its main innovation is a Marconi inverse monopulse seeker, more accurate, harder to jam and able to pick out low-flying targets. The launching aircraft must illuminate the target with its radar. It entered service in 1978 on British Phantoms, then armed the Tornado, and the Swedish Viggen as the Rb 71. The fire-and-forget AMRAAM replaced it, and it was retired in 2006."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Skyflash"
+  ],
+  "note": "Portée 45 km (infobox) ; 31 à 34 km pour la version SuperTEMP à 30 000 pieds."
+ },
+ {
+  "name": "TC-1 Tien Chien I",
+  "name_en": null,
+  "country": "TWN",
+  "maker": "NCSIST",
+  "service_year": 1993,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air taïwanais à courte portée, guidage infrarouge",
+   "en": "Taiwanese short-range infrared air-to-air missile"
+  },
+  "history": {
+   "fr": "Le Tien Chien I, ou « Épée du ciel », est le premier missile air-air conçu à Taïwan, par l'institut Chung-Shan. Développé au milieu des années 1980 et présenté en 1986, il entra en service dans l'aviation en 1993. Son autodirecteur infrarouge, sensible dans deux bandes, le rend autonome après le tir.\n\nTrès proche d'allure de l'AIM-9 Sidewinder américain, il joue le même rôle sur le chasseur national. Il a été décliné en missiles sol-air pour le système Antelope et en version navale.",
+   "en": "Tien Chien I, or Sky Sword, is the first air-to-air missile designed in Taiwan, by the Chung-Shan institute. Developed in the mid-1980s and shown in 1986, it entered air force service in 1993. Its dual-band infrared seeker makes it autonomous after launch.\n\nSimilar in appearance to the American AIM-9 Sidewinder, it plays the same role on the home-built fighter. It was also turned into a surface-to-air missile for the Antelope system and a naval version."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sky_Sword_I"
+  ],
+  "note": "Ancienne portée de 8 km absente de la source."
+ },
+ {
+  "name": "TC-2 Tien Chien II",
+  "name_en": null,
+  "country": "TWN",
+  "maker": "NCSIST",
+  "service_year": null,
+  "mass_kg": 184,
+  "range_km": null,
+  "caliber_mm": 190,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air taïwanais à guidage radar actif",
+   "en": "Taiwanese air-to-air missile with active radar homing"
+  },
+  "history": {
+   "fr": "Le Tien Chien II, ou Sky Sword II, est un missile air-air taïwanais au-delà de la portée visuelle, mis au point à partir des années 1990 par l'institut Chung-Shan. Il arme le chasseur national Ching-kuo.\n\nIl combine navigation inertielle, liaison de données à mi-course et radar actif en phase finale, et peut engager plusieurs cibles. La famille comprend une version navale surface-air, le TC-2N, et une version antiradar, le TC-2A. La version TC-2C est annoncée à 100 km de portée.",
+   "en": "The Tien Chien II, or Sky Sword II, is a Taiwanese beyond-visual-range air-to-air missile developed from the 1990s by the Chung-Shan institute. It arms the domestically built Ching-kuo fighter.\n\nIt combines inertial navigation, a mid-course data link and active radar for the final phase, and can engage several targets. The family includes a naval surface-to-air version, the TC-2N, and an anti-radiation version, the TC-2A. The TC-2C version is credited with a range of 100 km."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sky_Sword_II"
+  ],
+  "note": "Portée du modèle de base non donnée par la source (ancienne description : 60 km ; 100 km pour le TC-2C)."
+ },
+ {
+  "name": "U-Darter",
+  "name_en": null,
+  "country": "ZAF",
+  "maker": "Kentron",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air sud-africain à courte portée, évolution du Darter",
+   "en": "South African short-range air-to-air missile derived from the Darter"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source exploitable (l'article fourni traite de l'Umkhonto) ; pas de texte."
+ },
+ {
+  "name": "V3B Kukri",
+  "name_en": null,
+  "country": "ZAF",
+  "maker": "Kentron",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air sud-africain à courte portée, désigné par viseur de casque",
+   "en": "South African short-range air-to-air missile cued by a helmet sight"
+  },
+  "history": {
+   "fr": "Le V3B Kukri est un missile de combat rapproché sud-africain à guidage infrarouge, mis au point par Kentron. Les travaux commencent en 1975 pour dépasser le domaine de tir limité du V3A, et la production débute en 1979. Le pilote pouvait désigner la cible avec un viseur de casque.\n\nLe V3B apporte un autodirecteur plus sensible au champ élargi, un moteur amélioré et un angle de désignation accru, mais ne s'attaque toujours qu'à une cible vue de l'arrière. Il a équipé les Mirage III et F1 et n'est plus en service.",
+   "en": "The V3B Kukri is a South African dogfight missile with infrared guidance, developed by Kentron. Work began in 1975 to get beyond the limited firing envelope of the V3A, and production started in 1979. The pilot could designate the target with a helmet sight.\n\nThe V3B brought a more sensitive seeker with a wider look angle, an upgraded motor and a larger designation angle, but could still only attack a target from behind. It armed Mirage III and F1 fighters and is no longer in service."
+  },
+  "sources": [
+   "https://mail.saairforce.co.za/the-airforce/weapons/66/v3b-kukri"
+  ],
+  "note": "Source : site de la SAAF ; année de service non donnée."
+ },
+ {
+  "name": "V3C Darter",
+  "name_en": null,
+  "country": "ZAF",
+  "maker": null,
+  "service_year": 1990,
+  "mass_kg": 89,
+  "range_km": 10,
+  "caliber_mm": 157,
+  "fire_rate": null,
+  "description": {
+   "fr": "Missile air-air sud-africain à courte portée à guidage infrarouge",
+   "en": "South African short-range infrared-guided air-to-air missile"
+  },
+  "history": {
+   "fr": "Le V3C Darter est un missile air-air sud-africain à courte portée, développement local du R550 français doté d'un autodirecteur de conception locale, et très amélioré par rapport au V3B. Relié à un viseur de casque, il permettait au pilote d'accrocher une cible éloignée de l'axe de l'avion. Homologué sur les Mirage III, Mirage F1 et Cheetah, il est entré en service en 1990. Son développement s'est arrêté au profit du U-Darter, plus gros. Il n'est plus en service.",
+   "en": "The V3C Darter is a South African short-range air-to-air missile, a local development of the French R550 with a locally designed seeker and a great improvement on the V3B. Linked to a helmet-mounted sight, it let the pilot lock on to a target well off the aircraft's centreline. Cleared on the Mirage III, Mirage F1 and Cheetah, it entered service in 1990. Its development ended in favour of the larger U-Darter. It is no longer in service."
+  },
+  "sources": [
+   "https://mail.saairforce.co.za/the-airforce/weapons/67/v3c-darter"
+  ],
+  "note": "Une source le dit développement local du R550 français, une autre dérivé du Kukri. Sources lues via le résumé de recherche."
+ }
+]

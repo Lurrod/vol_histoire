@@ -1,0 +1,28 @@
+{
+  "code": "BRG",
+  "founded": 1911,
+  "ended": 1971,
+  "place": {
+    "fr": "Vélizy-Villacoublay, France",
+    "en": "Vélizy-Villacoublay, France"
+  },
+  "fate": {
+    "fr": "Contrôlée par Dassault dès 1967, fusionnée avec lui en 1971 ; l'ensemble est devenu Dassault Aviation.",
+    "en": "Controlled by Dassault from 1967 and merged with it in 1971; the combined firm is now Dassault Aviation."
+  },
+  "history": {
+    "fr": "Louis Breguet construit son premier avion en 1909 et donne son nom à une société d'ateliers d'aviation en 1911. L'entreprise s'installe à Villacoublay en 1913. La nationalisation de 1936 lui retire ses usines du Havre et de Bouguenais, mais Breguet garde Vélizy et reprend en 1939 les établissements Latécoère de Montaudran, à Toulouse.\n\nAprès la guerre, elle construit le quadrimoteur Breguet Deux-Ponts, dont une version cargo sert dans l'armée de l'air. Elle se distingue surtout dans l'aéronavale. Du Breguet 960 Vultur, avion d'attaque embarqué resté à l'état de prototype, elle tire le Breguet Alizé, chasseur de sous-marins que la marine française utilise jusqu'en 2000 et que l'Inde achète aussi. À la fin de 1958, son projet de patrouilleur maritime à long rayon d'action remporte un concours de l'OTAN : c'est le Breguet Atlantique, construit en coopération européenne et adopté par la France, l'Allemagne, les Pays-Bas et l'Italie.\n\nLouis Breguet meurt en 1955 et Sylvain Floirat prend la direction. En 1966, la société s'associe à la British Aircraft Corporation pour produire le Jaguar. Inquiet pour ce programme, l'État demande à Marcel Dassault de racheter Breguet, ce qu'il fait en juin 1967. La fusion est conclue en décembre 1971. Juridiquement, c'est Breguet qui reçoit les actifs de Dassault avant de changer de nom.",
+    "en": "Louis Breguet built his first aeroplane in 1909 and gave his name to an aircraft company in 1911. The firm set up at Villacoublay in 1913. The nationalisation of 1936 took away its factories at Le Havre and Bouguenais, but Breguet kept Vélizy and in 1939 acquired the Latécoère works at Montaudran, in Toulouse.\n\nAfter the war it built the four-engined Breguet Deux-Ponts, a freighter version of which served with the French Air Force. Its main strength, however, was naval aviation. From the Breguet 960 Vultur, a carrier-based attack aircraft that never went beyond prototypes, it derived the Breguet Alizé, a submarine hunter flown by the French Navy until 2000 and also bought by India. In late 1958 its design for a long-range maritime patrol aircraft won a NATO competition. This became the Breguet Atlantique, built by a European consortium and adopted by France, Germany, the Netherlands and Italy.\n\nLouis Breguet died in 1955 and Sylvain Floirat took over. In 1966 the company joined the British Aircraft Corporation to produce the Jaguar. Worried about that programme, the French government asked Marcel Dassault to buy Breguet, which he did in June 1967. The merger was completed in December 1971. In legal terms, it was Breguet that received Dassault's assets before changing its name."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Breguet_Aviation",
+    "https://fr.wikipedia.org/wiki/Breguet_Aviation",
+    "https://www.dassault-aviation.com/en/passion/history/1916-to-2000/1965-1986/",
+    "https://en.wikipedia.org/wiki/Breguet_Atlantic",
+    "https://en.wikipedia.org/wiki/Breguet_Aliz%C3%A9",
+    "https://en.wikipedia.org/wiki/Breguet_Deux-Ponts",
+    "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+    "https://en.wikipedia.org/wiki/Breguet_Vultur"
+  ],
+  "note": "Fondation : 1911 pour la société Louis Breguet, précédée en 1909 par les ateliers Breguet-Richet. Site retenu : Villacoublay (bureaux d'études et ateliers) ; le siège social était à Paris, rue Georges-Bizet, à partir de 1929. Wikipédia date le rachat de 1971, le site de Dassault de juin 1967 (66 % du capital) puis fusion en 1971 : version Dassault retenue. Le Jaguar (1968) est rangé chez Dassault dans le catalogue. Nombre de Deux-Ponts Sahara militaires incohérent sur Wikipédia (4 ou 6), non cité."
+}

@@ -59,18 +59,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'GAU-12 Equalizer')),
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'Python 5')),
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'Spice')),
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'GBU-39 SDB')),
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM armement WHERE name = 'Rampage'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-35I Adir'), (SELECT id FROM wars WHERE name = 'Conflit israélo-arabe')),

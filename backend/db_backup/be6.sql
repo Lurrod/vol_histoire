@@ -55,10 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Beriev Be-6'), (SELECT id FROM tech WHERE name = 'Coque d''hydravion')),
 ((SELECT id FROM airplanes WHERE name = 'Beriev Be-6'), (SELECT id FROM tech WHERE name = 'Détecteur d''anomalie magnétique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Beriev Be-6'), (SELECT id FROM armement WHERE name = 'NR-23'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Beriev Be-6'), (SELECT id FROM missions WHERE name = 'Reconnaissance stratégique')),

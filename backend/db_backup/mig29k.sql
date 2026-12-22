@@ -57,18 +57,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM tech WHERE name = 'Radar multi-mode')),
 ((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'GSh-30-1')),
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'R-73')),
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'R-77')),
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'R-27R')),
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'Kh-31A')),
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'Kh-31P')),
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'Kh-35U')),
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'Kh-29T')),
-((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM armement WHERE name = 'KAB-500L'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MiG-29K'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

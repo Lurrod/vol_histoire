@@ -52,16 +52,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM tech WHERE name = 'Moteur à poussée vectorielle')),
 ((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM tech WHERE name = 'Matériaux composites'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM armement WHERE name = 'AIM-120 AMRAAM')),
-((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM armement WHERE name = 'Meteor')),
-((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM armement WHERE name = 'GBU-31 JDAM')),
-((SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'), (SELECT id FROM armement WHERE name = 'GBU-39 SDB'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

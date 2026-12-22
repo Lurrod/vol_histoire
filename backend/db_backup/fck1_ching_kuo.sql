@@ -55,12 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AIDC F-CK-1 Ching-kuo'), (SELECT id FROM tech WHERE name = 'Radar multi-mode')),
 ((SELECT id FROM airplanes WHERE name = 'AIDC F-CK-1 Ching-kuo'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'AIDC F-CK-1 Ching-kuo'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'AIDC F-CK-1 Ching-kuo'), (SELECT id FROM armement WHERE name = 'TC-1 Tien Chien I')),
-((SELECT id FROM airplanes WHERE name = 'AIDC F-CK-1 Ching-kuo'), (SELECT id FROM armement WHERE name = 'TC-2 Tien Chien II'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AIDC F-CK-1 Ching-kuo'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

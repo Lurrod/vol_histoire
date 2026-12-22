@@ -54,12 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'CASA C-101 Aviojet'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement')),
 ((SELECT id FROM airplanes WHERE name = 'CASA C-101 Aviojet'), (SELECT id FROM tech WHERE name = 'Réacteur Honeywell TFE731'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'CASA C-101 Aviojet'), (SELECT id FROM armement WHERE name = 'DEFA 553')),
-((SELECT id FROM airplanes WHERE name = 'CASA C-101 Aviojet'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'CASA C-101 Aviojet'), (SELECT id FROM armement WHERE name = 'AGM-65 Maverick'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'CASA C-101 Aviojet'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

@@ -53,10 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'KAI KT-1 Woongbi'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'KAI KT-1 Woongbi'), (SELECT id FROM armement WHERE name = 'Hydra 70'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'KAI KT-1 Woongbi'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

@@ -51,16 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM tech WHERE name = 'Système de navigation et d''attaque intégré')),
 ((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM armement WHERE name = 'MAR-1')),
-((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM armement WHERE name = 'Mk 82')),
-((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM armement WHERE name = 'Mk 83')),
-((SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'), (SELECT id FROM armement WHERE name = 'Mk 84'));
-
 -- Insertion des guerres
 
 -- Insertion des missions

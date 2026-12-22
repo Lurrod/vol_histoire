@@ -13,6 +13,10 @@ global.escapeHtml = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => (
 global.safeSetHTML = (el, html) => { el.innerHTML = html; };
 window.VH = { details: { data: { slugify: () => 'x', updateSeoMeta: () => {} } } };
 
+require('../js/shared/aircraft-figures');
+require('../js/details/altitude-scale');
+require('../js/details/next-sheet');
+require('../js/details/glossary');
 const render = require('../js/details/render');
 const conflicts = require('../js/conflicts');
 

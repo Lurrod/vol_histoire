@@ -3,7 +3,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { applyDescription, descriptionBody, applyRelated } = require('../utils/details-body-ssr');
+const { applyDescription, descriptionBody, applyRelated, applyNextSheet } = require('../utils/details-body-ssr');
 
 const TEMPLATE = fs.readFileSync(path.join(__dirname, '../../frontend/details.html'), 'utf8');
 const MD = '## Genèse\nL\'avion vole : Mach 2 ?\n\n- canon\n- missile';
@@ -35,6 +35,25 @@ describe('descriptionBody', () => {
   test('sans récit : message « aucune description » de la langue', () => {
     expect(descriptionBody({ description: null }, 'fr').html).toMatch(/^<p>Aucune description/);
     expect(descriptionBody({ description: null, description_en: null }, 'en').html).toMatch(/^<p>No description/);
+  });
+});
+
+describe('applyNextSheet', () => {
+  const A = { successor_id: 12, successor_name: 'Rafale "M"', successor_name_en: 'Rafale EN', successor_image: '/assets/airplanes/r.jpg' };
+
+  test('successeur : section affichée, lien canonique, nom échappé', () => {
+    const out = applyNextSheet(TEMPLATE, A, 'fr');
+    expect(out).toMatch(/<section class="next-sheet" id="next-sheet"[^>]*(?<! hidden)><a class="next-sheet-link" href="\/details\/rafale-m-12"/);
+    expect(out).toContain('data-morph-id="12" data-morph-from="next"');
+    expect(out).toContain('Rafale &quot;M&quot;');
+    const en = applyNextSheet(TEMPLATE, { ...A, successor_image: null }, 'en');
+    expect(en).toContain('/details/rafale-m-12?lang=en');
+    expect(en).toContain('>Rafale EN<');
+    expect(en).toContain('placeholder-airplane-en.svg');
+  });
+
+  test('sans successeur : gabarit inchangé, section masquée', () => {
+    expect(applyNextSheet(TEMPLATE, { successor_id: null }, 'fr')).toBe(TEMPLATE);
   });
 });
 

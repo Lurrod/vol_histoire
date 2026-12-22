@@ -54,10 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'BAC Strikemaster'), (SELECT id FROM tech WHERE name = 'Réacteur Rolls-Royce Viper')),
 ((SELECT id FROM airplanes WHERE name = 'BAC Strikemaster'), (SELECT id FROM tech WHERE name = 'Aile droite à faible allongement'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'BAC Strikemaster'), (SELECT id FROM armement WHERE name = 'SNEB 68 mm'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'BAC Strikemaster'), (SELECT id FROM missions WHERE name = 'Appui aérien rapproché')),

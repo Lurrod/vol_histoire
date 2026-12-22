@@ -49,10 +49,6 @@ INSERT INTO airplanes (
     'Retired'
 );
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Cessna O-2 Skymaster'), (SELECT id FROM armement WHERE name = 'M134 Minigun'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Cessna O-2 Skymaster'), (SELECT id FROM missions WHERE name = 'Reconnaissance tactique')),

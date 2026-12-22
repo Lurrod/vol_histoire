@@ -55,12 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Iliouchine Il-38'), (SELECT id FROM tech WHERE name = 'Radar multi-mode')),
 ((SELECT id FROM airplanes WHERE name = 'Iliouchine Il-38'), (SELECT id FROM tech WHERE name = 'Système de navigation inertielle'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Iliouchine Il-38'), (SELECT id FROM armement WHERE name = 'APR-3')),
-((SELECT id FROM airplanes WHERE name = 'Iliouchine Il-38'), (SELECT id FROM armement WHERE name = 'RGB-75')),
-((SELECT id FROM airplanes WHERE name = 'Iliouchine Il-38'), (SELECT id FROM armement WHERE name = 'FAB-250'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Iliouchine Il-38'), (SELECT id FROM missions WHERE name = 'Reconnaissance stratégique')),

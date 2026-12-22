@@ -56,14 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Su-33'), (SELECT id FROM tech WHERE name = 'Radar N001')),
 ((SELECT id FROM airplanes WHERE name = 'Su-33'), (SELECT id FROM tech WHERE name = 'Système de décollage et d''atterrissage sur porte-avions'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Su-33'), (SELECT id FROM armement WHERE name = 'GSh-30-1')),
-((SELECT id FROM airplanes WHERE name = 'Su-33'), (SELECT id FROM armement WHERE name = 'R-27R')),
-((SELECT id FROM airplanes WHERE name = 'Su-33'), (SELECT id FROM armement WHERE name = 'R-73')),
-((SELECT id FROM airplanes WHERE name = 'Su-33'), (SELECT id FROM armement WHERE name = 'R-77')),
-((SELECT id FROM airplanes WHERE name = 'Su-33'), (SELECT id FROM armement WHERE name = 'Kh-31A'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Su-33'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

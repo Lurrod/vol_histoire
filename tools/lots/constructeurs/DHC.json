@@ -1,0 +1,25 @@
+{
+  "code": "DHC",
+  "founded": 1928,
+  "ended": null,
+  "place": {
+    "fr": "Toronto (Ontario), Canada",
+    "en": "Toronto, Ontario, Canada"
+  },
+  "fate": {
+    "fr": "Absorbée par Bombardier dans les années 1990, relancée sous son nom en 2019 ; siège actuel à Calgary.",
+    "en": "Absorbed by Bombardier in the 1990s and revived under its own name in 2019; now based in Calgary."
+  },
+  "history": {
+    "fr": "De Havilland Canada est créée à Toronto en 1928 comme filiale du constructeur britannique de Havilland, pour fournir des avions-écoles Moth. Elle s'installe à Downsview en 1929. Pendant la Seconde Guerre mondiale, elle y construit 1 134 chasseurs-bombardiers Mosquito.\n\nAprès 1945, elle dessine ses propres avions. Le DHC-1 Chipmunk, de 1946, est un avion-école adopté par les forces aériennes canadienne et britannique. Viennent ensuite des appareils robustes, adaptés aux pistes courtes. L'armée de Terre et l'armée de l'Air américaines achètent 968 DHC-2 Beaver, plus de la moitié de la production. Le DHC-4 Caribou, bimoteur de transport de 1958, répond à un besoin de l'armée de Terre américaine, qui en reçoit 159 et l'emploie au Viêt Nam avant de le céder à l'US Air Force en 1967. Le DHC-5 Buffalo, son successeur à turbopropulseurs, ne dépasse pas 122 exemplaires.\n\nPassée sous le contrôle du groupe britannique Hawker Siddeley, l'entreprise est achetée par l'État canadien en 1974, revendue à Boeing en 1986, puis à Bombardier et à l'Ontario en 1992. Elle se consacre alors aux avions de ligne régionaux Dash 8. En 2019, le groupe canadien Longview rachète ce programme et le nom de Havilland. La nouvelle société De Havilland Aircraft of Canada, qui a quitté Downsview en 2022, assure la continuité avec l'ancienne ; aucune date de fin n'est donc indiquée.",
+    "en": "De Havilland Canada was set up in Toronto in 1928 as a subsidiary of the British manufacturer de Havilland, to supply Moth trainers. It moved to Downsview in 1929. During the Second World War it built 1,134 Mosquito fighter-bombers there.\n\nAfter 1945 it designed aircraft of its own. The DHC-1 Chipmunk of 1946 was a trainer adopted by the Canadian and British air forces. Rugged machines suited to short strips came next. The US Army and US Air Force bought 968 examples of the DHC-2 Beaver, more than half of all those built. The DHC-4 Caribou, a twin-engined transport of 1958, met a requirement of the US Army, which received 159 and used them in Vietnam before handing the type to the US Air Force in 1967. Its turboprop successor, the DHC-5 Buffalo, stopped at 122 aircraft.\n\nThe company came under the British group Hawker Siddeley, was bought by the Canadian government in 1974, sold to Boeing in 1986 and then to Bombardier and Ontario in 1992. From then on it concentrated on Dash 8 regional airliners. In 2019 the Canadian group Longview bought that programme and the de Havilland name. The new company, De Havilland Aircraft of Canada, left Downsview in 2022 and carries on from the old one, so no end date is given here."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/De_Havilland_Canada",
+    "https://en.wikipedia.org/wiki/De_Havilland_Canada_(1928%E2%80%931986)",
+    "https://www.thecanadianencyclopedia.ca/en/article/de-havilland-aircraft-of-canada-limited",
+    "https://dehavilland.com/about/",
+    "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-4_Caribou"
+  ],
+  "note": "ended = null : la société de 1928 est absorbée par Bombardier en 1998 selon Wikipédia, mais le nom et le programme Dash 8 sont repris en 2019 par De Havilland Aircraft of Canada, qui revendique l'origine de 1928. Si l'on préfère la personne morale d'origine : ended = 1998. Lieu : Toronto (Downsview), site historique ; siège actuel à Calgary selon Wikipédia. Caribou de l'US Army : 159 reçus, mais le même article Wikipédia parle aussi de 173 commandés en 1959."
+}

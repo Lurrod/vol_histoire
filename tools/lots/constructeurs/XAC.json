@@ -1,0 +1,28 @@
+{
+  "code": "XAC",
+  "founded": 1958,
+  "ended": null,
+  "place": {
+    "fr": "Xi'an (Yanliang), Chine",
+    "en": "Xi'an (Yanliang), China"
+  },
+  "fate": {
+    "fr": "Toujours en activité, filiale depuis 2020 de la société cotée AVIC Xi'an Aircraft Industry Group.",
+    "en": "Still active, since 2020 a subsidiary of the listed AVIC Xi'an Aircraft Industry Group."
+  },
+  "history": {
+    "fr": "L'usine de Xi'an, installée dans le district de Yanliang, date de 1958. Elle est vite liée à un projet précis : produire en Chine le bombardier soviétique Tu-16, dont la licence a été accordée en 1957. Le premier exemplaire, monté à partir de pièces soviétiques, sort pourtant de l'usine de Harbin et vole en septembre 1959. La production est regroupée à Xi'an en 1961, mais la Révolution culturelle la retarde fortement. Le premier Xian H-6 entièrement fabriqué en Chine ne vole que le 24 décembre 1968.\n\nL'entreprise se spécialise ainsi dans les avions de grande taille. Le Xian Y-7, version de l'Antonov An-24, vole en décembre 1970, mais le premier appareil de série attend 1984. Avec le Xian JH-7, chasseur-bombardier destiné d'abord à l'aviation navale et mis en vol en décembre 1988, elle mène à bien un programme de conception chinoise.\n\nLe Xian Y-20 Kunpeng, quadriréacteur de transport lourd, prend l'air en janvier 2013 ; c'est le plus grand avion militaire construit en Chine. Le H-6 reste produit dans des versions très modernisées, porteuses de missiles de croisière. L'entreprise fournit aussi des pièces à Boeing. Depuis 2020, elle appartient à une société cotée du groupe public AVIC.",
+    "en": "The Xi'an plant, in the Yanliang district, dates from 1958. It was soon tied to one project: building in China the Soviet Tu-16 bomber, licensed in 1957. The first example, assembled from Soviet parts, nevertheless came from the Harbin factory and flew in September 1959. Production was concentrated at Xi'an in 1961, but the Cultural Revolution delayed it badly. The first Xian H-6 made entirely in China did not fly until 24 December 1968.\n\nThe company thus came to specialise in large aircraft. The Xian Y-7, a version of the Antonov An-24, flew in December 1970, though the first production machine had to wait until 1984. With the Xian JH-7, a fighter-bomber intended first for naval aviation and flown in December 1988, it completed a programme of Chinese design.\n\nThe Xian Y-20 Kunpeng, a heavy four-jet transport, took off for the first time in January 2013 and is the largest military aircraft built in China. The H-6 is still produced in heavily modernised versions that carry cruise missiles. The company also supplies parts to Boeing. Since 2020 it has belonged to a listed company of the state group AVIC."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Xi'an_Aircraft_Industrial_Corporation",
+    "https://en.wikipedia.org/wiki/Xi'an_H-6",
+    "https://en.wikipedia.org/wiki/Xi'an_Y-7",
+    "https://en.wikipedia.org/wiki/Xi'an_JH-7",
+    "https://en.wikipedia.org/wiki/Xi'an_Y-20",
+    "https://en.wikipedia.org/wiki/AVIC_Xi'an_Aircraft_Industry_Group",
+    "https://all-aero.com/2025/05/07/xian",
+    "https://twz.com/31667/a-whopping-20-y-20-airlifters-seen-at-chinese-aircraft-plant-and-test-base"
+  ],
+  "note": "H-6 : le premier vol de 1959 retenu par le catalogue est celui d'un avion assemblé à Harbin, pas à Xi'an ; le texte le dit. JH-7 : premier vol en 1988 (Wikipédia, catalogue) ou 1989 (all-aero, qui correspond au premier vol supersonique). KJ-2000 non cité, faute de source ouverte sur son constructeur."
+}

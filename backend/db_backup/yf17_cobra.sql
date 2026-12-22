@@ -54,11 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'YF-17 Cobra'), (SELECT id FROM tech WHERE name = 'Aile en flèche')),
 ((SELECT id FROM airplanes WHERE name = 'YF-17 Cobra'), (SELECT id FROM tech WHERE name = 'Commande de vol électrique (fly-by-wire)'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'YF-17 Cobra'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'YF-17 Cobra'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'YF-17 Cobra'), (SELECT id FROM missions WHERE name = 'Supériorité aérienne')),

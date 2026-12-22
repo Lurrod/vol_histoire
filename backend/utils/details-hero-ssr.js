@@ -14,6 +14,7 @@ const path = require('path');
 const { pickLang } = require('../i18n');
 const { escapeHtml } = require('./ssr-head');
 const { yearOf } = require('./calendar-date');
+const { slugify } = require('./url');
 
 // Mêmes champs traduits que GET /api/airplanes/:id (routes/airplanes/sheet.js).
 const TRANSLATED = ['name', 'complete_name', 'status', 'manufacturer_name', 'country_name'];
@@ -65,6 +66,11 @@ function heroFacts(aircraft, lang) {
   };
 }
 
+/** Page du constructeur (routes/manufacturers-ssr.js) : slug du nom français. */
+function manufacturerHref(aircraft, lang) {
+  return `/constructeurs/${slugify(aircraft.manufacturer_name)}${lang === 'en' ? '?lang=en' : ''}`;
+}
+
 /** Remplace le contenu texte d'un élément identifié (gabarit details.html). */
 function fillText(html, id, text) {
   const re = new RegExp(`(<(\\w+) [^>]*id="${id}"[^>]*>)[^<]*(</\\2>)`);
@@ -83,7 +89,9 @@ function applyHeroFacts(html, aircraft, lang) {
   out = fillText(out, 'breadcrumb-name', f.name);
   out = fillText(out, 'aircraft-complete-name', f.completeName);
   out = fillText(out, 'hero-country', f.country);
-  out = fillText(out, 'hero-manufacturer', f.manufacturer);
+  out = aircraft.has_manufacturer_page
+    ? out.replace(/(<span id="hero-manufacturer">)[^<]*(<\/span>)/, (m, open, close) => `${open}<a href="${escapeHtml(manufacturerHref(aircraft, lang))}">${escapeHtml(f.manufacturer)}</a>${close}`)
+    : fillText(out, 'hero-manufacturer', f.manufacturer);
   if (f.year) {
     out = fillText(out, 'hero-year', f.year);
   } else {

@@ -51,14 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Xian H-6'), (SELECT id FROM tech WHERE name = 'Système de contre-mesures électroniques')),
 ((SELECT id FROM airplanes WHERE name = 'Xian H-6'), (SELECT id FROM tech WHERE name = 'Radar AESA'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Xian H-6'), (SELECT id FROM armement WHERE name = 'CJ-10')),
-((SELECT id FROM airplanes WHERE name = 'Xian H-6'), (SELECT id FROM armement WHERE name = 'CJ-20')),
-((SELECT id FROM airplanes WHERE name = 'Xian H-6'), (SELECT id FROM armement WHERE name = 'YJ-83')),
-((SELECT id FROM airplanes WHERE name = 'Xian H-6'), (SELECT id FROM armement WHERE name = 'KD-88')),
-((SELECT id FROM airplanes WHERE name = 'Xian H-6'), (SELECT id FROM armement WHERE name = 'FAB-500'));
-
 -- Insertion des guerres
 -- Le H-6 n'a pas été engagé dans des conflits majeurs à ce jour, donc pas d'entrée dans airplane_wars
 

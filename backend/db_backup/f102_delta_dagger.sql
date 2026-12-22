@@ -56,11 +56,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-102 Delta Dagger'), (SELECT id FROM tech WHERE name = 'Radar multi-mode')),
 ((SELECT id FROM airplanes WHERE name = 'F-102 Delta Dagger'), (SELECT id FROM tech WHERE name = 'Système de navigation semi-automatique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-102 Delta Dagger'), (SELECT id FROM armement WHERE name = 'AIM-4 Falcon')),
-((SELECT id FROM airplanes WHERE name = 'F-102 Delta Dagger'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-102 Delta Dagger'), (SELECT id FROM missions WHERE name = 'Interception')),

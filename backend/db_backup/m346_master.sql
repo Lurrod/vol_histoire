@@ -55,12 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'M-346 Master'), (SELECT id FROM tech WHERE name = 'Système de gestion de mission avancé')),
 ((SELECT id FROM airplanes WHERE name = 'M-346 Master'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'M-346 Master'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder')),
-((SELECT id FROM airplanes WHERE name = 'M-346 Master'), (SELECT id FROM armement WHERE name = 'Bombe lisse 250 kg')),
-((SELECT id FROM airplanes WHERE name = 'M-346 Master'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'M-346 Master'), (SELECT id FROM missions WHERE name = 'Entraînement au combat')),

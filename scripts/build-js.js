@@ -80,6 +80,9 @@ const BUNDLES = {
 
   'hangar.min.js': [
     'shared/compare-morph.js',
+    'shared/aircraft-figures.js',
+    'shared/capability-profile.js',
+    'shared/compare-view.js',
     'shared/compare.js',
     'nations-map.js',
     'hangar/data.js',
@@ -96,12 +99,18 @@ const BUNDLES = {
   'details.min.js': [
     'shared/last-viewed.js',
     'shared/compare-morph.js',
+    'shared/aircraft-figures.js',
+    'shared/capability-profile.js',
+    'shared/compare-view.js',
     'shared/compare.js',
     'details/markdown.js',
     'shared/meta-description.js',
     'details/data.js',
     'shared/photo-credit.js',
     'details/key-dates.js',
+    'details/glossary.js',
+    'details/altitude-scale.js',
+    'details/next-sheet.js',
     'details/render.js',
     'details/radar.js',
     'details/favorites.js',
@@ -185,6 +194,9 @@ const BUNDLES = {
     'conflicts/detail.js',
     'conflicts.js',
   ],
+
+  // Pages constructeurs : rendues par le serveur.
+  'manufacturers.min.js': ['manufacturers.js'],
 
   // Page Crédits photo (LEGAL-003) : attribution de toutes les photos.
   'credits.min.js': [

@@ -1,0 +1,1111 @@
+[
+ {
+  "name": "ADEN 30 mm",
+  "name_en": null,
+  "country": "GBR",
+  "maker": "Royal Small Arms Factory",
+  "service_year": 1954,
+  "mass_kg": 87,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 1300,
+  "description": {
+   "fr": "Canon britannique de 30 mm à barillet pour avions",
+   "en": "British 30 mm revolver cannon for aircraft"
+  },
+  "history": {
+   "fr": "L'ADEN est un canon à barillet : un seul tube alimenté par un tambour tournant à cinq chambres, actionné par les gaz du tir et mis à feu électriquement. Il dérive d'un prototype allemand de Mauser, le MK 213, repris après 1945 par le Royaume-Uni comme par la France.\n\nEntré en service en 1954 sur le Hawker Hunter, il a équipé tous les avions britanniques armés d'un canon jusqu'à l'arrivée du Tornado dans les années 1980. On l'a aussi monté en nacelle, sur le Harrier notamment. La version Mk 5 tire plus vite que la Mk 4.",
+   "en": "The ADEN is a revolver cannon: a single barrel fed by a rotating drum with five chambers, operated by the gas of each shot and fired electrically. It derives from a German Mauser prototype, the MK 213, taken up after 1945 by both Britain and France.\n\nIt entered service in 1954 on the Hawker Hunter and armed every British gun-equipped aircraft until the Tornado arrived in the 1980s. It was also carried in pods, notably on the Harrier. The Mk 5 version fires faster than the Mk 4."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/ADEN_cannon"
+  ],
+  "note": "Cadence : 1 200 à 1 500 (Mk 4), 1 500 à 1 700 (Mk 5)."
+ },
+ {
+  "name": "AM-23",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Afanassiev-Makarov",
+  "service_year": 1954,
+  "mass_kg": 43,
+  "range_km": null,
+  "caliber_mm": 23,
+  "fire_rate": 1250,
+  "description": {
+   "fr": "Canon soviétique de 23 mm pour tourelles de bombardiers",
+   "en": "Soviet 23 mm cannon for bomber turrets"
+  },
+  "history": {
+   "fr": "Le canon AM-23 est créé par Nikolaï Afanassiev et Nikolaï Makarov pour les tourelles défensives du Tu-16, premier bombardier stratégique à réaction soviétique. Il leur fallait une arme plus compacte et plus rapide que le NR-23 : les concepteurs agrandissent leur mitrailleuse A-12.7 de 12,7 mm.\n\nActionné par les gaz et alimenté par bande, il tire environ 1 250 coups par minute. Le Tu-16 en emporte sept, et on le retrouve sur le Tu-95, le M-4 ou des avions de transport. La Chine l'a produit sous licence sous le nom de Type 23-2.",
+   "en": "The AM-23 was created by Nikolai Afanasyev and Nikolai Makarov for the defensive turrets of the Tu-16, the first Soviet strategic jet bomber. A more compact and faster-firing gun than the NR-23 was needed, so the designers scaled up their 12.7 mm A-12.7 machine gun.\n\nGas-operated and belt-fed, it fires about 1,250 rounds per minute. The Tu-16 carried seven, and the gun also equipped the Tu-95, the M-4 and transport aircraft. China produced it under licence as the Type 23-2."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Afanasev_Makarov_AM-23"
+  ],
+  "note": "Cadence : 1 250 (fiche) / 1 350 aux essais. Portée non retenue (canon)."
+ },
+ {
+  "name": "AN/M3 20 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": null,
+  "description": {
+   "fr": "Version américaine du canon Hispano de 20 mm, tirée du Mk V britannique",
+   "en": "US version of the 20 mm Hispano cannon, derived from the British Mk V"
+  },
+  "history": {
+   "fr": "L'AN/M3 est un canon d'avion américain de 20 mm issu de la famille Hispano. Les États-Unis avaient d'abord produit sous licence des versions peu fiables de l'arme franco-suisse. Lorsque les Britanniques mirent au point le Mk V, plus court, plus léger et à cadence plus élevée, les Américains suivirent la même voie avec l'AN/M3, sans résoudre pour autant ses problèmes de fonctionnement.\n\nL'arme équipa des chasseurs et des avions d'attaque embarqués. Elle servit ensuite de point de départ au canon Colt Mk 12, qui l'associa à une munition plus légère pour obtenir une vitesse initiale supérieure.",
+   "en": "The AN/M3 is an American 20 mm aircraft cannon from the Hispano family. The United States had first licence-built unreliable versions of the Franco-Swiss weapon. When the British developed the Mk V, shorter, lighter and faster firing, the Americans followed with the AN/M3, although the reliability problems persisted.\n\nThe gun armed carrier fighters and attack aircraft. It later served as the starting point for the Colt Mk 12 cannon, which paired the design with a lighter round to obtain a higher muzzle velocity."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Berezin B-20",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Berezin",
+  "service_year": 1944,
+  "mass_kg": 25,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 800,
+  "description": {
+   "fr": "Canon d'avion soviétique de 20 mm, léger, de la fin de la guerre",
+   "en": "Light Soviet 20 mm aircraft cannon of the late war"
+  },
+  "history": {
+   "fr": "Mikhaïl Berezin créa le B-20 en 1944 en adaptant sa mitrailleuse UB de 12,7 mm aux cartouches de 20 mm du canon ShVAK. Il fut produit en versions synchronisée, pour tirer à travers le disque de l'hélice, et non synchronisée.\n\nSon principal atout était sa légèreté : environ 25 kg contre 40 kg pour le ShVAK, sans perte de cadence ni de vitesse initiale. Une version à mise à feu électrique équipa en 1946 les tourelles du bombardier Tu-4, en attendant le canon NR-23. Le B-20 a servi pendant la Seconde Guerre mondiale et la guerre de Corée.",
+   "en": "Mikhail Berezin created the B-20 in 1944 by adapting his 12.7 mm UB machine gun to fire the 20 mm rounds of the ShVAK cannon. It was built in synchronised versions, able to fire through the propeller disc, and unsynchronised ones.\n\nIts main advantage was low weight: about 25 kg against 40 kg for the ShVAK, with no loss of rate of fire or muzzle velocity. An electrically fired version armed the turrets of the Tu-4 bomber in 1946 until the NR-23 cannon became available. The B-20 saw use in the Second World War and the Korean War."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Berezin_B-20"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Bernardini Mk-164 30 mm",
+  "name_en": null,
+  "country": null,
+  "maker": "Bernardini",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon de 30 mm de l'avion d'attaque brésilien A-1",
+   "en": "30 mm cannon of the Brazilian A-1 attack aircraft"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation non confirmée : sources citant DEFA 554 (et « Mk-163 » ailleurs) ; rôle de Bernardini inconnu."
+ },
+ {
+  "name": "Bofors 40 mm L/60",
+  "name_en": null,
+  "country": "SWE",
+  "maker": "Bofors",
+  "service_year": 1934,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 40,
+  "fire_rate": 120,
+  "description": {
+   "fr": "Canon automatique suédois de 40 mm, conçu contre les avions",
+   "en": "Swedish 40 mm automatic gun designed against aircraft"
+  },
+  "history": {
+   "fr": "Conçu en 1930 par la firme suédoise Bofors, ce canon automatique devait combler l'écart entre les petites pièces antiaériennes à tir rapide et les gros canons plus lents. Alimenté par des chargeurs de quatre obus placés à la main, il tire environ 120 coups par minute.\n\nUtilisé par la plupart des Alliés pendant la Seconde Guerre mondiale, il est dépassé face aux avions à réaction. Il connaît pourtant une seconde carrière sur la canonnière américaine AC-130, comme arme air-sol à partir du début des années 1970. Les derniers exemplaires américains sont retirés en 2020.",
+   "en": "Designed in 1930 by the Swedish firm Bofors, this automatic gun was meant to fill the gap between small fast-firing anti-aircraft weapons and slower heavy guns. Fed by hand with four-round clips, it fires about 120 rounds per minute.\n\nUsed by most of the Allies in the Second World War, it was outclassed by jet aircraft. It nevertheless had a second career on the American AC-130 gunship, as an air-to-ground weapon from the early 1970s. The last American examples were retired in 2020."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bofors_40_mm_L/60_gun"
+  ],
+  "note": "Masse du canon seul absente (affût : 522 kg)."
+ },
+ {
+  "name": "Bofors m/45 20 mm",
+  "name_en": null,
+  "country": "SWE",
+  "maker": "Bofors",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon d'avion suédois de 20 mm conçu par Bofors",
+   "en": "Swedish 20 mm aircraft cannon designed by Bofors"
+  },
+  "history": {
+   "fr": "L'akan m/45 est un canon automatique de 20 mm réalisé par le constructeur suédois Bofors pour l'aviation de son pays. Il a armé la famille du Saab 21, avions de chasse et d'attaque produits en version à hélice puis à réaction.\n\nSur le Saab 21RA à réaction, un exemplaire placé dans le nez disposait de 140 obus et complétait quatre mitrailleuses de 13,2 mm, deux dans le nez et deux dans les ailes. Le modèle a ensuite servi de base au canon m/49 de l'avion d'attaque Saab A 32A Lansen.",
+   "en": "The akan m/45 is a 20 mm automatic cannon made by the Swedish company Bofors for the country's air force. It armed the Saab 21 family of fighter and attack aircraft, built first with a propeller and later with a jet engine.\n\nOn the jet-powered Saab 21RA, a single gun in the nose had 140 rounds and supplemented four 13.2 mm machine guns, two in the nose and two in the wings. The design later served as the basis for the m/49 gun of the Saab A 32A Lansen attack aircraft."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saab_21R",
+   "https://en.wikipedia.org/wiki/Swedish_Air_Force_weapons"
+  ],
+  "note": "Sources secondaires lues via résultats de recherche."
+ },
+ {
+  "name": "Bofors m/49 20 mm",
+  "name_en": null,
+  "country": "SWE",
+  "maker": "Bofors",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon d'avion suédois de 20 mm de Bofors",
+   "en": "Swedish 20 mm aircraft cannon made by Bofors"
+  },
+  "history": {
+   "fr": "Le Bofors m/49 est un canon d'avion suédois de 20 mm. La version d'attaque A 32 du Saab 32 Lansen en portait quatre, logés dans le nez derrière des volets, tandis que la version de chasse J 32 recevait des canons ADEN de 30 mm.\n\nLes sources consultées n'en donnent ni la cadence de tir, ni la masse, ni la vitesse initiale. Son histoire reste donc peu documentée.",
+   "en": "The Bofors m/49 is a Swedish 20 mm aircraft cannon. The A 32 attack version of the Saab 32 Lansen carried four of them, housed in the nose behind flaps, while the J 32 fighter version used 30 mm ADEN cannons.\n\nThe sources consulted give neither its rate of fire, nor its mass, nor its muzzle velocity, so its history remains poorly documented."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saab_32_Lansen"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Canon M102 105 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Rock Island Arsenal",
+  "service_year": 1964,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 105,
+  "fire_rate": null,
+  "description": {
+   "fr": "Obusier léger de 105 mm monté à bord de la canonnière AC-130",
+   "en": "Light 105 mm howitzer mounted aboard the AC-130 gunship"
+  },
+  "history": {
+   "fr": "Le M102 est à l'origine un obusier léger tracté de 105 mm de l'armée américaine, acquis à partir de 1964. Son affût en aluminium permet de le transporter par hélicoptère ou de le parachuter. Il a servi au Vietnam, dans la guerre du Golfe et en Irak.\n\nL'US Air Force l'a adapté à son avion d'appui AC-130 : la pièce, modifiée, tire depuis la porte arrière gauche. Ce montage apparaît à la fin de la guerre du Vietnam. En 2015, il a aussi été décidé d'en équiper la version AC-130J, avec des pièces reprises sur les AC-130U retirés.",
+   "en": "The M102 began as a light towed 105 mm howitzer of the US Army, acquired from 1964. Its aluminium carriage allows it to be carried by helicopter or dropped by parachute. It served in Vietnam, the Gulf War and Iraq.\n\nThe US Air Force adapted it to its AC-130 gunship: the modified piece fires from the left rear door. This installation appeared in the later stages of the Vietnam War. In 2015 it was also decided to fit it to the AC-130J, using guns taken from retired AC-130Us."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M102_howitzer"
+  ],
+  "note": "Masse de l'obusier tracté (1 496 kg) non retenue : elle inclut l'affût terrestre. Cadence 3 à 10 coups/min, sous la borne du contrôle : nulle."
+ },
+ {
+  "name": "Canon de 20 mm",
+  "name_en": "20 mm cannon",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon automatique de 20 mm, modèle non précisé",
+   "en": "20 mm autocannon, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Canon de 23 mm",
+  "name_en": "23 mm cannon",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 23,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon automatique de 23 mm, modèle non précisé",
+   "en": "23 mm autocannon, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Canon de 30 mm",
+  "name_en": "30 mm cannon",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon automatique de 30 mm, modèle non précisé",
+   "en": "30 mm autocannon, model not specified"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Colt Mk 12",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Colt",
+  "service_year": null,
+  "mass_kg": 46,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 1000,
+  "description": {
+   "fr": "Canon de 20 mm des avions de la marine américaine d'après-guerre",
+   "en": "20 mm cannon of post-war US Navy aircraft"
+  },
+  "history": {
+   "fr": "Le Colt Mk 12 est un canon de 20 mm dérivé de l'Hispano HS.404 de la Seconde Guerre mondiale. Il tire un projectile plus léger et plus rapide, à une cadence plus élevée, au prix d'une moindre puissance à l'impact.\n\nEntré en service dans la marine et le corps des Marines au milieu des années 1950 à la place du canon M3, il est resté l'armement standard de leurs chasseurs et avions d'attaque jusqu'au début des années 1970. Peu précis et sujet aux enrayages, surtout sous fort facteur de charge au-dessus du Vietnam du Nord, il a laissé aux pilotes de F-8 Crusader un souvenir mitigé.",
+   "en": "The Colt Mk 12 is a 20 mm cannon derived from the Hispano HS.404 of the Second World War. It fires a lighter, faster projectile at a higher rate, at the cost of hitting power.\n\nIt entered Navy and Marine Corps service in the mid-1950s in place of the M3 cannon and remained the standard armament of their fighters and attack aircraft until the early 1970s. Inaccurate and prone to jamming, especially under high g loads over North Vietnam, it left F-8 Crusader pilots with mixed feelings."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Colt_Mk_12_cannon"
+  ],
+  "note": "La source dit service au milieu des années 1950, puis armement standard « du début des années 1950 » : année laissée nulle."
+ },
+ {
+  "name": "DEFA 552",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "DEFA",
+  "service_year": 1954,
+  "mass_kg": 80,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 1300,
+  "description": {
+   "fr": "Canon-revolver français de 30 mm pour avions de combat",
+   "en": "French 30 mm revolver cannon for combat aircraft"
+  },
+  "history": {
+   "fr": "Le DEFA 552 est un canon-revolver : un barillet à cinq chambres alimente un tube unique, ce qui permet une cadence élevée. La famille s'inspire du Mauser MG 213C, un prototype allemand de la Seconde Guerre mondiale qui n'a jamais été produit en série et qui a aussi inspiré le canon britannique ADEN.\n\nÉtudié à la fin des années 1940 sous la désignation DEFA 551, le canon entre en production en 1954 dans sa version 552. Il tire des obus de 30 mm au standard de l'OTAN et arme à partir de cette époque les chasseurs français, souvent par paire, avant d'être décliné en versions améliorées.",
+   "en": "The DEFA 552 is a revolver cannon: a five-chamber cylinder feeds a single barrel, which allows a high rate of fire. The family draws on the Mauser MG 213C, a German prototype of the Second World War that never reached series production and that also inspired the British ADEN cannon.\n\nDeveloped in the late 1940s under the designation DEFA 551, the gun entered production in 1954 as the 552. It fires NATO-standard 30 mm rounds and from then on armed French fighters, usually in pairs, before being developed into improved versions."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/DEFA_cannon"
+  ],
+  "note": "Cadence : la source donne 1 100 à 1 500 coups/min ; valeur médiane retenue."
+ },
+ {
+  "name": "DEFA 553",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "DEFA",
+  "service_year": 1971,
+  "mass_kg": 83,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 1300,
+  "description": {
+   "fr": "Version modernisée du canon-revolver DEFA de 30 mm",
+   "en": "Upgraded version of the DEFA 30 mm revolver cannon"
+  },
+  "history": {
+   "fr": "Le DEFA 553 est l'évolution du DEFA 552. Mis à l'étude en 1968 sous le nom de Canon 550-F3, il entre en production en 1971. Il reprend le principe du barillet à cinq chambres, actionné par les gaz du tir, avec un armement pyrotechnique et une mise à feu électrique.\n\nLes changements portent sur la fiabilité : nouveau système d'alimentation, tube chromé au nickel, boîtier de barillet forgé et circuit électrique amélioré. Le pilote peut tirer en continu ou par rafales d'une demi-seconde ou d'une seconde. La version 554 lui a ensuite succédé.",
+   "en": "The DEFA 553 is the development of the DEFA 552. Work began in 1968 under the name Canon 550-F3, and it entered production in 1971. It keeps the five-chamber revolver principle, gas operated, with pyrotechnic cocking and electrical ignition.\n\nThe changes were aimed at reliability: a new feed system, a nickel-chromium plated barrel, a forged drum casing and better electrical circuits. The pilot can fire continuously or in bursts of half a second or one second. It was later succeeded by the 554."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/DEFA_cannon"
+  ],
+  "note": ""
+ },
+ {
+  "name": "DEFA 554",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "DEFA",
+  "service_year": null,
+  "mass_kg": 85,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 1800,
+  "description": {
+   "fr": "Canon-revolver DEFA de 30 mm à deux cadences de tir",
+   "en": "DEFA 30 mm revolver cannon with two rates of fire"
+  },
+  "history": {
+   "fr": "Le DEFA 554 succède au DEFA 553 avec plusieurs améliorations. Trois chambres du barillet, au lieu de deux, servent au rechargement, ce qui augmente la cadence. La durée de vie du tube et la fiabilité mécanique progressent.\n\nUn boîtier électrique permet au pilote de choisir entre deux cadences : 1 800 coups par minute en combat aérien, ou une cadence plus lente pour l'attaque au sol. Trois cartouches pyrotechniques d'armement, au lieu d'une, permettent d'armer le canon après le décollage et de le réarmer en vol si nécessaire.",
+   "en": "The DEFA 554 succeeded the DEFA 553 with several refinements. Three chambers of the cylinder, instead of two, are used for reloading, which raises the rate of fire. Barrel life and mechanical reliability were also improved.\n\nAn electrical control unit lets the pilot choose between two rates of fire: 1,800 rounds per minute for air combat, or a slower rate for ground attack. Three pyrotechnic cocking charges instead of one allow the gun to be cocked after take-off and cocked again in flight if needed."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/DEFA_cannon"
+  ],
+  "note": "Cadence basse : 1 200 coups/min dans le texte, 1 100 dans l'infobox. Année de service non donnée."
+ },
+ {
+  "name": "GAU-12 Equalizer",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Dynamics",
+  "service_year": null,
+  "mass_kg": 122,
+  "range_km": null,
+  "caliber_mm": 25,
+  "fire_rate": 3600,
+  "description": {
+   "fr": "Canon rotatif américain de 25 mm à cinq tubes",
+   "en": "American five-barrel 25 mm rotary cannon"
+  },
+  "history": {
+   "fr": "Développé à la fin des années 1970 par General Electric, le GAU-12/U reprend le mécanisme du GAU-8 de 30 mm, adapté à une munition OTAN de 25 mm. Ses cinq tubes tournants, entraînés par un moteur électrique ou par de l'air comprimé, tirent ordinairement 3 600 coups par minute.\n\nSur le Harrier II, il est logé dans deux nacelles sous le fuselage, le canon d'un côté et les munitions de l'autre. Sur la canonnière AC-130U, la cadence est limitée à 1 800 coups par minute pour ménager les munitions et les tubes. Il arme aussi un véhicule antiaérien des Marines.",
+   "en": "Developed by General Electric in the late 1970s, the GAU-12/U uses the mechanism of the 30 mm GAU-8, adapted to a NATO 25 mm round. Its five rotating barrels, driven by an electric motor or by compressed air, normally fire 3,600 rounds per minute.\n\nOn the Harrier II it sits in two pods under the fuselage, with the gun in one and the ammunition in the other. On the AC-130U gunship the rate is limited to 1,800 rounds per minute to save ammunition and barrel wear. It also arms a US Marine Corps air defence vehicle."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GAU-12_Equalizer"
+  ],
+  "note": "Année de mise en service absente de la source."
+ },
+ {
+  "name": "GAU-22/A 25 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Dynamics",
+  "service_year": null,
+  "mass_kg": 104,
+  "range_km": null,
+  "caliber_mm": 25,
+  "fire_rate": 3300,
+  "description": {
+   "fr": "Canon rotatif de 25 mm à quatre tubes du F-35",
+   "en": "Four-barrel 25 mm rotary cannon of the F-35"
+  },
+  "history": {
+   "fr": "Le GAU-22/A est la version à quatre tubes du GAU-12/U, conçue pour le F-35. La suppression d'un tube l'allège et ramène sa cadence à 3 300 coups par minute, tout en conservant la précision du modèle d'origine. Il est produit par General Dynamics.\n\nSur le F-35A, il est monté à l'intérieur du fuselage, côté gauche. Sur les F-35B et C, il prend place dans une nacelle externe dessinée pour rester discrète au radar. Un obus perforant et explosif, le PGU-47/U, a été mis au point pour lui contre des cibles blindées ou non.",
+   "en": "The GAU-22/A is the four-barrel version of the GAU-12/U, designed for the F-35. Dropping one barrel makes it lighter and lowers its rate of fire to 3,300 rounds per minute, while keeping the accuracy of the original. It is produced by General Dynamics.\n\nOn the F-35A it is mounted inside the fuselage, on the left side. On the F-35B and C it sits in an external pod shaped to remain hard to detect on radar. An armour-piercing explosive round, the PGU-47/U, was developed for it to engage both hardened and soft targets."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GAU-12_Equalizer"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GAU-23/A 30 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Northrop Grumman",
+  "service_year": null,
+  "mass_kg": 156,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 200,
+  "description": {
+   "fr": "Canon de 30 mm à chaîne, version aéroportée du Mk44 Bushmaster II",
+   "en": "30 mm chain gun, airborne version of the Mk44 Bushmaster II"
+  },
+  "history": {
+   "fr": "Le GAU-23/A est la version pour avion du Mk44 Bushmaster II, un canon à chaîne de 30 mm dérivé du M242 de 25 mm, dont il reprend 70 % des pièces. Un moteur entraîne le mécanisme, ce qui donne une cadence modérée, de 100 à 200 coups par minute. L'US Air Force avait d'abord essayé le Mk44 sur l'AC-130U, mais y a renoncé en 2008, faute de précision à l'altitude d'emploi. Une version revue, désignée GAU-23/A en 2012, a ensuite été retenue pour les avions d'appui AC-130W et AC-130J.",
+   "en": "The GAU-23/A is the aircraft version of the Mk44 Bushmaster II, a 30 mm chain gun derived from the 25 mm M242, with which it shares 70 percent of its parts. A motor drives the mechanism, giving a moderate rate of fire of 100 to 200 rounds per minute. The US Air Force first tried the Mk44 on the AC-130U but dropped it in 2008 because of poor accuracy at operating altitude. A new version, designated GAU-23/A in 2012, was later chosen for the AC-130W and AC-130J gunships."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mk44_Bushmaster_II"
+  ],
+  "note": "Masse et cadence : celles du Mk44."
+ },
+ {
+  "name": "GAU-8 Avenger",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Electric",
+  "service_year": 1977,
+  "mass_kg": 281,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 3900,
+  "description": {
+   "fr": "Canon rotatif américain à sept tubes de 30 mm, arme principale de l'A-10",
+   "en": "American seven-barrel 30 mm rotary cannon, main weapon of the A-10"
+  },
+  "history": {
+   "fr": "Le GAU-8/A Avenger est un canon rotatif à sept tubes entraîné par des moteurs hydrauliques, conçu par General Electric pour l'A-10 afin de détruire les blindés et d'autres cibles au sol. Il tire environ 3 900 coups par minute, en pratique par rafales d'une à deux secondes pour ménager les tubes et les munitions.\n\nEn service avec l'A-10 depuis 1977, il est si imposant que l'ensemble chargé avoisine 1,8 tonne et participe à l'équilibre de l'avion. Il arme aussi le système naval de défense rapprochée Goalkeeper.",
+   "en": "The GAU-8/A Avenger is a seven-barrel rotary cannon driven by hydraulic motors, designed by General Electric for the A-10 to destroy armour and other ground targets. It fires about 3,900 rounds per minute, in practice in bursts of one or two seconds to spare the barrels and ammunition.\n\nIn service with the A-10 since 1977, it is so large that the loaded system weighs about 1.8 tonnes and contributes to the aircraft's balance. It also arms the Goalkeeper naval close-in defence system."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GAU-8_Avenger"
+  ],
+  "note": "Masse : canon seul (619,5 lb)."
+ },
+ {
+  "name": "GI-2 20 mm",
+  "name_en": null,
+  "country": "ZAF",
+  "maker": "Denel",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 750,
+  "description": {
+   "fr": "Canon automatique sud-africain de 20 mm",
+   "en": "South African 20 mm autocannon"
+  },
+  "history": {
+   "fr": "Le GI-2 est un canon automatique de 20 mm produit en Afrique du Sud par Denel Land Systems, qui fabrique sous licence une arme dérivée du modèle F2 français de GIAT. Il possède un seul tube, alimenté par deux caisses de 150 cartouches, et tire environ 750 coups par minute.\n\nPolyvalent, il équipe des véhicules blindés, des hélicoptères et des navires, en Afrique du Sud comme dans plusieurs pays clients.",
+   "en": "The GI-2 is a 20 mm autocannon produced in South Africa by Denel Land Systems, which builds under licence a weapon based on the French GIAT F2 design. It has a single barrel, fed from two boxes of 150 rounds, and fires about 750 rounds per minute.\n\nA versatile weapon, it arms armoured vehicles, helicopters and ships, in South Africa and in several customer countries."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denel_Land_Systems_GI-2"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GIAT 30M791",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "GIAT",
+  "service_year": null,
+  "mass_kg": 120,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 2500,
+  "description": {
+   "fr": "Canon-revolver français de 30 mm du Rafale",
+   "en": "French 30 mm revolver cannon of the Rafale"
+  },
+  "history": {
+   "fr": "Le GIAT 30M791 est le canon de 30 mm du Rafale, issu d'une famille développée pour remplacer les canons DEFA des avions militaires français. C'est un canon-revolver à sept chambres : un seul tube, alimenté par un barillet. L'entraînement électrique de ce barillet, au lieu d'une action par les gaz, améliore la fiabilité et la cadence.\n\nIl tire une munition de 30 × 150 mm à la vitesse initiale d'environ 1 025 m/s. Le pilote dispose de plusieurs cadences, de 300 à 2 500 coups par minute, et de rafales limitées à une demi-seconde ou une seconde. L'arme pèse environ 120 kg.",
+   "en": "The GIAT 30M791 is the 30 mm cannon of the Rafale, part of a family developed to replace the DEFA guns of French military aircraft. It is a seven-chamber revolver cannon: a single barrel fed by a rotating cylinder. Driving that cylinder electrically, instead of by gas, improves reliability and rate of fire.\n\nIt fires a 30 × 150 mm round at a muzzle velocity of about 1,025 m/s. The pilot can choose several rates of fire, from 300 to 2,500 rounds per minute, and bursts limited to half a second or one second. The gun weighs about 120 kg."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GIAT_30"
+  ],
+  "note": "Ancienne description : 125 coups, absent de la source. Service « fin des années 1980 » sans année précise."
+ },
+ {
+  "name": "GSh-23",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "KBP",
+  "service_year": 1965,
+  "mass_kg": 49,
+  "range_km": null,
+  "caliber_mm": 23,
+  "fire_rate": 3400,
+  "description": {
+   "fr": "Canon bitube de 23 mm à principe Gast",
+   "en": "Twin-barrelled 23 mm autocannon using the Gast principle"
+  },
+  "history": {
+   "fr": "Le GSh-23 est un canon soviétique à deux tubes destiné surtout aux avions. Il applique le principe Gast, imaginé en Allemagne en 1916 : le tir d'un tube actionne le mécanisme de l'autre. Il offre ainsi une cadence élevée avec peu d'usure et sans alimentation électrique extérieure, sans atteindre la cadence soutenue d'un canon rotatif.\n\nEntré en service en 1965 en remplacement des NR-23 et R-23, il existe surtout en version GSh-23L, dotée d'un frein de bouche. Il arme des chasseurs, des tourelles de queue de bombardiers et des nacelles.",
+   "en": "The GSh-23 is a twin-barrelled Soviet cannon meant mainly for aircraft. It uses the Gast principle, devised in Germany in 1916: firing one barrel works the mechanism of the other. This gives a high rate of fire with little wear and no external power, though not the sustained rate of a rotary cannon.\n\nIntroduced in 1965 to replace the NR-23 and R-23, it is found mostly as the GSh-23L, which adds a muzzle brake. It arms fighters, bomber tail turrets and gun pods."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gryazev-Shipunov_GSh-23"
+  ],
+  "note": "Cadence 3 400 à 3 600 coups/min (dite alléguée)."
+ },
+ {
+  "name": "GSh-30-1",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Izhmash",
+  "service_year": 1980,
+  "mass_kg": 46,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 1800,
+  "description": {
+   "fr": "Canon d'avion soviétique monotube de 30 mm",
+   "en": "Soviet single-barrel 30 mm aircraft autocannon"
+  },
+  "history": {
+   "fr": "Conçu par Gryazev et Shipunov en 1977, le GSh-30-1 arme les chasseurs soviétiques puis russes depuis le début des années 1980. Ce canon monotube à court recul renonce au barillet et aux tubes rotatifs : il y perd en cadence mais reste très léger, 46 kg. Il tire jusqu'à 1 800 coups par minute, souvent limités à 1 500 pour ménager le tube, dont la durée de vie est courte. Un réservoir d'eau le refroidit, et une petite cartouche permet d'évacuer un raté. Couplé à une télémétrie laser, il est réputé très précis.",
+   "en": "Designed by Gryazev and Shipunov in 1977, the GSh-30-1 has armed Soviet and later Russian fighters since the early 1980s. This single-barrel short-recoil cannon does without a revolver drum or rotating barrels: it gives up some rate of fire but weighs only 46 kg. It fires up to 1,800 rounds per minute, often limited to 1,500 to spare the barrel, which has a short life. A water tank cools it, and a small cartridge clears misfires. Combined with a laser rangefinder, it is reputed to be very accurate."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gryazev-Shipunov_GSh-30-1"
+  ],
+  "note": "Ancienne description : 1 500 coups/min (limite courante)."
+ },
+ {
+  "name": "GSh-30-2",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "KBP",
+  "service_year": 1981,
+  "mass_kg": 105,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 3000,
+  "description": {
+   "fr": "Canon bitube soviétique de 30 mm conçu pour l'appui au sol",
+   "en": "Soviet twin-barrel 30 mm cannon designed for ground attack"
+  },
+  "history": {
+   "fr": "Le GSh-30-2 a été dessiné par le bureau KBP pour l'avion d'attaque au sol Su-25 et entre en service en 1981. Ses deux tubes fonctionnent selon le principe Gast : le recul de l'un actionne le chargement de l'autre, ce qui donne une cadence élevée, jusqu'à 3 000 coups par minute, sans moteur extérieur.\n\nIl peut aussi être monté en nacelle. Une variante à tubes allongés et refroidis par eau, le GSh-30-2K, est installée en position fixe sur des versions tardives de l'hélicoptère Mi-24.",
+   "en": "The GSh-30-2 was designed by the KBP bureau for the Su-25 ground attack aircraft and entered service in 1981. Its two barrels use the Gast principle: the recoil of one works the loading of the other, giving a high rate of fire, up to 3,000 rounds per minute, without an external motor.\n\nIt can also be carried in a gun pod. A variant with longer, water-cooled barrels, the GSh-30-2K, is mounted in a fixed position on late versions of the Mi-24 helicopter."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gryazev-Shipunov_GSh-30-2"
+  ],
+  "note": ""
+ },
+ {
+  "name": "GSh-6-23",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "KBP de Toula",
+  "service_year": 1975,
+  "mass_kg": 75,
+  "range_km": null,
+  "caliber_mm": 23,
+  "fire_rate": 10000,
+  "description": {
+   "fr": "Canon rotatif soviétique de 23 mm à six tubes",
+   "en": "Soviet six-barrel 23 mm rotary cannon"
+  },
+  "history": {
+   "fr": "Dessiné par Vassili Griazev et Arkadi Chipounov, le GSh-6-23 est un canon de 23 mm à six tubes rotatifs, en service à partir de 1975. À la différence de la plupart des canons américains de ce type, il n'est pas entraîné par un moteur extérieur mais par les gaz de ses propres tirs.\n\nSa cadence très élevée vide les caisses en quelques secondes. En 1983, deux Su-24 furent perdus après l'explosion prématurée d'obus, et l'armée de l'air soviétique suspendit un temps son emploi. Il existe aussi en nacelle orientable, la SPPU-6.",
+   "en": "Designed by Vasily Gryazev and Arkady Shipunov, the GSh-6-23 is a 23 mm cannon with six rotating barrels, in service from 1975. Unlike most American guns of this type, it is not driven by an external motor but by the gas from its own firing.\n\nIts very high rate of fire empties the ammunition supply within seconds. In 1983 two Su-24s were lost after shells detonated prematurely, and the Soviet Air Force halted its use for a time. It is also used in a traversable gun pod, the SPPU-6."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gryazev-Shipunov_GSh-6-23"
+  ],
+  "note": "Cadence : 10 000 coups/min selon la source (6 000 dans l'ancienne description). Masse 73 à 76 kg."
+ },
+ {
+  "name": "GSh-6-30",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "KBP",
+  "service_year": 1975,
+  "mass_kg": 149,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 6000,
+  "description": {
+   "fr": "Canon rotatif soviétique de 30 mm à six tubes",
+   "en": "Soviet six-barrel 30 mm rotary cannon"
+  },
+  "history": {
+   "fr": "Le GSh-6-30 est un canon rotatif soviétique de 30 mm à six tubes, conçu au début des années 1970 à partir d'une arme navale antiaérienne. Contrairement à la plupart des canons rotatifs, ce sont les gaz du tir et non un moteur qui le font tourner, ce qui lui permet d'atteindre très vite sa cadence maximale.\n\nEntré en service en 1975, il équipe surtout le MiG-27, qui le porte sous le fuselage pour l'attaque au sol. Ses vibrations et son bruit étaient si violents qu'ils provoquaient des fissures, des pannes d'avionique et parfois des dégâts au train d'atterrissage.",
+   "en": "The GSh-6-30 is a Soviet six-barrel 30 mm rotary cannon, designed in the early 1970s from a naval anti-aircraft gun. Unlike most rotary cannon, it is turned by its own firing gases rather than a motor, so it reaches full rate of fire very quickly.\n\nIn service since 1975, it mainly arms the MiG-27, which carries it under the fuselage for ground attack. Its vibration and noise were so violent that they caused cracks, avionics failures and sometimes damage to the landing gear."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gryazev-Shipunov_GSh-6-30"
+  ],
+  "note": "Cadence 4 000 à 6 000 coups/min."
+ },
+ {
+  "name": "Hispano Mk V 20 mm",
+  "name_en": null,
+  "country": "GBR",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 38,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 750,
+  "description": {
+   "fr": "Canon britannique de 20 mm, version allégée et raccourcie du HS.404",
+   "en": "British 20 mm cannon, a shorter and lighter version of the HS.404"
+  },
+  "history": {
+   "fr": "Le Mk V est l'aboutissement des canons Hispano britanniques de la Seconde Guerre mondiale, fabriqués sous licence à partir du modèle HS.404. Son canon plus court et la suppression du système d'armement en vol le rendaient plus léger et plus rapide que ses prédécesseurs, au prix d'une vitesse initiale un peu moindre. Il fallait donc l'armer au sol avant le décollage.\n\nPlus court, il pouvait se loger entièrement dans l'aile, ce qui réduisait la traînée et le protégeait du gel. Après la guerre, il équipa de nombreux avions britanniques, ainsi que des appareils suédois et argentins, avant de céder la place aux canons à barillet.",
+   "en": "The Mk V was the final British wartime form of the Hispano cannon, licence-built from the HS.404. A shorter barrel and the removal of in-flight cocking made it lighter and faster firing than earlier marks, at the cost of some muzzle velocity. It therefore had to be cocked on the ground before take-off.\n\nBeing shorter, it could sit entirely inside a wing, which cut drag and protected it from freezing. After the war it armed many British aircraft, as well as Swedish and Argentine types, before revolver cannon took over."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Hispano-Suiza HS.404",
+  "name_en": null,
+  "country": "CHE",
+  "maker": "Hispano-Suiza",
+  "service_year": null,
+  "mass_kg": 49,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 700,
+  "description": {
+   "fr": "Canon automatique de 20 mm conçu par Marc Birkigt dans les années 1930",
+   "en": "20 mm autocannon designed by Marc Birkigt in the 1930s"
+  },
+  "history": {
+   "fr": "Conçu au milieu des années 1930 par Marc Birkigt pour la branche suisse d'Hispano-Suiza, le HS.404 dérive du canon Oerlikon. Une partie des gaz de la charge déverrouille la culasse, qui peut ainsi être allégée, d'où une cadence plus élevée. L'arme pouvait tirer à travers l'arbre d'hélice d'un moteur en ligne.\n\nAlimenté d'abord par tambour puis par bande, il fut fabriqué en France, au Royaume-Uni, aux États-Unis et ailleurs. Il devint l'un des canons d'avion les plus répandus de la Seconde Guerre mondiale, avant que les canons à barillet ne le remplacent sur les chasseurs.",
+   "en": "Designed in the mid-1930s by Marc Birkigt for the Swiss arm of Hispano-Suiza, the HS.404 was derived from the Oerlikon cannon. Propellant gas unlocks the bolt, which could therefore be made lighter, giving a higher rate of fire. The weapon could fire through the propeller shaft of an inline engine.\n\nFed first by drum and later by belt, it was built in France, Britain, the United States and elsewhere. It became one of the most widespread aircraft cannon of the Second World War, before revolver cannon replaced it on fighters."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404"
+  ],
+  "note": "Nationalité : origine « Suisse / France » dans la source ; CHE retenu. Ancienne description (bande, 600 c/min) : tambour d'abord, 700-750 c/min."
+ },
+ {
+  "name": "Hispano-Suiza HS.804",
+  "name_en": null,
+  "country": "CHE",
+  "maker": "Hispano-Suiza",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon automatique Hispano-Suiza de 20 mm d'après-guerre",
+   "en": "Post-war Hispano-Suiza 20 mm autocannon"
+  },
+  "history": null,
+  "sources": [],
+  "note": "L'article HS.404 ne mentionne pas le HS.804 ; seule trace trouvée : essais britanniques de 1953 (National Archives). Pas de texte."
+ },
+ {
+  "name": "Hispano-Suiza HS.825 30 mm",
+  "name_en": null,
+  "country": null,
+  "maker": "Hispano-Suiza",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon d'avion de 30 mm monté sur le prototype suisse P-16",
+   "en": "30 mm aircraft cannon fitted to the Swiss P-16 prototype"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Seule source : wiki de jeu (environ 1 000 coups/min) ; non retenue."
+ },
+ {
+  "name": "JM61A1",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Electric",
+  "service_year": null,
+  "mass_kg": 112,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 6000,
+  "description": {
+   "fr": "Version japonaise sous licence du canon rotatif M61 Vulcan de 20 mm",
+   "en": "Japanese licence-built version of the 20 mm M61 Vulcan rotary cannon"
+  },
+  "history": {
+   "fr": "Le JM61A1 est la version japonaise du M61 Vulcan, canon rotatif américain de 20 mm conçu par General Electric à partir de 1946. Sumitomo Heavy Industries le produit sous licence pour les forces japonaises d'autodéfense.\n\nSon principe reprend celui de la mitrailleuse Gatling : six canons tournent et tirent chacun à leur tour, ce qui permet une cadence très élevée tout en limitant l'échauffement et l'usure. L'alimentation sans maillons de la version A1 a remplacé les bandes d'origine, sources d'incidents. Le chasseur-bombardier Mitsubishi F-1 en emportait un en interne avec 750 obus.",
+   "en": "The JM61A1 is the Japanese version of the M61 Vulcan, an American 20 mm rotary cannon designed by General Electric from 1946. Sumitomo Heavy Industries builds it under licence for the Japan Self-Defense Forces.\n\nIt works on the principle of the Gatling gun: six barrels rotate and fire in turn, giving a very high rate of fire while limiting heat and wear. The linkless feed of the A1 version replaced the original linked belts, which caused jams. The Mitsubishi F-1 attack fighter carried one internally with 750 rounds."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M61_Vulcan"
+  ],
+  "note": "Caractéristiques reprises du M61A1."
+ },
+ {
+  "name": "M197 20 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Dynamics",
+  "service_year": 1967,
+  "mass_kg": 60,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 1500,
+  "description": {
+   "fr": "Canon rotatif électrique américain de 20 mm à trois tubes",
+   "en": "American three-barrel 20 mm electric rotary cannon"
+  },
+  "history": {
+   "fr": "Le M197 est un canon de 20 mm à trois tubes rotatifs entraînés par un moteur électrique. Sa mise au point commence en 1967, la guerre du Vietnam ayant montré que la mitrailleuse rotative de 7,62 mm ne suffisait pas aux hélicoptères armés.\n\nC'est une version allégée du M61 Vulcan, dont il partage les munitions, avec une cadence réduite pour limiter le recul sur des aéronefs légers. Il arme surtout les hélicoptères AH-1 Cobra et peut être monté en nacelle.",
+   "en": "The M197 is a 20 mm cannon with three rotating barrels driven by an electric motor. Development began in 1967, after the Vietnam War showed that the 7.62 mm rotary machine gun was not enough for armed helicopters.\n\nIt is a lightened version of the M61 Vulcan, whose ammunition it shares, with a lower rate of fire to limit recoil on light aircraft. It mainly arms AH-1 Cobra helicopters and can be mounted in a gun pod."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M197_electric_cannon"
+  ],
+  "note": "Cadence 750 à 1500 coups/min ; environ 730 sur Cobra."
+ },
+ {
+  "name": "M24A1 20 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon américain de 20 mm à réarmement électrique, dérivé du M3",
+   "en": "American 20 mm cannon with electric cocking, derived from the M3"
+  },
+  "history": {
+   "fr": "Le M24 est la version adoptée par l'US Air Force du canon M3, lui-même issu de la famille Hispano. Il en reprenait l'essentiel, avec une différence utile : un réarmement électrique. Les canons américains de cette famille souffraient en effet de ratés, la percussion étant parfois trop faible ; le dispositif permettait de réarmer l'arme en vol pour éliminer la cartouche défaillante.\n\nIl arma notamment des bombardiers et des intercepteurs du début de la guerre froide. L'US Air Force le remplaça ensuite par le canon à barillet M39.",
+   "en": "The M24 was the US Air Force version of the M3 cannon, itself part of the Hispano family. It was broadly similar, with one useful change: electric cocking. American guns of this family suffered from misfires when the round was struck too lightly, and the device allowed the weapon to be recocked in flight to clear the faulty cartridge.\n\nIt armed bombers and interceptors of the early Cold War, among other types. The US Air Force later replaced it with the M39 revolver cannon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404"
+  ],
+  "note": "La source décrit le M24 ; la variante M24A1 n'y est pas distinguée."
+ },
+ {
+  "name": "M39",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Springfield Armory",
+  "service_year": 1952,
+  "mass_kg": 81,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 1500,
+  "description": {
+   "fr": "Canon revolver monotube de 20 mm de l'US Air Force",
+   "en": "US Air Force single-barrel 20 mm revolver cannon"
+  },
+  "history": {
+   "fr": "Le M39 est un canon revolver : un seul tube alimenté par un barillet de cinq chambres. Mis au point à la fin des années 1940, il s'inspire du MG 213 allemand. Les Américains ont préféré le calibre de 20 mm pour gagner en cadence et en vitesse initiale, au détriment de la puissance de chaque obus.\n\nEssayé au combat sur des F-86 en Corée au début de 1953, il a mis fin au règne de la mitrailleuse de 12,7 mm sur les chasseurs. Produit à environ 35 000 exemplaires, il a ensuite cédé la place au M61 Vulcan.",
+   "en": "The M39 is a revolver cannon: a single barrel fed by a five-chamber drum. Developed in the late 1940s, it drew on the German MG 213. The Americans chose a 20 mm round to gain rate of fire and muzzle velocity, at the expense of the punch of each shell.\n\nCombat tested on F-86 Sabres over Korea in early 1953, it ended the reign of the .50 calibre machine gun on fighters. About 35,000 were made before the M61 Vulcan took its place."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M39_cannon"
+  ],
+  "note": "Encadré : conçu par Ford (1951) ; texte : Springfield Armory."
+ },
+ {
+  "name": "M61 Vulcan",
+  "name_en": null,
+  "country": "USA",
+  "maker": "General Electric",
+  "service_year": 1959,
+  "mass_kg": 112,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 6000,
+  "description": {
+   "fr": "Canon rotatif de 20 mm à six tubes, arme de bord standard des chasseurs américains",
+   "en": "Six-barrel 20 mm rotary cannon, the standard gun of American fighters"
+  },
+  "history": {
+   "fr": "Le M61 Vulcan est un canon rotatif de 20 mm à six tubes, développé par General Electric à partir de 1946 pour toucher des avions à réaction trop rapides pour les armes de l'époque. Il reprend l'idée de la Gatling, avec un entraînement par une source d'énergie extérieure : les tubes tirent à tour de rôle, jusqu'à environ 6 000 coups par minute.\n\nEn service depuis 1959, d'abord sur le F-104, il est devenu l'arme standard des avions de combat américains. Au Vietnam, des F-105 l'ont employé contre des MiG-17, avec une première victoire confirmée en juin 1966.",
+   "en": "The M61 Vulcan is a six-barrel 20 mm rotary cannon developed by General Electric from 1946 to hit jet aircraft too fast for the guns of the time. It revives the Gatling idea, driven by an external power source: the barrels fire in turn, at up to about 6,000 rounds per minute.\n\nIn service since 1959, first on the F-104, it became the standard gun of American combat aircraft. Over Vietnam, F-105s used it against MiG-17s, with a first confirmed kill in June 1966."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M61_Vulcan"
+  ],
+  "note": ""
+ },
+ {
+  "name": "M621 20 mm",
+  "name_en": null,
+  "country": "FRA",
+  "maker": "KNDS France",
+  "service_year": null,
+  "mass_kg": 45.5,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 800,
+  "description": {
+   "fr": "Canon automatique français de 20 mm, léger",
+   "en": "Light French 20 mm automatic cannon"
+  },
+  "history": {
+   "fr": "Le M621 est un canon automatique de 20 mm conçu en France et produit par KNDS France. Léger, avec une masse d'environ 45 kg, il tire la même munition que le canon américain M61 Vulcan, mais avec un seul tube et à une cadence bien plus modeste.\n\nSon faible encombrement permet de le monter sur des supports très variés : nacelles pour hélicoptères et avions légers, affûts de porte, véhicules blindés, tourelles télécommandées et petits navires côtiers de la marine française.",
+   "en": "The M621 is a 20 mm automatic cannon designed in France and produced by KNDS France. Light, at about 45 kg, it fires the same ammunition as the American M61 Vulcan, but with a single barrel and a far more modest rate of fire.\n\nIts compact size allows it to be fitted to a wide range of mounts: pods for helicopters and light aircraft, door mountings, armoured vehicles, remotely controlled turrets and small coastal vessels of the French Navy."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/M621_cannon"
+  ],
+  "note": ""
+ },
+ {
+  "name": "MG 151/20",
+  "name_en": null,
+  "country": "DEU",
+  "maker": "Mauser",
+  "service_year": 1941,
+  "mass_kg": 42.7,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": 750,
+  "description": {
+   "fr": "Canon d'avion allemand de 20 mm de la Seconde Guerre mondiale",
+   "en": "German 20 mm aircraft cannon of the Second World War"
+  },
+  "history": {
+   "fr": "Mauser développa le MG 151 entre 1934 et 1940, d'abord en calibre 15 mm. L'expérience du combat montrant qu'un obus plus explosif valait mieux qu'un projectile plus rapide, l'arme passa au 20 mm en 1941 par un simple changement de canon et quelques retouches. Alimentée par bande, elle fut largement montée sur les avions de la Luftwaffe et exportée au Japon.\n\nAprès 1945, les exemplaires récupérés servirent dans plusieurs pays. La France en fut le principal utilisateur, notamment comme arme de sabord sur hélicoptère en Algérie.",
+   "en": "Mauser developed the MG 151 between 1934 and 1940, at first in 15 mm calibre. Combat experience showed that a more explosive shell mattered more than a faster projectile, and in 1941 the gun moved to 20 mm with a new barrel and minor changes. Belt fed, it was widely fitted to Luftwaffe aircraft and exported to Japan.\n\nAfter 1945, salvaged guns served in several countries. France was the main user, notably as a helicopter door gun in Algeria."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/MG_151_cannon"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Mauser BK-27",
+  "name_en": null,
+  "country": "DEU",
+  "maker": "Mauser",
+  "service_year": null,
+  "mass_kg": 100,
+  "range_km": null,
+  "caliber_mm": 27,
+  "fire_rate": 1700,
+  "description": {
+   "fr": "Canon revolver allemand de 27 mm",
+   "en": "German 27 mm revolver cannon"
+  },
+  "history": {
+   "fr": "Le BK-27 est un canon revolver de 27 mm conçu par Mauser à la fin des années 1960 pour le programme d'avion multirôle qui a donné le Panavia Tornado. Un barillet à cinq chambres alimente un tube unique, et les gaz du tir assurent le fonctionnement. Le pilote peut choisir la cadence, jusqu'à environ 1 700 coups par minute.\n\nProduit depuis 1977, il arme aussi l'Alpha Jet, le Gripen et l'Eurofighter Typhoon, qui utilise une version à alimentation sans maillons. Rheinmetall, héritier de Mauser, en a tiré des tourelles navales.",
+   "en": "The BK-27 is a 27 mm revolver cannon designed by Mauser in the late 1960s for the multi-role aircraft programme that produced the Panavia Tornado. A five-chamber cylinder feeds a single barrel, and the firing gases drive the mechanism. The pilot can select the rate of fire, up to about 1,700 rounds per minute.\n\nIn production since 1977, it also arms the Alpha Jet, the Gripen and the Eurofighter Typhoon, which uses a linkless-feed version. Rheinmetall, Mauser's successor, has derived naval mounts from it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mauser_BK-27"
+  ],
+  "note": ""
+ },
+ {
+  "name": "N-37 37 mm",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "OKB-16",
+  "service_year": 1946,
+  "mass_kg": 103,
+  "range_km": null,
+  "caliber_mm": 37,
+  "fire_rate": 400,
+  "description": {
+   "fr": "Canon automatique soviétique de 37 mm pour chasseurs à réaction",
+   "en": "Soviet 37 mm aircraft autocannon for jet fighters"
+  },
+  "history": {
+   "fr": "Le N-37 est un canon d'avion soviétique de 37 mm, dessiné pendant la Seconde Guerre mondiale par V. Ya. Nemenov au bureau OKB-16 d'A. E. Nudelman pour remplacer le NS-37. Entré en service en 1946, il est environ 30 % plus léger que son prédécesseur, au prix d'une vitesse initiale plus faible.\n\nSa cadence est modeste et son recul comme ses gaz posaient des difficultés sur les premiers avions à réaction. En revanche, un seul obus suffisait souvent à détruire un bombardier. La production s'est poursuivie jusqu'à la fin des années 1950 et l'arme est restée longtemps en service, notamment pendant les guerres de Corée et du Vietnam.",
+   "en": "The N-37 is a Soviet 37 mm aircraft cannon, designed during the Second World War by V. Ya. Nemenov at A. E. Nudelman's OKB-16 to replace the NS-37. It entered service in 1946 and was about 30% lighter than its predecessor, at the cost of a lower muzzle velocity.\n\nIts rate of fire was modest, and its recoil and gases caused trouble on early jet aircraft. On the other hand, a single shell was often enough to destroy a bomber. Production continued until the late 1950s and the gun remained in use for many years, including in the Korean and Vietnam wars."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nudelman_N-37"
+  ],
+  "note": "Le texte dit « pendant la guerre », l'infobox date la conception de 1945."
+ },
+ {
+  "name": "N-57 57 mm",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Nudelman",
+  "service_year": null,
+  "mass_kg": 135,
+  "range_km": null,
+  "caliber_mm": 57,
+  "fire_rate": 230,
+  "description": {
+   "fr": "Canon automatique soviétique de 57 mm resté expérimental",
+   "en": "Experimental Soviet 57 mm autocannon"
+  },
+  "history": {
+   "fr": "Le N-57 est un canon automatique de 57 mm conçu par Alexandre Noudelman peu après la Seconde Guerre mondiale. Il fut essayé sur le prototype du chasseur à réaction MiG-9, monté dans la cloison centrale de l'entrée d'air, avec 28 obus.\n\nLes MiG-9 de série reçurent à la place un canon de 37 mm, le N-37. Les essais de l'avion avaient montré que les gaz de tir aspirés par les réacteurs pouvaient les éteindre en haute altitude. Les données sur le N-57 restent rares et contradictoires.",
+   "en": "The N-57 is a 57 mm autocannon designed by Alexander Nudelman shortly after the Second World War. It was tried on the prototype of the MiG-9 jet fighter, mounted in the central divider of the air intake, with 28 rounds.\n\nProduction MiG-9s received a 37 mm gun, the N-37, instead. Trials of the aircraft had shown that firing gases drawn into the engines could cause them to flame out at high altitude. Data on the N-57 remain scarce and contradictory."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/N-57/OKB-16-57",
+   "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-9"
+  ],
+  "note": ""
+ },
+ {
+  "name": "NL-37",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "OKB-16",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 37,
+  "fire_rate": 400,
+  "description": {
+   "fr": "Variante du canon soviétique N-37 de 37 mm",
+   "en": "Variant of the Soviet N-37 37 mm cannon"
+  },
+  "history": {
+   "fr": "Le NL-37 appartient à la famille du N-37, canon d'avion soviétique de 37 mm conçu par le bureau OKB-16 et entré en service en 1946. Ce canon à tube unique, fonctionnant par court recul du tube, tire des obus lourds à une cadence d'environ 400 coups par minute.\n\nDestiné à abattre des bombardiers, il a équipé les premiers chasseurs à réaction soviétiques ainsi que le Yak-25, intercepteur qui figure parmi ses emplois connus. La famille comprend plusieurs variantes, qui diffèrent notamment par la longueur du tube et la présence d'un frein de bouche.",
+   "en": "The NL-37 belongs to the family of the N-37, a Soviet 37 mm aircraft cannon designed by OKB-16 that entered service in 1946. This single-barrel, short-recoil weapon fires heavy shells at about 400 rounds per minute.\n\nIntended to bring down bombers, it armed the first Soviet jet fighters as well as the Yak-25, an interceptor listed among its users. The family includes several variants, differing notably in barrel length and in the presence of a muzzle brake."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nudelman_N-37"
+  ],
+  "note": "La source ne décrit pas de variante nommée NL-37 (seule une légende d'image « Chinese NL-37 ») : texte limité à la famille N-37, identité à vérifier (N-37L ?)."
+ },
+ {
+  "name": "NR-23",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "OKB-16",
+  "service_year": 1949,
+  "mass_kg": 39,
+  "range_km": null,
+  "caliber_mm": 23,
+  "fire_rate": 850,
+  "description": {
+   "fr": "Canon monotube soviétique de 23 mm à court recul",
+   "en": "Soviet single-barrel 23 mm short-recoil cannon"
+  },
+  "history": {
+   "fr": "Le NR-23, dû aux ingénieurs Nudelman et Richter, est un canon de 23 mm à un seul tube fonctionnant par court recul. Proche du NS-23 de la guerre, il en augmente la cadence de plus de moitié grâce à des améliorations mécaniques. Sa cadence théorique est de 850 coups par minute, mais des essais américains sur des armes capturées n'ont relevé que 650.\n\nEntré en service en 1949, il a armé des chasseurs comme le MiG-15 et des bombardiers, puis a été remplacé au milieu des années 1960 par le GSh-23L.",
+   "en": "The NR-23, designed by Nudelman and Richter, is a single-barrel 23 mm cannon working by short recoil. Close to the wartime NS-23, it raised the rate of fire by more than half through mechanical improvements. Its theoretical rate is 850 rounds per minute, though American tests of captured guns recorded only 650.\n\nEntering service in 1949, it armed fighters such as the MiG-15 as well as bombers, and was replaced in the mid-1960s by the GSh-23L."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nudelman-Rikhter_NR-23"
+  ],
+  "note": "Cadence 800 à 850 coups/min (650 mesurés par l'USAF)."
+ },
+ {
+  "name": "NR-30",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Nudelman et Richter",
+  "service_year": 1954,
+  "mass_kg": 66,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 900,
+  "description": {
+   "fr": "Canon d'avion soviétique monotube de 30 mm des années 1950",
+   "en": "Soviet single-barrel 30 mm aircraft cannon of the 1950s"
+  },
+  "history": {
+   "fr": "Conçu par Nudelman et Richter et mis en service en 1954, le NR-30 devait remplacer le mélange de canons de 23 et de 37 mm des premiers jets soviétiques, dont les trajectoires différentes gênaient la visée. Version agrandie du NR-23, à court recul, il tire un obus d'environ 400 g à près de 900 coups par minute. Léger pour sa puissance, il exigeait un frein de bouche et des protections sur la voilure. Il a armé notamment le MiG-19, les premiers MiG-21 et les Su-7 et Su-17, et la Chine l'a copié.",
+   "en": "Designed by Nudelman and Rikhter and in service from 1954, the NR-30 was meant to replace the mix of 23 mm and 37 mm guns on early Soviet jets, whose different trajectories made aiming difficult. An enlarged, short-recoil development of the NR-23, it fires a shell of about 400 g at close to 900 rounds per minute. Light for its power, it needed a muzzle brake and protection on the wing skin. It notably armed the MiG-19, early MiG-21s, the Su-7 and Su-17, and China copied it."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nudelman-Rikhter_NR-30"
+  ],
+  "note": "Cadence 850 à 1 000 (infobox), 900 (texte). Vitesse initiale 780 ou 800 m/s."
+ },
+ {
+  "name": "NS-23",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "Noudelman-Souranov",
+  "service_year": 1944,
+  "mass_kg": 37,
+  "range_km": null,
+  "caliber_mm": 23,
+  "fire_rate": 550,
+  "description": {
+   "fr": "Canon d'avion soviétique de 23 mm",
+   "en": "Soviet 23 mm aircraft cannon"
+  },
+  "history": {
+   "fr": "Le NS-23 a été conçu pendant la Seconde Guerre mondiale par l'équipe de Noudelman et Souranov pour remplacer le canon VYa-23. Il entre en service en 1944. Sa cartouche dérive d'une munition antichar de 14,5 mm dont le collet a été élargi à 23 mm.\n\nLéger, il existait aussi en version synchronisée capable de tirer à travers le disque de l'hélice. Il a équipé des avions à hélice comme les premiers avions à réaction soviétiques, avant d'être remplacé vers 1949 par le NR-23. Environ 28 500 exemplaires ont été produits.",
+   "en": "The NS-23 was designed during the Second World War by Nudelman and Suranov's team to replace the VYa-23 cannon, and entered service in 1944. Its cartridge was derived from a 14.5 mm anti-tank round with the neck widened to 23 mm.\n\nLight in weight, it also existed in a synchronised version able to fire through the propeller arc. It armed piston aircraft as well as early Soviet jets before the NR-23 replaced it around 1949. About 28,500 were produced."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nudelman-Suranov_NS-23"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Oerlikon KCA 30 mm",
+  "name_en": "30 mm Oerlikon KCA",
+  "country": "CHE",
+  "maker": "Oerlikon",
+  "service_year": null,
+  "mass_kg": 136,
+  "range_km": null,
+  "caliber_mm": 30,
+  "fire_rate": 1350,
+  "description": {
+   "fr": "Canon revolver suisse de 30 mm à grande vitesse initiale",
+   "en": "Swiss 30 mm high-velocity revolver cannon"
+  },
+  "history": {
+   "fr": "Le KCA est un canon revolver suisse de 30 mm à un seul tube, étudié par Oerlikon dans les années 1950 et 1960 et produit à partir des années 1970. Son barillet à quatre chambres permet environ 1 350 coups par minute.\n\nSes obus, moitié plus lourds que ceux des canons ADEN et DEFA, partent à 1 030 m/s, ce qui donne une portée utile d'environ 2 500 m. La Suède le choisit pour le chasseur JA 37 Viggen, qui le porte sous le fuselage dans une nacelle carénée avec 126 obus. Il y reçoit la désignation akan m/75.",
+   "en": "The KCA is a Swiss single-barrel 30 mm revolver cannon, designed by Oerlikon in the 1950s and 1960s and produced from the 1970s. Its four-chamber cylinder gives about 1,350 rounds per minute.\n\nIts projectiles, fired on rounds half as heavy again as those of the ADEN and DEFA guns, leave at 1,030 m/s, for an effective range of about 2,500 m. Sweden chose it for the JA 37 Viggen fighter, which carried it in a fairing under the fuselage with 126 rounds, under the designation akan m/75."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oerlikon_KCA"
+  ],
+  "note": "L'article dit que la cartouche (et non le seul obus) est 50 % plus lourde."
+ },
+ {
+  "name": "R-23 23 mm",
+  "name_en": null,
+  "country": "RUS",
+  "maker": "OKB-16",
+  "service_year": 1964,
+  "mass_kg": 59,
+  "range_km": null,
+  "caliber_mm": 23,
+  "fire_rate": 2500,
+  "description": {
+   "fr": "Canon revolver court de 23 mm pour la tourelle de queue du Tu-22",
+   "en": "Short 23 mm revolver cannon for the tail turret of the Tu-22"
+  },
+  "history": {
+   "fr": "Le R-23 de Rikhter est un canon revolver à quatre chambres, actionné par les gaz. Il devait être le plus court possible pour limiter les effets du vent sur le tube à grande vitesse. Ses munitions, chargées par l'avant du barillet, contiennent entièrement le projectile. Il atteint 2 500 coups par minute, un record pour un canon à un seul tube.\n\nAdopté en 1964, il n'a armé que la tourelle de queue du Tu-22. Une version modifiée, essayée sur la station spatiale Saliout 3, est le seul canon à avoir tiré dans l'espace.",
+   "en": "Rikhter's R-23 is a gas-operated revolver cannon with four chambers. It had to be as short as possible to limit the effect of the airflow on the barrel at high speed. Its rounds, loaded from the front of the drum, fully enclose the projectile. It reaches 2,500 rounds per minute, a record for a single-barrel gun.\n\nAdopted in 1964, it armed only the tail turret of the Tu-22. A modified version tried on the Salyut 3 space station is the only cannon to have been fired in space."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rikhter_R-23"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Sh-23 23 mm",
+  "name_en": null,
+  "country": "RUS",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 23,
+  "fire_rate": null,
+  "description": {
+   "fr": "Canon d'avion soviétique de 23 mm",
+   "en": "Soviet 23 mm aircraft cannon"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Aucune source exploitable (simple mention dans une page sur le Sh-20) : pas de page."
+ },
+ {
+  "name": "T-31 20 mm",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": null,
+  "description": {
+   "fr": "Variante américaine du canon Hispano de 20 mm",
+   "en": "American variant of the 20 mm Hispano cannon"
+  },
+  "history": null,
+  "sources": [],
+  "note": "La source ne donne que le nom T31 et ses porteurs : pas de texte."
+ },
+ {
+  "name": "ZVI PL-20 Plamen 20 mm",
+  "name_en": "20 mm ZVI PL-20 Plamen",
+  "country": "CSK",
+  "maker": "ZVI",
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": 20,
+  "fire_rate": null,
+  "description": {
+   "fr": "Nacelle canon tchèque de 20 mm à deux tubes",
+   "en": "Czech twin-barrel 20 mm gun pod"
+  },
+  "history": null,
+  "sources": [
+   "https://www.armedconflicts.com/-t38807"
+  ],
+  "note": "Données illisibles ou contradictoires (cadence 780/2600) ; pas de texte."
+ }
+]

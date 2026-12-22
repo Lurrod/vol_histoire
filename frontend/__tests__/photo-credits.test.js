@@ -16,6 +16,10 @@ global.escapeHtml = (s) => String(s == null ? '' : s);
 window.VH = {};
 const photoCredit = require('../js/shared/photo-credit');
 require('../js/shared/card');
+require('../js/shared/aircraft-figures');
+require('../js/details/altitude-scale');
+require('../js/details/next-sheet');
+require('../js/details/glossary');
 const render = require('../js/details/render');
 const credits = require('../js/credits');
 

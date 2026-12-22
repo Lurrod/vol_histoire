@@ -53,11 +53,6 @@ INSERT INTO airplanes (
 INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Saunders-Roe SR.A/1'), (SELECT id FROM tech WHERE name = 'Coque d''hydravion'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Saunders-Roe SR.A/1'), (SELECT id FROM armement WHERE name = 'Hispano-Suiza HS.404')),
-((SELECT id FROM airplanes WHERE name = 'Saunders-Roe SR.A/1'), (SELECT id FROM armement WHERE name = '1000 lb GP'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Saunders-Roe SR.A/1'), (SELECT id FROM missions WHERE name = 'Essais en vol')),

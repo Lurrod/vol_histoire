@@ -1,0 +1,25 @@
+{
+  "code": "SUK",
+  "founded": 1939,
+  "ended": 2022,
+  "place": {
+    "fr": "Moscou, Russie",
+    "en": "Moscow, Russia"
+  },
+  "fate": {
+    "fr": "Société absorbée en 2022 par le groupe public russe OAK ; la marque Sukhoi est conservée.",
+    "en": "Company absorbed in 2022 by the Russian state-controlled group UAC; the Sukhoi brand is retained."
+  },
+  "history": {
+    "fr": "Pavel Sukhoi dirige une équipe de l'institut d'aérodynamique TsAGI lorsqu'une décision du gouvernement soviétique, le 29 juillet 1939, lui confie son propre bureau d'études. Il s'agit de lancer la production d'un bombardier léger, le futur Su-2. Tombé en disgrâce auprès de Staline, Sukhoi voit son bureau dissous en 1949 et retourne travailler chez Tupolev comme adjoint. Il ne retrouve une maison à son nom qu'en 1953, après la mort de Staline.\n\nCe second départ fonde sa place dans l'aviation militaire. Le bureau conçoit le Su-7, puis les intercepteurs à aile delta Su-9, Su-11 et Su-15, avant l'avion d'attaque Su-25. Pavel Sukhoi meurt en 1975. Deux ans plus tard vole le Su-27, chasseur lourd dont dérivent notamment le Su-30, le Su-33 embarqué, le Su-34 et le Su-35. La Chine en obtient la production sous licence en 1995.\n\nRegroupée avec ses usines dans un ensemble industriel en 1996, l'entreprise rejoint OAK, le groupe public des avionneurs russes, en 2006. Le Su-57 vole en 2010. La société Sukhoi disparaît juridiquement en 2022 par fusion dans OAK, qui continue d'employer la marque.",
+    "en": "Pavel Sukhoi was leading a team at the TsAGI aerodynamics institute when a Soviet government resolution of 29 July 1939 gave him a design bureau of his own. Its task was to put a light bomber, the future Su-2, into production. Sukhoi later fell out of favour with Stalin: his bureau was dissolved in 1949 and he went back to work for Tupolev as a deputy. Only in 1953, after Stalin's death, was he allowed to re-establish it.\n\nThis second start secured his place in military aviation. The bureau designed the Su-7, then the delta-wing Su-9, Su-11 and Su-15 interceptors, and later the Su-25 attack aircraft. Pavel Sukhoi died in 1975. Two years later came the first flight of the Su-27, a heavy fighter from which the Su-30, the carrier-based Su-33, the Su-34 and the Su-35 were all derived. China obtained a production licence in 1995.\n\nGrouped with its factories in an industrial combine in 1996, the company joined United Aircraft Corporation (UAC), the state-controlled group of Russian aircraft makers, in 2006. The Su-57 flew in 2010. Sukhoi ceased to exist as a legal entity in 2022, when it was merged into UAC, which still uses the brand."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sukhoi",
+    "https://www.fundinguniverse.com/company-histories/sukhoi-design-bureau-aviation-scientific-industrial-complex-history/",
+    "https://tass.com/defense/1459039",
+    "https://www.aerotime.aero/articles/31202-sukhoi-mig-merger-russia-uac/amp",
+    "https://en.wikipedia.org/wiki/Sukhoi_Su-27"
+  ],
+  "note": "ended = 2022 : fin de la personne morale (fusion dans OAK), pas de la marque ; mettre null si l'on préfère suivre la marque. Inscription au registre : 1er juin 2022 selon TASS, 1er juillet selon AeroTime. Bureau fermé de 1949 à 1953 : founded garde la première création (1939). Wikipédia EN décrit encore Sukhoi comme une filiale d'OAK."
+}

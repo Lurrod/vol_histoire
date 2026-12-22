@@ -1,0 +1,183 @@
+[
+ {
+  "name": "CBU-78 Gator",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": 230,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Conteneur américain dispersant par avion des mines antichars et antipersonnel",
+   "en": "American air-dropped dispenser scattering anti-tank and anti-personnel mines"
+  },
+  "history": {
+   "fr": "La CBU-78 est la version de l'US Navy et du corps des Marines du système Gator, qui permet de poser un champ de mines depuis un avion. D'un poids d'environ 230 kg, elle renferme 45 mines antichars et 15 mines antipersonnel, dispersées à partir d'un conteneur Mk 7, celui de la bombe Rockeye.\n\nLe système Gator a été mis au point dans les années 1980 pour s'adapter aux distributeurs de sous-munitions existants. L'armée de l'air américaine en emploie une version plus lourde, la CBU-89, qui a servi pendant l'opération Tempête du désert.",
+   "en": "The CBU-78 is the US Navy and Marine Corps version of the Gator system, which lays a minefield from an aircraft. Weighing about 230 kg, it holds 45 anti-tank and 15 anti-personnel mines, scattered from a Mk 7 dispenser, the one used by the Rockeye bomb.\n\nThe Gator system was developed in the 1980s to be compatible with existing cluster dispensers. The US Air Force uses a heavier version, the CBU-89, which was employed during Operation Desert Storm."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/GATOR_mine_system",
+   "https://www.militaryperiscope.com/weapons/munitions/bombs/cbu-78b-gator-mine-cluster-bomb/overview/"
+  ],
+  "note": "Année de service non trouvée ; totaux de mines variables selon les sources secondaires."
+ },
+ {
+  "name": "Grenade Mk 54",
+  "name_en": "Mk 54 depth bomb",
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Grenade anti-sous-marine américaine larguée par avion",
+   "en": "American air-dropped depth bomb"
+  },
+  "history": {
+   "fr": "La Mk 54 est une grenade anti-sous-marine américaine larguée par avion, à ne pas confondre avec la torpille légère qui porte le même numéro. Destinée avant tout à attaquer des objectifs immergés, elle explose à une profondeur réglée d'avance grâce à une fusée de queue sensible à la pression de l'eau.\n\nElle pouvait aussi recevoir une fusée de nez, ce qui permettait de l'employer contre des navires en surface ou des cibles à terre, à la manière d'une bombe ordinaire.",
+   "en": "The Mk 54 is an American air-dropped depth bomb, not to be confused with the lightweight torpedo that shares its number. Intended mainly to attack submerged targets, it detonates at a preset depth thanks to a tail fuze sensitive to water pressure.\n\nIt could also take a nose fuze, allowing it to be used against ships on the surface or targets on land, in the manner of an ordinary bomb."
+  },
+  "sources": [
+   "https://www.bulletpicker.com/bomb_-300-lb-depth_-an-mk-54.html"
+  ],
+  "note": "Identifiée à l'AN-Mk 54 (depth bomb). Classe 300 lb (adresse de la page) ou 350 lb : masse laissée vide."
+ },
+ {
+  "name": "Grenades sous-marines",
+  "name_en": "Depth charges",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Charges explosives contre les sous-marins",
+   "en": "Explosive charges used against submarines"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Mines navales",
+  "name_en": "Naval mines",
+  "country": null,
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mines marines larguées en vol",
+   "en": "Air-dropped naval mines"
+  },
+  "history": null,
+  "sources": [],
+  "note": "Désignation générique : la source ne nomme pas le modèle."
+ },
+ {
+  "name": "Mk 36 DST",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mine marine larguée par avion, issue d'une bombe Mk 82",
+   "en": "Air-dropped naval mine converted from a Mk 82 bomb"
+  },
+  "history": {
+   "fr": "La Mk 36 DST, pour « Destructor », est une mine obtenue en équipant une bombe d'usage général Mk 82 d'un kit de conversion. Au lieu d'exploser à l'impact, elle reste en attente et réagit au passage d'une cible grâce à un dispositif à influence magnétique.\n\nElle appartient à la famille Destructor, mise au point pendant la guerre du Vietnam : le développement de la Mk 36 a commencé en 1966 et son premier déploiement date de 1967. Certaines versions pouvaient aussi être larguées sur des objectifs terrestres. La famille Quickstrike lui a ensuite succédé.",
+   "en": "The Mk 36 DST, short for Destructor, is a mine made by fitting a conversion kit to a Mk 82 general-purpose bomb. Instead of exploding on impact, it lies in wait and reacts to a passing target through a magnetic influence device.\n\nIt belongs to the Destructor family developed during the Vietnam War: work on the Mk 36 began in 1966 and it was first deployed in 1967. Some versions could also be dropped against targets on land. The Quickstrike family later succeeded it."
+  },
+  "sources": [
+   "https://www.navweaps.com/Weapons/WAMUS_Mines.php",
+   "https://www.militaryperiscope.com/weapons/naval-warfare/mines/mk-36-destructor-series-bottom-mines/overview/"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Mk 60 CAPTOR",
+  "name_en": null,
+  "country": "USA",
+  "maker": "Goodyear Aerospace",
+  "service_year": 1979,
+  "mass_kg": 1077,
+  "range_km": null,
+  "caliber_mm": 530,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mine anti-sous-marine de grand fond renfermant une torpille",
+   "en": "Deep-water anti-submarine mine that releases a torpedo"
+  },
+  "history": {
+   "fr": "La Mk 60 CAPTOR est une mine anti-sous-marine ancrée au fond, constituée d'un conteneur renfermant une torpille Mk 46. Elle peut être mouillée par avion, navire ou sous-marin et attendre des semaines ou des mois. Ses capteurs acoustiques distinguent les sous-marins hostiles des bâtiments de surface et des sous-marins amis, puis elle libère la torpille vers sa cible.\n\nConfiée à Goodyear Aerospace en 1972 et en service de 1979 à 2001, elle devait notamment barrer le passage entre le Groenland, l'Islande et le Royaume-Uni.",
+   "en": "The Mk 60 CAPTOR is an anti-submarine mine moored to the seabed, made of a casing that holds a Mk 46 torpedo. It can be laid by aircraft, ship or submarine and wait for weeks or months. Its acoustic sensors tell hostile submarines from surface ships and friendly boats, and it then releases the torpedo at its target.\n\nAwarded to Goodyear Aerospace in 1972 and in service from 1979 to 2001, it was meant among other things to bar the gap between Greenland, Iceland and the United Kingdom."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_60_CAPTOR"
+  ],
+  "note": ""
+ },
+ {
+  "name": "Mk 62 Quickstrike",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": null,
+  "mass_kg": null,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mine marine larguée par avion, dérivée d'une bombe de 227 kg",
+   "en": "Air-dropped naval mine derived from a 500 lb bomb"
+  },
+  "history": {
+   "fr": "La Mk 62 Quickstrike est une mine marine mouillée par avion, obtenue en transformant une bombe d'usage général Mk 82 de 227 kg. Un détecteur de cible remplace la fusée et la fait exploser lorsqu'un navire passe à portée. Posée sur le fond en eaux peu profondes, elle perçoit les navires par leur champ magnétique, leurs vibrations ou la pression qu'ils exercent.\n\nElle appartient à la famille Quickstrike, qui a succédé aux mines Destructor. Des kits de guidage à ailes permettent désormais de la mouiller avec précision, à grande distance de la zone visée.",
+   "en": "The Mk 62 Quickstrike is an air-laid naval mine made by converting a 500 lb Mk 82 general-purpose bomb. A target detection device replaces the fuze and detonates it when a ship passes within range. Lying on the bottom in shallow water, it senses ships through their magnetic field, their vibrations or the pressure they create.\n\nIt belongs to the Quickstrike family, which succeeded the Destructor mines. Winged guidance kits now allow it to be laid accurately from well away from the target area."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition",
+   "https://en.wikipedia.org/wiki/Mark_82_bomb",
+   "https://www.strategypage.com/htmw/htairw/articles/20070123.aspx",
+   "https://www.navweaps.com/Weapons/WAMUS_Mines.php",
+   "https://seapowermagazine.org/latent-lethality-offensive-mine-warfare-sees-renewed-focus-in-era-of-great-power-competition/"
+  ],
+  "note": "1983 (US Navy) contre 1982 (cmano-db) ; masse 259 kg non confirmée : null."
+ },
+ {
+  "name": "Mk 65",
+  "name_en": null,
+  "country": "USA",
+  "maker": null,
+  "service_year": 1983,
+  "mass_kg": 1086,
+  "range_km": null,
+  "caliber_mm": null,
+  "fire_rate": null,
+  "description": {
+   "fr": "Mine navale américaine de 900 kg larguée par avion",
+   "en": "American 2,000 lb air-dropped naval mine"
+  },
+  "history": {
+   "fr": "La Mk 65 est la plus grosse des mines Quickstrike de l'US Navy, larguées par avion pour interdire des eaux peu profondes. Contrairement à d'autres modèles obtenus en adaptant des bombes, elle possède une enveloppe conçue dès l'origine comme une mine, à paroi mince, de la classe des 900 kg.\n\nUne fois au fond, un dispositif de détection réagit aux signatures d'un navire : champ magnétique, bruit et vibrations, variation de pression. La famille a été déployée à partir de 1983, et son détecteur a depuis été modernisé.",
+   "en": "The Mk 65 is the largest of the US Navy's Quickstrike mines, dropped by aircraft to deny shallow waters. Unlike other models obtained by converting bombs, it has a thin-walled casing designed from the start as a mine, in the 2,000 lb class.\n\nOnce on the seabed, a target detection device responds to a ship's signatures: magnetic field, noise and vibration, and pressure changes. The family was first deployed in 1983, and its detector has since been modernised."
+  },
+  "sources": [
+   "https://seapowermagazine.org/latent-lethality-offensive-mine-warfare-sees-renewed-focus-in-era-of-great-power-competition/",
+   "https://www.navweaps.com/Weapons/WAMUS_Mines.php"
+  ],
+  "note": "Masse NavWeaps (2 390 lb) ; sources lues via résumé de recherche. Année 1983 donnée par l'US Navy."
+ }
+]

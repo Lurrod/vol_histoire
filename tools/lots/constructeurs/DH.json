@@ -1,0 +1,26 @@
+{
+  "code": "DH",
+  "founded": 1920,
+  "ended": 1963,
+  "place": {
+    "fr": "Hatfield, Royaume-Uni",
+    "en": "Hatfield, United Kingdom"
+  },
+  "fate": {
+    "fr": "Rachetée par Hawker Siddeley en 1960, elle perd son nom en 1963.",
+    "en": "Bought by Hawker Siddeley in 1960; it lost its separate identity in 1963."
+  },
+  "history": {
+    "fr": "Geoffrey de Havilland fonde son entreprise au nord de Londres en septembre 1920, avec l'appui financier de son ancien employeur, George Holt Thomas. Elle doit sa stabilité aux avions légers de la famille Moth, à partir de 1925, puis fait de Hatfield son site principal. Pendant la guerre, elle produit le Mosquito, bimoteur dont le ministère de l'Air avait d'abord jugé la formule trop radicale.\n\nElle passe tôt au réacteur. Le de Havilland Vampire vole en septembre 1943 et devient le deuxième chasseur à réaction de la Royal Air Force, après le Gloster Meteor ; le 3 décembre 1945, une version navale réussit le premier appontage d'un avion à réaction. Le de Havilland Venom en reprend la formule avec une aile plus mince, et la Suisse le construit sous licence. Le Sea Vixen, chasseur embarqué essayé en 1951, est armé de missiles. Les recherches coûtent cher : le de Havilland DH 108 tue Geoffrey de Havilland Junior en 1946, et un DH 110 s'écrase au salon de Farnborough en 1952.\n\nLe de Havilland Comet, premier avion de ligne à réaction en service, est retiré en 1954 après des accidents liés à la fatigue du métal ; il fournira plus tard la base du Nimrod. Hawker Siddeley rachète l'entreprise en 1960 et supprime son nom en 1963. L'usine de Hatfield ferme en 1993.",
+    "en": "Geoffrey de Havilland founded his company in north London in September 1920, with financial backing from his former employer, George Holt Thomas. It found stability with the Moth family of light aircraft from 1925, then made Hatfield its main site. During the war it produced the Mosquito, a twin-engined design the Air Ministry had at first considered too radical.\n\nIt moved to jets early. The de Havilland Vampire flew in September 1943 and became the Royal Air Force's second jet fighter, after the Gloster Meteor; on 3 December 1945 a naval version made the first carrier landing by a jet. The de Havilland Venom kept the layout with a thinner wing, and Switzerland built it under licence. The Sea Vixen, a carrier fighter first flown in 1951, was armed with missiles. Research came at a price: the de Havilland DH 108 killed Geoffrey de Havilland Junior in 1946, and a DH 110 crashed at the 1952 Farnborough air show.\n\nThe de Havilland Comet, the first jet airliner in service, was withdrawn in 1954 after accidents linked to metal fatigue; it later provided the basis for the Nimrod. Hawker Siddeley bought the company in 1960 and dropped its name in 1963. The Hatfield factory closed in 1993."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/De_Havilland",
+    "https://www.baesystems.com/heritage/page/de-havilland-aircraft-company",
+    "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+    "https://www.baesystems.com/heritage/page/de-havilland-dh-112-venom-sea-venom",
+    "https://www.baesystems.com/heritage/page/de-havilland-dh-110-sea-vixen",
+    "https://en.wikipedia.org/wiki/Hawker_Siddeley_Nimrod"
+  ],
+  "note": "Date de fondation : 25 septembre 1920 (BAE Systems) ou 26 septembre 1920 (Wikipédia) ; seul le mois est donné. Rachat par Hawker Siddeley : 1960 dans les textes, 1959 dans l'encadré de Wikipédia. Fin retenue : 1963, perte du nom et de l'identité propre. De Havilland Canada, ancienne filiale, existe toujours et n'est pas traitée ici."
+}

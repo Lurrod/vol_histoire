@@ -12,6 +12,8 @@ pas besoin : `db_backup/db.sql` puis les fiches contiennent déjà le résultat.
 | `003_jetons_haches.sql` | `email_tokens.token` → `token_hash` (SHA-256), jetons en cours hachés sur place (v4.14.0) | **non** : à jouer au moment du déploiement du code qui l'attend |
 | `004_codes_email.sql` | Codes à 6 chiffres au lieu des liens : `email_tokens.attempts` (essais manqués), liens encore ouverts clos | oui (additive) : à jouer **avant** le déploiement, le nouveau code lit `attempts` |
 | `005_suivi_migrations.sql` | Table `schema_migrations` : 001 à 005 inscrites (DEVOPS-003) | oui (additive) : à jouer **avant** la fusion du code qui la vérifie |
+| `006_pages_constructeurs.sql` | Colonnes de l'histoire des constructeurs sur `manufacturer` ; contenu dans `db_backup/zz_constructeurs.sql`, à jouer ensuite | oui (additive) : à jouer **avant** la fusion du code qui les lit |
+| `007_pages_armement.sql` | Colonnes des pages armement sur `armement` (catégorie, pays, chiffres, texte) ; contenu et liaisons dans `db_backup/zz_armement.sql`, à jouer ensuite | oui (additive) : à jouer **avant** le déploiement |
 
 **Suivi.** Chaque migration s'inscrit dans `schema_migrations` (`INSERT … ON CONFLICT DO NOTHING` à la fin du script) et s'ajoute à `REQUIRED_MIGRATIONS` (`backend/utils/schema-migrations.js` ; un test compare la liste aux fichiers de ce dossier). Au démarrage en production, une migration absente de la table empêche le serveur de démarrer : les tests de fumée du déploiement échouent et le retour arrière se déclenche, au lieu d'un code qui lit une colonne absente. `db_backup/db.sql` inscrit d'emblée toutes les migrations.
 
@@ -51,6 +53,8 @@ psql -U vol_user -d vol_histoire -f backend/db_backup/zz_backfill_relations.sql
 #    clés), puis strate 7 de la fiche technique
 psql -U vol_user -d vol_histoire -f backend/db_backup/zz_conflits.sql
 psql -U vol_user -d vol_histoire -f backend/db_backup/zz_specs_strate7.sql
+psql -U vol_user -d vol_histoire -f backend/db_backup/zz_constructeurs.sql
+psql -U vol_user -d vol_histoire -f backend/db_backup/zz_armement.sql
 ```
 
 L'étape 1 seule laisse la base au nombre de fiches qu'elle avait : elle porte le
@@ -67,7 +71,7 @@ rejouer une fiche à la main y créerait un doublon silencieux.
 `001` d'abord : les fiches renseignent `image_credit` / `image_licence` dans
 leur bloc d'enrichissement. Sans les colonnes, tout le bloc est annulé et les
 fiches arrivent sans motorisation ni dimensions. Le fichier apporte aussi les
-constructeurs, types et armements que ces fiches référencent.
+constructeurs et types que ces fiches référencent.
 
 `zz_backfill_relations.sql` en dernier : il résout `predecessor_id`,
 `successor_id` et `rival_id`, ce qui exige que les 733 appareils soient
@@ -79,6 +83,13 @@ ordre alphabétique.
 sur les liaisons appareil-conflit existantes (`airplane_wars`), qu'il ne crée
 jamais. Il est généré (`tools/lots/conflits_build.py`, contrôlé en CI) et n'écrit rien au
 second passage.
+
+`zz_constructeurs.sql` complète les lignes de `manufacturer` (histoire, dates, sources des pages
+constructeurs). Il est généré (`tools/lots/constructeurs_build.py`, contrôlé en CI) et ne dépend pas des fiches.
+
+`zz_armement.sql` en dernier : il est la **source unique** des armes et des liaisons appareil-arme, que
+les fiches ne portent plus. Il supprime les liaisons absentes de sa liste ; il doit donc passer après tout
+chargement de fiches. Généré par `tools/lots/armement_build.py`, contrôlé en CI, sans écriture au second passage.
 
 Les `UPDATE` de `001` qui ne trouvent pas leur cible sont sans effet : il peut
 être joué avant ou après l'import sans dommage. Tous ces scripts sont

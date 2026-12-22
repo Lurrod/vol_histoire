@@ -51,14 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tu-22M'), (SELECT id FROM tech WHERE name = 'Réacteur à postcombustion')),
 ((SELECT id FROM airplanes WHERE name = 'Tu-22M'), (SELECT id FROM tech WHERE name = 'Système de navigation et d''attaque intégré'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Tu-22M'), (SELECT id FROM armement WHERE name = 'GSh-23')),
-((SELECT id FROM airplanes WHERE name = 'Tu-22M'), (SELECT id FROM armement WHERE name = 'Kh-22')),
-((SELECT id FROM airplanes WHERE name = 'Tu-22M'), (SELECT id FROM armement WHERE name = 'Kh-32')),
-((SELECT id FROM airplanes WHERE name = 'Tu-22M'), (SELECT id FROM armement WHERE name = 'FAB-3000')),
-((SELECT id FROM airplanes WHERE name = 'Tu-22M'), (SELECT id FROM armement WHERE name = 'FAB-5000'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Tu-22M'), (SELECT id FROM wars WHERE name = 'Guerre froide')),

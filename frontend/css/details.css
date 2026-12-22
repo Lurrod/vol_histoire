@@ -196,6 +196,29 @@ body.page-details.mini-bar-visible .mini-bar { transform: translateY(0); }
   color: var(--text-secondary);
 }
 
+/* Armement fourni (details/render.js, plus de 12 armes) : toute la largeur,
+   les familles se suivent de haut en bas puis de colonne en colonne. */
+.page-details .capability-column.is-long { grid-column: 1 / -1; }
+.page-details .is-long .capability-list { display: block; columns: 3 15rem; column-gap: 2rem; }
+.page-details .capability-family { margin-bottom: 1.5rem; }
+.page-details .capability-family h4 {
+  margin: 0 0 0.6rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--capability-accent);
+  break-after: avoid;
+}
+.page-details .capability-family ul { list-style: none; margin: 0; padding: 0; }
+.page-details .capability-family .capability-item { break-inside: avoid; padding-bottom: 0.8rem; }
+@media (max-width: 40em) {
+  /* Téléphone : les noms sur deux colonnes ; le détail est sur la page de
+     l'arme, et reste affiché pour celles qui n'en ont pas. */
+  .page-details .is-long .capability-list { display: flex; }
+  .page-details .capability-family ul { columns: 2; column-gap: 1rem; }
+  .page-details .capability-family .capability-link + .capability-desc { display: none; }
+}
+
 /* EDITORIAL DESCRIPTION */
 .page-details .description-section .section-content { max-width: 65ch; }
 /* Pas de mise en avant du début du récit (ni lettrine, ni première ligne
@@ -204,7 +227,7 @@ body.page-details.mini-bar-visible .mini-bar { transform: translateY(0); }
 /* AIRCRAFT HERO */
 /* Fond photographique flouté : voir shared-base.css (source unique). */
 body.page-details { background: var(--night); }
-.page-details .aircraft-hero { position: relative; background: transparent; padding: 7rem 0 6rem; margin-top: 70px; overflow: hidden; }
+.page-details .aircraft-hero { position: relative; background: transparent; padding: 7rem 0 6rem; margin-top: 70px; overflow: hidden; overflow: clip; }
 .page-details .hero-background { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
 .page-details .hero-content { position: relative; z-index: 1; }
 
@@ -224,6 +247,8 @@ body.page-details { background: var(--night); }
 .page-details .meta-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--text-ghost); padding-right: 1.75rem; margin-right: 1.75rem; border-right: 1px solid var(--white-a07); }
 .page-details .meta-item:last-child { border-right: none; margin-right: 0; padding-right: 0; }
 .page-details .meta-item[hidden] { display: none; }
+.page-details #hero-manufacturer a { color: inherit; text-decoration: underline; text-decoration-color: var(--gold-a60); text-underline-offset: 0.25em; transition: color var(--dur-fast) var(--ease-out); }
+.page-details #hero-manufacturer a:hover { color: var(--white); }
 .page-details .meta-item i, .page-details .meta-item .icon { font-size: 0.9rem; color: var(--white-a25); }
 
 .page-details .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }

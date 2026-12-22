@@ -1,0 +1,28 @@
+{
+  "code": "SAAB",
+  "founded": 1937,
+  "ended": null,
+  "place": {
+    "fr": "Linköping, Suède",
+    "en": "Linköping, Sweden"
+  },
+  "fate": {
+    "fr": "Toujours en activité : groupe de défense coté, dont Investor AB (famille Wallenberg) est le premier actionnaire.",
+    "en": "Still in business: a listed defence group whose largest shareholder is Investor AB (Wallenberg family)."
+  },
+  "history": {
+    "fr": "Svenska Aeroplan Aktiebolaget, abrégé en SAAB, est fondée en avril 1937 à Trollhättan pour concevoir et construire des avions de combat. La Suède vient de décider de renforcer son aviation et veut fabriquer elle-même ses armes autant que possible. En 1939, l'entreprise absorbe sa concurrente ASJA et installe son siège à Linköping, où se trouve toujours son activité aéronautique ; le siège du groupe est aujourd'hui à Stockholm.\n\nSaab fournit dès lors à la Suède plusieurs générations d'avions de combat. Le Saab 29 Tunnan, qui vole en 1948, est le premier chasseur à aile en flèche produit en Europe occidentale après la guerre. Le Saab 35 Draken adopte une aile en double delta, d'abord essayée sur le petit Saab 210. Comme le Saab 37 Viggen après lui, il est conçu pour opérer depuis des routes aménagées. Le Saab JAS 39 Gripen, qui vole en 1988, est exporté notamment en Hongrie, en Afrique du Sud, en Thaïlande et au Brésil.\n\nL'entreprise produit aussi des automobiles à partir de 1947 et s'unit au constructeur de camions Scania-Vabis à la fin des années 1960. L'automobile est séparée en 1990, Scania en 1995. Recentrée sur la défense, Saab achète le groupe Celsius en 1999-2000, puis les chantiers navals Kockums en 2014. Elle propose aussi l'avion de surveillance Saab GlobalEye.",
+    "en": "Svenska Aeroplan Aktiebolaget, or SAAB, was founded in Trollhättan in April 1937 to design and build combat aircraft. Sweden had just decided to strengthen its air force and wanted to make its own weapons as far as possible. In 1939 the company absorbed its competitor ASJA and moved its head office to Linköping, which is still home to its aircraft business; the group's headquarters are now in Stockholm.\n\nFrom then on Saab supplied Sweden with several generations of combat aircraft. The Saab 29 Tunnan, first flown in 1948, was the first swept-wing fighter produced in Western Europe after the war. The Saab 35 Draken has a double delta wing, first tested on the small Saab 210. Like the later Saab 37 Viggen, it was designed to operate from specially prepared roads. The Saab JAS 39 Gripen, which flew in 1988, has been exported to countries including Hungary, South Africa, Thailand and Brazil.\n\nThe company also made cars from 1947 and joined forces with the truck maker Scania-Vabis in the late 1960s. The car business was separated in 1990 and Scania in 1995. Refocused on defence, Saab bought the Celsius group in 1999-2000 and the Kockums shipyards in 2014. It also offers the Saab GlobalEye surveillance aircraft."
+  },
+  "sources": [
+    "https://www.saab.com/about/history",
+    "https://en.wikipedia.org/wiki/Saab_AB",
+    "https://en.wikipedia.org/wiki/Saab_29_Tunnan",
+    "https://en.wikipedia.org/wiki/Saab_35_Draken",
+    "https://en.wikipedia.org/wiki/Saab_37_Viggen",
+    "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen",
+    "https://en.wikipedia.org/wiki/Saab_GlobalEye",
+    "https://en.wikipedia.org/wiki/Saab_Kockums"
+  ],
+  "note": "Fusion avec Scania-Vabis : 1968 (Wikipédia) ou 1969 (Saab). Absorption d'ASJA : 1939 (Saab) ou 1940 (un passage de Wikipédia). Séparation de Scania : 1995 (Wikipédia, et fin de Saab-Scania selon Saab), bien qu'une ligne de la chronologie Saab évoque 1990. Lieu : Linköping, site principal ; siège du groupe à Stockholm."
+}

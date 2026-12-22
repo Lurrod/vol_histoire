@@ -55,12 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MQ-9 Reaper'), (SELECT id FROM tech WHERE name = 'Liaison de données tactique')),
 ((SELECT id FROM airplanes WHERE name = 'MQ-9 Reaper'), (SELECT id FROM tech WHERE name = 'Pod désignateur laser'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'MQ-9 Reaper'), (SELECT id FROM armement WHERE name = 'AGM-114 Hellfire')),
-((SELECT id FROM airplanes WHERE name = 'MQ-9 Reaper'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'MQ-9 Reaper'), (SELECT id FROM armement WHERE name = 'GBU-38 JDAM'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'MQ-9 Reaper'), (SELECT id FROM missions WHERE name = 'Reconnaissance armée')),

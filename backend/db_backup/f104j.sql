@@ -55,11 +55,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-104J'), (SELECT id FROM tech WHERE name = 'Réacteur General Electric J79')),
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-104J'), (SELECT id FROM tech WHERE name = 'Radar multi-mode'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-104J'), (SELECT id FROM armement WHERE name = 'M61 Vulcan')),
-((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-104J'), (SELECT id FROM armement WHERE name = 'AIM-9 Sidewinder'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Mitsubishi F-104J'), (SELECT id FROM missions WHERE name = 'Interception')),

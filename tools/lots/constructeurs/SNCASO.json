@@ -1,0 +1,26 @@
+{
+  "code": "SNCASO",
+  "founded": 1936,
+  "ended": 1957,
+  "place": {
+    "fr": "Courbevoie, France",
+    "en": "Courbevoie, France"
+  },
+  "fate": {
+    "fr": "Fusionnée avec la SNCASE le 1er mars 1957 pour former Sud-Aviation, intégrée à Aérospatiale en 1970.",
+    "en": "Merged with SNCASE on 1 March 1957 to form Sud Aviation, which became part of Aérospatiale in 1970."
+  },
+  "history": {
+    "fr": "La Société nationale des constructions aéronautiques du Sud-Ouest naît le 16 novembre 1936 de la nationalisation de l'industrie aéronautique française. Elle réunit des usines de Blériot, de Marcel Bloch, de Lioré et Olivier et de plusieurs sociétés de la région bordelaise. En 1941, elle absorbe la SNCAO, son homologue de l'Ouest, et regroupe ses bureaux d'études à Cannes.\n\nDes études menées clandestinement pendant l'Occupation sous la direction de Lucien Servanty aboutissent au SNCASO SO.6000 Triton. Le 11 novembre 1946, il devient le premier avion à réaction de conception française à voler. La société construit aussi le bimoteur de transport Sud-Ouest Bretagne et explore des voies peu communes, comme le SNCASO Trident, intercepteur qui associe deux petits turboréacteurs à un moteur-fusée.\n\nSon principal succès militaire est le Vautour II, biréacteur qui vole en 1952. Il est décliné en avion d'attaque, en bombardier et en chasseur tout temps. Sur 149 exemplaires construits, l'armée de l'air en reçoit 112 et Israël, seul client étranger, 31. La SNCASO disparaît le 1er mars 1957, quand elle fusionne avec la SNCASE pour former Sud-Aviation. Le Trident est abandonné l'année suivante, l'armée de l'air ayant choisi le Mirage III.",
+    "en": "Société nationale des constructions aéronautiques du Sud-Ouest was created on 16 November 1936, when France nationalised its aircraft industry. It brought together factories from Blériot, Marcel Bloch, Lioré et Olivier and several firms in the Bordeaux area. In 1941 it absorbed SNCAO, its counterpart in western France, and gathered its design offices in Cannes.\n\nClandestine studies led by Lucien Servanty during the Occupation resulted in the SNCASO SO.6000 Triton. On 11 November 1946 it became the first French-designed jet aircraft to fly. The company also built the twin-engined Sud-Ouest Bretagne transport and explored unusual ideas such as the SNCASO Trident, an interceptor that combined two small turbojets with a rocket engine.\n\nIts main military success was the Vautour II, a twin-jet that first flew in 1952. It was produced as an attack aircraft, a bomber and an all-weather fighter. Of the 149 built, 112 went to the French Air Force and 31 to Israel, the only foreign customer. SNCASO disappeared on 1 March 1957, when it merged with SNCASE to form Sud Aviation. The Trident was abandoned the following year, the air force having chosen the Mirage III."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/SNCASO",
+    "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_nationale_des_constructions_a%C3%A9ronautiques_du_Sud-Ouest",
+    "https://en.wikipedia.org/wiki/Sud-Ouest_Vautour",
+    "https://en.wikipedia.org/wiki/SNCASO_Trident",
+    "https://en.wikipedia.org/wiki/Sud-Ouest_Triton",
+    "https://en.wikipedia.org/wiki/Sud_Aviation"
+  ],
+  "note": "Fin : 1er mars 1957 (Wikipédia EN) ; la page FR donne mars 1957 dans le texte et le 28 février 1957 dans l'encadré. Vautour : 112 + 31 ne font pas 149, le reste comprenant prototypes et avions de présérie. Les sources sont surtout des articles de Wikipédia ; le siège à Courbevoie ne vient que de la page FR."
+}

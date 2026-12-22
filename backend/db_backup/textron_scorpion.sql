@@ -54,11 +54,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Textron AirLand Scorpion'), (SELECT id FROM tech WHERE name = 'Matériaux composites')),
 ((SELECT id FROM airplanes WHERE name = 'Textron AirLand Scorpion'), (SELECT id FROM tech WHERE name = 'Réacteur Honeywell TFE731'));
 
--- Armement
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'Textron AirLand Scorpion'), (SELECT id FROM armement WHERE name = 'GBU-12 Paveway II')),
-((SELECT id FROM airplanes WHERE name = 'Textron AirLand Scorpion'), (SELECT id FROM armement WHERE name = 'GBU-39 SDB'));
-
 -- Missions
 INSERT INTO airplane_missions (id_airplane, id_mission) VALUES
 ((SELECT id FROM airplanes WHERE name = 'Textron AirLand Scorpion'), (SELECT id FROM missions WHERE name = 'Reconnaissance armée')),

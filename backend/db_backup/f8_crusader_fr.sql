@@ -51,13 +51,6 @@ INSERT INTO airplane_tech (id_airplane, id_tech) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-8E (FN) Crusader'), (SELECT id FROM tech WHERE name = 'Système de caméra intégré')),
 ((SELECT id FROM airplanes WHERE name = 'F-8E (FN) Crusader'), (SELECT id FROM tech WHERE name = 'Radar AN/APQ-94'));
 
--- Insertion des armements
-INSERT INTO airplane_armement (id_airplane, id_armement) VALUES
-((SELECT id FROM airplanes WHERE name = 'F-8E (FN) Crusader'), (SELECT id FROM armement WHERE name = 'Colt Mk 12')),
-((SELECT id FROM airplanes WHERE name = 'F-8E (FN) Crusader'), (SELECT id FROM armement WHERE name = 'Matra R530')),
-((SELECT id FROM airplanes WHERE name = 'F-8E (FN) Crusader'), (SELECT id FROM armement WHERE name = 'Matra R550 Magic')),
-((SELECT id FROM airplanes WHERE name = 'F-8E (FN) Crusader'), (SELECT id FROM armement WHERE name = 'Zuni 127 mm'));
-
 -- Insertion des guerres
 INSERT INTO airplane_wars (id_airplane, id_wars) VALUES
 ((SELECT id FROM airplanes WHERE name = 'F-8E (FN) Crusader'), (SELECT id FROM wars WHERE name = 'Guerre de Yougoslavie'));
