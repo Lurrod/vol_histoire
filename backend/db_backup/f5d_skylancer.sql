@@ -40,7 +40,7 @@ INSERT INTO airplanes (
     NULL,
     '1956-04-21',
     NULL,
-    1270,
+    1590,
     2146,
     (SELECT id FROM manufacturer WHERE code = 'DOU'),
     (SELECT id FROM generation WHERE generation = 2),

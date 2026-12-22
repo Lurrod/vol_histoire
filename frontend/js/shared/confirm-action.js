@@ -43,36 +43,32 @@
   window.addEventListener('langChanged', relabelAll);
 
   function button(cls, icon) {
-    return '<button type="button" class="' + cls + '">' +
-      '<i class="fas fa-' + icon + '" aria-hidden="true"></i></button>';
+    return VH.html`<button type="button" class="${cls}"><i class="fas fa-${icon}" aria-hidden="true"></i></button>`;
   }
 
   /* Poubelle dessinée (couvercle, cuve, coche : trois tracés animés
    * séparément, CSS « POUBELLE » de shared-widgets). Le couvercle bascule
    * vers le côté où s'ouvre le panneau ; à la confirmation,
-   * couvercle et cuve s'effacent et la coche se trace (measure: '.cfm-bin-check').
-   * Balisage statique, sans donnée saisie. */
-  var BIN_SVG =
-    '<svg class="cfm-bin" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
-    '<g class="cfm-bin-lid"><path d="M4.5 7h15"/><path d="M9.5 7V5.2c0-.7.5-1.2 1.2-1.2h2.6c.7 0 1.2.5 1.2 1.2V7"/></g>' +
-    '<g class="cfm-bin-can"><path d="M6.5 7.5l.9 11.2c.1 1 .9 1.8 1.9 1.8h5.4c1 0 1.8-.8 1.9-1.8l.9-11.2"/><path d="M10.2 11v5.5M13.8 11v5.5"/></g>' +
-    '<path class="cfm-bin-check" pathLength="20" d="M6.5 12.5l3.6 3.6 7.4-7.6"/>' +
-    '</svg>';
+   * couvercle et cuve s'effacent et la coche se trace (measure: '.cfm-bin-check'). */
 
   /**
    * Balisage de la poubelle, pour un gabarit HTML (carte de favori, cœur de
    * la fiche). Seule source du dessin.
-   * @param {string} [extraClass] classe fixe ajoutée au <svg>, jamais une donnée
-   * @returns {string}
+   * @param {string} [extraClass] classe ajoutée au <svg>
+   * @returns {object} fragment VH.html
    */
   function binMarkup(extraClass) {
-    return extraClass ? BIN_SVG.replace('class="cfm-bin"', 'class="cfm-bin ' + extraClass + '"') : BIN_SVG;
+    return VH.html`<svg class="cfm-bin${extraClass ? ' ' + extraClass : ''}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${[
+      VH.html`<g class="cfm-bin-lid"><path d="M4.5 7h15"/><path d="M9.5 7V5.2c0-.7.5-1.2 1.2-1.2h2.6c.7 0 1.2.5 1.2 1.2V7"/></g>`,
+      VH.html`<g class="cfm-bin-can"><path d="M6.5 7.5l.9 11.2c.1 1 .9 1.8 1.9 1.8h5.4c1 0 1.8-.8 1.9-1.8l.9-11.2"/><path d="M10.2 11v5.5M13.8 11v5.5"/></g>`,
+      VH.html`<path class="cfm-bin-check" pathLength="20" d="M6.5 12.5l3.6 3.6 7.4-7.6"/>`,
+    ]}</svg>`;
   }
 
   /** Nœud SVG de la poubelle, à poser dans un déclencheur. */
   function binIcon() {
     var holder = document.createElement('span');
-    holder.innerHTML = binMarkup();
+    holder.innerHTML = VH.html`${binMarkup()}`;
     return holder.firstChild;
   }
 
@@ -118,8 +114,10 @@
     }
     panel.setAttribute('inert', '');
     // .cfm-clip rogne le plateau pendant que le panneau s'élargit.
-    panel.innerHTML = '<span class="cfm-clip"><span class="cfm-tray">' +
-      button('cfm-yes', 'check') + button('cfm-no', 'times') + '</span></span>';
+    panel.innerHTML = VH.html`<span class="cfm-clip"><span class="cfm-tray">${[
+      button('cfm-yes', 'check'),
+      button('cfm-no', 'times'),
+    ]}</span></span>`;
     wrap.appendChild(panel);
     trigger.setAttribute('aria-expanded', 'false');
     trigger.setAttribute('aria-controls', panel.id);

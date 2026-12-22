@@ -41,11 +41,10 @@
       if (currentTab === 'type')       items = state.types.map(t => ({ k: t.name_fr || t.name, l: t.name }));
       if (currentTab === 'war')        items = (state.wars || []).map(w => ({ k: w.name_fr || w.name, l: w.name }));
       if (currentTab === 'mission')    items = (state.missions || []).map(m => ({ k: m.name_fr || m.name, l: m.name }));
-      body.innerHTML = items.map(it => {
+      body.innerHTML = VH.html`${items.map(it => {
         const active = String(state.filters[currentTab]) === String(it.k);
-        return '<button type="button" class="fs-item' + (active ? ' active' : '') +
-               '" aria-pressed="' + active + '" data-key="' + escapeHtml(String(it.k)) + '">' + escapeHtml(it.l) + '</button>';
-      }).join('');
+        return VH.html`<button type="button" class="fs-item${active ? ' active' : ''}" aria-pressed="${String(active)}" data-key="${it.k}">${it.l}</button>`;
+      })}`;
       body.querySelectorAll('.fs-item').forEach(btn => {
         btn.addEventListener('click', () => {
           const k = btn.dataset.key;

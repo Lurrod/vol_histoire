@@ -5,12 +5,15 @@
 
   // Lien dessiné : à la copie, les deux maillons s'effacent et une coche se
   // trace à leur place (details.css, état .flash), puis tout revient.
-  const LINK_SVG =
-    '<svg class="copy-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
-    + '<g class="copy-link-chain"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/>'
-    + '<path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g>'
-    + '<path class="copy-link-check" pathLength="20" d="M5.5 12.5l4.2 4.2L18.5 7.5"/>'
-    + '</svg>';
+  function linkIcon() {
+    const holder = document.createElement('span');
+    holder.innerHTML = '<svg class="copy-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+      + '<g class="copy-link-chain"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/>'
+      + '<path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g>'
+      + '<path class="copy-link-check" pathLength="20" d="M5.5 12.5l4.2 4.2L18.5 7.5"/>'
+      + '</svg>';
+    return holder.firstChild;
+  }
 
   function setupShareBar(state) {
     const bar = document.querySelector('.share-bar');
@@ -18,10 +21,8 @@
 
     const copyBtn = bar.querySelector('[data-share="copy"]');
     if (copyBtn && !copyBtn.querySelector('.copy-link-icon')) {
-      const holder = document.createElement('span');
-      holder.innerHTML = LINK_SVG;
       const old = copyBtn.querySelector('svg.icon, i');
-      if (old) old.replaceWith(holder.firstChild); else copyBtn.prepend(holder.firstChild);
+      if (old) old.replaceWith(linkIcon()); else copyBtn.prepend(linkIcon());
     }
 
     function getShareData() {
@@ -90,12 +91,15 @@
     if (nameEl) nameEl.textContent = a.name || '';
     const data = VH.details.data;
     const num = (n) => (data && data.formatNumber ? data.formatNumber(n) : String(n));
-    const sp = document.getElementById('mini-speed');
-    if (sp) sp.innerHTML = a.max_speed ? '<i class="fas fa-gauge-high"></i>' + num(a.max_speed) + ' km/h' : '';
-    const rn = document.getElementById('mini-range');
-    if (rn) rn.innerHTML = a.max_range ? '<i class="fas fa-route"></i>' + num(a.max_range) + ' km' : '';
-    const wt = document.getElementById('mini-weight');
-    if (wt) wt.innerHTML = a.empty_weight ? '<i class="fas fa-weight-hanging"></i>' + num(a.empty_weight) + ' kg' : '';
+    const fill = (id, icon, value, unit) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (value) el.innerHTML = VH.html`<i class="fas fa-${icon}"></i>${num(value)} ${unit}`;
+      else el.replaceChildren();
+    };
+    fill('mini-speed', 'gauge-high', a.max_speed, 'km/h');
+    fill('mini-range', 'route', a.max_range, 'km');
+    fill('mini-weight', 'weight-hanging', a.empty_weight, 'kg');
   }
 
   function setupMiniBarVisibility() {

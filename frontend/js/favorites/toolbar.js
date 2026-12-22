@@ -12,12 +12,12 @@
   }
 
   function optionButton(value, label) {
-    return `<button type="button" class="filter-option" aria-pressed="false" data-value="${value}">${label}</button>`;
+    return VH.html`<button type="button" class="filter-option" aria-pressed="false" data-value="${value}">${label}</button>`;
   }
 
-  function fillOptions(id, html) {
+  function fillOptions(id, buttons) {
     const el = document.getElementById(id);
-    if (el) el.innerHTML = html;
+    if (el) el.innerHTML = VH.html`${buttons}`;
   }
 
   function onOptionClick(state, option) {
@@ -39,9 +39,9 @@
 
   function populateFilterOptions(state) {
     const values = VH.favorites.filters.filterValues(state.favorites);
-    fillOptions('country-options', values.countries.map(c => optionButton(escapeHtml(c), escapeHtml(c))).join(''));
-    fillOptions('generation-options', values.generations.map(g => optionButton(g, generationLabel(g))).join(''));
-    fillOptions('type-options', values.types.map(t => optionButton(escapeHtml(t), escapeHtml(t))).join(''));
+    fillOptions('country-options', values.countries.map(c => optionButton(c, c)));
+    fillOptions('generation-options', values.generations.map(g => optionButton(g, generationLabel(g))));
+    fillOptions('type-options', values.types.map(t => optionButton(t, t)));
 
     // Click handlers pour les options
     document.querySelectorAll('.filter-option').forEach(option => {
@@ -94,14 +94,14 @@
   }
 
   function activeFiltersHtml(list) {
-    return `
+    return VH.html`
       <div class="active-filters-label">Filtres :</div>
-      ${list.map(f => `
+      ${list.map(f => VH.html`
         <div class="active-filter" data-type="${f.type}">
-          <span>${escapeHtml(f.label)}</span>
+          <span>${f.label}</span>
           <button class="remove-filter-btn" data-filter-type="${f.type}"><i class="fas fa-times"></i></button>
         </div>
-      `).join('')}
+      `)}
       <button class="clear-all-filters">Effacer tout</button>
     `;
   }
@@ -140,7 +140,7 @@
     }
 
     container.classList.remove('hidden');
-    container.innerHTML = activeFiltersHtml(list);
+    container.innerHTML = VH.html`${activeFiltersHtml(list)}`;
     bindActiveFilters(container, state);
   }
 

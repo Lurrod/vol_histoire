@@ -146,7 +146,7 @@ body.page-legal { background: var(--night); }
 /* Sections */
 .page-legal .legal-section { margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid var(--gold-a06); }
 .page-legal .legal-section:last-of-type { border-bottom: none; }
-.page-legal .legal-section h2 { display: flex; align-items: center; gap: 0.75rem; font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; font-weight: 600; color: var(--white); margin-bottom: 1.5rem; }
+.page-legal .legal-section h2 { display: flex; align-items: center; gap: 0.75rem; font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: var(--white); margin-bottom: 1.5rem; }
 .page-legal .legal-section h2 i, .page-legal .legal-section h2 .icon { color: var(--gold); font-size: 1.3rem; }
 .page-legal .legal-section h3 { font-size: 1.15rem; font-weight: 600; color: var(--white); margin: 2rem 0 1rem; }
 .page-legal .legal-section h4 { font-size: 1rem; font-weight: 600; color: var(--white-a80); margin: 1.5rem 0 0.75rem; }

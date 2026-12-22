@@ -733,6 +733,16 @@ describe('POST /api/contact', () => {
     );
   });
 
+  test.each([
+    ['firstname', 123], ['firstname', { a: 1 }], ['lastname', ['Dupont']], ['lastname', true],
+    ['firstname', 'x'.repeat(101)],
+  ])('400 — %s invalide (%p) : refusé, jamais 500 (JS-001)', async (field, value) => {
+    const res = await request(app).post('/api/contact').send({ ...validContact, [field]: value });
+    expect(res.status).toBe(400);
+    expect(res.body.message).toMatch(/Nom invalide/);
+    expect(mailer.sendContactEmail).not.toHaveBeenCalled();
+  });
+
   test('200 — sans prénom ni nom → "Anonyme"', async () => {
     const res = await request(app)
       .post('/api/contact')

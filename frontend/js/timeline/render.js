@@ -2,7 +2,8 @@
  * par son panneau de récit, puis une colonne par année (événements au-dessus
  * de l'axe, repère de l'année au milieu, appareils marquants en dessous).
  * Les conflits (conflicts.js) et le tiroir d'une année (sheet.js) sont rendus
- * à part. Même structure que le rendu serveur (backend/utils/timeline-ssr.js). */
+ * à part. Même balisage que le rendu serveur (backend/utils/timeline-ssr.js),
+ * que ce module garde tel quel au premier affichage (canKeepServerTrack). */
 (function () {
   window.VH = window.VH || {};
   window.VH.timeline = window.VH.timeline || {};
@@ -39,12 +40,12 @@
     const tag = aircraftTag(a);
     const img = a.image_url
       ? VH.shared.picture.pictureHtml(a.image_url, { alt: '', loading: 'lazy', width: '320', height: '180', sizes: PLANE_SIZES })
-      : '';
-    return `
+      : null;
+    return VH.html`
               <li><a class="tl-plane${tag ? ' is-proto' : ''}" href="${VH.shared.buildDetailsPath(a.id, a.name)}" data-morph-id="${Number(a.id)}">
                 <span class="tl-plane-img" data-morph="photo">${img}</span>
-                <span class="tl-plane-name">${escapeHtml(name)}</span>
-                <span class="tl-plane-meta">${escapeHtml(country)}${tag ? ` · <span class="tl-plane-tag">${escapeHtml(tag)}</span>` : ''}</span>
+                <span class="tl-plane-name">${name}</span>
+                <span class="tl-plane-meta">${country}${tag ? VH.html` · <span class="tl-plane-tag">${tag}</span>` : ''}</span>
               </a></li>`;
   }
 
@@ -57,14 +58,14 @@
     const u = util();
     const year = u.yearOf(ev.event_date) || '';
     const kind = ev.kind || 'milestone';
-    return `
-              <article class="tl-event" data-kind="${u.escapeAttr(kind)}">
+    return VH.html`
+              <article class="tl-event" data-kind="${kind}">
                 <p class="tl-event-meta">
-                  <span class="tl-event-kind">${escapeHtml(t(`timeline.kind_${kind}`, ''))}</span>
-                  <time datetime="${u.escapeAttr(ev.event_date || '')}">${escapeHtml(u.fmtDate(ev.event_date))}</time>
+                  <span class="tl-event-kind">${t(`timeline.kind_${kind}`, '')}</span>
+                  <time datetime="${ev.event_date || ''}">${u.fmtDate(ev.event_date)}</time>
                 </p>
-                <h3 class="tl-event-title"><button type="button" class="tl-event-open" data-year="${year}" aria-haspopup="dialog">${escapeHtml(u.localized(ev, 'title'))}</button></h3>
-                <p class="tl-event-text">${escapeHtml(u.localized(ev, 'body'))}</p>
+                <h3 class="tl-event-title"><button type="button" class="tl-event-open" data-year="${year}" aria-haspopup="dialog">${u.localized(ev, 'title')}</button></h3>
+                <p class="tl-event-text">${u.localized(ev, 'body')}</p>
               </article>`;
   }
 
@@ -80,16 +81,16 @@
 
   function renderYear(y) {
     const empty = y.aircraft.length === 0 && y.events.length === 0;
-    return `
+    return VH.html`
           <li class="tl-year${empty ? ' is-empty' : ''}" id="y-${y.year}" data-year="${y.year}" data-count="${y.aircraft.length}">
-            <div class="tl-year-events">${y.events.map(renderEvent).join('')}
+            <div class="tl-year-events">${y.events.map(renderEvent)}
             </div>
-            <button type="button" class="tl-tick" data-year="${y.year}" aria-haspopup="dialog" aria-label="${util().escapeAttr(tickLabel(y))}"${empty ? ' disabled' : ''}>
+            <button type="button" class="tl-tick" data-year="${y.year}" aria-haspopup="dialog" aria-label="${tickLabel(y)}"${empty ? VH.html` disabled` : ''}>
               <span class="tl-tick-bar" aria-hidden="true"></span>
               <span class="tl-tick-year">${y.year}</span>
               <span class="tl-tick-count" aria-hidden="true">${y.aircraft.length || ''}</span>
             </button>
-            <ul class="tl-year-planes">${y.featured.map(renderPlane).join('')}
+            <ul class="tl-year-planes">${y.featured.map(renderPlane)}
             </ul>
           </li>`;
   }
@@ -108,12 +109,12 @@
    * panneau quand la frise passe à la verticale (petits écrans), où les
    * bandes de conflits n'ont plus de place. */
   function renderPanelWars(wars) {
-    if (wars.length === 0) return '';
-    const items = wars.map(w => `
-                <li><a href="/conflits/${encodeURIComponent(w.slug)}"><span>${escapeHtml(util().localName(w))}</span> <span class="tl-panel-wars-years">${escapeHtml(warYears(w))}</span></a></li>`).join('');
-    return `
+    if (wars.length === 0) return null;
+    const items = wars.map(w => VH.html`
+                <li><a href="/conflits/${encodeURIComponent(w.slug)}"><span>${util().localName(w)}</span> <span class="tl-panel-wars-years">${warYears(w)}</span></a></li>`);
+    return VH.html`
               <div class="tl-panel-wars">
-                <h3 class="tl-panel-sub">${escapeHtml(t('timeline.chapter_conflicts_label', 'Conflits qui éclatent'))}</h3>
+                <h3 class="tl-panel-sub">${t('timeline.chapter_conflicts_label', 'Conflits qui éclatent')}</h3>
                 <ul>${items}
                 </ul>
               </div>`;
@@ -121,11 +122,11 @@
 
   function renderHangarLink(bucket, lens) {
     const n = (bucket.aircraft || []).length;
-    if (n === 0) return '';
+    if (n === 0) return null;
     const label = t('timeline.hangar_link', `Voir ces ${n} appareils dans le hangar`, { n: String(n), decade: String(bucket.decade) });
-    return `
-              <a class="tl-hangar-link" href="${util().escapeAttr(data().hangarUrl(bucket.decade, lens))}">
-                <span>${escapeHtml(label)}</span><i class="fas fa-arrow-right" aria-hidden="true"></i>
+    return VH.html`
+              <a class="tl-hangar-link" href="${data().hangarUrl(bucket.decade, lens)}">
+                <span>${label}</span><i class="fas fa-arrow-right" aria-hidden="true"></i>
               </a>`;
   }
 
@@ -137,19 +138,19 @@
     const n = (bucket.aircraft || []).length;
     const filtering = data().isLensActive(lens);
     const empty = filtering && n === 0
-      ? `<p class="tl-lens-empty">${escapeHtml(t('timeline.lens_empty_decade', 'Aucun appareil pour ce filtre dans cette décennie.', { lens: [lens.nationLabel, lens.typeLabel].filter(Boolean).join(' · ') }))}</p>`
-      : '';
-    return `
+      ? VH.html`<p class="tl-lens-empty">${t('timeline.lens_empty_decade', 'Aucun appareil pour ce filtre dans cette décennie.', { lens: [lens.nationLabel, lens.typeLabel].filter(Boolean).join(' · ') })}</p>`
+      : null;
+    return VH.html`
             <header class="tl-panel">
               <p class="tl-panel-meta">
-                <span>${escapeHtml(t('timeline.chapter_label', 'Chapitre'))} · ${String(idx + 1).padStart(2, '0')}</span>
+                <span>${t('timeline.chapter_label', 'Chapitre')} · ${String(idx + 1).padStart(2, '0')}</span>
                 <span>${first}–${dec + 9}</span>
               </p>
               <p class="tl-panel-decade" aria-hidden="true">${first}</p>
-              <p class="tl-panel-label">${escapeHtml(era.label)}</p>
-              <h2 class="tl-panel-title" id="ch-${dec}-title">${escapeHtml(era.title)}</h2>
-              <p class="tl-panel-text">${escapeHtml(era.narrative)}</p>
-              <p class="tl-panel-counts">${escapeHtml(plural((bucket.events || []).length, 'year_events', 'événement', 'événements'))} · ${escapeHtml(plural(n, 'year_aircraft', 'appareil', 'appareils'))}</p>${empty}${renderPanelWars(data().warsOfDecade(wars, dec))}${renderHangarLink(bucket, lens)}
+              <p class="tl-panel-label">${era.label}</p>
+              <h2 class="tl-panel-title" id="ch-${dec}-title">${era.title}</h2>
+              <p class="tl-panel-text">${era.narrative}</p>
+              <p class="tl-panel-counts">${plural((bucket.events || []).length, 'year_events', 'événement', 'événements')} · ${plural(n, 'year_aircraft', 'appareil', 'appareils')}</p>${empty}${renderPanelWars(data().warsOfDecade(wars, dec))}${renderHangarLink(bucket, lens)}
             </header>`;
   }
 
@@ -160,9 +161,9 @@
   function renderChapter(bucket, idx, wars, lens) {
     const dec = bucket.decade;
     const years = data().decadeYears(bucket, util().currentYear());
-    return `
+    return VH.html`
         <section class="tl-chapter" id="ch-${dec}" data-decade="${dec}" aria-labelledby="ch-${dec}-title">${renderPanel(bucket, idx, wars, lens)}
-          <ol class="tl-years">${years.map(renderYear).join('')}
+          <ol class="tl-years">${years.map(renderYear)}
           </ol>
         </section>`;
   }
@@ -176,6 +177,29 @@
     });
   }
 
+  /* Vrai si la piste écrite par le serveur est celle qu'il faut montrer : même
+   * langue, aucun filtre, mêmes années et mêmes nombres d'appareils (la page
+   * peut venir d'un cache plus ancien que les données). */
+  function canKeepServerTrack(root, decades, lens) {
+    const chapters = Array.from(root.querySelectorAll('.tl-chapter--ssr'));
+    if (chapters.length === 0 || data().isLensActive(lens)) return false;
+    if (chapters.some(ch => ch.dataset.lang !== util().currentLang())) return false;
+    const shown = Array.from(root.querySelectorAll('.tl-year')).map(li => `${li.dataset.year}:${li.dataset.count}`);
+    const wanted = decades.flatMap(b => data().decadeYears(b, util().currentYear()))
+      .map(y => `${y.year}:${y.aircraft.length}`);
+    return shown.join() === wanted.join();
+  }
+
+  /* Liste des bandes de conflits, remplie par conflicts.js une fois les
+   * colonnes mises en page (leurs positions en dépendent). */
+  function appendWarList(root) {
+    if (document.getElementById('tl-wars')) return;
+    const list = util().el('ul', 'tl-wars');
+    list.id = 'tl-wars';
+    list.setAttribute('aria-label', t('timeline.wars_aria', 'Conflits'));
+    root.append(list);
+  }
+
   /**
    * @param {object[]} decades - décennies (filtrées)
    * @param {object[]} [wars] - conflits (filtrés)
@@ -184,17 +208,17 @@
   function renderChapters(decades, wars = [], lens = null) {
     const root = document.getElementById('tl-chapters');
     if (!root) return;
-    // La liste des bandes de conflits est remplie par conflicts.js, une fois
-    // les colonnes mises en page (leurs positions en dépendent).
-    root.innerHTML = decades.map((b, i) => renderChapter(b, i, wars, lens)).join('') +
-      `<ul class="tl-wars" id="tl-wars" aria-label="${util().escapeAttr(t('timeline.wars_aria', 'Conflits'))}"></ul>`;
+    if (!canKeepServerTrack(root, decades, lens)) {
+      root.innerHTML = VH.html`${decades.map((b, i) => renderChapter(b, i, wars, lens))}`;
+    }
+    appendWarList(root);
     placeDensity(root, data().maxPerYear(decades));
   }
 
   /* Message d'état (frise vide, erreur de chargement) à la place des chapitres. */
   function renderMessage(text) {
     const root = document.getElementById('tl-chapters');
-    if (root) root.innerHTML = `<p class="tl-empty-msg">${escapeHtml(text)}</p>`;
+    if (root) root.replaceChildren(util().el('p', 'tl-empty-msg', text));
   }
 
   const api = {
@@ -206,6 +230,7 @@
     renderYear,
     renderPanel,
     renderChapter,
+    canKeepServerTrack,
     renderChapters,
     placeDensity,
     renderMessage,

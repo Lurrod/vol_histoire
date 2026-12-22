@@ -854,7 +854,11 @@ paths:
     post:
       tags: [Auth]
       summary: Renvoyer un code d'activation
-      description: Réponse toujours 200 (pas de fuite d'information). Le code précédent est remplacé.
+      description: |
+        Réponse identique que le compte existe ou non (pas de fuite
+        d'information). Le code précédent est remplacé. Protégé par hCaptcha si
+        `HCAPTCHA_SECRET` est configuré. Une même adresse reçoit au plus un
+        message par minute et cinq par jour.
       requestBody:
         required: true
         content:
@@ -866,11 +870,16 @@ paths:
                 email:
                   type: string
                   format: email
+                'h-captcha-response':
+                  type: string
+                  description: Token hCaptcha (vérifié si configuré).
       responses:
         '200':
           description: Code envoyé (si le compte existe et n'est pas activé), valable 30 minutes
+        '400':
+          description: Email invalide ou captcha refusé
         '429':
-          description: Rate limit (3 req / 15 min)
+          description: Rate limit (3 req / 15 min par IP ; 1 par minute et 5 par jour par adresse)
 
   /auth/forgot-password:
     post:
@@ -900,7 +909,7 @@ paths:
         '400':
           description: "Captcha invalide (code: CAPTCHA_FAILED) ou email malformé"
         '429':
-          description: Rate limit (3 req / 15 min)
+          description: Rate limit (3 req / 15 min par IP ; 1 par minute et 5 par jour par adresse)
 
   /auth/reset-password:
     post:
@@ -1163,6 +1172,8 @@ paths:
           description: Accès non autorisé, ou mot de passe actuel incorrect / compte verrouillé (code CURRENT_PASSWORD_INVALID)
         '404':
           description: Utilisateur introuvable
+        '409':
+          description: Dernier administrateur du site (code LAST_ADMIN)
         '429':
           description: Trop d'échecs de mot de passe actuel
 
@@ -1200,7 +1211,7 @@ paths:
         '403':
           description: Accès réservé aux admins
         '409':
-          description: Email déjà utilisé
+          description: Email déjà utilisé, ou dernier administrateur (code LAST_ADMIN)
 
   # ═══════════════════════════════════════════════════════════
   # AIRPLANES
@@ -1781,8 +1792,8 @@ paths:
               required: [email, message]
               properties:
                 name: { type: string, maxLength: 100, description: "Nom (champ unique du formulaire). Prioritaire sur firstname/lastname." }
-                firstname: { type: string, description: "Ancien formulaire, encore accepté." }
-                lastname: { type: string, description: "Ancien formulaire, encore accepté." }
+                firstname: { type: string, maxLength: 100, description: "Ancien formulaire, encore accepté." }
+                lastname: { type: string, maxLength: 100, description: "Ancien formulaire, encore accepté." }
                 aircraft_id: { type: integer, minimum: 0, maximum: 2147483647, description: "Fiche concernée (facultatif). Nom et lien relus en base et placés en tête du message ; fiche inconnue ignorée." }
                 email: { type: string, format: email }
                 subject: { type: string, enum: [general, bug, contrib, partner, other], default: general }

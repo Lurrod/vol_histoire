@@ -89,8 +89,7 @@
       if (VH.details.markdown.isMarkdown(a.description)) {
         const html = VH.details.markdown.parse(a.description);
         descEl.classList.add('markdown-body');
-        if (typeof safeSetHTML === 'function') safeSetHTML(descEl, html);
-        else descEl.innerHTML = html;
+        safeSetHTML(descEl, html);
       } else {
         descEl.classList.remove('markdown-body');
         const p = document.createElement('p');
@@ -171,8 +170,7 @@
   /* Une ligne « libellé — valeur » (dt / dd), valeur déjà formatée. */
   function specRow(labelKey, value, translated = false) {
     const label = translated ? labelKey : i18n.t(labelKey);
-    return `<div class="spec-row"><dt class="spec-label">${escapeHtml(label)}</dt>` +
-      `<dd class="spec-value">${escapeHtml(String(value))}</dd></div>`;
+    return VH.html`<div class="spec-row"><dt class="spec-label">${label}</dt><dd class="spec-value">${String(value)}</dd></div>`;
   }
 
   const present = (v) => v != null && v !== '';
@@ -316,13 +314,12 @@
           ? specRow(label(a), shown, true)
           : specRow(label, shown)));
       if (rows.length === 0) return '';
-      return `<section class="spec-group"><h3 class="spec-group-title">${escapeHtml(i18n.t(titleKey))}</h3>` +
-        `<dl class="spec-list">${rows.join('')}</dl></section>`;
+      return VH.html`<section class="spec-group"><h3 class="spec-group-title">${i18n.t(titleKey)}</h3><dl class="spec-list">${rows}</dl></section>`;
     }).filter(Boolean);
 
     if (groups.length === 0) { section.classList.add('hidden'); return; }
     section.classList.remove('hidden');
-    grid.innerHTML = groups.join('');
+    grid.innerHTML = VH.html`${groups}`;
   }
 
   // ── Strate 3 : Production & Service ──────────────────────────────
@@ -371,9 +368,7 @@
     const variantsBlock = document.getElementById('variants-block');
     const variantsContent = document.getElementById('variants-content');
     if (a.variants && variantsBlock && variantsContent) {
-      const html = VH.details.markdown.parse(a.variants);
-      if (typeof safeSetHTML === 'function') safeSetHTML(variantsContent, html);
-      else variantsContent.innerHTML = html;
+      safeSetHTML(variantsContent, VH.details.markdown.parse(a.variants));
       variantsBlock.classList.remove('hidden');
     } else if (variantsBlock) {
       variantsBlock.classList.add('hidden');
@@ -381,7 +376,7 @@
 
     if (rows.length === 0 && !a.variants) { section.classList.add('hidden'); return; }
     section.classList.remove('hidden');
-    grid.innerHTML = rows.length ? `<dl class="spec-list">${rows.join('')}</dl>` : '';
+    grid.innerHTML = VH.html`${rows.length ? VH.html`<dl class="spec-list">${rows}</dl>` : ''}`;
   }
 
   function stealthLabel(level) {
@@ -413,11 +408,11 @@
         width: '300',
         height: '200',
       });
-      cards.push(`
+      cards.push(VH.html`
         <a class="related-card" href="${href}" data-morph-id="${Number(id)}">
           <span class="related-relation">${relation}</span>
           <div class="related-img" data-morph="photo">${relPic}</div>
-          <h3>${escapeHtml(name)}</h3>
+          <h3>${name}</h3>
           <span class="related-arrow"><i class="fas fa-arrow-right"></i></span>
         </a>
       `);
@@ -429,7 +424,7 @@
     if (cards.length === 0) { section.classList.add('hidden'); return; }
     section.classList.remove('hidden');
     bindImageFallback(grid);
-    grid.innerHTML = cards.join('');
+    grid.innerHTML = VH.html`${cards}`;
   }
 
   // ── Strate 6 : Liens externes ────────────────────────────────────
@@ -444,16 +439,16 @@
       ['details.source_youtube', a.youtube_showcase, 'fab fa-youtube'],
       ['details.source_manufacturer', a.manufacturer_page, 'fas fa-industry'],
     ];
-    const items = links.filter(([, u]) => u).map(([labelKey, url, iconClasses]) => `
-      <a class="source-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">
+    const items = links.filter(([, u]) => u).map(([labelKey, url, iconClasses]) => VH.html`
+      <a class="source-link" href="${url}" target="_blank" rel="noopener noreferrer">
         <i class="${iconClasses}" aria-hidden="true"></i>
-        <span>${escapeHtml(i18n.t(labelKey))}</span>
+        <span>${i18n.t(labelKey)}</span>
         <i class="fas fa-arrow-up-right-from-square source-arrow" aria-hidden="true"></i>
       </a>
     `);
     if (items.length === 0) { section.classList.add('hidden'); return; }
     section.classList.remove('hidden');
-    list.innerHTML = items.join('');
+    list.innerHTML = VH.html`${items}`;
   }
 
   // hrefFor(item) : lien optionnel sur le nom (missions → hangar filtré).
@@ -470,18 +465,16 @@
     }
     column.classList.remove('hidden');
     if (count) count.textContent = String(items.length);
-    list.innerHTML = items.map(item => {
-      const name = escapeHtml(item.name || '');
-      const desc = escapeHtml(item.description || '');
+    list.innerHTML = VH.html`${items.map(item => {
       const href = hrefFor ? hrefFor(item) : null;
       const label = href
-        ? `<a class="capability-name capability-link" href="${escapeHtml(href)}">${name}</a>`
-        : `<span class="capability-name">${name}</span>`;
-      return `<li class="capability-item">
+        ? VH.html`<a class="capability-name capability-link" href="${href}">${item.name}</a>`
+        : VH.html`<span class="capability-name">${item.name}</span>`;
+      return VH.html`<li class="capability-item">
         ${label}
-        ${desc ? `<span class="capability-desc">${desc}</span>` : ''}
+        ${item.description ? VH.html`<span class="capability-desc">${item.description}</span>` : ''}
       </li>`;
-    }).join('');
+    })}`;
     return items.length;
   }
 
@@ -512,7 +505,7 @@
   function renderWars(wars) {
     const container = document.getElementById('wars-list');
     if (!wars || wars.length === 0) {
-      container.innerHTML = `<p class="details-empty-hint">${i18n.t('details.no_war')}</p>`;
+      container.innerHTML = VH.html`<p class="details-empty-hint">${i18n.t('details.no_war')}</p>`;
       return;
     }
     const html = wars.map(war => {
@@ -548,8 +541,7 @@
         </div>
       `;
     }).join('');
-    if (typeof safeSetHTML === 'function') safeSetHTML(container, html);
-    else container.innerHTML = html;
+    safeSetHTML(container, html);
   }
 
   // Rôle en Markdown (italiques des opérations) ; le parseur échappe tout.

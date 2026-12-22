@@ -37,7 +37,7 @@ beforeEach(() => {
   window.history.replaceState(null, '', '/hangar?compare=4');
   window.scrollTo = jest.fn();
   window.VH.shared = {
-    renderAircraftCard: jest.fn((a, o) => `<article class="aircraft-card" data-id="${a.id}" data-opt="${o && o.compare}"></article>`),
+    renderAircraftCard: jest.fn((a, o) => window.VH.html`<article class="aircraft-card" data-id="${a.id}" data-opt="${o && o.compare}"></article>`),
   };
   window.VH.hangar.data = { loadAircraft: jest.fn() };
   window.VH.hangar.filters = filters;
@@ -90,7 +90,14 @@ describe('pagination', () => {
     // SEO-005 : liens suivables, sans href en bout de liste.
     expect(c.querySelector('.next-page-btn').tagName).toBe('A');
     expect(c.querySelector('.next-page-btn').getAttribute('href')).toMatch(/[?&]page=2(&|$)/);
-    expect(c.querySelector('.prev-page-btn').hasAttribute('href')).toBe(false);
+    // Bout de liste : un <span> annoncé « lien indisponible », pas un <a> sans href.
+    const off = c.querySelector('.prev-page-btn');
+    expect(off.tagName).toBe('SPAN');
+    expect(off.classList.contains('page-link')).toBe(true);
+    expect(off.getAttribute('role')).toBe('link');
+    expect(off.hasAttribute('href')).toBe(false);
+    expect(off.hasAttribute('tabindex')).toBe(false);
+    expect(c.querySelector('a:not([href])')).toBeNull();
 
     render.renderPagination(makeState({ total: 13, currentPage: 3 }));
     expect(c.querySelector('.next-page-btn').getAttribute('aria-disabled') === 'true').toBe(true);
@@ -240,7 +247,7 @@ describe('chargement et morphing des résultats', () => {
   });
 
   test('avec l’API : squelettes appariés aux cartes, sens de pagination sur <html>', async () => {
-    window.VH.shared.renderAircraftCard = jest.fn((a) => `<article class="aircraft-card" data-morph-id="${a.id}"></article>`);
+    window.VH.shared.renderAircraftCard = jest.fn((a) => window.VH.html`<article class="aircraft-card" data-morph-id="${a.id}"></article>`);
     jest.spyOn(window.Element.prototype, 'getBoundingClientRect').mockReturnValue({ top: 10, bottom: 100, width: 100, height: 90 });
     const calls = [];
     document.startViewTransition = jest.fn((cb) => {

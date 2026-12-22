@@ -34,7 +34,7 @@ function load({ lang = 'fr', picture = true, detail = true, carousel = false } =
     },
   };
   if (picture) {
-    window.VH.shared.picture = { pictureHtml: jest.fn((url) => `<picture data-url="${url}"></picture>`) };
+    window.VH.shared.picture = { pictureHtml: jest.fn((url) => window.VH.html`<picture data-url="${url}"></picture>`) };
   }
   if (detail) {
     require('../js/details/markdown.js');

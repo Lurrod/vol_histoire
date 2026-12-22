@@ -27,15 +27,24 @@ const SIZE_RULES = {
   'max-depth': ['error', 5],
 };
 
-// Insertions HTML : toute valeur interpolée doit passer par une fonction
-// d'échappement connue. Les insertions relues pendant l'audit (gabarits
-// statiques, générateurs qui échappent eux-mêmes) sont figées dans
-// eslint-suppressions.json ; une nouvelle insertion non échappée échoue.
+// Longueur d'une fonction, côté serveur et scripts : un routeur déclare ses
+// routes, chaque gestionnaire est une fonction nommée à part (routes/auth/,
+// routes/users/…).
+const FUNCTION_RULES = {
+  'max-lines-per-function': ['error', { max: 80, skipBlankLines: true, skipComments: true }],
+};
+
+// Insertions HTML : tout contenu dynamique s'écrit avec le gabarit VH.html
+// (shared/html.js), qui échappe chaque valeur interpolée ; à défaut, chaque
+// valeur passe par une fonction d'échappement connue. Un générateur de HTML
+// s'insère par VH.html`${generateur()}` : s'il renvoie un fragment, il passe
+// tel quel, s'il renvoie une chaîne, elle est échappée.
 const UNSANITIZED_ESCAPE = {
   methods: [
     'escapeHtml', 'window.escapeHtml', 'esc', 'encodeURIComponent', 'Number',
     'Math.round', 'Math.max', 'fmtNumber', 'VH.shared.buildDetailsPath', 'VH.details.data.slugify',
   ],
+  taggedTemplates: ['VH.html'],
 };
 
 export default [
@@ -71,7 +80,7 @@ export default [
         AbortSignal: 'readonly',
       },
     },
-    rules: { ...BASE_RULES, ...SIZE_RULES },
+    rules: { ...BASE_RULES, ...SIZE_RULES, ...FUNCTION_RULES },
   },
 
   // Frontend — Browser globals
@@ -181,6 +190,7 @@ export default [
       'max-lines': 'off',
       'complexity': 'off',
       'max-depth': 'off',
+      'max-lines-per-function': 'off',
     },
   },
 ];

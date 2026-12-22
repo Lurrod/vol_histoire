@@ -11,14 +11,13 @@
  *
  * Données : war.events[{ date (AAAA-MM-JJ), precision (day|month|year),
  * title, body, airplane { id, name } }] ; la photo vient de war.airplanes
- * (même id). Tout est échappé ; *italique* rendu par VH.conflicts.detail.inline.
+ * (même id). Gabarits VH.html ; *italique* rendu par VH.conflicts.detail.inline.
  */
 (function () {
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.VH = root.VH || {};
   root.VH.conflicts = root.VH.conflicts || {};
 
-  const esc = (s) => (typeof escapeHtml === 'function' ? escapeHtml(s) : String(s == null ? '' : s));
   const SWIPE_MIN = 50;
 
   function lang() {
@@ -27,7 +26,7 @@
 
   function inline(text) {
     const detail = root.VH.conflicts.detail;
-    return detail && detail.inline ? detail.inline(text) : esc(text);
+    return detail && detail.inline ? detail.inline(text) : text;
   }
 
   function parseIso(iso) {
@@ -78,31 +77,30 @@
 
   /** Média d'une carte : photo de l'appareil lié, sinon l'année en grand. */
   function mediaHtml(plane, year) {
-    if (!plane || !plane.image_url) return `<span class="conflict-tl-placeholder">${esc(year)}</span>`;
+    if (!plane || !plane.image_url) return VH.html`<span class="conflict-tl-placeholder">${year}</span>`;
     const pic = root.VH.shared && root.VH.shared.picture;
     const attrs = { alt: '', width: 480, height: 300, loading: 'lazy', decoding: 'async', draggable: 'false', sizes: '20rem' };
     return pic
       ? pic.pictureHtml(plane.image_url, attrs)
-      : `<img src="${esc(plane.image_url)}" alt="" width="480" height="300" loading="lazy" decoding="async" draggable="false">`;
+      : VH.html`<img src="${plane.image_url}" alt="" width="480" height="300" loading="lazy" decoding="async" draggable="false">`;
   }
 
   /** Cartes : un onglet par date ; seul l'onglet choisi est dans l'ordre de tabulation. */
   function cardsHtml(events, selected, airplanes) {
     const language = lang();
-    return (events || []).map((e, i) => {
+    return VH.html`${(events || []).map((e, i) => {
       const on = i === selected;
       const { year } = dateParts(e.date, e.precision, language);
       const meta = e.airplane
-        ? `<span class="conflict-tl-meta"><i class="fas fa-plane" aria-hidden="true"></i> ${esc(e.airplane.name)}</span>`
+        ? VH.html`<span class="conflict-tl-meta"><i class="fas fa-plane" aria-hidden="true"></i> ${e.airplane.name}</span>`
         : '';
-      return `<button type="button" class="conflict-tl-card" role="tab" id="conflict-date-tab-${i}"`
-        + ` aria-controls="conflict-event-panel" aria-selected="${on}" tabindex="${on ? 0 : -1}" data-index="${i}">`
-        + `<time class="conflict-tl-date" datetime="${esc(e.date)}">${esc(formatEventDate(e.date, e.precision, language, false))}</time>`
-        + `<span class="conflict-tl-title">${inline(e.title)}</span>`
-        + `<span class="conflict-tl-media">${mediaHtml(planeOf(e, airplanes), year)}</span>`
-        + meta
-        + '</button>';
-    }).join('');
+      return VH.html`<button type="button" class="conflict-tl-card" role="tab" id="conflict-date-tab-${i}" aria-controls="conflict-event-panel" aria-selected="${String(on)}" tabindex="${on ? 0 : -1}" data-index="${i}">${[
+        VH.html`<time class="conflict-tl-date" datetime="${e.date}">${formatEventDate(e.date, e.precision, language, false)}</time>`,
+        VH.html`<span class="conflict-tl-title">${inline(e.title)}</span>`,
+        VH.html`<span class="conflict-tl-media">${mediaHtml(planeOf(e, airplanes), year)}</span>`,
+        meta,
+      ]}</button>`;
+    })}`;
   }
 
   /**
@@ -124,12 +122,12 @@
     const language = lang();
     const ref = e.airplane;
     const link = ref
-      ? `<a class="conflict-event-plane" href="${esc(detailsPath(ref.id, ref.name))}"><i class="fas fa-plane" aria-hidden="true"></i> ${esc(ref.name)}</a>`
+      ? VH.html`<a class="conflict-event-plane" href="${detailsPath(ref.id, ref.name)}"><i class="fas fa-plane" aria-hidden="true"></i> ${ref.name}</a>`
       : '';
-    return `<div class="conflict-date-text">
-        <time class="conflict-date-full" datetime="${esc(e.date)}">${esc(formatEventDate(e.date, e.precision, language, true))}</time>
+    return VH.html`<div class="conflict-date-text">
+        <time class="conflict-date-full" datetime="${e.date}">${formatEventDate(e.date, e.precision, language, true)}</time>
         <h3 class="conflict-date-title">${inline(e.title)}</h3>
-        ${e.body ? `<p class="conflict-date-body">${inline(e.body)}</p>` : ''}
+        ${e.body ? VH.html`<p class="conflict-date-body">${inline(e.body)}</p>` : ''}
         ${link}
       </div>`;
   }
@@ -175,7 +173,7 @@
         tab.tabIndex = i === next ? 0 : -1;
       });
       panel.setAttribute('aria-labelledby', `conflict-date-tab-${next}`);
-      content.innerHTML = panelHtml(state.events[next]);
+      content.innerHTML = VH.html`${panelHtml(state.events[next])}`;
       if (count) count.textContent = `${next + 1} / ${state.events.length}`;
       pager.forEach((b) => {
         b.disabled = Number(b.dataset.dir) < 0 ? next === 0 : next === state.events.length - 1;
@@ -189,7 +187,7 @@
       if (focus && tabs[next]) tabs[next].focus({ preventScroll: true });
     }
 
-    strip.innerHTML = cardsHtml(events, current, state.airplanes);
+    strip.innerHTML = VH.html`${cardsHtml(events, current, state.airplanes)}`;
     strip._vhDates = { select: (i, o) => select(i, o), get current() { return current; }, get length() { return state.events.length; } };
     const carousel = root.VH.conflicts.carousel;
     const stage = d.getElementById('conflict-tl');

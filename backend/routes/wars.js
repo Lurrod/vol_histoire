@@ -32,6 +32,48 @@ function inLang(row, field, lang) {
   return lang === 'en' && en ? en : (row[field] || null);
 }
 
+/** Camp d'un conflit, avec le nombre d'appareils qui y sont rangés. */
+function sideJson(side, rows, lang) {
+  return {
+    key: side.side_key,
+    name: inLang(side, 'name', lang),
+    members: inLang(side, 'members', lang),
+    count: rows.filter((r) => r.side_key === side.side_key).length,
+  };
+}
+
+/** Date clé, avec l'appareil qu'elle vise éventuellement. */
+function eventJson(event, lang) {
+  return {
+    date: event.date,
+    precision: event.precision,
+    title: inLang(event, 'title', lang),
+    body: inLang(event, 'body', lang),
+    source: event.source || null,
+    airplane: event.airplane_id
+      ? { id: event.airplane_id, name: inLang({ name: event.airplane_name, name_en: event.airplane_name_en }, 'name', lang) }
+      : null,
+  };
+}
+
+/** Appareils engagés, traduits, avec leur camp et leur rôle sourcé. */
+function airplanesJson(rows, lang) {
+  return pickLangMany(
+    rows, lang,
+    ['name', 'little_description', 'country_name', 'type_name'],
+    ['name', 'country_name']
+  ).map((a, i) => {
+    const { role_en: _roleEn, role_sources: _sources, ...rest } = a;
+    return {
+      ...rest,
+      type_name_fr: rows[i].type_name,
+      side_key: rows[i].side_key || null,
+      role: inLang(rows[i], 'role', lang),
+      role_sources: splitSources(rows[i].role_sources),
+    };
+  });
+}
+
 module.exports = function createWarsRouter(getPool) {
   const router = express.Router();
 
@@ -88,36 +130,9 @@ module.exports = function createWarsRouter(getPool) {
       context: inLang(content, 'context', lang),
       narrative: inLang(content, 'narrative', lang),
       sources: splitSources(content && content.sources),
-      sides: sides.map((s) => ({
-        key: s.side_key,
-        name: inLang(s, 'name', lang),
-        members: inLang(s, 'members', lang),
-        count: rows.filter((r) => r.side_key === s.side_key).length,
-      })),
-      events: events.map((e) => ({
-        date: e.date,
-        precision: e.precision,
-        title: inLang(e, 'title', lang),
-        body: inLang(e, 'body', lang),
-        source: e.source || null,
-        airplane: e.airplane_id
-          ? { id: e.airplane_id, name: inLang({ name: e.airplane_name, name_en: e.airplane_name_en }, 'name', lang) }
-          : null,
-      })),
-      airplanes: pickLangMany(
-        rows, lang,
-        ['name', 'little_description', 'country_name', 'type_name'],
-        ['name', 'country_name']
-      ).map((a, i) => {
-        const { role_en: _roleEn, role_sources: _sources, ...rest } = a;
-        return {
-          ...rest,
-          type_name_fr: rows[i].type_name,
-          side_key: rows[i].side_key || null,
-          role: inLang(rows[i], 'role', lang),
-          role_sources: splitSources(rows[i].role_sources),
-        };
-      }),
+      sides: sides.map((s) => sideJson(s, rows, lang)),
+      events: events.map((e) => eventJson(e, lang)),
+      airplanes: airplanesJson(rows, lang),
     });
   }));
 

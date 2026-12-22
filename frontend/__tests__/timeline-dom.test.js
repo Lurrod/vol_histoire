@@ -15,7 +15,7 @@ window.VH = {
   shared: {
     buildDetailsPath: (id, name) => `/details/${String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${id}`,
     picture: {
-      pictureHtml: (src, o) => `<picture data-src="${src}" data-sizes="${o.sizes || ''}"><img alt="${o.alt}"></picture>`,
+      pictureHtml: (src, o) => window.VH.html`<picture data-src="${src}" data-sizes="${o.sizes || ''}"><img alt="${o.alt}"></picture>`,
     },
   },
 };
@@ -30,6 +30,12 @@ const conflicts = require('../js/timeline/conflicts');
 const sheet = require('../js/timeline/sheet');
 
 const motion = window.VH.motion;
+
+/* Comme timeline.js : les conflits d'abord, puis leur placement. */
+function showWars(wars) {
+  conflicts.setWars(wars);
+  conflicts.place();
+}
 
 /* ---------------------------------------------------------------------- */
 /* Jeu de données                                                          */
@@ -298,7 +304,7 @@ describe('render : colonnes d\'année', () => {
   });
 
   test('événement sans date : année vide dans le bouton', () => {
-    expect(render.renderEvent({ title_fr: 'Sans date' })).toContain('data-year=""');
+    expect(String(render.renderEvent({ title_fr: 'Sans date' }))).toContain('data-year=""');
   });
 });
 
@@ -374,7 +380,7 @@ describe('conflicts.place / render', () => {
 
   test('une bande par conflit, positionnée sur ses colonnes et dans son couloir', () => {
     const track = mountTrack();
-    conflicts.render([
+    showWars([
       { slug: 'coree', name: 'Guerre de Corée', start_year: 1950, end_year: 1953 },
       { slug: 'suez', name: 'Suez', start_year: 1952, end_year: 1952 },
       { slug: 'ongoing', name: 'En cours', start_year: 1958, end_year: null },
@@ -403,7 +409,7 @@ describe('conflicts.place / render', () => {
     $$('.tl-year').forEach((li, i) => {
       li.getBoundingClientRect.mockReturnValue({ left: 40 + i * 50, right: 90 + i * 50 });
     });
-    conflicts.render([{ slug: 's', name: 'Suez', start_year: 1952, end_year: 1952 }]);
+    showWars([{ slug: 's', name: 'Suez', start_year: 1952, end_year: 1952 }]);
     expect($('#tl-wars .tl-war').classList.contains('is-tight')).toBe(true);
     expect(track.style.getPropertyValue('--lanes')).toBe('1');
   });
@@ -411,23 +417,23 @@ describe('conflicts.place / render', () => {
   test('nom anglais en anglais', () => {
     mountTrack();
     I18N.currentLang = 'en';
-    conflicts.render([{ slug: 'k', name: 'Corée', name_en: 'Korea', start_year: 1950, end_year: 1951 }]);
+    showWars([{ slug: 'k', name: 'Corée', name_en: 'Korea', start_year: 1950, end_year: 1951 }]);
     expect(text('.tl-war-name')).toBe('Korea');
   });
 
   test('conflits hors frise écartés ; entrée non tableau → liste vide', () => {
     mountTrack();
-    conflicts.render([{ slug: 'x', name: 'X', start_year: 1990, end_year: 1991 }, { slug: 'y', name: 'Y' }]);
+    showWars([{ slug: 'x', name: 'X', start_year: 1990, end_year: 1991 }, { slug: 'y', name: 'Y' }]);
     expect($$('#tl-wars .tl-war')).toHaveLength(0);
-    conflicts.render([{ slug: 'k', name: 'K', start_year: 1950, end_year: 1951 }]);
+    showWars([{ slug: 'k', name: 'K', start_year: 1950, end_year: 1951 }]);
     expect($$('#tl-wars .tl-war')).toHaveLength(1);
-    conflicts.render(null);
+    showWars(null);
     expect($$('#tl-wars .tl-war')).toHaveLength(0);
   });
 
   test('place() rejoue le dernier jeu de conflits (piste redimensionnée)', () => {
     mountTrack();
-    conflicts.render([{ slug: 'k', name: 'K', start_year: 1950, end_year: 1951 }]);
+    showWars([{ slug: 'k', name: 'K', start_year: 1950, end_year: 1951 }]);
     $$('.tl-year').forEach((li, i) => {
       li.getBoundingClientRect.mockReturnValue({ left: 40 + i * 200, right: 240 + i * 200 });
     });
@@ -437,7 +443,7 @@ describe('conflicts.place / render', () => {
 
   test('liste masquée (frise verticale) : vidée, rien posé', () => {
     mountTrack();
-    conflicts.render([{ slug: 'k', name: 'K', start_year: 1950, end_year: 1951 }]);
+    showWars([{ slug: 'k', name: 'K', start_year: 1950, end_year: 1951 }]);
     expect($$('#tl-wars .tl-war')).toHaveLength(1);
     const real = window.getComputedStyle.bind(window);
     jest.spyOn(window, 'getComputedStyle').mockImplementation(el => (el.id === 'tl-wars' ? { display: 'none' } : real(el)));
@@ -447,7 +453,7 @@ describe('conflicts.place / render', () => {
 
   test('sans piste ou sans liste : sans effet', () => {
     document.body.innerHTML = '';
-    expect(() => conflicts.render([{ slug: 'k', start_year: 1950 }])).not.toThrow();
+    expect(() => showWars([{ slug: 'k', start_year: 1950 }])).not.toThrow();
     document.body.innerHTML = '<div id="tl-chapters"></div>';
     expect(() => conflicts.place()).not.toThrow();
   });

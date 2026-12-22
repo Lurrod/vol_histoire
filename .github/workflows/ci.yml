@@ -5,6 +5,8 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  # Relance par dependabot-vendor.yml après son commit sur une PR Dependabot.
+  workflow_dispatch:
 
 # Un run par branche ou PR : sur une PR, une nouvelle poussée annule le run
 # devenu inutile ; sur main, rien n'est annulé en cours (le job deploy a en
@@ -90,7 +92,7 @@ jobs:
 
       - name: Generated files match the sources
         run: |
-          GENERATED=(frontend/js/dist frontend/js/vendor frontend/css frontend/js/app-version.js frontend/js/shared/airplane-fields.js frontend/js/shared/meta-description.js)
+          GENERATED=(frontend/js/dist frontend/js/vendor frontend/css frontend/js/app-version.js frontend/js/shared/airplane-fields.js frontend/js/shared/meta-description.js frontend/js/shared/photo-revisions.js backend/utils/photo-revisions.json scripts/photo-baseline.json)
           CHANGES=$(git status --porcelain -- "${GENERATED[@]}")
           if [ -n "$CHANGES" ]; then
             echo "::error::Fichiers générés périmés : lancer « npm run build » et committer le résultat."
@@ -272,7 +274,7 @@ jobs:
         run: cd e2e && npm ci
 
       - name: Install Playwright browsers
-        run: cd e2e && npx playwright install --with-deps chromium
+        run: cd e2e && npx playwright install --with-deps chromium webkit
 
       - name: Start backend server
         run: |

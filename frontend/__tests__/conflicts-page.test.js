@@ -49,7 +49,7 @@ function load({ response, loaded = true } = {}) {
     fetchWithTimeout: jest.fn(response || (() => Promise.resolve({ ok: true, json: () => Promise.resolve([]) }))),
   };
   window.nav = { updateAuthUI: jest.fn() };
-  window.VH = { shared: { renderAircraftCard: jest.fn(a => `<article class="aircraft-card" data-id="${a.id}"></article>`) } };
+  window.VH = { shared: { renderAircraftCard: jest.fn(a => window.VH.html`<article class="aircraft-card" data-id="${a.id}"></article>`) } };
   conflicts = require('../js/conflicts');
 }
 

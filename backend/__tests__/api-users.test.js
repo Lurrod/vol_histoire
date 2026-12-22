@@ -375,7 +375,7 @@ describe('PUT /api/users/:id', () => {
     expect(mockPool.query.mock.calls.some(c => /SET token_version = token_version \+ 1/.test(c[0]))).toBe(true);
     // Les codes envoyés à l'ancienne adresse sont clos (sinon reprise du compte)
     const close = mockPool.query.mock.calls.find(c => /UPDATE email_tokens SET used_at = NOW\(\) WHERE user_id = \$1 AND used_at IS NULL/.test(c[0]));
-    expect(close[1]).toEqual(['3']);
+    expect(close[1]).toEqual([3]);
   });
 
   test('admin qui renomme seulement : aucun code email n\'est clos', async () => {
@@ -407,6 +407,7 @@ describe('DELETE /api/users/:id', () => {
       .mockResolvedValueOnce(owner())               // findWithPassword
       .mockResolvedValueOnce({ rows: [{ id: 3 }], rowCount: 1 }) // reserveLoginAttempt (essai compté avant bcrypt)
       .mockResolvedValueOnce({ rows: [] }) // resetFailedLogins (réussite)
+      .mockResolvedValueOnce({ rows: [{ id: 1, email_verified: true }] }) // isLastAdmin : la cible n'est pas administratrice
       .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })          // revokeAllForUser
       .mockResolvedValueOnce({ rows: [{ id: 3 }] }); // DELETE FROM users
@@ -460,6 +461,7 @@ describe('DELETE /api/users/:id', () => {
 
   test('200 — admin peut supprimer le compte d’un autre sans son mot de passe', async () => {
     mockPool.query
+      .mockResolvedValueOnce({ rows: [{ id: 1, email_verified: true }] }) // isLastAdmin : la cible n'est pas administratrice
       .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })        // revokeAllForUser
       .mockResolvedValueOnce({ rows: [{ id: 5 }] }); // DELETE FROM users
@@ -475,12 +477,60 @@ describe('DELETE /api/users/:id', () => {
 
   test('404 — utilisateur inexistant', async () => {
     mockPool.query
+      .mockResolvedValueOnce({ rows: [{ id: 1, email_verified: true }] }) // isLastAdmin : la cible n'est pas administratrice
       .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })  // revokeAllForUser
       .mockResolvedValueOnce({ rows: [] }); // DELETE FROM users → aucune ligne
 
     const res = await del(77, tokenAdmin);
     expect(res.status).toBe(404);
+  });
+
+  describe('dernier administrateur (SEC-002)', () => {
+    const onlyAdmin = { rows: [{ id: 1, email_verified: true }] };
+    const writes = () => mockPool.query.mock.calls.filter((c) => /^\s*(UPDATE|DELETE)/.test(c[0]) && !/failed_login_count/.test(c[0]));
+
+    test('409 — il ne peut pas supprimer son compte ; rien n’est écrit', async () => {
+      mockPool.query
+        .mockResolvedValueOnce(owner({ id: 1 }))
+        .mockResolvedValueOnce({ rows: [{ id: 1 }], rowCount: 1 }) // reserveLoginAttempt
+        .mockResolvedValueOnce({ rows: [] })                       // resetFailedLogins
+        .mockResolvedValueOnce(onlyAdmin);
+      const res = await del(1, tokenAdmin, { currentPassword: 'OwnerPass1' });
+      expect(res.status).toBe(409);
+      expect(res.body.code).toBe('LAST_ADMIN');
+      expect(writes()).toEqual([]);
+    });
+
+    test('un autre administrateur dont l’adresse n’est pas vérifiée ne compte pas', async () => {
+      mockPool.query.mockResolvedValueOnce({ rows: [{ id: 1, email_verified: true }, { id: 9, email_verified: false }] });
+      const res = await request(app).put('/api/admin/users/1').set('Authorization', `Bearer ${tokenAdmin}`)
+        .send({ name: 'Admin', role_id: 3 });
+      expect(res.status).toBe(409);
+      expect(res.body.code).toBe('LAST_ADMIN');
+      expect(writes()).toEqual([]);
+    });
+
+    test('200 — avec un second administrateur, la rétrogradation passe', async () => {
+      mockPool.query
+        .mockResolvedValueOnce({ rows: [{ id: 1, email_verified: true }, { id: 9, email_verified: true }] })
+        .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Admin', email: 'admin@test.com', role_id: 3 }] })
+        .mockResolvedValue({ rows: [{ token_version: 1 }] });
+      const res = await request(app).put('/api/admin/users/1').set('Authorization', `Bearer ${tokenAdmin}`)
+        .send({ name: 'Admin', role_id: 3 });
+      expect(res.status).toBe(200);
+      expect(res.body.role_id).toBe(3);
+    });
+
+    test('200 — il peut changer de nom en restant administrateur (aucun contrôle nécessaire)', async () => {
+      mockPool.query
+        .mockResolvedValueOnce({ rows: [{ id: 1, name: 'Nouveau', email: 'admin@test.com', role_id: 1 }] })
+        .mockResolvedValue({ rows: [{ token_version: 1 }] });
+      const res = await request(app).put('/api/admin/users/1').set('Authorization', `Bearer ${tokenAdmin}`)
+        .send({ name: 'Nouveau', role_id: 1 });
+      expect(res.status).toBe(200);
+      expect(mockPool.query.mock.calls.some((c) => /role_id = 1 ORDER BY id FOR UPDATE/.test(c[0]))).toBe(false);
+    });
   });
 });
 
@@ -491,6 +541,7 @@ describe('DELETE /api/users/:id', () => {
 describe('PUT /api/admin/users/:id', () => {
   test('200 — admin peut changer le rôle d\'un utilisateur (sessions et access tokens invalidés)', async () => {
     mockPool.query
+      .mockResolvedValueOnce({ rows: [{ id: 1, email_verified: true }] }) // isLastAdmin : la cible n'est pas administratrice
       .mockResolvedValueOnce({ rows: [{ id: 3, name: 'Jean', email: 'jean@test.com', role_id: 2 }] })
       .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })                       // révocation des refresh tokens
@@ -511,6 +562,7 @@ describe('PUT /api/admin/users/:id', () => {
 
   test('200 — changement d\'email par l\'admin : codes envoyés à l\'ancienne adresse clos', async () => {
     mockPool.query
+      .mockResolvedValueOnce({ rows: [{ id: 1, email_verified: true }] }) // isLastAdmin : la cible n'est pas administratrice
       .mockResolvedValueOnce({ rows: [{ id: 3, name: 'Jean', email: 'nouveau@test.com', role_id: 3 }] })
       .mockResolvedValueOnce({ rows: [] }) // revokeAllForUser : verrou users (FOR UPDATE)
       .mockResolvedValueOnce({ rows: [] })                      // révocation des refresh tokens
@@ -536,7 +588,9 @@ describe('PUT /api/admin/users/:id', () => {
   });
 
   test('404 — utilisateur inexistant', async () => {
-    mockPool.query.mockResolvedValueOnce({ rows: [] });
+    mockPool.query
+      .mockResolvedValueOnce({ rows: [{ id: 1, email_verified: true }] }) // isLastAdmin : la cible n'est pas administratrice
+      .mockResolvedValueOnce({ rows: [] }); // UPDATE : aucune ligne
 
     const res = await request(app)
       .put('/api/admin/users/999')

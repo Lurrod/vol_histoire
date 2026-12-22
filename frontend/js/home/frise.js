@@ -18,7 +18,8 @@
   function data() { return root.VH.home.data; }
   function lastYear() { return new Date().getFullYear() + 1; }
 
-  /** Couloirs : [{ war, lane }] ; un an d'écart minimum dans un couloir. */
+  /** Couloirs : [{ war, lane }] ; un an d'écart minimum dans un couloir, et
+   *  trois ans entre deux débuts : une barre courte garde 24 px de large. */
   function lanes(wars, to) {
     const sorted = wars
       .filter((w) => Number.isFinite(w.start_year))
@@ -27,7 +28,7 @@
     return sorted.map((war) => {
       let lane = ends.findIndex((end) => end <= war.start_year);
       if (lane === -1) { lane = ends.length; ends.push(0); }
-      ends[lane] = (war.end_year || to) + 2;
+      ends[lane] = Math.max((war.end_year || to) + 2, war.start_year + 3);
       return { war, lane };
     });
   }

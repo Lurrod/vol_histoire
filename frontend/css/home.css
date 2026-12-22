@@ -440,7 +440,7 @@
 .lp-frise__scroll { overflow-x: auto; scrollbar-width: thin; }
 
 .lp-frise__chart {
-  --lane-h: 20px;
+  --lane-h: 24px; /* cible d'au moins 24 × 24 px (WCAG 2.5.8), comme min-width ci-dessous */
   --lane-gap: 8px;
   position: relative;
   min-width: 56rem;
@@ -470,10 +470,10 @@
 
 .lp-frise__bar {
   position: absolute;
-  left: var(--x);
+  left: min(var(--x), 100% - 24px);
   top: calc(var(--lane) * (var(--lane-h) + var(--lane-gap)));
   width: var(--w);
-  min-width: 6px;
+  min-width: 24px;
   height: var(--lane-h);
   display: flex;
   align-items: center;

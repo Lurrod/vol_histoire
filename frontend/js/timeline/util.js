@@ -132,12 +132,6 @@
     return pic;
   }
 
-  function escapeAttr(s) {
-    return String(s || '').replace(/['"<>&]/g, c => ({
-      "'": '&#39;', '"': '&quot;', '<': '&lt;', '>': '&gt;', '&': '&amp;'
-    }[c]));
-  }
-
   const api = {
     SCROLL_OFFSET,
     START_YEAR,
@@ -156,7 +150,6 @@
     currentYear,
     el,
     thumb,
-    escapeAttr,
   };
   window.VH.timeline.util = api;
 

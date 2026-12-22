@@ -15,8 +15,8 @@ window.VH = {
   shared: {
     buildDetailsPath: (id, name) => `/details/${String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${id}`,
     picture: {
-      pictureHtml: (src, o) => `<picture data-src="${src}"><img alt="${o.alt}"></picture>`,
-      thumbHtml: (src) => `<picture class="thumb" data-src="${src}"></picture>`,
+      pictureHtml: (src, o) => window.VH.html`<picture data-src="${src}"><img alt="${o.alt}"></picture>`,
+      thumbHtml: (src) => window.VH.html`<picture class="thumb" data-src="${src}"></picture>`,
     },
   },
 };
@@ -691,7 +691,7 @@ describe('minimap', () => {
       ['1940', '1945'], ['1950', '1950'], ['1960', '1960'],
     ]);
     expect(buttons[0].type).toBe('button');
-    expect(buttons[0].getAttribute('aria-label')).toBe('Aller aux années 1940');
+    expect(buttons[0].getAttribute('aria-label')).toBe('1945, aller aux années 1940');
     expect($('.tl-map-bars').getAttribute('aria-hidden')).toBe('true');
     expect($('.tl-map-window').getAttribute('aria-hidden')).toBe('true');
     document.getElementById('tl-map').remove();

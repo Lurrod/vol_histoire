@@ -49,10 +49,11 @@
 
 .page-timeline .tl-track {
   /* Hauteurs des bandes de la colonne d'une année. --lanes est posé par
-     conflicts.js (nombre de couloirs de conflits). */
+     conflicts.js (nombre de couloirs de conflits) ; 12 = la frise sans
+     filtre, pour que la piste ne bouge pas quand les bandes arrivent. */
   --tick-h: 4.5rem;
   --lane-h: clamp(0.75rem, 1.65svh, 1.05rem);
-  --wars-h: calc(var(--lanes, 6) * var(--lane-h) + var(--sp-3));
+  --wars-h: calc(var(--lanes, 12) * var(--lane-h) + var(--sp-3));
   --planes-h: clamp(8.5rem, 21svh, 12rem);
   --panel-w: clamp(20rem, 25vw, 27rem);
   --event-w: 17rem;
@@ -201,6 +202,24 @@
   margin: 0;
   padding-block: var(--sp-2) var(--sp-4);
   list-style: none;
+}
+
+/* Sans script, les autres appareils de l'année suivent les appareils marquants,
+   en colonnes de noms. Jamais hors de cette condition : un <noscript> rendu
+   visible affiche son contenu en texte brut. */
+@media (scripting: none) {
+  .page-timeline .tl-year > noscript { display: contents; }
+  .page-timeline .tl-year-events,
+  .page-timeline .tl-tick { grid-column: 1 / span 2; }
+  .page-timeline .tl-year-events { grid-row: 1; }
+  .page-timeline .tl-tick { grid-row: 2; }
+  .page-timeline .tl-year-planes--more {
+    grid-row: 3;
+    grid-column: 2;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(4, auto);
+  }
 }
 
 /* ── Événement ─────────────────────────────────────────────── */
@@ -430,15 +449,6 @@
 .page-timeline .tl-plane:focus-visible .tl-plane-img { border-color: var(--gold-a50); }
 .page-timeline .tl-plane:hover .tl-plane-img img { scale: 1.04; }
 .page-timeline .tl-plane:hover .tl-plane-name { color: var(--gold); }
-
-/* Rendu serveur (sans JavaScript) : tous les appareils de l'année, en
-   liste de noms, à la place des appareils marquants en photo. */
-.page-timeline .tl-chapter--ssr .tl-year-planes {
-  flex-direction: column;
-  gap: var(--sp-1);
-  overflow: hidden;
-}
-.page-timeline .tl-chapter--ssr .tl-plane { width: 9rem; }
 
 /* ============================================================
    BANDES DE CONFLITS — en bas de la piste, derrière les panneaux

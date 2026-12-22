@@ -112,7 +112,11 @@ test.describe('Admin — Gestion des utilisateurs', () => {
     const TARGET = 'zoe.bernard@test.local';
     await page.locator('#user-filter').fill(TARGET);
     const targetCard = page.locator('.user-card', { hasText: TARGET });
-    await expect(targetCard).toBeVisible({ timeout: 8000 });
+    // Recherche appliquée (une seule ligne) : la première liste contient déjà
+    // le compte, et serait redessinée pendant le changement.
+    await expect(page.locator('.user-card')).toHaveCount(1, { timeout: 8000 });
+    await expect(targetCard).toBeVisible();
+    const cardBefore = await targetCard.elementHandle();
 
     // <select> natif, amélioré par VH.customSelect (le natif reste la source de vérité).
     const roleSelect = targetCard.locator('select.user-role-select');
@@ -121,7 +125,9 @@ test.describe('Admin — Gestion des utilisateurs', () => {
     await roleSelect.selectOption(newRole, { force: true });
     await expect(page.locator('.toast').first()).toBeVisible({ timeout: 5000 });
 
-    // Restaurer le rôle d'origine (la liste est rechargée après le changement).
+    // Restaurer le rôle d'origine, une fois la liste redessinée : l'ancienne
+    // ligne affiche déjà le nouveau rôle, et un choix fait dessus se perd.
+    await expect.poll(() => cardBefore.evaluate((el) => el.isConnected), { timeout: 8000 }).toBe(false);
     const again = page.locator('.user-card', { hasText: TARGET }).locator('select.user-role-select');
     await expect(again).toHaveValue(newRole, { timeout: 8000 });
     await again.selectOption(currentRole, { force: true });

@@ -114,11 +114,11 @@
   }
 
   function thumbInner(id) {
-    if (live[id]) return '<img src="' + escapeHtml(live[id]) + '" alt="" width="48" height="36">';
+    if (live[id]) return VH.html`<img src="${live[id]}" alt="" width="48" height="36">`;
     const pic = window.VH.shared.picture;
-    const html = pic && (pic.thumbHtml || pic.pictureHtml);
-    if (thumbs[id] && html) return html(thumbs[id], { alt: '', width: '48', height: '36' });
-    return '<i class="fas fa-plane" aria-hidden="true"></i>';
+    const photo = pic && (pic.thumbHtml || pic.pictureHtml);
+    if (thumbs[id] && photo) return photo(thumbs[id], { alt: '', width: '48', height: '36' });
+    return VH.html`<i class="fas fa-plane" aria-hidden="true"></i>`;
   }
 
   /* Une vignette par appareil, dans l'ordre de la sélection. Les vignettes
@@ -143,7 +143,7 @@
       const key = live[id] || thumbs[id] || '';
       if (el.getAttribute('data-src') !== key || !el.firstChild) {
         el.setAttribute('data-src', key);
-        el.innerHTML = thumbInner(id);
+        el.innerHTML = VH.html`${thumbInner(id)}`;
       }
       if (box.children[i] !== el) box.insertBefore(el, box.children[i] || null);
     });
@@ -238,11 +238,10 @@
 
   /* Maillon de chaîne + coche : deux groupes que compare.css fait permuter à la
    * copie du lien (le maillon se replie, la coche se trace). */
-  const LINK_SVG =
-    '<svg class="cmp-share-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
-    '<g class="cmp-link"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/>' +
-    '<path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g>' +
-    '<path class="cmp-check" d="M5.5 12.5l4.2 4.2 8.8-9"/></svg>';
+  const linkSvg = () => VH.html`<svg class="cmp-share-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${[
+    VH.html`<g class="cmp-link"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g>`,
+    VH.html`<path class="cmp-check" d="M5.5 12.5l4.2 4.2 8.8-9"/>`,
+  ]}</svg>`;
 
   function ensureUi() {
     if (document.getElementById('compare-bar')) return;
@@ -253,14 +252,13 @@
     bar.className = 'compare-bar hidden';
     // Vignettes décoratives (le compteur dit déjà combien) : cibles du
     // morphing carte → barre.
-    bar.innerHTML =
-      '<span class="cmp-thumbs" aria-hidden="true"></span>' +
-      '<span id="compare-count"></span>' +
-      '<button type="button" id="compare-share" class="btn btn-secondary btn-sm">' + LINK_SVG +
-        '<span class="cmp-share-label">' + escapeHtml(t('hangar.compare_share', 'Copier le lien')) + '</span></button>' +
-      '<button type="button" id="compare-clear" class="btn btn-secondary btn-sm"><span class="cmp-clear-label">' +
-        escapeHtml(t('hangar.compare_clear', 'Effacer')) + '</span></button>' +
-      '<button type="button" id="compare-view" class="btn btn-primary btn-sm">' + escapeHtml(t('hangar.compare_view', 'Comparer')) + '</button>';
+    bar.innerHTML = VH.html`${[
+      VH.html`<span class="cmp-thumbs" aria-hidden="true"></span>`,
+      VH.html`<span id="compare-count"></span>`,
+      VH.html`<button type="button" id="compare-share" class="btn btn-secondary btn-sm">${linkSvg()}<span class="cmp-share-label">${t('hangar.compare_share', 'Copier le lien')}</span></button>`,
+      VH.html`<button type="button" id="compare-clear" class="btn btn-secondary btn-sm"><span class="cmp-clear-label">${t('hangar.compare_clear', 'Effacer')}</span></button>`,
+      VH.html`<button type="button" id="compare-view" class="btn btn-primary btn-sm">${t('hangar.compare_view', 'Comparer')}</button>`,
+    ]}`;
     document.body.appendChild(bar);
 
     const dlg = document.createElement('dialog');
@@ -507,9 +505,11 @@
 
   // ── Modale : chargement des données et rendu ───────────────────────
 
+  const dash = () => VH.html`<span class="cmp-dash">—</span>`;
+
   function fmt(v, suffix) {
-    if (v == null || v === '') return '<span class="cmp-dash">—</span>';
-    return escapeHtml(String(v)) + (suffix ? '<span class="cmp-unit"> ' + suffix + '</span>' : '');
+    if (v == null || v === '') return dash();
+    return VH.html`${String(v)}${suffix && VH.html`<span class="cmp-unit"> ${suffix}</span>`}`;
   }
 
   function yearFrom(dateStr) {
@@ -546,7 +546,7 @@
   function barHtml(value, max, color) {
     if (value == null || isNaN(value) || max == null || max === 0) return '';
     const pct = Math.min(Math.round((value / max) * 100), 100);
-    return '<div class="cmp-bar-track"><div class="cmp-bar-fill" data-pct="' + pct + '" data-bg="' + escapeHtml(color || 'var(--gold)') + '"></div></div>';
+    return VH.html`<div class="cmp-bar-track"><div class="cmp-bar-fill" data-pct="${pct}" data-bg="${color || 'var(--gold)'}"></div></div>`;
   }
 
   function applyCssVars(root) {
@@ -619,100 +619,97 @@
     if (bar) renderThumbs(bar);
   }
 
+  const chip = (icon, text) => (text ? VH.html`<span class="cmp-chip"><i class="fas fa-${icon}"></i> ${text}</span>` : '');
+
+  /** En-tête d'une colonne : retrait, photo, noms, étiquettes. */
+  function headHtml(a) {
+    const removeLabel = t('hangar.compare_remove_named', 'Retirer {name} du comparateur', { name: a.name || '' });
+    const photo = a.image_url
+      ? VH.shared.picture.pictureHtml(a.image_url, { alt: a.name || '', loading: 'lazy', width: '300', height: '200' })
+      : VH.html`<div class="cmp-img-placeholder"><i class="fas fa-plane"></i></div>`;
+    const generation = a.generation ? VH.html`<span class="cmp-chip cmp-chip-accent">Gen ${a.generation}</span>` : '';
+    return VH.html`<div class="cmp-col-head" data-cmp-id="${a.id}">${[
+      VH.html`<button type="button" class="cmp-remove" data-remove="${a.id}" aria-label="${removeLabel}"><i class="fas fa-times"></i></button>`,
+      VH.html`<div class="cmp-img-wrap">${photo}</div>`,
+      VH.html`<div class="cmp-col-title"><h3>${a.name || '—'}</h3>${a.complete_name ? VH.html`<p>${a.complete_name}</p>` : ''}</div>`,
+      VH.html`<div class="cmp-col-meta">${chip('globe', a.country_name)}${generation}${chip('tags', a.type_name)}</div>`,
+    ]}</div>`;
+  }
+
+  /* Lecteurs d'écran (A11Y-003) : les colonnes sont des div sans sémantique
+   * de tableau ; chaque valeur est donc précédée du nom de son appareil, et
+   * la meilleure valeur, signalée à l'œil par la couleur et l'étoile, est
+   * aussi annoncée en texte. Invisible à l'écran (.sr-only). */
+  function cellHtml(a, extraClass, content) {
+    return VH.html`<div class="cmp-cell${extraClass}" data-cmp-id="${a.id}"><span class="sr-only">${a.name} : </span>${content}</div>`;
+  }
+
+  function rowHtml(label, cells, extraClass = '') {
+    return VH.html`<div class="cmp-row${extraClass}" data-cmp-cols="${cells.length}"><div class="cmp-row-label">${label}</div>${cells}</div>`;
+  }
+
+  function perfRow(items, label, key, unit, higherIsBetter) {
+    const max = extreme(items, key, true) || 1;
+    return rowHtml(label, items.map((a) => {
+      const v = numeric(a[key]);
+      if (isNaN(v)) return cellHtml(a, ' cmp-cell-perf', dash());
+      const best = bestClass(items, a, key, higherIsBetter);
+      return cellHtml(a, ` cmp-cell-perf${best}`, [
+        fmt(a[key], unit),
+        best && VH.html`<span class="sr-only"> (${t('hangar.compare_best', 'meilleure valeur')})</span>`,
+        barHtml(v, max, best ? 'var(--gold)' : 'rgba(255,255,255,0.12)'),
+      ]);
+    }));
+  }
+
+  function textRow(items, label, read) {
+    return rowHtml(label, items.map((a) => cellHtml(a, '', fmt(read(a)))));
+  }
+
+  function tagRow(items, label, key) {
+    return rowHtml(label, items.map((a) => {
+      const list = a[key] || [];
+      if (list.length === 0) return cellHtml(a, '', dash());
+      return cellHtml(a, ' cmp-cell-tags', list.map((x) => VH.html`<span class="cmp-tag">${x.name}</span>`));
+    }), ' cmp-row-tags');
+  }
+
+  function groupHtml(title, icon, rows) {
+    return VH.html`<div class="cmp-group"><div class="cmp-group-header"><i class="fas ${icon}"></i><span>${title}</span></div>${rows}</div>`;
+  }
+
+  function groupsHtml(items) {
+    return [
+      groupHtml(t('hangar.compare_classification', 'Classification'), 'fa-tags', [
+        textRow(items, t('hangar.compare_manufacturer', 'Constructeur'), (a) => a.manufacturer_name),
+        textRow(items, t('hangar.compare_type', 'Type'), (a) => a.type_name),
+        textRow(items, t('hangar.compare_status', 'Statut'), (a) => a.status),
+      ]),
+      groupHtml(t('hangar.compare_timeline', 'Chronologie'), 'fa-calendar', [
+        textRow(items, t('hangar.compare_concept', 'Conception'), (a) => yearFrom(a.date_concept)),
+        textRow(items, t('hangar.compare_first_flight', 'Premier vol'), (a) => yearFrom(a.date_first_fly)),
+        textRow(items, t('hangar.compare_service', 'Mise en service'), (a) => yearFrom(a.date_operationel || a.date_operational)),
+      ]),
+      groupHtml(t('hangar.compare_performance', 'Performances'), 'fa-gauge-high', [
+        perfRow(items, t('hangar.compare_speed', 'Vitesse max'), 'max_speed', 'km/h', true),
+        perfRow(items, t('hangar.compare_range', 'Portée max'), 'max_range', 'km', true),
+        perfRow(items, t('hangar.compare_weight', 'Poids à vide'), 'empty_weight', 'kg', false),
+      ]),
+      groupHtml(t('hangar.compare_armament', 'Armement'), 'fa-burst',
+        tagRow(items, t('hangar.compare_weapons', 'Systèmes'), 'armament')),
+      groupHtml(t('hangar.compare_tech', 'Technologies'), 'fa-microchip',
+        tagRow(items, t('hangar.compare_systems', 'Systèmes'), 'tech')),
+    ];
+  }
+
   function renderModal(body, items) {
     const n = items.length;
-    const maxSpeed = extreme(items, 'max_speed', true) || 1;
-    const maxRange = extreme(items, 'max_range', true) || 1;
-    const maxWeight = extreme(items, 'empty_weight', true) || 1;
-
-    const headers = items.map((a) =>
-      '<div class="cmp-col-head" data-cmp-id="' + a.id + '">' +
-        '<button type="button" class="cmp-remove" data-remove="' + a.id + '" aria-label="' + escapeHtml(t('hangar.compare_remove_named', 'Retirer {name} du comparateur', { name: a.name || '' })) + '"><i class="fas fa-times"></i></button>' +
-        '<div class="cmp-img-wrap">' +
-          (a.image_url
-            ? VH.shared.picture.pictureHtml(a.image_url, { alt: a.name || '', loading: 'lazy', width: '300', height: '200' })
-            : '<div class="cmp-img-placeholder"><i class="fas fa-plane"></i></div>') +
-        '</div>' +
-        '<div class="cmp-col-title">' +
-          '<h3>' + escapeHtml(a.name || '—') + '</h3>' +
-          (a.complete_name ? '<p>' + escapeHtml(a.complete_name) + '</p>' : '') +
-        '</div>' +
-        '<div class="cmp-col-meta">' +
-          (a.country_name ? '<span class="cmp-chip"><i class="fas fa-globe"></i> ' + escapeHtml(a.country_name) + '</span>' : '') +
-          (a.generation ? '<span class="cmp-chip cmp-chip-accent">Gen ' + escapeHtml(String(a.generation)) + '</span>' : '') +
-          (a.type_name ? '<span class="cmp-chip"><i class="fas fa-tags"></i> ' + escapeHtml(a.type_name) + '</span>' : '') +
-        '</div>' +
-      '</div>'
-    ).join('');
-
-    /* Lecteurs d'écran (A11Y-003) : les colonnes sont des div sans sémantique
-     * de tableau ; chaque valeur est donc précédée du nom de son appareil, et
-     * la meilleure valeur, signalée à l'œil par la couleur et l'étoile, est
-     * aussi annoncée en texte. Invisible à l'écran (.sr-only). */
-    const who = (a) => '<span class="sr-only">' + escapeHtml(a.name || '') + ' : </span>';
-    const bestText = '<span class="sr-only"> (' + escapeHtml(t('hangar.compare_best', 'meilleure valeur')) + ')</span>';
-
-    function perfRow(label, key, unit, max, higherIsBetter) {
-      const cells = items.map((a) => {
-        const v = numeric(a[key]);
-        const cls = bestClass(items, a, key, higherIsBetter);
-        const valStr = isNaN(v) ? '<span class="cmp-dash">—</span>' : fmt(a[key], unit);
-        const barStr = isNaN(v) ? '' : barHtml(v, max, cls ? 'var(--gold)' : 'rgba(255,255,255,0.12)');
-        return '<div class="cmp-cell cmp-cell-perf' + cls + '" data-cmp-id="' + a.id + '">' + who(a) + valStr + (cls ? bestText : '') + barStr + '</div>';
-      }).join('');
-      return '<div class="cmp-row" data-cmp-cols="' + n + '"><div class="cmp-row-label">' + label + '</div>' + cells + '</div>';
-    }
-
-    function textRow(label, fn) {
-      const cells = items.map((a) => '<div class="cmp-cell" data-cmp-id="' + a.id + '">' + who(a) + fn(a) + '</div>').join('');
-      return '<div class="cmp-row" data-cmp-cols="' + n + '"><div class="cmp-row-label">' + label + '</div>' + cells + '</div>';
-    }
-
-    function tagRow(label, key) {
-      const cells = items.map((a) => {
-        const list = a[key] || [];
-        if (list.length === 0) return '<div class="cmp-cell" data-cmp-id="' + a.id + '">' + who(a) + '<span class="cmp-dash">—</span></div>';
-        const tags = list.map((x) => '<span class="cmp-tag">' + escapeHtml(x.name || '') + '</span>').join('');
-        return '<div class="cmp-cell cmp-cell-tags" data-cmp-id="' + a.id + '">' + who(a) + tags + '</div>';
-      }).join('');
-      return '<div class="cmp-row cmp-row-tags" data-cmp-cols="' + n + '"><div class="cmp-row-label">' + label + '</div>' + cells + '</div>';
-    }
-
-    const group = (title, icon, rowsHtml) =>
-      '<div class="cmp-group">' +
-        '<div class="cmp-group-header"><i class="fas ' + icon + '"></i><span>' + title + '</span></div>' +
-        rowsHtml +
-      '</div>';
-
-    body.innerHTML =
-      '<div class="cmp-summary">' +
-        '<span class="cmp-eyebrow"><i class="fas fa-crosshairs"></i> ' + escapeHtml(t('hangar.compare_eyebrow', 'Analyse comparée')) + '</span>' +
-        '<span class="cmp-summary-count">' + n + ' ' + escapeHtml(n > 1 ? t('hangar.compare_aircraft_plural', 'appareils') : t('hangar.compare_aircraft_single', 'appareil')) + '</span>' +
-      '</div>' +
-      '<div class="cmp-cols" data-cmp-cols="' + n + '">' + headers + '</div>' +
-      '<div class="cmp-body">' +
-        group(t('hangar.compare_classification', 'Classification'), 'fa-tags',
-          textRow(t('hangar.compare_manufacturer', 'Constructeur'), (a) => fmt(a.manufacturer_name)) +
-          textRow(t('hangar.compare_type', 'Type'), (a) => fmt(a.type_name)) +
-          textRow(t('hangar.compare_status', 'Statut'), (a) => fmt(a.status))
-        ) +
-        group(t('hangar.compare_timeline', 'Chronologie'), 'fa-calendar',
-          textRow(t('hangar.compare_concept', 'Conception'), (a) => fmt(yearFrom(a.date_concept))) +
-          textRow(t('hangar.compare_first_flight', 'Premier vol'), (a) => fmt(yearFrom(a.date_first_fly))) +
-          textRow(t('hangar.compare_service', 'Mise en service'), (a) => fmt(yearFrom(a.date_operationel || a.date_operational)))
-        ) +
-        group(t('hangar.compare_performance', 'Performances'), 'fa-gauge-high',
-          perfRow(t('hangar.compare_speed', 'Vitesse max'), 'max_speed', 'km/h', maxSpeed, true) +
-          perfRow(t('hangar.compare_range', 'Portée max'), 'max_range', 'km', maxRange, true) +
-          perfRow(t('hangar.compare_weight', 'Poids à vide'), 'empty_weight', 'kg', maxWeight, false)
-        ) +
-        group(t('hangar.compare_armament', 'Armement'), 'fa-burst',
-          tagRow(t('hangar.compare_weapons', 'Systèmes'), 'armament')
-        ) +
-        group(t('hangar.compare_tech', 'Technologies'), 'fa-microchip',
-          tagRow(t('hangar.compare_systems', 'Systèmes'), 'tech')
-        ) +
-      '</div>';
+    const unit = n > 1 ? t('hangar.compare_aircraft_plural', 'appareils') : t('hangar.compare_aircraft_single', 'appareil');
+    body.innerHTML = VH.html`${[
+      VH.html`<div class="cmp-summary"><span class="cmp-eyebrow"><i class="fas fa-crosshairs"></i> ${t('hangar.compare_eyebrow', 'Analyse comparée')}</span><span class="cmp-summary-count">${n} ${unit}</span></div>`,
+      VH.html`<div class="cmp-cols" data-cmp-cols="${n}">${items.map(headHtml)}</div>`,
+      VH.html`<div class="cmp-body">${groupsHtml(items)}</div>`,
+    ]}`;
 
     const headerTitle = document.querySelector('#compare-modal-title span');
     if (headerTitle) headerTitle.textContent = t('hangar.compare_title', 'Comparaison') + ' — ' + n;

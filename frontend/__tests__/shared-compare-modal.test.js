@@ -57,7 +57,7 @@ function load({ withI18n = true, search = '' } = {}) {
   if (withI18n) global.i18n = { t: (k, p) => (k === 'hangar.compare_selected_many' ? `${p.n} sélectionnés` : k) };
   else delete global.i18n;
   global.showToast = jest.fn();
-  window.VH = { shared: { picture: { pictureHtml: (src, o) => `<img class="pic" src="${src}" alt="${o.alt}">` } } };
+  window.VH = { shared: { picture: { pictureHtml: (src, o) => window.VH.html`<img class="pic" src="${src}" alt="${o.alt}">` } } };
   loadMotion(['.compare-bar.is-leaving', '.cmp-col-head.is-removing']);
   compare = require('../js/shared/compare');
 }

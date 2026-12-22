@@ -38,9 +38,7 @@
     const media = panel.querySelector('.auth-photo-media');
     if (media) {
       const picture = root.VH.shared && root.VH.shared.picture;
-      media.innerHTML = picture
-        ? picture.pictureHtml(a.image_url, { alt: '', decoding: 'async' })
-        : '';
+      media.innerHTML = VH.html`${picture && picture.pictureHtml(a.image_url, { alt: '', decoding: 'async' })}`;
       const img = media.querySelector('img');
       const reveal = () => media.classList.add('is-loaded');
       if (img) {

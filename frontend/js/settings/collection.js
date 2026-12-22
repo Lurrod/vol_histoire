@@ -8,7 +8,7 @@
  *   - la répartition par pays (drapeau, barre, nombre) ;
  *   - la dernière fiche consultée (VH.lastViewed), même sans favori.
  * Sans favori : invitation vers le hangar. Toutes les données passent par
- * escapeHtml ; les tailles des barres sont posées en CSSOM (CSP). */
+ * VH.html ; les tailles des barres sont posées en CSSOM (CSP). */
 (function () {
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.VH = root.VH || {};
@@ -80,20 +80,20 @@
     const src = url || `/assets/logo/placeholder-airplane-${lang()}.svg`;
     const attrs = { alt: '', loading: 'lazy', width: String(width), height: String(height) };
     const picture = root.VH.shared && root.VH.shared.picture;
-    return picture ? picture.thumbHtml(src, attrs) : `<img src="${escapeHtml(src)}" alt="" loading="lazy" width="${width}" height="${height}">`;
+    return picture ? picture.thumbHtml(src, attrs) : VH.html`<img src="${src}" alt="" loading="lazy" width="${width}" height="${height}">`;
   }
 
   function stripItemHtml(fav) {
     const id = Number(fav.id);
-    return `<li class="col-item" data-morph-id="${id}">` +
-      `<a class="col-item-link" href="${escapeHtml(detailsPath(fav))}">` +
-      `<span class="col-item-photo" data-morph="photo">${thumb(fav.image_url, 160, 120)}</span>` +
-      `<span class="col-item-name">${escapeHtml(fav.name)}</span></a></li>`;
+    return VH.html`<li class="col-item" data-morph-id="${id}"><a class="col-item-link" href="${detailsPath(fav)}">${[
+      VH.html`<span class="col-item-photo" data-morph="photo">${thumb(fav.image_url, 160, 120)}</span>`,
+      VH.html`<span class="col-item-name">${fav.name}</span>`,
+    ]}</a></li>`;
   }
 
   function renderStrip(list) {
     const el = byId('col-strip');
-    if (el) el.innerHTML = list.slice(0, STRIP_MAX).map(stripItemHtml).join('');
+    if (el) el.innerHTML = VH.html`${list.slice(0, STRIP_MAX).map(stripItemHtml)}`;
   }
 
   /** Pose les tailles après le rendu : les barres partent de zéro. */
@@ -111,14 +111,15 @@
     if (!el) return;
     const { trf, plural } = VH.settings.ui;
     const { decades, undated, max } = decadeStats(list);
-    el.innerHTML = decades.map(({ decade, count }) => {
+    el.innerHTML = VH.html`${decades.map(({ decade, count }) => {
       const sr = trf('settings.collection_decade_sr', 'Années {decade} : {count}', { decade, count });
-      return `<li class="col-decade${count ? '' : ' is-empty'}">` +
-        `<span class="col-decade-count" aria-hidden="true">${count || ''}</span>` +
-        `<span class="col-decade-bar" aria-hidden="true" data-size="${max ? ((count / max) * 100).toFixed(1) : 0}"></span>` +
-        `<span class="col-decade-label" aria-hidden="true">${decade}</span>` +
-        `<span class="sr-only">${escapeHtml(sr)}</span></li>`;
-    }).join('');
+      return VH.html`<li class="col-decade${count ? '' : ' is-empty'}">${[
+        VH.html`<span class="col-decade-count" aria-hidden="true">${count || ''}</span>`,
+        VH.html`<span class="col-decade-bar" aria-hidden="true" data-size="${max ? ((count / max) * 100).toFixed(1) : 0}"></span>`,
+        VH.html`<span class="col-decade-label" aria-hidden="true">${decade}</span>`,
+        VH.html`<span class="sr-only">${sr}</span>`,
+      ]}</li>`;
+    })}`;
     applySizes(el, '.col-decade-bar', '--col-h');
     if (note) {
       note.hidden = undated === 0;
@@ -137,18 +138,21 @@
     const max = shown.length ? shown[0].count : 1;
     const rows = shown.map((c) => {
       const flag = flagSrc(c.code);
-      return '<li class="col-country">' +
-        (flag ? `<img class="col-flag" src="${flag}" alt="" width="24" height="18" loading="lazy">` : '<span class="col-flag" aria-hidden="true"></span>') +
-        `<span class="col-country-name">${escapeHtml(c.name)}</span>` +
-        `<span class="col-country-track" aria-hidden="true"><span class="col-country-fill" data-size="${((c.count / max) * 100).toFixed(1)}%"></span></span>` +
-        `<span class="col-country-count">${c.count}</span></li>`;
+      return VH.html`<li class="col-country">${[
+        flag
+          ? VH.html`<img class="col-flag" src="${flag}" alt="" width="24" height="18" loading="lazy">`
+          : VH.html`<span class="col-flag" aria-hidden="true"></span>`,
+        VH.html`<span class="col-country-name">${c.name}</span>`,
+        VH.html`<span class="col-country-track" aria-hidden="true"><span class="col-country-fill" data-size="${((c.count / max) * 100).toFixed(1)}%"></span></span>`,
+        VH.html`<span class="col-country-count">${c.count}</span>`,
+      ]}</li>`;
     });
     const rest = all.length - shown.length;
     if (rest > 0) {
       const text = trf(plural('settings.collection_more_countries', rest), '+ {count} autres pays', { count: rest });
-      rows.push(`<li class="col-country-more">${escapeHtml(text)}</li>`);
+      rows.push(VH.html`<li class="col-country-more">${text}</li>`);
     }
-    el.innerHTML = rows.join('');
+    el.innerHTML = VH.html`${rows}`;
     applySizes(el, '.col-country-fill', '--col-w');
   }
 
@@ -160,10 +164,11 @@
     const last = root.VH.lastViewed ? root.VH.lastViewed.read() : null;
     box.hidden = !last;
     if (!last) { body.innerHTML = ''; return; }
-    body.innerHTML = `<a class="col-last-link" data-morph-id="${last.id}" href="${escapeHtml(detailsPath(last))}">` +
-      `<span class="col-last-photo" data-morph="photo">${thumb(last.image_url, 96, 72)}</span>` +
-      `<span class="col-last-name">${escapeHtml(last.name)}</span>` +
-      '<i class="fas fa-arrow-right" aria-hidden="true"></i></a>';
+    body.innerHTML = VH.html`<a class="col-last-link" data-morph-id="${last.id}" href="${detailsPath(last)}">${[
+      VH.html`<span class="col-last-photo" data-morph="photo">${thumb(last.image_url, 96, 72)}</span>`,
+      VH.html`<span class="col-last-name">${last.name}</span>`,
+      VH.html`<i class="fas fa-arrow-right" aria-hidden="true"></i>`,
+    ]}</a>`;
   }
 
   function setStatus(key, fallback) {

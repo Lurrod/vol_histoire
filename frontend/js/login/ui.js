@@ -48,34 +48,40 @@
   }
 
   // ========== Email non vérifié ==========
-  function resendButtonHtml(icon, labelKey) {
-    return `<i class="fas ${icon} ev-btn-icon" aria-hidden="true"></i>${escapeHtml(i18n.t(labelKey))}`;
+  function setResendLabel(button, icon, labelKey) {
+    button.innerHTML = VH.html`<i class="fas ${icon} ev-btn-icon" aria-hidden="true"></i>${i18n.t(labelKey)}`;
+  }
+
+  /** Bouton de nouveau utilisable après un refus ou une panne. */
+  function resetResend(button) {
+    button.disabled = false;
+    button.removeAttribute('aria-busy');
+    setResendLabel(button, 'fa-redo', 'login.resend_email');
   }
 
   async function resendVerification(button, email, ctx) {
     button.disabled = true;
     button.setAttribute('aria-busy', 'true');
-    button.innerHTML = resendButtonHtml('fa-circle-notch fa-spin', 'login.resending');
+    setResendLabel(button, 'fa-circle-notch fa-spin', 'login.resending');
     try {
-      await auth.fetchWithTimeout('/api/auth/resend-verification', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email }),
-      });
+      const { response, data } = await VH.login.flow.requestActivationCode(email);
+      if (!response.ok) {
+        resetResend(button);
+        showToast(data.message || i18n.t('login.server_error'), 'error');
+        return;
+      }
       button.removeAttribute('aria-busy');
-      button.innerHTML = resendButtonHtml('fa-check', 'login.resent');
+      setResendLabel(button, 'fa-check', 'login.resent');
       button.classList.add('ev-resend-success');
       // Réponse du serveur identique que le compte existe ou non : message
       // au conditionnel, puis l'étape « code » sur la même page.
       showToast(i18n.t('login.resent_notice'), 'success');
-      if (ctx && VH.login.flow) {
+      if (ctx) {
         document.getElementById('email-not-verified-notice')?.remove();
         VH.login.flow.startCode(ctx, 'verify', email);
       }
     } catch {
-      button.disabled = false;
-      button.removeAttribute('aria-busy');
-      button.innerHTML = resendButtonHtml('fa-redo', 'login.resend_email');
+      resetResend(button);
       showToast(i18n.t('login.server_error'), 'error');
     }
   }

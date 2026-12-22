@@ -21,21 +21,18 @@
   function nodeHtml(item, currentId) {
     const isCurrent = Number(item.id) === Number(currentId);
     const year = item.year ? String(item.year) : '';
-    const name = escapeHtml(item.name || '');
-    const inner =
-      (year ? `<span class="lineage-year">${escapeHtml(year)}</span>` : '<span class="lineage-year">—</span>') +
-      `<span class="lineage-name">${name}</span>`;
+    const inner = VH.html`<span class="lineage-year">${year || '—'}</span><span class="lineage-name">${item.name}</span>`;
 
     if (isCurrent) {
-      return `<li class="lineage-node is-current">
+      return VH.html`<li class="lineage-node is-current">
           <span class="lineage-link" aria-current="true">${inner}</span>
         </li>`;
     }
 
     const slug = VH.details.data.slugify(item.name || '');
     const href = `/details/${slug}-${item.id}`;
-    return `<li class="lineage-node">
-        <a class="lineage-link" href="${escapeHtml(href)}">${inner}</a>
+    return VH.html`<li class="lineage-node">
+        <a class="lineage-link" href="${href}">${inner}</a>
       </li>`;
   }
 
@@ -49,7 +46,7 @@
       return;
     }
 
-    list.innerHTML = chain.map(item => nodeHtml(item, currentId)).join('');
+    list.innerHTML = VH.html`${chain.map(item => nodeHtml(item, currentId))}`;
     section.classList.remove('hidden');
 
     // Centre l'appareil courant dans la bande si elle déborde (chaînes longues

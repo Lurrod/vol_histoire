@@ -4,7 +4,7 @@
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const { checkRelease, checkSecurityTxtExpiry, checkChangelog } = require('../../scripts/check-release');
+const { checkRelease, checkSecurityTxtExpiry, checkChangelog, checkReadmeFigures } = require('../../scripts/check-release');
 
 const V = '4.23.1';
 const NOW = Date.parse('2026-11-20T12:00:00Z');
@@ -72,6 +72,38 @@ test('chaque copie oubliée est signalée', () => {
   expect(all).toMatch(/openapi/);
   expect(all).toMatch(/README/);
   expect(all).toMatch(/security\.txt : « Expires »/);
+});
+
+test('README : aucun total de tests écrit à la main', () => {
+  const root = writeRepo();
+  for (const text of ['badge/tests-2120-27ae60', '**1 186 tests backend**', '72 suites Jest', '23 specs E2E', '153 scénarios', '(21 specs)']) {
+    expect(checkReadmeFigures(text, root)).toEqual([expect.stringMatching(/nombre de tests/)]);
+  }
+  expect(checkReadmeFigures('Tests Jest 30, 50-100 connexions, trois appareils', root)).toEqual([]);
+});
+
+test('README : appareils, nations, conflits, tables, pages et icônes recomptés', () => {
+  const sheet = (code) => `(SELECT id FROM countries WHERE code = '${code}')`;
+  const root = writeRepo({
+    'backend/db_backup/db.sql': 'CREATE TABLE a (id INT);\nCREATE TABLE b (id INT);\n',
+    'backend/db_backup/rafale.sql': sheet('FRA'),
+    'backend/db_backup/mirage.sql': sheet('FRA'),
+    'backend/db_backup/f22.sql': sheet('USA'),
+    'backend/db_backup/zz_conflits.sql': '',
+    'backend/db_backup/timeline_events.sql': '',
+    'tools/lots/conflits/golfe.json': '{}',
+    'tools/lots/conflits/golfe.api.json': '{}',
+    'frontend/index.html': '',
+    'frontend/cookie-consent.html': '',
+    'frontend/js/icons.js': '/* Font Awesome subset auto-généré — 162 icônes */',
+  });
+  // Trois chiffres au moins : « 4 appareils comparés » n'est pas un total.
+  const good = '003 appareils, 2 nations, 1 conflits, 2 tables, 1 pages, 162 icones';
+  expect(checkReadmeFigures(good, root)).toEqual([]);
+  expect(checkReadmeFigures(good.replace('003 appareils', '120 appareils').replace('2 tables', '9 tables'), root))
+    .toEqual(['120 appareils annoncés, 3 dans le dépôt', '9 tables annoncés, 2 dans le dépôt']);
+  expect(checkRelease(writeRepo({ 'README.md': `badge/version-${V}-C8 12 pages` }), NOW).errors)
+    .toEqual(['README.md : 12 pages HTML annoncés, 0 dans le dépôt']);
 });
 
 test('CHANGELOG (Keep a Changelog) : entrée datée, [YANKED] permis, Unreleased et liens exigés', () => {

@@ -29,29 +29,14 @@ const { yearOf, isoDay } = require('../utils/calendar-date');
 const { applyHeroFacts } = require('../utils/details-hero-ssr');
 const { applyDescription, applyRelated } = require('../utils/details-body-ssr');
 const { isValidDbId } = require('../middleware/input-guards');
+const { photoSources } = require('../utils/photo-url');
 
 const FRONTEND_DIR = path.join(__dirname, '../../frontend');
-const LOCAL_IMAGE_RE = /^\/assets\/airplanes\/([^/?#]+)\.(jpe?g|png)(\?.*)?$/i;
 
 // Même ?v= que les pages en cache (en développement : change à chaque
 // démarrage, utils/asset-cache.js).
 function readVersion() {
   return require('../utils/asset-cache').currentAssetVersion();
-}
-
-/**
- * Sources du hero pour un asset local : AVIF / WebP / repli, versionnées par
- * ?v= comme les URL que produit frontend/js/shared/picture.js — sinon le
- * navigateur verrait deux URL et téléchargerait l'image LCP deux fois.
- * @returns {{avif: string, webp: string, img: string}|null}
- */
-function buildHeroSources(rawImage, version) {
-  const m = LOCAL_IMAGE_RE.exec(rawImage || '');
-  if (!m) return null;
-  const v = version ? `?v=${encodeURIComponent(version)}` : '';
-  const base = `/assets/airplanes/${m[1]}`;
-  const img = m[3] ? rawImage : `${rawImage}${v}`;
-  return { avif: `${base}.avif${v}`, webp: `${base}.webp${v}`, img };
 }
 
 const TITLE_SUFFIX = " | Vol d'Histoire";
@@ -87,9 +72,8 @@ function buildHeadline(name, type, country, year) {
  * Données de tête d'une fiche (titre, description, image, URL canonique…).
  * @param {object} aircraft - ligne de findAircraftForSsr
  * @param {'fr'|'en'} lang
- * @param {string} version - version servie (cache-busting des images)
  */
-function buildDetailsMeta(aircraft, lang, version) {
+function buildDetailsMeta(aircraft, lang) {
   const isEn = lang === 'en';
   const frName = aircraft.name || 'Avion';
   const name = (isEn && aircraft.name_en) || frName;
@@ -140,7 +124,7 @@ function buildDetailsMeta(aircraft, lang, version) {
     rawImage,
     ogImage,
     ogImageAlt: altParts.join(' — '),
-    hero: buildHeroSources(rawImage, version),
+    hero: photoSources(rawImage),
   };
 }
 
@@ -260,9 +244,9 @@ function applyHero(html, meta) {
  * Gabarit details.html → HTML de la fiche.
  * @returns {string|null} null si le gabarit est absent
  */
-function renderHtml(template, aircraft, lang, version) {
+function renderHtml(template, aircraft, lang) {
   if (!template) return null;
-  const meta = buildDetailsMeta(aircraft, lang, version);
+  const meta = buildDetailsMeta(aircraft, lang);
   let html = applyHeadMeta(template, {
     title: meta.title,
     description: meta.description,
@@ -352,7 +336,7 @@ function createDetailsSsrRouter(getPool) {
       }
 
       const lang = req.lang === 'en' ? 'en' : 'fr';
-      const html = renderHtml(templates[lang], aircraft, lang, version);
+      const html = renderHtml(templates[lang], aircraft, lang);
       if (!html) return next();
       sendSsrHtml(req, res, html);
     } catch (err) {
@@ -371,5 +355,4 @@ module.exports.buildDetailsMeta = buildDetailsMeta;
 module.exports.buildVehicleLd = buildVehicleLd;
 module.exports.buildArticleLd = buildArticleLd;
 module.exports.buildDetailsBreadcrumbLd = buildDetailsBreadcrumbLd;
-module.exports.buildHeroSources = buildHeroSources;
 module.exports.renderHtml = renderHtml;

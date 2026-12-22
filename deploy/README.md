@@ -34,6 +34,21 @@ aucun fichier.
    `a2ensite`, puis `certbot --apache -d vol-histoire.titouan-borde.com`.
 7. Rotation des journaux : `logrotate/vol-histoire` dans `/etc/logrotate.d/`.
 
+8. Purge des sauvegardes : voir ci-dessous.
+
+## Sauvegardes de la base : 30 jours au plus
+
+La politique de confidentialité (section 4) annonce 30 jours. Les copies
+`~/backup-vol_histoire-*.sql.gz` créées avant chaque chargement sont supprimées
+par `scripts/purge-backups.sh`, inscrit dans la crontab de l'utilisateur
+`ubuntu` depuis le 2026-12-22 (sans effet si le script est absent) :
+
+```
+17 4 * * * F=/var/www/vol-histoire/scripts/purge-backups.sh; [ ! -f $F ] || /bin/bash $F >> $HOME/purge-backups.log 2>&1
+```
+
+Une copie faite ailleurs (poste local, autre dossier) suit la même durée, à la main.
+
 ## À faire sur le serveur actuel (décision du propriétaire)
 
 - Ajouter `max_memory_restart` et `kill_timeout` au processus (valeurs de

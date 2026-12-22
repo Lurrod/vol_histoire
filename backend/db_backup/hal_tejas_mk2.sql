@@ -34,7 +34,7 @@ INSERT INTO airplanes (
     '2009-01-01',
     NULL,
     NULL,
-    2385.0,
+    1910.0,
     3500.0,
     (SELECT id FROM manufacturer WHERE code = 'HAL'),
     (SELECT id FROM generation WHERE generation = 4),

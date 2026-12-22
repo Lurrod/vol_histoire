@@ -29,12 +29,13 @@ function escapeHtml(text) {
  * innerHTML brut + log un warning. Le code ne crash pas.
  *
  * @param {HTMLElement} el - élément cible
- * @param {string} html - chaîne HTML (peut contenir des balises)
+ * @param {string|object} html - chaîne HTML ou fragment VH.html
  */
 function safeSetHTML(el, html) {
   if (!el) return;
+  const source = html == null ? '' : String(html);
   if (typeof DOMPurify !== 'undefined' && DOMPurify.sanitize) {
-    el.innerHTML = DOMPurify.sanitize(html, {
+    const clean = DOMPurify.sanitize(source, {
       // Configuration permissive : autorise les balises HTML standards + Font Awesome
       // + landmarks ARIA (aside/section/nav/header/footer/main) pour préserver
       // les rôles a11y du fragment injecté (ex: cookie-banner = <aside>).
@@ -58,6 +59,8 @@ function safeSetHTML(el, html) {
                      'data-i18n', 'data-i18n-html', 'data-i18n-aria',
                      'data-i18n-alt', 'data-i18n-placeholder', 'data-i18n-title'],
     });
+    // trusted : sortie de DOMPurify.
+    el.innerHTML = VH.html`${VH.html.trusted(clean)}`;
     return;
   }
 
@@ -66,7 +69,7 @@ function safeSetHTML(el, html) {
   // que DOMPurify mais coupe les principaux vecteurs XSS.
   _safeReport('warn', '[safeSetHTML] DOMPurify indisponible, fallback DOMParser scrub');
   try {
-    const doc = new DOMParser().parseFromString(html, 'text/html');
+    const doc = new DOMParser().parseFromString(source, 'text/html');
     doc.querySelectorAll('script, iframe, object, embed, link[rel="import"], meta[http-equiv]')
       .forEach(n => n.remove());
     doc.querySelectorAll('*').forEach(node => {
@@ -138,7 +141,7 @@ function showToast(message, type = 'info', duration) {
   const span = document.createElement('span');
   span.className = 'toast-message';
   span.textContent = message;
-  toast.innerHTML = `<i class="fas fa-${icon}" aria-hidden="true"></i>`;
+  toast.innerHTML = VH.html`<i class="fas fa-${icon}" aria-hidden="true"></i>`;
   toast.appendChild(span);
 
   const closeBtn = document.createElement('button');
@@ -225,14 +228,19 @@ function animateNumber(el, target, duration = 1400) {
   requestAnimationFrame(step);
 }
 
-const PASSWORD_EYE_SVG =
-  '<svg class="pw-eye" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
-  '<path class="pw-eye-lower" d="M2.5 12C5 16.5 8.5 18 12 18s7-1.5 9.5-6"/>' +
-  '<circle class="pw-eye-pupil" cx="12" cy="12" r="2.6"/>' +
-  '<path class="pw-eye-lid" d="M2.5 12C5 7.5 8.5 6 12 6s7 1.5 9.5 6"/>' +
-  // Cils sous la paupière fermée : sans eux, l'œil fermé n'était qu'un arc.
-  '<path class="pw-eye-lashes" d="M12 18.1v2.7M7.3 17l-1.1 2.3M16.7 17l1.1 2.3M4.2 14.9l-1.6 1.8M19.8 14.9l1.6 1.8"/>' +
-  '</svg>';
+/** Œil dessiné (nœud SVG), paupière, pupille et cils animés séparément. */
+function _passwordEye() {
+  const holder = document.createElement('span');
+  holder.innerHTML =
+    '<svg class="pw-eye" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+    '<path class="pw-eye-lower" d="M2.5 12C5 16.5 8.5 18 12 18s7-1.5 9.5-6"/>' +
+    '<circle class="pw-eye-pupil" cx="12" cy="12" r="2.6"/>' +
+    '<path class="pw-eye-lid" d="M2.5 12C5 7.5 8.5 6 12 6s7 1.5 9.5 6"/>' +
+    // Cils sous la paupière fermée : sans eux, l'œil fermé n'était qu'un arc.
+    '<path class="pw-eye-lashes" d="M12 18.1v2.7M7.3 17l-1.1 2.3M16.7 17l1.1 2.3M4.2 14.9l-1.6 1.8M19.8 14.9l1.6 1.8"/>' +
+    '</svg>';
+  return holder.firstChild;
+}
 
 /**
  * Configure le toggle de visibilité d'un ou plusieurs champs mot de passe
@@ -250,11 +258,9 @@ function setupPasswordToggle(buttonEl, inputEl, ...linkedInputs) {
   // animées par shared-base.css selon aria-pressed. Remplace l'icône
   // Font Awesome, qu'icons.js aurait déjà convertie en <svg class="icon">.
   if (!buttonEl.querySelector('.pw-eye')) {
-    const eye = document.createElement('span');
-    eye.innerHTML = PASSWORD_EYE_SVG;
     const current = buttonEl.querySelector('svg.icon, i');
-    if (current) current.replaceWith(eye.firstChild);
-    else buttonEl.appendChild(eye.firstChild);
+    if (current) current.replaceWith(_passwordEye());
+    else buttonEl.appendChild(_passwordEye());
   }
   buttonEl.addEventListener('click', () => {
     const visible = inputEl.type === 'password';

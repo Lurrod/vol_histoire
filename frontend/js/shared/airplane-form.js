@@ -160,41 +160,41 @@
   // ── Construction ─────────────────────────────────────────────────────
 
   function attr(name, value) {
-    return value == null || value === false ? '' : ` ${name}="${escapeHtml(String(value))}"`;
+    return value == null || value === false ? '' : VH.html` ${name}="${value}"`;
   }
 
   function controlHtml(field, id, opts) {
     const required = field.required || opts.uiRequired;
-    const common = `id="${escapeHtml(id)}" name="${escapeHtml(field.column)}"${required ? ' required' : ''}` +
-      attr('placeholder', opts.placeholder) + attr('maxlength', opts.maxlength);
+    const common = VH.html`id="${id}" name="${field.column}"${required ? ' required' : ''}${attr('placeholder', opts.placeholder)}${attr('maxlength', opts.maxlength)}`;
     switch (field.kind) {
       case 'longtext':
-        return `<textarea ${common} rows="${Number(opts.rows) || 3}"></textarea>`;
+        return VH.html`<textarea ${common} rows="${Number(opts.rows) || 3}"></textarea>`;
       case 'url':
       case 'date':
-        return `<input type="${field.kind}" ${common}>`;
+        return VH.html`<input type="${field.kind}" ${common}>`;
       case 'int':
-        return `<input type="number" step="1" ${common}>`;
+        return VH.html`<input type="number" step="1" ${common}>`;
       case 'number':
-        return `<input type="number" step="any" ${common}>`;
+        return VH.html`<input type="number" step="any" ${common}>`;
       case 'enum': {
         const options = (field.values || []).map((value) => {
           const key = STEALTH_LABELS[value];
-          return `<option value="${escapeHtml(value)}"${attr('data-i18n', key)}>${escapeHtml(key ? t(key) : value)}</option>`;
+          return VH.html`<option value="${value}"${attr('data-i18n', key)}>${key ? t(key) : value}</option>`;
         });
-        return `<select ${common}><option value="">—</option>${options.join('')}</select>`;
+        return VH.html`<select ${common}><option value="">—</option>${options}</select>`;
       }
       case 'bool':
         // Trois états : non établi (vide → NULL), oui, non.
-        return `<select ${common}><option value="">—</option>` +
-          `<option value="true" data-i18n="details.spec_yes">${escapeHtml(t('details.spec_yes'))}</option>` +
-          `<option value="false" data-i18n="details.spec_no">${escapeHtml(t('details.spec_no'))}</option></select>`;
+        return VH.html`<select ${common}><option value="">—</option>${[
+          VH.html`<option value="true" data-i18n="details.spec_yes">${t('details.spec_yes')}</option>`,
+          VH.html`<option value="false" data-i18n="details.spec_no">${t('details.spec_no')}</option>`,
+        ]}</select>`;
       case 'ref': {
         const empty = field.ref === 'airplanes' ? '—' : t('details.select');
-        return `<select ${common} data-ref="${escapeHtml(field.ref)}"><option value="">${escapeHtml(empty)}</option></select>`;
+        return VH.html`<select ${common} data-ref="${field.ref}"><option value="">${empty}</option></select>`;
       }
       default:
-        return `<input type="text" ${common}>`;
+        return VH.html`<input type="text" ${common}>`;
     }
   }
 
@@ -203,30 +203,28 @@
     const id = fieldId(prefix, field.column);
     const labelKey = opts.label || field.column;
     const required = field.required || opts.uiRequired;
-    return `<div class="form-group${opts.wide ? ' span-2' : ''}">` +
-      `<label for="${escapeHtml(id)}"><span data-i18n="${escapeHtml(labelKey)}">${escapeHtml(t(labelKey))}</span>` +
-      `${required ? '<span aria-hidden="true"> *</span>' : ''}</label>` +
-      controlHtml(field, id, opts) +
-      '</div>';
+    const star = required ? VH.html`<span aria-hidden="true"> *</span>` : '';
+    return VH.html`<div class="form-group${opts.wide ? ' span-2' : ''}">${[
+      VH.html`<label for="${id}"><span data-i18n="${labelKey}">${t(labelKey)}</span>${star}</label>`,
+      controlHtml(field, id, opts),
+    ]}</div>`;
   }
 
   /**
    * HTML des sections du formulaire (champs vides, listes de référentiels à
    * remplir ensuite par setReferentials / setAirplanes).
    * @param {string} prefix préfixe des identifiants ('aircraft', 'edit')
-   * @returns {string}
+   * @returns {object} fragment VH.html
    */
   function formHtml(prefix) {
-    return SECTIONS.map((section) => {
+    return VH.html`${SECTIONS.map((section) => {
       const groups = section.fields
         .map(([column]) => fieldByColumn(column))
         .filter(Boolean)
-        .map((field) => groupHtml(field, prefix))
-        .join('');
-      return `<div class="form-section"><h3><i class="fas ${escapeHtml(section.icon)}" aria-hidden="true"></i> ` +
-        `<span data-i18n="${escapeHtml(section.title)}">${escapeHtml(t(section.title))}</span></h3>` +
-        `<div class="form-grid">${groups}</div></div>`;
-    }).join('');
+        .map((field) => groupHtml(field, prefix));
+      const title = VH.html`<i class="fas ${section.icon}" aria-hidden="true"></i> <span data-i18n="${section.title}">${t(section.title)}</span>`;
+      return VH.html`<div class="form-section"><h3>${title}</h3><div class="form-grid">${groups}</div></div>`;
+    })}`;
   }
 
   // ── Référentiels ─────────────────────────────────────────────────────
@@ -266,10 +264,10 @@
 
   /* Remplace les options d'une liste en gardant la valeur choisie (saisie
    * pendant le chargement, ou valeur ajoutée à la volée). */
-  function replaceOptions(select, html) {
+  function replaceOptions(select, options) {
     const current = select.value;
     const currentLabel = select.selectedOptions && select.selectedOptions[0] ? select.selectedOptions[0].textContent : '';
-    select.innerHTML = html;
+    select.innerHTML = VH.html`${options}`;
     if (current) VH.shared.airplaneOptions.selectValue(select, current, currentLabel);
   }
 
@@ -282,29 +280,30 @@
    */
   function mount(container, { prefix }) {
     if (!container) throw new Error('Conteneur du formulaire d\'appareil introuvable');
-    container.innerHTML = formHtml(prefix);
+    container.innerHTML = VH.html`${formHtml(prefix)}`;
 
     const element = (column) => container.querySelector(`#${fieldId(prefix, column)}`);
 
     function setReferentials(refs) {
       if (!isReferentials(refs)) throw new Error('Référentiels incomplets');
-      const placeholder = `<option value="">${escapeHtml(t('details.select'))}</option>`;
+      const placeholder = VH.html`<option value="">${t('details.select')}</option>`;
       fields().filter((f) => f.kind === 'ref').forEach((field) => {
         const select = element(field.column);
         const options = select && refOptions(field.ref, refs);
         if (!options) return;
-        replaceOptions(select, placeholder + options
-          .map(([value, label]) => `<option value="${escapeHtml(String(value))}">${escapeHtml(String(label == null ? '' : label))}</option>`)
-          .join(''));
+        replaceOptions(select, [
+          placeholder,
+          ...options.map(([value, label]) => VH.html`<option value="${value}">${label}</option>`),
+        ]);
       });
     }
 
     /** Listes prédécesseur / successeur / rival : tout le catalogue sauf `excludeId`. */
     function setAirplanes(list, excludeId) {
-      const html = VH.shared.airplaneOptions.optionsHtml(list, excludeId);
+      const options = VH.shared.airplaneOptions.optionsHtml(list, excludeId);
       fields().filter((f) => f.kind === 'ref' && f.ref === 'airplanes').forEach((field) => {
         const select = element(field.column);
-        if (select) replaceOptions(select, html);
+        if (select) replaceOptions(select, options);
       });
     }
 

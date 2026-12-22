@@ -61,15 +61,15 @@
    * Options HTML triées par nom, précédées de « — ».
    * @param {Array<{id: number, name: string}>} list
    * @param {number|string} [excludeId] appareil à exclure (celui qu'on édite)
-   * @returns {string}
+   * @returns {object} fragment VH.html
    */
   function optionsHtml(list, excludeId) {
     const exclude = excludeId == null ? null : Number(excludeId);
     const items = list
       .filter((ap) => Number(ap.id) !== exclude)
       .sort((a, b) => (a.name || '').localeCompare(b.name || ''))
-      .map((ap) => `<option value="${Number(ap.id)}">${escapeHtml(ap.name || '')}</option>`);
-    return ['<option value="">—</option>', ...items].join('');
+      .map((ap) => VH.html`<option value="${Number(ap.id)}">${ap.name}</option>`);
+    return VH.html`<option value="">—</option>${items}`;
   }
 
   /**

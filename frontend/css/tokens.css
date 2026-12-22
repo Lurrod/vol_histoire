@@ -290,7 +290,7 @@
      TYPOGRAPHIE
      ============================================================ */
   --font-sans:    'DM Sans', sans-serif;
-  --font-display: 'Barlow Condensed', sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow Condensed Fallback', sans-serif;
   /* Chasse fixe du « journal de bord » (chronologie) et des noms de cookies :
      polices système seulement, aucune fonte téléchargée. Consolas sous Windows
      plutôt que Courier New, trop grêle à côté de DM Sans. */

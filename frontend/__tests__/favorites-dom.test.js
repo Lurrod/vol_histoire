@@ -16,10 +16,10 @@ global.animateNumber = jest.fn((el, n) => { if (el) el.textContent = String(n); 
 window.VH = {
   shared: {
     buildDetailsPath: jest.fn((id, name) => `/details/${name}-${id}`),
-    renderAircraftCard: (a, opts) => `
+    renderAircraftCard: (a, opts) => window.VH.html`
       <article class="aircraft-card" data-id="${a.id}">
-        ${opts.removeBtn ? `<button class="favorite-remove" data-airplane-id="${a.id}"></button>` : ''}
-        <h3><a class="aircraft-card-link" href="/details/${a.id}">${escapeHtml(a.name)}</a></h3>
+        ${opts.removeBtn ? window.VH.html`<button class="favorite-remove" data-airplane-id="${a.id}"></button>` : ''}
+        <h3><a class="aircraft-card-link" href="/details/${a.id}">${a.name}</a></h3>
         ${opts.footerHtml}
       </article>`,
   },

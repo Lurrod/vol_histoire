@@ -15,7 +15,7 @@ const { pickLang } = require('../i18n');
 const { escapeHtml } = require('./ssr-head');
 const { yearOf } = require('./calendar-date');
 
-// Mêmes champs traduits que GET /api/airplanes/:id (routes/airplanes.js).
+// Mêmes champs traduits que GET /api/airplanes/:id (routes/airplanes/sheet.js).
 const TRANSLATED = ['name', 'complete_name', 'status', 'manufacturer_name', 'country_name'];
 const PROPER_NOUNS = ['name', 'complete_name', 'manufacturer_name', 'country_name'];
 

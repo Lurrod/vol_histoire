@@ -85,8 +85,8 @@ function setStaticHeaders(res, filePath) {
     // développement, où la version ne bouge pas (utils/asset-cache.js).
     res.setHeader('Cache-Control', versionedAssetCache(process.env));
   } else if (IMAGE_EXTS.has(ext)) {
-    // Images : une URL versionnée (?v=, posé par shared/picture.js et le
-    // SSR des fiches) change à chaque release, donc un an immuable. Sans
+    // Images : une URL versionnée (?v=, posé par shared/picture.js et
+    // utils/photo-url.js) change avec le contenu, donc un an immuable. Sans
     // version (og:image, JSON-LD, favicons, logos), une photo peut être
     // remplacée sous le même nom : une journée, revalidée en arrière-plan.
     res.setHeader('Cache-Control', isVersionedRequest(res.req)

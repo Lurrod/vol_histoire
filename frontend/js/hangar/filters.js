@@ -8,44 +8,28 @@
   const dropdownTimeouts = new Map();
   const FILTER_KEYS = ['country', 'generation', 'type', 'war', 'mission', 'decade'];
 
-  function populateFilterOptions(state) {
-    const countryOptions = document.getElementById('country-options');
-    const generationOptions = document.getElementById('generation-options');
-    const typeOptions = document.getElementById('type-options');
-    const warOptions = document.getElementById('war-options');
-    const missionOptions = document.getElementById('mission-options');
+  /* value : nom FR canonique (clé du filtre) ; label : texte ou fragment. */
+  function optionButton(value, label) {
+    return VH.html`
+        <button type="button" class="filter-option" aria-pressed="false" data-value="${value}">
+          ${label}
+        </button>`;
+  }
 
-    if (countryOptions) {
-      countryOptions.innerHTML = state.countries.map(c => `
-        <button type="button" class="filter-option" aria-pressed="false" data-value="${escapeHtml(c.name_fr || c.name)}">
-          ${escapeHtml(c.name)}
-        </button>`).join('');
-    }
-    if (generationOptions) {
-      generationOptions.innerHTML = state.generations.map(gen => `
-        <button type="button" class="filter-option" aria-pressed="false" data-value="${gen}">
-          ${gen}e Génération
-        </button>`).join('');
-    }
-    if (typeOptions) {
-      typeOptions.innerHTML = state.types.map(t => `
-        <button type="button" class="filter-option" aria-pressed="false" data-value="${escapeHtml(t.name_fr || t.name)}">
-          ${escapeHtml(t.name)}
-        </button>`).join('');
-    }
+  function fillOptions(id, buttons) {
+    const el = document.getElementById(id);
+    if (el) el.innerHTML = VH.html`${buttons}`;
+  }
+
+  function populateFilterOptions(state) {
+    const named = (x) => optionButton(x.name_fr || x.name, x.name);
+    fillOptions('country-options', state.countries.map(named));
+    fillOptions('generation-options', state.generations.map(g => optionButton(g, `${g}e Génération`)));
+    fillOptions('type-options', state.types.map(named));
     // Conflits : ordre chronologique (celui de l'API), période en complément.
-    if (warOptions) {
-      warOptions.innerHTML = (state.wars || []).map(w => `
-        <button type="button" class="filter-option" aria-pressed="false" data-value="${escapeHtml(w.name_fr || w.name)}">
-          ${escapeHtml(w.name)} <span class="filter-option-meta">${escapeHtml(warPeriod(w))}</span>
-        </button>`).join('');
-    }
-    if (missionOptions) {
-      missionOptions.innerHTML = (state.missions || []).map(m => `
-        <button type="button" class="filter-option" aria-pressed="false" data-value="${escapeHtml(m.name_fr || m.name)}">
-          ${escapeHtml(m.name)}
-        </button>`).join('');
-    }
+    fillOptions('war-options', (state.wars || []).map(w => optionButton(w.name_fr || w.name,
+      VH.html`${w.name} <span class="filter-option-meta">${warPeriod(w)}</span>`)));
+    fillOptions('mission-options', (state.missions || []).map(named));
 
     document.querySelectorAll('.filter-option').forEach(option => {
       option.addEventListener('click', function () {
@@ -137,13 +121,13 @@
       return;
     }
     container.classList.remove('hidden');
-    container.innerHTML = `
+    container.innerHTML = VH.html`
       <div class="active-filters-label">Filtres actifs:</div>
-      ${filters.map(f => `
+      ${filters.map(f => VH.html`
         <div class="active-filter" data-type="${f.type}">
-          <span>${escapeHtml(f.label)}</span>
+          <span>${f.label}</span>
           <button class="remove-filter-btn" data-filter-type="${f.type}"><i class="fas fa-times"></i></button>
-        </div>`).join('')}
+        </div>`)}
       <button class="clear-all-filters">Effacer tout</button>
     `;
     container.querySelectorAll('.remove-filter-btn').forEach(btn => {

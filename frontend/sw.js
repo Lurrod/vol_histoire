@@ -16,7 +16,9 @@
  *   - CSS/JS versionnés (?v=) : cache-first (URL immuable).
  *   - Locales : stale-while-revalidate dans le cache du shell (hors ligne,
  *     les traductions restent disponibles).
- *   - Photos d'appareils : stale-while-revalidate dans un cache plafonné.
+ *   - Photos d'appareils : cache-first quand leur adresse porte ?v= (elle change
+ *     avec le contenu), sinon stale-while-revalidate. Cache plafonné, conservé
+ *     d'une version du site à l'autre.
  *   - Autres assets statiques : stale-while-revalidate, cache plafonné.
  *   - /api/* : jamais intercepté (données authentifiées, CSRF).
  *   Chaque cache runtime est borné (éviction FIFO : ordre d'insertion).
@@ -42,13 +44,13 @@ function resolveVersion(scriptUrl) {
   }
 }
 
-/** Noms des caches d'une version donnée. */
+/** Noms des caches d'une version donnée (celui des photos est commun à toutes). */
 function cacheNames(version) {
   return {
     shell: `${CACHE_PREFIX}shell-v${version}`,
     pages: `${CACHE_PREFIX}pages-v${version}`,
     static: `${CACHE_PREFIX}static-v${version}`,
-    images: `${CACHE_PREFIX}images-v${version}`,
+    images: `${CACHE_PREFIX}images-r1`, // sans version : survit aux mises à jour
   };
 }
 
@@ -237,7 +239,10 @@ function createStrategies({ fetchFn, cacheStorage, names, navTimeoutMs = NAV_TIM
     if (route === 'page') return networkFirstPage(request, keep, preloadResponse);
     if (route === 'immutable') return cacheFirst(request, names.static, LIMITS.static, keep);
     if (route === 'locale') return staleWhileRevalidate(request, names.shell, 0, keep);
-    if (route === 'image') return staleWhileRevalidate(request, names.images, LIMITS.images, keep);
+    if (route === 'image') {
+      const strategy = new URL(request.url).searchParams.has('v') ? cacheFirst : staleWhileRevalidate;
+      return strategy(request, names.images, LIMITS.images, keep);
+    }
     return staleWhileRevalidate(request, names.static, LIMITS.static, keep);
   }
 

@@ -27,12 +27,11 @@
   function cardInner(a) {
     const photo = window.VH.shared && window.VH.shared.picture
       ? window.VH.shared.picture.thumbHtml(a.image_url, { alt: '', loading: 'lazy', width: '320', height: '200' })
-      : `<img src="${escapeHtml(a.image_url)}" alt="" loading="lazy">`;
-    return `<span class="gate-card-photo">${photo}</span>`
-      + '<span class="gate-card-body">'
-      + `<span class="gate-card-name">${escapeHtml(a.name)}</span>`
-      + `<span class="gate-card-meta">${escapeHtml(a.country_name || '')}</span>`
-      + '</span>';
+      : VH.html`<img src="${a.image_url}" alt="" loading="lazy">`;
+    return VH.html`<span class="gate-card-photo">${photo}</span><span class="gate-card-body">${[
+      VH.html`<span class="gate-card-name">${a.name}</span>`,
+      VH.html`<span class="gate-card-meta">${a.country_name}</span>`,
+    ]}</span>`;
   }
 
   function render(root, planes) {
@@ -41,7 +40,7 @@
     frames.forEach((frame, i) => {
       const a = planes[i];
       if (!a) return;
-      frame.insertAdjacentHTML('afterbegin', cardInner(a));
+      frame.insertAdjacentHTML('afterbegin', VH.html`${cardInner(a)}`);
       frame.classList.add('is-filled');
     });
   }

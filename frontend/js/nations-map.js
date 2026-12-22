@@ -93,7 +93,8 @@
 
     const byCode = new Map(nations.map(n => [n.code, n]));
 
-    holder.innerHTML = svgText;
+    // trusted : carte versionnée avec le site (assets/map/world-nations.svg).
+    holder.innerHTML = VH.html`${VH.html.trusted(svgText)}`;
     const svg = holder.querySelector('svg');
     if (!svg) return false;
     // Le SVG généré est marqué aria-hidden : une fois les nations rendues

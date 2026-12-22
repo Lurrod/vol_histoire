@@ -2,9 +2,12 @@
  * La source (.jpg/.png) reste la fallback pour vieux navigateurs + crawlers sociaux.
  * Si l'URL n'est pas un asset local convertible, on retombe sur un simple <img>.
  *
- * Les URL produites portent ?v=<version> : le serveur sert alors les photos en
- * cache immuable d'un an (backend/app.js). Une photo remplacée sous le même nom
- * l'est lors d'une release, qui change la version, donc l'URL. */
+ * Les URL produites portent ?v= : le serveur sert alors les photos en cache
+ * immuable d'un an (backend/middleware/static-files.js). La valeur est propre à
+ * la photo — 1, ou l'empreinte de son contenu si elle a été remplacée sous le
+ * même nom (photo-revisions.js, généré) — et non la version du site : une photo
+ * inchangée reste en cache d'une version à l'autre. Même règle côté serveur :
+ * backend/utils/photo-url.js. */
 (function () {
   window.VH = window.VH || {};
   window.VH.shared = window.VH.shared || {};
@@ -12,42 +15,18 @@
   var LOCAL_IMG_RE = /^\/assets\/airplanes\/[^/?#]+\.(jpe?g|png)(\?.*)?$/i;
   var EXT_RE = /\.(jpe?g|png)(\?.*)?$/i;
 
-  /* Version servie, lue sur le ?v= que le serveur pose sur le <script> qui
-   * charge ce module (bundle js/dist/*.min.js) : c'est la version réellement
-   * déployée. window.APP_VERSION (app-version.js, figé au moment du build)
-   * n'est qu'un repli. */
-  var SCRIPT_VERSION = (function () {
-    try {
-      var src = document.currentScript && document.currentScript.src;
-      var m = src && /[?&]v=([^&#]+)/.exec(src);
-      return m ? decodeURIComponent(m[1]) : '';
-    } catch {
-      return '';
-    }
-  })();
+  var PHOTO_NAME_RE = /^\/assets\/airplanes\/(?:m800\/|thumbs\/)?([^/?#]+)\.[a-z]+$/i;
 
-  function assetVersion() {
-    return SCRIPT_VERSION || (typeof window.APP_VERSION === 'string' ? window.APP_VERSION : '');
-  }
-
-  /* Ajoute ?v=<version> à une URL d'asset local qui n'a pas déjà de paramètres. */
-  function withVersion(url) {
-    var v = assetVersion();
-    if (!v || !url || url.indexOf('?') !== -1) return url;
-    return url + '?v=' + encodeURIComponent(v);
+  /* Ajoute ?v= à l'URL d'une photo locale qui n'a pas déjà de paramètres. */
+  function withRevision(url) {
+    var match = PHOTO_NAME_RE.exec(url || '');
+    if (!match) return url;
+    var revisions = window.VH.shared.photoRevisions || {};
+    return url + '?v=' + (Object.prototype.hasOwnProperty.call(revisions, match[1]) ? revisions[match[1]] : '1');
   }
 
   function stripQuery(url) {
     return String(url || '').split('?')[0];
-  }
-
-  function esc(value) {
-    return String(value == null ? '' : value)
-      .replace(/&/g, '&amp;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;');
   }
 
   /* Retourne { avif, avifMedium, webp, fallback } si l'URL est un asset local
@@ -59,14 +38,14 @@
     var base = url.replace(EXT_RE, '');
     var name = base.replace(/^\/assets\/airplanes\//, '');
     return {
-      avif: withVersion(base + '.avif'),
-      avifMedium: withVersion('/assets/airplanes/m800/' + name + '.avif'),
-      webp: withVersion(base + '.webp'),
-      fallback: withVersion(url)
+      avif: withRevision(base + '.avif'),
+      avifMedium: withRevision('/assets/airplanes/m800/' + name + '.avif'),
+      webp: withRevision(base + '.webp'),
+      fallback: withRevision(url)
     };
   }
 
-  /* Génère le HTML d'un <picture> (ou <img> si URL non convertible).
+  /* Génère un <picture> (ou <img> si URL non convertible) : fragment VH.html.
    *
    * attrs : { alt, width, height, loading, class, id, fetchpriority, sizes, ... }
    * La source AVIF propose la version 800 px et la photo pleine (srcset en
@@ -83,28 +62,22 @@
   function renderPicture(url, sources, attrs) {
     attrs = attrs || {};
     var alt = attrs.alt != null ? attrs.alt : '';
-    var attrStr = Object.keys(attrs)
+    var extra = Object.keys(attrs)
       .filter(function (k) {
         return k !== 'alt' && k !== 'sizes' && !/^on/i.test(k) && attrs[k] != null && attrs[k] !== false;
       })
-      .map(function (k) { return k + '="' + esc(attrs[k]) + '"'; })
-      .join(' ');
+      .map(function (k) { return VH.html` ${k}="${attrs[k]}"`; });
 
-    if (!sources) {
-      return '<img src="' + esc(url || '') + '" alt="' + esc(alt) + '"' +
-             (attrStr ? ' ' + attrStr : '') + '>';
-    }
+    if (!sources) return VH.html`<img src="${url || ''}" alt="${alt}"${extra}>`;
 
     var avifSource = sources.avifMedium
-      ? '<source type="image/avif" srcset="' + esc(sources.avifMedium) + ' 800w, ' + esc(sources.avif) +
-        ' 1600w" sizes="' + esc(attrs.sizes || '100vw') + '">'
-      : '<source type="image/avif" srcset="' + esc(sources.avif) + '">';
-    return '<picture>' +
-      avifSource +
-      '<source type="image/webp" srcset="' + esc(sources.webp) + '">' +
-      '<img src="' + esc(sources.fallback) + '" alt="' + esc(alt) + '"' +
-      (attrStr ? ' ' + attrStr : '') + '>' +
-      '</picture>';
+      ? VH.html`<source type="image/avif" srcset="${sources.avifMedium} 800w, ${sources.avif} 1600w" sizes="${attrs.sizes || '100vw'}">`
+      : VH.html`<source type="image/avif" srcset="${sources.avif}">`;
+    return VH.html`<picture>${[
+      avifSource,
+      VH.html`<source type="image/webp" srcset="${sources.webp}">`,
+      VH.html`<img src="${sources.fallback}" alt="${alt}"${extra}>`,
+    ]}</picture>`;
   }
 
   /* Met à jour les srcset d'un <picture> existant autour d'une <img id="...">.
@@ -144,7 +117,7 @@
     if (!sources) return null;
     var name = url.replace(/^\/assets\/airplanes\//, '').replace(EXT_RE, '');
     var base = '/assets/airplanes/thumbs/' + name;
-    return { avif: withVersion(base + '.avif'), webp: withVersion(base + '.webp'), fallback: sources.fallback };
+    return { avif: withRevision(base + '.avif'), webp: withRevision(base + '.webp'), fallback: sources.fallback };
   }
 
   function thumbHtml(url, attrs) {
@@ -157,6 +130,6 @@
     getSources: getSources,
     getThumbSources: getThumbSources,
     applySourcesTo: applySourcesTo,
-    withVersion: withVersion
+    withRevision: withRevision
   };
 })();

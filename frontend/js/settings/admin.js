@@ -249,13 +249,13 @@
     if (!userPagination) return;
     if (ctx.total === 0 || ctx.totalPages <= 1) { userPagination.innerHTML = ''; return; }
 
-    userPagination.innerHTML = `
+    userPagination.innerHTML = VH.html`
       <button type="button" class="prev-page-btn" ${ctx.page <= 1 ? 'disabled' : ''}>
-        <i class="fas fa-chevron-left" aria-hidden="true"></i> ${escapeHtml(i18n.t('hangar.prev_page'))}
+        <i class="fas fa-chevron-left" aria-hidden="true"></i> ${i18n.t('hangar.prev_page')}
       </button>
-      <span class="page-info">${escapeHtml(i18n.t('hangar.page_info', { current: ctx.page, total: ctx.totalPages }))}</span>
+      <span class="page-info">${i18n.t('hangar.page_info', { current: ctx.page, total: ctx.totalPages })}</span>
       <button type="button" class="next-page-btn" ${ctx.page >= ctx.totalPages ? 'disabled' : ''}>
-        ${escapeHtml(i18n.t('hangar.next_page'))} <i class="fas fa-chevron-right" aria-hidden="true"></i>
+        ${i18n.t('hangar.next_page')} <i class="fas fa-chevron-right" aria-hidden="true"></i>
       </button>
     `;
     userPagination.querySelector('.prev-page-btn')?.addEventListener('click', () => {

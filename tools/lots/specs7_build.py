@@ -37,6 +37,10 @@ MACH = {
     'Hawker Siddeley Harrier': None,  # Mach 1,3 en piqué
     'Hispano HA-1112 Buchón': None,   # « Mach 1.0 » : erreur de l'article
     'U-2 Dragon Lady': None,       # vitesse de croisière
+    # Mach incompatible avec la vitesse en km/h (revue du 2026-12-22)
+    'Airbus A310 MRTT': 0.84, 'Embraer KC-390 Millennium': 0.8, 'MiG-9': 0.8,
+    'Saab 35 Draken': 2.0, 'Su-7': 2.0, 'Tu-128': 1.8,
+    'SIAI-Marchetti S.211': None, 'Yakovlev Yak-40': None,  # Mach limite de structure, pas la vitesse max
 }
 EMPORT = {
     'A-4 Skyhawk': 5, 'Hawker Siddeley Harrier': 5, 'Su-7': 6, 'Bayraktar Kızılelma': 8,

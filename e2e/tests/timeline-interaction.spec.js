@@ -19,9 +19,9 @@ const readYear = async page => Number(await barYear(page).textContent());
 test.describe('Timeline — piste horizontale', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/timeline');
-    // Le serveur rend déjà les chapitres (.tl-chapter--ssr) : attendre la
-    // version interactive qui les remplace.
-    await page.waitForSelector('.tl-chapter:not(.tl-chapter--ssr)', { timeout: 15000 });
+    // Le serveur rend déjà les chapitres : attendre la mini-carte, posée par
+    // le script en même temps que les filtres et le tiroir.
+    await page.waitForSelector('.tl-map-decade', { timeout: 15000 });
   });
 
   /* ------------------------------- TÊTE --------------------------------- */
@@ -177,7 +177,7 @@ test.describe('Timeline — piste horizontale', () => {
     // Le hash n'est lu qu'au chargement : repartir d'une page vierge.
     await page.goto('about:blank');
     await page.goto('/timeline#1962');
-    await page.waitForSelector('.tl-chapter:not(.tl-chapter--ssr)', { timeout: 15000 });
+    await page.waitForSelector('.tl-map-decade', { timeout: 15000 });
     await expect.poll(() => readYear(page), { timeout: 8000 }).toBe(1962);
     await expect(page.locator('#tl-map .tl-map-decade[aria-current="true"]')).toHaveAttribute('data-decade', '1960');
   });
@@ -186,7 +186,7 @@ test.describe('Timeline — piste horizontale', () => {
     // Le hash n'est lu qu'au chargement : repartir d'une page vierge.
     await page.goto('about:blank');
     await page.goto('/timeline#ch-1990');
-    await page.waitForSelector('.tl-chapter:not(.tl-chapter--ssr)', { timeout: 15000 });
+    await page.waitForSelector('.tl-map-decade', { timeout: 15000 });
     await expect(page.locator('#tl-map .tl-map-decade[aria-current="true"]')).toHaveAttribute('data-decade', '1990', { timeout: 8000 });
   });
 
@@ -321,12 +321,46 @@ test.describe('Timeline — rendu serveur', () => {
   });
 });
 
+test.describe('Timeline — chargement', () => {
+  // Largeurs des portables courants : la page y sautait de moitié (CLS 0,50).
+  for (const size of [{ width: 1366, height: 768 }, { width: 1280, height: 720 }]) {
+    test(`la page ne saute pas au chargement (${size.width} px)`, async ({ page, browserName }) => {
+      test.skip(browserName !== 'chromium', 'décalages mesurables dans Chromium seulement');
+      await page.setViewportSize(size);
+      await page.addInitScript(() => {
+        window.__cls = 0;
+        new window.PerformanceObserver((list) => {
+          for (const entry of list.getEntries()) if (!entry.hadRecentInput) window.__cls += entry.value;
+        }).observe({ type: 'layout-shift', buffered: true });
+      });
+      await page.goto('/timeline', { waitUntil: 'networkidle' });
+      await page.waitForSelector('.tl-map-decade');
+      await page.evaluate(() => document.fonts.ready);
+      expect(await page.evaluate(() => window.__cls)).toBeLessThan(0.05);
+    });
+  }
+
+  // La fixture mémorise le français : le serveur doit l'écrire aussi, sinon le
+  // navigateur reconstruit la piste dans la bonne langue (cas des mesures
+  // ci-dessus, où le navigateur demande l'anglais).
+  test.describe('langue du navigateur identique', () => {
+    test.use({ locale: 'fr-FR' });
+
+    test('la piste du serveur est gardée, sans balisage affiché en texte', async ({ page }) => {
+      await page.goto('/timeline');
+      await page.waitForSelector('.tl-map-decade');
+      await expect(page.locator('.tl-chapter--ssr')).toHaveCount(DECADES.length);
+      expect(await page.locator('#tl-chapters').innerText()).not.toMatch(/<(ul|li|cite|a)\b/);
+    });
+  });
+});
+
 test.describe('Timeline — frise verticale (mobile)', () => {
   test.use({ viewport: { width: 390, height: 844 } });
 
   test('sous 48 em la page défile et les chapitres s\'empilent', async ({ page }) => {
     await page.goto('/timeline');
-    await page.waitForSelector('.tl-chapter:not(.tl-chapter--ssr)', { timeout: 15000 });
+    await page.waitForSelector('.tl-map-decade', { timeout: 15000 });
     const chapters = page.locator('#tl-chapters .tl-chapter');
     await expect(chapters).toHaveCount(DECADES.length);
 
@@ -349,7 +383,7 @@ test.describe('Timeline — frise verticale (mobile)', () => {
 
   test("les appareils d'une année occupent toute la largeur de la colonne", async ({ page }) => {
     await page.goto('/timeline');
-    await page.waitForSelector('.tl-chapter:not(.tl-chapter--ssr)', { timeout: 15000 });
+    await page.waitForSelector('.tl-map-decade', { timeout: 15000 });
     const plane = page.locator('#tl-chapters .tl-year-planes > li').first();
     await plane.scrollIntoViewIfNeeded();
     const widths = await plane.evaluate(li => ({
@@ -369,7 +403,7 @@ for (const [label, viewport] of [
 
     test("la piste ne défile pas à l'horizontale et les chapitres s'empilent", async ({ page }) => {
       await page.goto('/timeline');
-      await page.waitForSelector('.tl-chapter:not(.tl-chapter--ssr)', { timeout: 15000 });
+      await page.waitForSelector('.tl-map-decade', { timeout: 15000 });
       const overflowX = await page.locator('#tl-scroller').evaluate(el => el.scrollWidth - el.clientWidth);
       expect(overflowX).toBeLessThanOrEqual(1);
       const tops = await page.locator('#tl-chapters .tl-chapter')

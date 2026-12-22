@@ -1,0 +1,92 @@
+name: Dependabot — js/vendor
+
+# DOMPurify et Sentry sont recopiés dans frontend/js/vendor/ par le build. Une PR
+# Dependabot ne change que package-lock.json : la CI la refusait à chaque fois
+# (« Fichiers générés périmés »). Ce workflow ajoute la copie à jour à la PR,
+# puis relance la CI. La fusion reste une décision humaine.
+#
+# Deux jobs séparés : le code des dépendances mises à jour s'exécute sans aucun
+# droit d'écriture ; le job qui écrit n'exécute rien de ce qu'elles contiennent.
+
+on:
+  pull_request:
+    branches: [main]
+    paths: [frontend/package-lock.json]
+
+permissions: {}
+
+concurrency:
+  group: dependabot-vendor-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+
+      # --ignore-scripts : aucun script d'installation des paquets mis à jour.
+      - run: npm ci --ignore-scripts
+      - run: cd frontend && npm ci --ignore-scripts
+      - run: npm run build
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vendor
+          path: frontend/js/vendor/
+          if-no-files-found: error
+          retention-days: 1
+
+  commit:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # pousse le commit sur la branche de Dependabot
+      actions: write # relance la CI (gh workflow run)
+    env:
+      BRANCH: ${{ github.event.pull_request.head.ref }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vendor
+          path: frontend/js/vendor
+
+      # Un commit poussé avec GITHUB_TOKEN ne déclenche pas la CI ; un
+      # workflow_dispatch, si : ses contrôles s'attachent au nouveau commit.
+      # « [dependabot skip] » laisse Dependabot remettre sa branche à jour.
+      - name: Commit js/vendor et relance de la CI
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ "$(git rev-parse HEAD)" != "$HEAD_SHA" ]; then
+            echo "::notice::La branche a avancé : le run du commit plus récent s'en charge."
+            exit 0
+          fi
+          git add -- frontend/js/vendor
+          if git diff --cached --quiet; then
+            echo "js/vendor déjà à jour"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(deps): régénère js/vendor [dependabot skip]'
+          git push origin "HEAD:refs/heads/$BRANCH"
+          gh workflow run ci.yml --ref "$BRANCH"

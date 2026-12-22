@@ -25,11 +25,11 @@
   // découpé par un rectangle qui glisse de bas en haut (CSS, details.css).
   function heartSvg() {
     const id = 'fav-heart-clip-' + (++heartUid);
-    return '<svg class="fav-heart" viewBox="0 0 24 24" data-state="off" aria-hidden="true" focusable="false">'
-      + '<defs><clipPath id="' + id + '"><rect class="fav-heart-clip" x="0" y="0" width="24" height="24"/></clipPath></defs>'
-      + '<path class="fav-heart-fill" clip-path="url(#' + id + ')" d="' + HEART_PATH + '"/>'
-      + '<path class="fav-heart-line" d="' + HEART_PATH + '"/>'
-      + '</svg>';
+    return VH.html`<svg class="fav-heart" viewBox="0 0 24 24" data-state="off" aria-hidden="true" focusable="false">${[
+      VH.html`<defs><clipPath id="${id}"><rect class="fav-heart-clip" x="0" y="0" width="24" height="24"/></clipPath></defs>`,
+      VH.html`<path class="fav-heart-fill" clip-path="url(#${id})" d="${HEART_PATH}"/>`,
+      VH.html`<path class="fav-heart-line" d="${HEART_PATH}"/>`,
+    ]}</svg>`;
   }
 
   // Poubelle partagée (shared/confirm-action.js), comme sur les cartes de
@@ -46,7 +46,7 @@
     // (ce qui tuerait la transition).
     let heart = btn.querySelector('.fav-heart');
     if (!heart) {
-      btn.innerHTML = '<span class="fav-icons">' + heartSvg() + binSvg() + '</span>';
+      btn.innerHTML = VH.html`<span class="fav-icons">${heartSvg()}${binSvg()}</span>`;
       heart = btn.querySelector('.fav-heart');
     }
     const on = Boolean(state.isFavorite);

@@ -68,10 +68,10 @@ describe('version', () => {
     expect(sw.resolveVersion('pas une url')).toBe(sw.CACHE_VERSION.slice(1));
   });
 
-  test('noms de caches suffixés par la version', () => {
+  test('noms de caches suffixés par la version, sauf les photos (elles survivent aux mises à jour)', () => {
     expect(names).toEqual({
       shell: 'vh-shell-v4.13.1', pages: 'vh-pages-v4.13.1',
-      static: 'vh-static-v4.13.1', images: 'vh-images-v4.13.1',
+      static: 'vh-static-v4.13.1', images: 'vh-images-r1',
     });
   });
 });
@@ -100,7 +100,7 @@ describe('routeFor', () => {
     [req('/hangar', { mode: 'navigate' }), 'page'],
     [req('/x', { destination: 'document' }), 'page'],
     [req('/locales/fr.json'), 'locale'],
-    [req('/assets/airplanes/rafale.avif?v=4.13.1'), 'image'],
+    [req('/assets/airplanes/rafale.avif?v=1'), 'image'],
     [req('/css/core.min.css?v=4.13.1'), 'immutable'],
     [req('/js/dist/app.min.js?v=4.13.1'), 'immutable'],
     [req('/js/gtm.js'), 'static'],

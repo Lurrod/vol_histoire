@@ -63,14 +63,14 @@
     setText($('stat-a'), num(wars.length));
     setText($('stat-b'), num(total));
 
-    list.innerHTML = wars.map((w) => `
+    list.innerHTML = VH.html`${wars.map((w) => VH.html`
       <a class="conflict-card" href="/conflits/${encodeURIComponent(w.slug)}">
-        <span class="conflict-period">${escapeHtml(period(w))}</span>
-        <h2 class="conflict-name">${escapeHtml(w.name)}</h2>
-        ${w.description ? `<p class="conflict-desc">${escapeHtml(w.description)}</p>` : ''}
+        <span class="conflict-period">${period(w)}</span>
+        <h2 class="conflict-name">${w.name}</h2>
+        ${w.description ? VH.html`<p class="conflict-desc">${w.description}</p>` : ''}
         <span class="conflict-count"><i class="fas fa-plane" aria-hidden="true"></i>
-          ${escapeHtml(i18n.t(w.count > 1 ? 'conflicts.aircraft_many' : 'conflicts.aircraft_one', { count: w.count }))}</span>
-      </a>`).join('');
+          ${i18n.t(w.count > 1 ? 'conflicts.aircraft_many' : 'conflicts.aircraft_one', { count: w.count })}</span>
+      </a>`)}`;
     list.classList.remove('hidden');
   }
 
@@ -82,7 +82,7 @@
     setText(h1, war.name);
     const when = period(war);
     if (h1 && when) {
-      h1.insertAdjacentHTML('beforeend', ` <span class="hero-muted">${escapeHtml(when)}</span>`);
+      h1.insertAdjacentHTML('beforeend', VH.html` <span class="hero-muted">${when}</span>`);
     }
     setText($('hero-desc'), war.description || '');
 
@@ -108,7 +108,7 @@
       detail.render(war);
     } else {
       const grid = $('conflict-aircraft');
-      if (grid) grid.innerHTML = (war.airplanes || []).map((a) => VH.shared.renderAircraftCard(a)).join('');
+      if (grid) grid.innerHTML = VH.html`${(war.airplanes || []).map((a) => VH.shared.renderAircraftCard(a))}`;
     }
     $('conflict-detail')?.classList.remove('hidden');
   }

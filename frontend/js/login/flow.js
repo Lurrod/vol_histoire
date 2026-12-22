@@ -19,7 +19,8 @@
   root.VH = root.VH || {};
   root.VH.login = root.VH.login || {};
 
-  const RESEND_COOLDOWN_S = 30;
+  // Même délai que le serveur (un message par minute et par adresse).
+  const RESEND_COOLDOWN_S = 60;
   // Le succès se lit (contours verts) avant de passer au mot de passe.
   const SUCCESS_FALLBACK_MS = 1200;
 
@@ -67,6 +68,17 @@
     let data = {};
     try { data = await response.json(); } catch { /* réponse non JSON */ }
     return { response, data };
+  }
+
+  /** POST accompagné du jeton hCaptcha (aucun jeton si le captcha est désactivé). */
+  async function postWithCaptcha(url, scope, body) {
+    const captcha = window.getHcaptchaToken ? await window.getHcaptchaToken(scope) : null;
+    return postJson(url, captcha ? { ...body, 'h-captcha-response': captcha } : body);
+  }
+
+  /** Redemande un code d'activation ; partagé avec la notice « compte non activé ». */
+  function requestActivationCode(email) {
+    return postWithCaptcha('/api/auth/resend-verification', 'resend', { email });
   }
 
   function setStatus(ctx, key, tone) {
@@ -192,13 +204,14 @@
     if (!flow || !button || button.disabled) return;
     button.disabled = true;
     try {
-      if (flow.type === 'verify') {
-        await postJson('/api/auth/resend-verification', { email: flow.email });
-      } else {
-        const captcha = window.getHcaptchaToken ? await window.getHcaptchaToken('forgot') : null;
-        const body = { email: flow.email };
-        if (captcha) body['h-captcha-response'] = captcha;
-        await postJson('/api/auth/forgot-password', body);
+      const { response, data } = flow.type === 'verify'
+        ? await requestActivationCode(flow.email)
+        : await postWithCaptcha('/api/auth/forgot-password', 'forgot', { email: flow.email });
+      if (!response.ok) {
+        // Refus (trop de demandes, captcha) : rien n'est parti, on le dit.
+        button.disabled = false;
+        showToast(data.message || i18n.t('login.server_error'), 'error');
+        return;
       }
       // Réponse identique que le compte existe ou non : message au conditionnel.
       showToast(i18n.t('login.code_resent'), 'success');
@@ -328,15 +341,14 @@
     const button = ctx.els.forgotForm.querySelector('button[type="submit"]');
     setButtonLoading(button, true);
     try {
-      const captcha = window.getHcaptchaToken ? await window.getHcaptchaToken('forgot') : null;
-      const body = { email };
-      if (captcha) body['h-captcha-response'] = captcha;
-      const { response, data } = await postJson('/api/auth/forgot-password', body);
+      const { response, data } = await postWithCaptcha('/api/auth/forgot-password', 'forgot', { email });
       setButtonLoading(button, false);
-      if (response.ok) {
+      if (!response.ok) showToast(data.message || i18n.t('login.server_error'), 'error');
+      // Refus parce qu'un code vient de partir (429) : il reste valable, on
+      // rouvre l'étape où le saisir.
+      if (response.ok || (response.status === 429 && ctx.state.resetSentTo === email)) {
+        ctx.state.resetSentTo = email;
         startCode(ctx, 'reset', email);
-      } else {
-        showToast(data.message || i18n.t('login.server_error'), 'error');
       }
     } catch {
       setButtonLoading(button, false);
@@ -380,7 +392,7 @@
   }
 
   VH.login.flow = {
-    STEPS, TEXTS, setup, go, fromHash, startCode, onCodeComplete, onResend, onChangeEmail,
+    STEPS, TEXTS, requestActivationCode, setup, go, fromHash, startCode, onCodeComplete, onResend, onChangeEmail,
     preparePassword, validateNewPassword, onPasswordSubmit, onForgotSubmit, cooldown,
   };
 
