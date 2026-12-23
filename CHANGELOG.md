@@ -7,6 +7,13 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.42.0] - 2026-12-23
+
+### Added
+
+- Les armes ont leur photo : l'arme seule, au musée ou sur son support, dans la liste et en tête de sa page.
+  Auteurs et licences figurent sous chaque image et dans les crédits photo.
+
 ## [4.41.0] - 2026-12-22
 
 ### Added
@@ -1082,7 +1089,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.42.0...HEAD
+[4.42.0]: https://github.com/Lurrod/vol_histoire/compare/v4.41.0...v4.42.0
 [4.41.0]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...v4.41.0
 [4.40.3]: https://github.com/Lurrod/vol_histoire/compare/v4.40.2...v4.40.3
 [4.40.2]: https://github.com/Lurrod/vol_histoire/compare/v4.40.1...v4.40.2

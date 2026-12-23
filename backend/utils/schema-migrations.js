@@ -20,6 +20,7 @@ const REQUIRED_MIGRATIONS = Object.freeze([
   '005_suivi_migrations',
   '006_pages_constructeurs',
   '007_pages_armement',
+  '008_photos_armes',
 ]);
 
 /** Migrations requises absentes de la base (toutes si la table n'existe pas). */

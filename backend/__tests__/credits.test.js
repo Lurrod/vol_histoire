@@ -27,15 +27,16 @@ describe('GET /api/credits', () => {
   ];
 
   test('200 — renvoie les champs attendus par la page, sans autre colonne', async () => {
-    mockPool.query.mockResolvedValueOnce({ rows });
+    const weapon = { id: 3, name: 'AIM-9 Sidewinder', name_en: null, image_url: '/assets/weapons/aim-9-sidewinder.jpg?v=1a', image_credit: 'NASM', image_licence: 'CC0' };
+    mockPool.query.mockResolvedValueOnce({ rows }).mockResolvedValueOnce({ rows: [{ ...weapon, history: 'x' }] });
     const res = await request(app).get('/api/credits');
     expect(res.status).toBe(200);
-    expect(res.body).toEqual(rows);
+    expect(res.body).toEqual([...rows, { ...weapon, kind: 'weapon' }]);
     expect(Object.keys(res.body[0]).sort()).toEqual(['id', 'image_credit', 'image_licence', 'image_url', 'name', 'name_en']);
   });
 
   test('requête sans paramètre utilisateur, triée par nom', async () => {
-    mockPool.query.mockResolvedValueOnce({ rows: [] });
+    mockPool.query.mockResolvedValue({ rows: [] });
     await request(app).get('/api/credits');
     const [sql, params] = mockPool.query.mock.calls[0];
     expect(sql).toMatch(/FROM airplanes/);
@@ -44,14 +45,14 @@ describe('GET /api/credits', () => {
   });
 
   test('réponse publique mise en cache', async () => {
-    mockPool.query.mockResolvedValueOnce({ rows: [] });
+    mockPool.query.mockResolvedValue({ rows: [] });
     const res = await request(app).get('/api/credits');
     expect(res.headers['cache-control']).toMatch(/public/);
     expect(res.headers['cache-control']).toMatch(/max-age=\d+/);
   });
 
   test('500 — erreur de base gérée par le gestionnaire global', async () => {
-    mockPool.query.mockRejectedValueOnce(new Error('panne'));
+    mockPool.query.mockRejectedValue(new Error('panne'));
     const res = await request(app).get('/api/credits');
     expect(res.status).toBe(500);
   });

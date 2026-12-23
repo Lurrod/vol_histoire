@@ -381,6 +381,17 @@ describeIt('Intégration SQL — contenus', () => {
       expect((await api().get('/llms.txt')).text).toContain(`${url})`);
     });
 
+    test('crédits : chaque arme photographiée est citée, sa page montre la photo', async () => {
+      const weapons = (await api().get('/api/credits')).body.filter((c) => c.kind === 'weapon');
+      const { rows: [{ n }] } = await ctx.pool.query('SELECT COUNT(*)::int AS n FROM armement WHERE image_url IS NOT NULL');
+      expect(n).toBeGreaterThan(0);
+      expect(weapons).toHaveLength(n);
+      expect(weapons.every((w) => w.image_licence && (w.image_credit || !/^CC BY/i.test(w.image_licence)))).toBe(true);
+      const [first] = (await repo.listWithPages(ctx.pool)).filter((w) => w.image_url);
+      const url = `/armement/${require('../../utils/url').slugify(first.name)}`;
+      expect((await api().get(url)).text).toContain(`src="${first.image_url}"`);
+    });
+
     test('rejouer zz_armement.sql n’écrit rien ; une liaison étrangère à la liste est retirée', async () => {
       const fs = require('fs');
       const path = require('path');

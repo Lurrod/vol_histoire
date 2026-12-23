@@ -13,12 +13,14 @@ jest.mock('../mailer', () => ({ verifyConnection: jest.fn() }));
 const app = require('../app');
 const page = require('../utils/weapons-page');
 const CATEGORIES = require('../utils/weapon-categories');
+const { weaponPhotoSources } = require('../utils/photo-url');
 const locales = { fr: require('../../frontend/locales/fr.json'), en: require('../../frontend/locales/en.json') };
 
 const SIDEWINDER = {
   id: 1, name: 'AIM-9 Sidewinder', name_en: null, category: 'air-air', maker: 'NOTS', service_year: 1956,
   mass_kg: 85, range_km: 35.4, caliber_mm: 127, fire_rate: null,
   country_name: 'États-Unis', country_name_en: 'United States', count: 2, decades: { 1950: 1, 1970: 1 },
+  image_url: '/assets/weapons/aim-9-sidewinder.jpg?v=1a2b3c4d',
 };
 const GAU8 = {
   id: 2, name: 'GAU-8 Avenger', name_en: null, category: 'canon', maker: null, service_year: 1977,
@@ -32,6 +34,7 @@ const TORPILLE = {
 const CONTENT = {
   history: 'Missile à guidage <infrarouge>.\n\nSecond.', history_en: 'An <infrared> missile.\n\nSecond.',
   sources: 'https://en.wikipedia.org/wiki/AIM-9_Sidewinder\njavascript:alert(1)',
+  image_credit: 'Jane <Doe>', image_licence: 'CC BY-SA 4.0', image_source: 'https://commons.wikimedia.org/wiki/File:AIM-9.jpg', image_width: 1280, image_height: 420,
 };
 const AIRPLANES = [
   { id: 10, name: 'F-86 "Sabre"', image_url: '/assets/airplanes/f86.jpg', date_first_fly: '1951-02-28', type_name: 'Chasseur', type_name_en: 'Fighter' },
@@ -90,7 +93,10 @@ describe('GET /armement/<slug>', () => {
     expect(main).toContain('F-86 &quot;Sabre&quot;');
     expect(main).toContain('Avions porteurs');
     expect(main).not.toMatch(/javascript:| style=|undefined|NaN/);
-    expect(res.text).toContain('og:image" content="https://vol-histoire.titouan-borde.com/assets/airplanes/f86.jpg"');
+    expect(res.text).toContain('og:image" content="https://vol-histoire.titouan-borde.com/assets/weapons/aim-9-sidewinder.jpg?v=1a2b3c4d"');
+    expect(main).toContain('srcset="/assets/weapons/aim-9-sidewinder-640.avif?v=1a2b3c4d 640w, /assets/weapons/aim-9-sidewinder.avif?v=1a2b3c4d 1280w"');
+    expect(main).toContain('Photo\u00a0: Jane &lt;Doe&gt; — <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> — image modifiée');
+    expect(main).toContain('href="https://commons.wikimedia.org/wiki/File:AIM-9.jpg"');
     expect(res.text.match(/id="jsonld-breadcrumb"[^>]*>([\s\S]*?)<\/script>/)[1]).toContain('AIM-9 Sidewinder');
   });
 
@@ -101,9 +107,35 @@ describe('GET /armement/<slug>', () => {
     expect(main).toContain('href="/armement?lang=en"');
   });
 
+  test('arme sans photo : ni cadre vide ni crédit, image de partage du premier porteur', async () => {
+    const res = await request(app).get('/armement/gau-8-avenger');
+    expect(mainOf(res.text)).not.toMatch(/mf-photo|Wikimedia/);
+    expect(res.text).toContain('og:image" content="https://vol-histoire.titouan-borde.com/assets/airplanes/f86.jpg"');
+  });
+
+  test('photo trop basse pour un partage : image du premier porteur', async () => {
+    const { image_height: height } = CONTENT;
+    CONTENT.image_height = 198;
+    const res = await request(app).get('/armement/aim-9-sidewinder');
+    CONTENT.image_height = height;
+    expect(res.text).toContain('og:image" content="https://vol-histoire.titouan-borde.com/assets/airplanes/f86.jpg"');
+  });
+
   test('arme inconnue : page 404 du site', async () => {
     expect((await request(app).get('/armement/inconnue')).status).toBe(404);
   });
+});
+
+test('liste : photo de l’arme, cadre neutre sans photo', () => {
+  const html = page.listHtml([SIDEWINDER, GAU8], 'fr');
+  expect(html).toContain('src="/assets/weapons/aim-9-sidewinder-640.webp?v=1a2b3c4d" alt=""');
+  expect(html.match(/mf-card-photo is-empty/g)).toHaveLength(1);
+});
+
+test('adresse de photo inattendue : aucune photo', () => {
+  expect(weaponPhotoSources('/assets/weapons/x.jpg')).toBeNull();
+  expect(weaponPhotoSources('https://ailleurs.example/x.jpg?v=12')).toBeNull();
+  expect(weaponPhotoSources(null)).toBeNull();
 });
 
 test('chiffres : seulement ceux qui sont connus', () => {

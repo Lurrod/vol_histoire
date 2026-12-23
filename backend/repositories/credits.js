@@ -13,4 +13,14 @@ async function listImageCredits(db) {
     `)).rows;
 }
 
-module.exports = { listImageCredits };
+/** Armes photographiées (pages /armement), avec l'auteur et la licence. */
+async function listWeaponCredits(db) {
+  return (await db.query(`
+      SELECT id, name, name_en, image_url, image_credit, image_licence
+      FROM armement
+      WHERE image_url IS NOT NULL
+      ORDER BY name ASC
+    `)).rows;
+}
+
+module.exports = { listImageCredits, listWeaponCredits };

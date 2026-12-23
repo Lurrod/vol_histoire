@@ -71,7 +71,7 @@ describe('version', () => {
   test('noms de caches suffixés par la version, sauf les photos (elles survivent aux mises à jour)', () => {
     expect(names).toEqual({
       shell: 'vh-shell-v4.13.1', pages: 'vh-pages-v4.13.1',
-      static: 'vh-static-v4.13.1', images: 'vh-images-r1',
+      static: 'vh-static-v4.13.1', images: 'vh-images-r1', weapons: 'vh-weapons-r1',
     });
   });
 });
@@ -101,6 +101,7 @@ describe('routeFor', () => {
     [req('/x', { destination: 'document' }), 'page'],
     [req('/locales/fr.json'), 'locale'],
     [req('/assets/airplanes/rafale.avif?v=1'), 'image'],
+    [req('/assets/weapons/aim-9-sidewinder.avif?v=1a2b3c4d'), 'weapon'],
     [req('/css/core.min.css?v=4.13.1'), 'immutable'],
     [req('/js/dist/app.min.js?v=4.13.1'), 'immutable'],
     [req('/js/gtm.js'), 'static'],
@@ -275,6 +276,15 @@ describe('stratégies', () => {
     const keys = await (await caches.open(names.images)).keys();
     expect(keys).toHaveLength(sw.LIMITS.images);
     expect(keys[0].url).toBe(abs('/assets/airplanes/a5.avif'));
+  });
+
+  test('photo d’arme : cache à part, celui des appareils reste intact', async () => {
+    const { caches, s, keep, settle } = setup();
+    await s.handle('image', req('/assets/airplanes/a.avif?v=1'), keep);
+    for (let i = 0; i < sw.LIMITS.weapons + 5; i++) await s.handle('weapon', req(`/assets/weapons/w${i}.avif?v=1`), keep);
+    await settle();
+    expect(await (await caches.open(names.weapons)).keys()).toHaveLength(sw.LIMITS.weapons);
+    expect(await (await caches.open(names.images)).keys()).toHaveLength(1);
   });
 
   test('statique : stale-while-revalidate dans vh-static', async () => {

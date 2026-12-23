@@ -24,13 +24,14 @@
  *   Chaque cache runtime est borné (éviction FIFO : ordre d'insertion).
  */
 
-const CACHE_VERSION = 'v4.41.0';
+const CACHE_VERSION = 'v4.42.0';
 const CACHE_PREFIX = 'vh-';
 
 const LIMITS = {
   pages: 40,     // pages HTML visitées
   static: 120,   // CSS/JS/polices/logos/drapeaux hors pré-cache
   images: 60,    // photos d'appareils (≈ 30 à 300 Ko chacune)
+  weapons: 60,   // photos d'armes, à part : leur longue liste évincerait celles des appareils
 };
 
 /** Version applicative d'après l'URL du script (`?v=`), sinon le repli. */
@@ -44,13 +45,14 @@ function resolveVersion(scriptUrl) {
   }
 }
 
-/** Noms des caches d'une version donnée (celui des photos est commun à toutes). */
+/** Noms des caches d'une version donnée (ceux des photos sont communs à toutes). */
 function cacheNames(version) {
   return {
     shell: `${CACHE_PREFIX}shell-v${version}`,
     pages: `${CACHE_PREFIX}pages-v${version}`,
     static: `${CACHE_PREFIX}static-v${version}`,
     images: `${CACHE_PREFIX}images-r1`, // sans version : survit aux mises à jour
+    weapons: `${CACHE_PREFIX}weapons-r1`,
   };
 }
 
@@ -105,6 +107,7 @@ function routeFor(request, origin) {
   if (request.mode === 'navigate' || request.destination === 'document') return 'page';
   if (url.pathname.startsWith('/locales/')) return 'locale';
   if (url.pathname.startsWith('/assets/airplanes/')) return 'image';
+  if (url.pathname.startsWith('/assets/weapons/')) return 'weapon';
   if (url.searchParams.has('v') && /\.(?:css|js)$/i.test(url.pathname)) return 'immutable';
   if (STATIC_EXT.test(url.pathname)) return 'static';
   return 'none';
@@ -239,6 +242,7 @@ function createStrategies({ fetchFn, cacheStorage, names, navTimeoutMs = NAV_TIM
     if (route === 'page') return networkFirstPage(request, keep, preloadResponse);
     if (route === 'immutable') return cacheFirst(request, names.static, LIMITS.static, keep);
     if (route === 'locale') return staleWhileRevalidate(request, names.shell, 0, keep);
+    if (route === 'weapon') return cacheFirst(request, names.weapons, LIMITS.weapons, keep);
     if (route === 'image') {
       const strategy = new URL(request.url).searchParams.has('v') ? cacheFirst : staleWhileRevalidate;
       return strategy(request, names.images, LIMITS.images, keep);

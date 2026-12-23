@@ -6,7 +6,8 @@
  * licence avec lien vers son texte, mention des modifications.
  *
  * Données : GET /api/credits → tableau (ou { data: [...] }) de
- *   { id, name, name_en, image_url, image_credit, image_licence }.
+ *   { id, name, name_en, image_url, image_credit, image_licence, kind? }.
+ * kind: 'weapon' : photo d'une arme, liée à sa page /armement.
  *
  * Liste groupée par lettre, vignette de chaque photo, recherche (appareil,
  * auteur ou licence) et filtre par famille de licence. Les deux sont
@@ -84,6 +85,7 @@
   }
 
   function detailsPath(item) {
+    if (item.kind === 'weapon') return `/armement/${root.VH.shared.slugify(item.name)}`;
     const build = root.VH.shared && root.VH.shared.buildDetailsPath;
     return build ? build(item.id, item.name) : `/details/${encodeURIComponent(item.id)}`;
   }
@@ -95,6 +97,15 @@
     return node;
   }
 
+  /** Photo d'arme : /assets/weapons/<nom>.jpg?v=… → version de la liste (scripts/weapon-photos.js). */
+  function weaponThumb(item) {
+    const match = item.kind === 'weapon' && /^(.+)\.jpg(\?.*)?$/.exec(item.image_url);
+    if (!match) return null;
+    const base = `${match[1]}-640`;
+    const v = match[2] || '';
+    return { avif: `${base}.avif${v}`, webp: `${base}.webp${v}`, fallback: item.image_url };
+  }
+
   /** Vignette 320 px (AVIF / WebP) ; l'<img> garde la photo pleine en repli. */
   function buildThumb(item, href) {
     const link = el('a', 'credit-thumb');
@@ -102,7 +113,7 @@
     link.tabIndex = -1;
     link.setAttribute('aria-hidden', 'true');
     const pic = root.VH.shared && root.VH.shared.picture;
-    const sources = item.image_url && pic ? pic.getThumbSources(item.image_url) : null;
+    const sources = item.image_url && pic ? weaponThumb(item) || pic.getThumbSources(item.image_url) : null;
     if (!item.image_url) return link;
     const img = el('img');
     img.alt = '';
@@ -147,7 +158,7 @@
     box.appendChild(badge);
     if (pc.requiresAttribution(licence)) {
       const note = el('span', 'credit-modified', t('credits.modified_short', 'Modifiée'));
-      note.title = t('credits.modified', 'Redimensionnée et convertie (WebP, AVIF, vignettes)');
+      note.title = t('credits.modified', 'Redimensionnée et convertie (WebP, AVIF, vignettes), parfois recadrée');
       box.appendChild(note);
     }
     return box;
