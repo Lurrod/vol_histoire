@@ -39,4 +39,16 @@ function photoSources(url, revisions = REVISIONS) {
   };
 }
 
-module.exports = { photoRevision, photoSources };
+/**
+ * Déclinaisons de la photo d'une arme (scripts/weapon-photos.js), ou null.
+ * L'adresse enregistrée porte déjà l'empreinte du contenu : ?v=3fa94c1b.
+ * @returns {{ img: string, avif: string, cardAvif: string, cardWebp: string }|null}
+ */
+function weaponPhotoSources(url) {
+  const match = /^(\/assets\/weapons\/[\w-]+)\.jpg(\?v=[0-9a-f]+)$/.exec(url || '');
+  if (!match) return null;
+  const [, base, v] = match;
+  return { img: url, avif: `${base}.avif${v}`, cardAvif: `${base}-640.avif${v}`, cardWebp: `${base}-640.webp${v}` };
+}
+
+module.exports = { photoRevision, photoSources, weaponPhotoSources };

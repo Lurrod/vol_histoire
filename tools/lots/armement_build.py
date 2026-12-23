@@ -10,6 +10,8 @@ Source unique des armes et des liaisons appareil-arme :
       sources [url, ...]    : obligatoires avec history
       note                  : divergences, choix faits (jamais publié)
   liaisons.json : {fiche: {arme: preuve}} ; une fiche absente n'a aucune arme.
+  photos.json : {arme: {rev, credit, licence, source}}, écrit par scripts/weapon-photos.js
+      (fichiers dans frontend/assets/weapons/, un jeu par arme nommé par son adresse)
 
 Le SQL produit est rejouable : un second passage n'écrit rien.
 
@@ -26,13 +28,17 @@ ROOT = Path(__file__).resolve().parents[2]
 SRC = Path(__file__).resolve().parent / 'armement'
 BACKUP = ROOT / 'backend' / 'db_backup'
 OUT = BACKUP / 'zz_armement.sql'
+PHOTOS = ROOT / 'frontend' / 'assets' / 'weapons'
+DECLINAISONS = ('.jpg', '.avif', '-640.avif', '-640.webp')
 
 CATEGORIES = ('canon', 'mitrailleuse', 'air-air', 'air-sol', 'antinavire', 'antiradar', 'croisiere', 'bombe-guidee',
               'bombe', 'nucleaire', 'roquette', 'torpille', 'mine-grenade', 'autre')
 # Colonnes écrites, avec leur type (indispensable aux colonnes toutes NULL).
 COLS = {'name_en': 'text', 'description': 'text', 'description_en': 'text', 'category': 'text', 'maker': 'text',
         'service_year': 'smallint', 'mass_kg': 'numeric', 'range_km': 'numeric', 'caliber_mm': 'numeric',
-        'fire_rate': 'integer', 'history': 'text', 'history_en': 'text', 'sources': 'text'}
+        'fire_rate': 'integer', 'history': 'text', 'history_en': 'text', 'sources': 'text',
+        'image_url': 'text', 'image_credit': 'text', 'image_licence': 'text', 'image_source': 'text',
+        'image_width': 'smallint', 'image_height': 'smallint'}
 BORNES = {'service_year': (1900, 2100), 'mass_kg': (0.05, 20000), 'range_km': (0.1, 15000),
           'caliber_mm': (5, 1200), 'fire_rate': (30, 12000)}
 # Doublons de désignation à effacer des bases déjà installées.
@@ -66,7 +72,26 @@ def charger() -> tuple[list[dict], dict]:
     for path in sorted(SRC.glob('armes-*.json')):
         categorie = path.stem.removeprefix('armes-')
         armes += [{**a, 'category': categorie} for a in json.loads(path.read_text(encoding='utf-8'))]
+    photos = json.loads((SRC / 'photos.json').read_text(encoding='utf-8'))
+    inconnues = set(photos) - {a['name'] for a in armes if a.get('history')}
+    if inconnues:
+        raise SystemExit(f"photos.json : arme sans page {sorted(inconnues)}")
+    armes = [{**a, 'photo': photos.get(a['name'])} for a in armes]
     return armes, json.loads((SRC / 'liaisons.json').read_text(encoding='utf-8'))
+
+
+def check_photo(a: dict) -> list[str]:
+    p = a.get('photo')
+    if not p:
+        return []
+    out = [f'photo : {s}{ext} manque' for s in [slug(a['name'])] for ext in DECLINAISONS if not (PHOTOS / (s + ext)).exists()]
+    if not p.get('licence') or not str(p.get('source')).startswith('https://'):
+        out.append('photo sans licence ou sans source')
+    if re.match(r'cc by', p.get('licence') or '', re.I) and not p.get('credit'):
+        out.append('photo : auteur exigé par la licence')
+    if len(p.get('credit') or '') > 255:
+        out.append('photo : auteur trop long')
+    return out
 
 
 def check_arme(a: dict, pays: str) -> list[str]:
@@ -91,7 +116,7 @@ def check_arme(a: dict, pays: str) -> list[str]:
                 out.append(f'history.{lang} : {n} mots')
         if not a.get('sources') or not all(re.match(r'^https?://\S+$', u) for u in a['sources']):
             out.append('history sans source valable')
-    return [f"{a['name']} : {m}" for m in out]
+    return [f"{a['name']} : {m}" for m in out + check_photo(a)]
 
 
 def check(armes: list[dict], liaisons: dict) -> list[str]:
@@ -110,10 +135,13 @@ def check(armes: list[dict], liaisons: dict) -> list[str]:
 
 
 def row(a: dict) -> str:
+    photo = a.get('photo') or {}
     vals = {'name_en': a.get('name_en'), 'description': a['description']['fr'], 'description_en': a['description']['en'],
             'category': a['category'], 'maker': a.get('maker'),
             'history': (a.get('history') or {}).get('fr'), 'history_en': (a.get('history') or {}).get('en'),
             'sources': '\n'.join(dict.fromkeys(a.get('sources') or [])),
+            'image_url': f"/assets/weapons/{slug(a['name'])}.jpg?v={photo['rev']}" if photo else None,
+            **{f'image_{k}': photo.get(k) for k in ('credit', 'licence', 'source', 'width', 'height')},
             **{k: a.get(k) for k in BORNES}}
     return f"  ({', '.join([q(a['name']), q(a.get('country')), *(q(vals[c]) for c in COLS)])})"
 
@@ -173,7 +201,8 @@ def main() -> int:
     if problems:
         print('PROBLÈMES :\n  ' + '\n  '.join(problems), file=sys.stderr)
         return 1
-    print(f"{len(armes)} armes, dont {sum(bool(a.get('history')) for a in armes)} avec page ; "
+    print(f"{len(armes)} armes, dont {sum(bool(a.get('history')) for a in armes)} avec page, "
+          f"{sum(bool(a.get('photo')) for a in armes)} avec photo ; "
           f"{sum(len(l) for l in liaisons.values())} liaisons sur {len(liaisons)} fiches")
     if '--check' not in sys.argv:
         OUT.write_text(build(armes, liaisons), encoding='utf-8', newline='\n')

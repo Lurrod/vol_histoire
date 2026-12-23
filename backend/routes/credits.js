@@ -14,12 +14,14 @@ module.exports = function createCreditsRouter(getPool) {
   const router = express.Router();
 
   router.get('/credits', asyncHandler(async (req, res) => {
-    const rows = await creditsRepo.listImageCredits(getPool());
+    const pool = getPool();
+    const [airplanes, weapons] = await Promise.all([creditsRepo.listImageCredits(pool), creditsRepo.listWeaponCredits(pool)]);
+    const line = ({ id, name, name_en, image_url, image_credit, image_licence }) => (
+      { id, name, name_en, image_url, image_credit, image_licence });
     res.set('Cache-Control', CREDITS_CACHE);
-    // image_url : vignette de la photo dans la liste (assets/airplanes/thumbs/).
-    res.json(rows.map(({ id, name, name_en, image_url, image_credit, image_licence }) => (
-      { id, name, name_en, image_url, image_credit, image_licence }
-    )));
+    // image_url : vignette de la photo dans la liste.
+    // kind : une arme renvoie à /armement, un appareil à sa fiche.
+    res.json([...airplanes.map(line), ...weapons.map((w) => ({ ...line(w), kind: 'weapon' }))]);
   }));
 
   return router;

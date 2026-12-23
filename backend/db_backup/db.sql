@@ -320,7 +320,14 @@ CREATE TABLE armement (
     fire_rate INTEGER,          -- coups par minute
     history TEXT,
     history_en TEXT,
-    sources TEXT                -- une URL par ligne
+    sources TEXT,               -- une URL par ligne
+    -- Photo de l'arme seule ; image_source : page d'origine (Wikimedia Commons).
+    image_url VARCHAR(255),
+    image_credit VARCHAR(255),
+    image_licence VARCHAR(100),
+    image_source TEXT,
+    image_width SMALLINT,
+    image_height SMALLINT
 );
 
 CREATE TABLE missions (
@@ -1287,5 +1294,6 @@ INSERT INTO schema_migrations (name) VALUES
   ('004_codes_email'),
   ('005_suivi_migrations'),
   ('006_pages_constructeurs'),
-  ('007_pages_armement')
+  ('007_pages_armement'),
+  ('008_photos_armes')
 ON CONFLICT (name) DO NOTHING;

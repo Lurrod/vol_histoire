@@ -14,6 +14,7 @@ pas besoin : `db_backup/db.sql` puis les fiches contiennent déjà le résultat.
 | `005_suivi_migrations.sql` | Table `schema_migrations` : 001 à 005 inscrites (DEVOPS-003) | oui (additive) : à jouer **avant** la fusion du code qui la vérifie |
 | `006_pages_constructeurs.sql` | Colonnes de l'histoire des constructeurs sur `manufacturer` ; contenu dans `db_backup/zz_constructeurs.sql`, à jouer ensuite | oui (additive) : à jouer **avant** la fusion du code qui les lit |
 | `007_pages_armement.sql` | Colonnes des pages armement sur `armement` (catégorie, pays, chiffres, texte) ; contenu et liaisons dans `db_backup/zz_armement.sql`, à jouer ensuite | oui (additive) : à jouer **avant** le déploiement |
+| `008_photos_armes.sql` | Photo de chaque arme sur `armement` (adresse, auteur, licence, page d'origine) ; contenu dans `db_backup/zz_armement.sql`, à jouer ensuite | oui (additive) : à jouer **avant** le déploiement |
 
 **Suivi.** Chaque migration s'inscrit dans `schema_migrations` (`INSERT … ON CONFLICT DO NOTHING` à la fin du script) et s'ajoute à `REQUIRED_MIGRATIONS` (`backend/utils/schema-migrations.js` ; un test compare la liste aux fichiers de ce dossier). Au démarrage en production, une migration absente de la table empêche le serveur de démarrer : les tests de fumée du déploiement échouent et le retour arrière se déclenche, au lieu d'un code qui lit une colonne absente. `db_backup/db.sql` inscrit d'emblée toutes les migrations.
 

@@ -25,7 +25,7 @@ async function listWithPages(db) {
     )
     SELECT r.id, r.name, r.name_en, r.category, r.maker, r.service_year,
            r.mass_kg::float8 AS mass_kg, r.range_km::float8 AS range_km,
-           r.caliber_mm::float8 AS caliber_mm, r.fire_rate,
+           r.caliber_mm::float8 AS caliber_mm, r.fire_rate, r.image_url,
            c.name AS country_name, c.name_en AS country_name_en,
            t.count, t.decades
     FROM armement r
@@ -37,9 +37,12 @@ async function listWithPages(db) {
   return rows;
 }
 
-/** Texte de la page : récit et sources (une URL par ligne). */
+/** Texte de la page : récit, sources (une URL par ligne) et provenance de la photo. */
 async function findContent(db, id) {
-  const { rows } = await db.query('SELECT history, history_en, sources FROM armement WHERE id = $1', [id]);
+  const { rows } = await db.query(`
+    SELECT history, history_en, sources, image_credit, image_licence, image_source,
+           image_width, image_height
+    FROM armement WHERE id = $1`, [id]);
   return rows[0] || null;
 }
 

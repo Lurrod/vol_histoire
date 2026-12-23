@@ -40,6 +40,18 @@ test.describe('Armement', () => {
     expect(await overflow()).toBeLessThanOrEqual(0);
   });
 
+  test('photo : affichée dans la liste et sur la page, avec son auteur et sa licence', async ({ page }) => {
+    const loaded = (img) => expect.poll(() => img.evaluate((el) => el.complete && el.naturalWidth)).toBeGreaterThan(0);
+    // Langue demandée d'emblée : sinon la page est reprise dans celle du navigateur en cours de test.
+    await page.goto('/armement?lang=en');
+    const card = page.locator('.mf-card', { has: page.locator('.mf-card-photo img') }).first();
+    await card.scrollIntoViewIfNeeded();
+    await loaded(card.locator('img'));
+    await card.click();
+    await loaded(page.locator('.mf-photo img'));
+    await expect(page.locator('.mf-photo figcaption a', { hasText: 'Wikimedia Commons' })).toBeVisible();
+  });
+
   test('arme inconnue : 404', async ({ request }) => {
     expect((await request.get('/armement/inconnue')).status()).toBe(404);
   });

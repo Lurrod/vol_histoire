@@ -39,6 +39,9 @@ Les armes d'un avion ne sont **jamais** dans sa fiche : `gen_fiche.py` les range
 python -X utf8 tools/lots/conflits_build.py --check   # valide les JSON sans écrire
 python -X utf8 tools/lots/conflits_build.py           # régénère zz_conflits.sql
 python -X utf8 tools/lots/constructeurs_build.py      # régénère zz_constructeurs.sql (--check : valide seulement)
+python -X utf8 tools/lots/armement_photos.py chercher  # candidates Wikimedia Commons (standards en tête du script)
+python -X utf8 tools/lots/armement_photos.py apercus   # aperçus et planches à relire, dans .lots/armes/photos/
+node scripts/weapon-photos.js                          # recadre les photos retenues -> frontend/assets/weapons/ + photos.json
 python -X utf8 tools/lots/armement_build.py          # régénère zz_armement.sql (--check : valide seulement)
 python -X utf8 tools/lots/conflits_retirer.py <spec.json>
 python -X utf8 tools/lots/conflits_completer.py <fix.json> <lot> "<raison>"

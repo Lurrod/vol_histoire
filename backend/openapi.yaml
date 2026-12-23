@@ -35,7 +35,7 @@ info:
     - **415** : jeu de caractères ou encodage du corps non pris en charge.
     Les caractères de contrôle d'un paramètre `search` sont remplacés par une
     espace.
-  version: 4.41.0
+  version: 4.42.0
   contact:
     name: Vol d'Histoire
     url: https://vol-histoire.titouan-borde.com
@@ -1665,16 +1665,18 @@ paths:
   /credits:
     get:
       tags: [Referentials]
-      summary: Crédits photo de toutes les fiches
+      summary: Crédits photo des fiches et des armes
       description: >
         Source de la page `/credits` (attribution exigée par les licences
         Creative Commons et OGL). Une ligne par fiche, triée par nom, avec le
         chemin de sa photo (`image_url`, vignette de la liste) ;
         `image_credit` et `image_licence` valent `null` quand la provenance
-        n'est pas documentée. Cacheable (Cache-Control public).
+        n'est pas documentée. Suivent les armes photographiées, avec
+        `kind: weapon` (leur page est sous `/armement`). Cacheable
+        (Cache-Control public).
       responses:
         '200':
-          description: Une ligne par fiche
+          description: Une ligne par fiche, puis par arme photographiée
           content:
             application/json:
               schema:
@@ -1688,6 +1690,7 @@ paths:
                     image_url: { type: string, nullable: true, example: '/assets/airplanes/rafale.jpg' }
                     image_credit: { type: string, nullable: true }
                     image_licence: { type: string, nullable: true, example: 'CC BY-SA 2.0' }
+                    kind: { type: string, enum: [weapon], description: 'Présent pour une arme seulement' }
 
   /timeline:
     get:

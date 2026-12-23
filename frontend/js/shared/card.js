@@ -123,6 +123,7 @@
 
   VH.shared.renderAircraftCard = renderAircraftCard;
   VH.shared.buildDetailsPath = buildDetailsPath;
+  VH.shared.slugify = cardSlugify;
 
   // Export conditionnel pour les tests unitaires (Node.js / jsdom)
   if (typeof module !== 'undefined' && module.exports) {

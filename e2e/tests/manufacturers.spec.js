@@ -69,10 +69,14 @@ test('glossaire : la définition s’ouvre au clavier et se ferme avec Échap', 
   await page.goto(`/details/x-${data[0].id}`);
   const term = page.locator('.gloss');
   await expect(term).toHaveText('aile delta');
-  await term.focus();
-  await page.keyboard.press('Enter');
-  await expect(page.locator('.gloss-pop')).toBeVisible();
-  await expect(term).toHaveAttribute('aria-expanded', 'true');
+  // Un défilement ferme la définition, et la page peut encore bouger pendant son chargement
+  // (focus, photo qui arrive) : on rouvre jusqu'à ce qu'elle soit posée.
+  await expect(async () => {
+    await term.focus();
+    if (await term.getAttribute('aria-expanded') !== 'true') await page.keyboard.press('Enter');
+    await expect(term).toHaveAttribute('aria-expanded', 'true', { timeout: 500 });
+    await expect(page.locator('.gloss-pop')).toBeVisible({ timeout: 500 });
+  }).toPass();
   await page.keyboard.press('Escape');
   await expect(page.locator('.gloss-pop')).toBeHidden();
 });

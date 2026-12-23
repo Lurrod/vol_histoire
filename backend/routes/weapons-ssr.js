@@ -48,13 +48,18 @@ function buildListMeta(lang) {
   };
 }
 
-/** Balises de tête d'une arme ; image : le premier porteur photographié. */
+// Sous 200 px de haut, les réseaux sociaux ignorent l'image de partage.
+const OG_MIN_HEIGHT = 200;
+
+/** Balises de tête d'une arme ; image : la sienne, à défaut le premier porteur photographié. */
 function buildWeaponMeta(weapon, content, airplanes, lang) {
   const t = translator(lang, 'weapons');
   const name = page.localName(weapon, lang);
   const url = `${LIST_URL}/${slugify(weapon.name)}`;
   const history = page.localName(content, lang, 'history');
-  const photo = airplanes.find((a) => a.image_url);
+  const carrier = airplanes.find((a) => a.image_url);
+  const usable = weapon.image_url && (content.image_height >= OG_MIN_HEIGHT || !carrier);
+  const photo = usable ? weapon : carrier;
   return {
     lang,
     name,

@@ -228,6 +228,20 @@ describe('page Crédits photo (credits.js)', () => {
     expect(img.alt).toBe('');
   });
 
+  test('photo d\'une arme : lien vers sa page, vignette de la liste des armes', async () => {
+    window.VH.shared.picture = { getThumbSources: () => null };
+    await credits.load(jest.fn(ok([
+      { id: 3, name: 'Torpille Mk 13', name_en: null, kind: 'weapon', image_url: '/assets/weapons/torpille-mk-13.jpg?v=1a', image_credit: 'NASM', image_licence: 'CC0' },
+      { id: 4, name: 'Bofors', name_en: null, kind: 'weapon', image_url: '/ailleurs.png', image_credit: 'X', image_licence: 'CC0' },
+    ])));
+    const [bofors, torpille] = items();
+    expect(torpille.querySelector('.credit-name').getAttribute('href')).toBe('/armement/torpille-mk-13');
+    expect(Array.from(torpille.querySelectorAll('source')).map((s) => s.getAttribute('srcset')))
+      .toEqual(['/assets/weapons/torpille-mk-13-640.avif?v=1a', '/assets/weapons/torpille-mk-13-640.webp?v=1a']);
+    expect(torpille.querySelector('img').getAttribute('src')).toBe('/assets/weapons/torpille-mk-13.jpg?v=1a');
+    expect(bofors.querySelector('picture')).toBeNull();
+  });
+
   test('sans module d\'images : simple <img> de la photo', async () => {
     await credits.load(jest.fn(ok(DATA)));
     const raptor = items().find((li) => li.textContent.includes('F-22'));
