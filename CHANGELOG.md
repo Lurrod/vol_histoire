@@ -7,6 +7,16 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- « En service » ou « Retiré » : le statut suit maintenant la même règle pour tous. Un avion est en service tant
+  qu'une armée ou un organisme public le fait encore voler, où que ce soit dans le monde. Trente avions
+  repassent « En service », comme le Jaguar en Inde, le Mirage III au Pakistan ou le MiG-23 en Corée du Nord.
+- Le T-1 Jayhawk, le Buffalo, le Fantrainer et le Yak-18 sont indiqués retirés, et le B-250 en développement
+  tant qu'aucune livraison n'est confirmée.
+- Pays utilisateurs : huit lignes corrigées, dont le Nomad philippin, retiré en décembre 2026, et le Pucará
+  argentin. Les récits de sept avions, dont l'Orao et le J-8, sont mis à jour.
+
 ## [4.43.0] - 2026-12-28
 
 ### Added

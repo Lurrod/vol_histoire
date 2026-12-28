@@ -45,8 +45,8 @@ INSERT INTO airplanes (
     (SELECT id FROM manufacturer WHERE code = 'DHC'),
     (SELECT id FROM generation WHERE generation = 2),
     (SELECT id FROM type WHERE name = 'Transport'),
-    'En service',
-    'In service'
+    'Retiré',
+    'Retired'
 );
 
 -- Technologies

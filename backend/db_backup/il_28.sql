@@ -45,8 +45,8 @@ INSERT INTO airplanes (
     (SELECT id FROM manufacturer WHERE code = 'ILY'),
     (SELECT id FROM generation WHERE generation = 1),
     (SELECT id FROM type WHERE name = 'Bombardier'),
-    'Retiré',
-    'Retired'
+    'En service',
+    'In service'
 );
 
 -- Technologies

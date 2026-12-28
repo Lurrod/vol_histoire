@@ -45,8 +45,8 @@ INSERT INTO airplanes (
     (SELECT id FROM manufacturer WHERE code = 'CAL'),
     (SELECT id FROM generation WHERE generation = 5),
     (SELECT id FROM type WHERE name = 'Appui aérien'),
-    'En service',
-    'In service'
+    'En développement',
+    'In development'
 );
 
 -- Technologies
@@ -91,7 +91,7 @@ UPDATE airplanes SET
   units_built       = NULL,
   unit_cost_usd     = NULL,
   unit_cost_year    = NULL,
-  operators_count   = 1,
+  operators_count   = NULL,
   variants          = E'- **Prototypes B-250** : deux exemplaires construits au début de 2018, premier vol en juillet 2017\n- **B-250 de série** : version d''attaque légère et d''entraînement commandée à 24 exemplaires par l''armée de l''air émirienne en 2019\n- **Version drone** : projet de transformation en drone de combat étudié avec l''Indonésie à partir de 2024',
   variants_en       = E'- **B-250 prototypes**: two built by early 2018, first flight in July 2017\n- **Production B-250**: light attack and training version, 24 ordered by the UAE Air Force in 2019\n- **Drone version**: project to convert it into a combat drone, studied with Indonesia from 2024',
 

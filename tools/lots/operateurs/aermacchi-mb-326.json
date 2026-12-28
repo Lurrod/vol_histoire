@@ -99,10 +99,13 @@
    "appui": "autre"
   },
   "TGO": {
-   "statut": "en_service",
+   "statut": "retire",
    "debut": 1976,
    "fin": null,
-   "note": null,
+   "note": {
+    "fr": "Derniers exemplaires stockés",
+    "en": "Last aircraft in storage"
+   },
    "preuve": "Togo,Brazil,1975,,3,,MB-326GB,trainer/combat aircraft,3,,1976,New,$8 m deal (incl $2.1 m for training and support); EMB-326 Xavante version",
    "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
    "appui": "autre"
@@ -138,5 +141,5 @@
  "ecartes": {
   "États-Unis": "école civile de pilotes d'essai"
  },
- "remarques": ""
+ "remarques": "Togo : quatre avions stockés selon The Military Balance 2024, absents de World Air Forces 2025 (https://en.wikipedia.org/wiki/Togolese_Armed_Forces)"
 }

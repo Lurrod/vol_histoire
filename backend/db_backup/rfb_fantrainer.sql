@@ -45,8 +45,8 @@ INSERT INTO airplanes (
     (SELECT id FROM manufacturer WHERE code = 'RFB'),
     (SELECT id FROM generation WHERE generation = 3),
     (SELECT id FROM type WHERE name = 'Entraîneur'),
-    'En service',
-    'In service'
+    'Retiré',
+    'Retired'
 );
 
 -- Technologies

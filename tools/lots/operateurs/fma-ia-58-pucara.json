@@ -3,10 +3,13 @@
  "article": "https://en.wikipedia.org/wiki/FMA_IA_58_Pucar%C3%A1",
  "pays": {
   "ARG": {
-   "statut": "en_service",
+   "statut": "retire",
    "debut": 1975,
-   "fin": null,
-   "note": null,
+   "fin": 2019,
+   "note": {
+    "fr": "Version de surveillance Pucará Fénix en préparation",
+    "en": "Pucará Fénix surveillance version in preparation"
+   },
    "preuve": "The first units were delivered in May 1975 to the [[Argentine Air Force]] ({{langx|es|Fuerza Aérea Argentina}}, FAA), equipping the 2° {{lang|es|Escuadron de Exploración y Ataque}}, part of the 3rd",
    "source": "https://en.wikipedia.org/wiki/FMA_IA_58_Pucar%C3%A1",
    "appui": "ref"
@@ -42,5 +45,5 @@
  "ecartes": {
   "Royaume-Uni": "un appareil capturé, évalué puis donné à un musée"
  },
- "remarques": ""
+ "remarques": "Argentine : retrait à Reconquista le 4 octobre 2019 (https://aerocorner.com/blog/argentine-air-force/)"
 }

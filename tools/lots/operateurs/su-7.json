@@ -84,12 +84,15 @@
    "appui": "autre"
   },
   "PRK": {
-   "statut": "en_service",
+   "statut": "retire",
    "debut": 1971,
    "fin": null,
-   "note": null,
-   "preuve": "North Korea,Soviet Union,1969,?,28,,Su-7B,fighter/ground-attack aircraft,28,,1971,New,",
-   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "note": {
+    "fr": "Dix-huit avions stockés",
+    "en": "Eighteen aircraft in storage"
+   },
+   "preuve": "IISS counts 18 Su-7s, all in storage, which puts them closer to a reserve parts pile than a combat unit.",
+   "source": "https://aerocorner.com/blog/north-korea-air-force/",
    "appui": "autre"
   },
   "ROU": {
@@ -142,5 +145,5 @@
   }
  },
  "ecartes": {},
- "remarques": ""
+ "remarques": "Corée du Nord : entrée en 1971, registre du SIPRI"
 }
