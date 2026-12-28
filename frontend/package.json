@@ -10,8 +10,8 @@
     "test:watch": "jest --config jest.config.json --watch"
   },
   "dependencies": {
-    "@sentry/browser": "^11.15.0",
-    "dompurify": "^3.5.1"
+    "@sentry/browser": "^11.29.0",
+    "dompurify": "^3.5.2"
   },
   "devDependencies": {
     "jest": "^30.4.2",
