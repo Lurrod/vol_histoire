@@ -45,8 +45,8 @@ INSERT INTO airplanes (
     (SELECT id FROM manufacturer WHERE code = 'SHO'),
     (SELECT id FROM generation WHERE generation = 4),
     (SELECT id FROM type WHERE name = 'Entraîneur'),
-    'Retiré',
-    'Retired'
+    'En service',
+    'In service'
 );
 
 -- Technologies
@@ -91,8 +91,8 @@ UPDATE airplanes SET
   unit_cost_usd     = NULL,
   unit_cost_year    = NULL,
   operators_count   = 3,
-  variants          = E'- **Tucano T.1** : version RAF, cent trente exemplaires\n- Dérivé de l''**Embraer EMB-312 Tucano** brésilien, profondément remanié\n- Moteur **Garrett** de 1 100 ch au lieu du PT6 de 750 ch : soixante pour cent de plus\n- Cellule renforcée pour une **durée de vie de 12 000 heures**, contre 8 000 à l''origine\n- Retiré en **2019**, remplacé par le **Beechcraft T-6 Texan II**',
-  variants_en       = E'- **Tucano T.1** : RAF version, one hundred and thirty aircraft\n- Derived from the Brazilian **Embraer EMB-312 Tucano**, heavily reworked\n- **Garrett** engine of 1,100 hp instead of the 750 hp PT6: sixty per cent more\n- Airframe strengthened for a **12,000-hour life**, against 8,000 originally\n- Retired in **2019**, replaced by the **Beechcraft T-6 Texan II**',
+  variants          = E'- **Tucano T.1** : version RAF, cent trente exemplaires\n- Dérivé de l''**Embraer EMB-312 Tucano** brésilien, profondément remanié\n- Moteur **Garrett** de 1 100 ch au lieu du PT6 de 750 ch : soixante pour cent de plus\n- Cellule renforcée pour une **durée de vie de 12 000 heures**, contre 8 000 à l''origine\n- Retiré par la RAF en **2019**, remplacé par le **Beechcraft T-6 Texan II** ; toujours en service au Kenya',
+  variants_en       = E'- **Tucano T.1** : RAF version, one hundred and thirty aircraft\n- Derived from the Brazilian **Embraer EMB-312 Tucano**, heavily reworked\n- **Garrett** engine of 1,100 hp instead of the 750 hp PT6: sixty per cent more\n- Airframe strengthened for a **12,000-hour life**, against 8,000 originally\n- Retired by the RAF in **2019**, replaced by the **Beechcraft T-6 Texan II**; still in service in Kenya',
 
   -- Strate 4 : qualitatif
   nickname          = 'Tucano',

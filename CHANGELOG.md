@@ -7,6 +7,18 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.43.1] - 2026-12-28
+
+### Fixed
+
+- « En service » ou « Retiré » : le statut suit maintenant la même règle pour tous. Un avion est en service tant
+  qu'une armée ou un organisme public le fait encore voler, où que ce soit dans le monde. Trente avions
+  repassent « En service », comme le Jaguar en Inde, le Mirage III au Pakistan ou le MiG-23 en Corée du Nord.
+- Le T-1 Jayhawk, le Buffalo, le Fantrainer et le Yak-18 sont indiqués retirés, et le B-250 en développement
+  tant qu'aucune livraison n'est confirmée.
+- Pays utilisateurs : huit lignes corrigées, dont le Nomad philippin, retiré en décembre 2026, et le Pucará
+  argentin. Les textes de huit avions, dont l'Orao et le J-8, sont mis à jour.
+
 ## [4.43.0] - 2026-12-28
 
 ### Added
@@ -1117,7 +1129,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.43.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.43.1...HEAD
+[4.43.1]: https://github.com/Lurrod/vol_histoire/compare/v4.43.0...v4.43.1
 [4.43.0]: https://github.com/Lurrod/vol_histoire/compare/v4.42.0...v4.43.0
 [4.42.0]: https://github.com/Lurrod/vol_histoire/compare/v4.41.0...v4.42.0
 [4.41.0]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...v4.41.0

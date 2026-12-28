@@ -45,8 +45,8 @@ INSERT INTO airplanes (
     (SELECT id FROM manufacturer WHERE code = 'TUP'),
     (SELECT id FROM generation WHERE generation = 2),
     (SELECT id FROM type WHERE name = 'Entraîneur'),
-    'Retiré',
-    'Retired'
+    'En service',
+    'In service'
 );
 
 -- Technologies

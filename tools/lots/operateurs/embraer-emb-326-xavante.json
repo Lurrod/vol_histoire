@@ -24,12 +24,12 @@
    "appui": "ref"
   },
   "PRY": {
-   "statut": "en_service",
+   "statut": "retire",
    "debut": null,
-   "fin": null,
+   "fin": 2004,
    "note": null,
-   "preuve": "samoloty EMB312 Tucano i EMB-326 Xavante",
-   "source": "https://www.altair.com.pl/wiadomosci/pdf/2179",
+   "preuve": "The AT-26 Xavante were deactivated permanently in 2004, after twenty five years of service in the Air Force.",
+   "source": "https://en.wikipedia.org/wiki/Paraguayan_Air_Force",
    "appui": "autre"
   }
  },

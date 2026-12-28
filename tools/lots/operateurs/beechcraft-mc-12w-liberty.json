@@ -3,9 +3,9 @@
  "article": "https://en.wikipedia.org/wiki/Beechcraft_C-12_Huron",
  "pays": {
   "USA": {
-   "statut": "en_service",
+   "statut": "retire",
    "debut": 2009,
-   "fin": null,
+   "fin": 2025,
    "note": null,
    "preuve": "29 King Air 350ERs and ending with 42 350ERs (including one combat loss). In service since June 2009 in Iraq and Afghanistan and globally for USSOCOM.<ref>{{cite",
    "source": "https://en.wikipedia.org/wiki/Beechcraft_C-12_Huron",
@@ -13,5 +13,5 @@
   }
  },
  "ecartes": {},
- "remarques": "USA en ligne fin 2019 (annuaire) alors que la fiche dit « Retiré » : transfert à l'US Army et au SOCOM en 2015"
+ "remarques": "Forces spéciales : derniers MC-12W retirés en août 2025 (https://www.twz.com/air/last-special-operations-mc-12w-tuirboprop-surveillance-planes-retired) ; US Army : retrait des avions de renseignement à turbopropulseurs achevé en décembre 2025 (https://www.army.mil/article/289532/army_completes_a_isr_turboprop_fleet_divestment)"
 }

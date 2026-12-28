@@ -39,8 +39,8 @@ INSERT INTO airplanes (
     (SELECT id FROM manufacturer WHERE code = 'CAC'),
     (SELECT id FROM generation WHERE generation = 3),
     (SELECT id FROM type WHERE name = 'Chasseur'),
-    'Retiré',
-    'Retired'
+    'En service',
+    'In service'
 );
 
 -- Insertion des technologies

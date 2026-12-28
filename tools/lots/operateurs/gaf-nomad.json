@@ -21,9 +21,9 @@
    "appui": "ref"
   },
   "PHL": {
-   "statut": "en_service",
+   "statut": "retire",
    "debut": 1975,
-   "fin": null,
+   "fin": 2026,
    "note": null,
    "preuve": "Philippines,Australia,1974,?,11,?,Nomad,light transport aircraft,11,,1975; 1976,New,N-22B version",
    "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
@@ -51,5 +51,5 @@
  "ecartes": {
   "États-Unis": "service des douanes, pas une force armée"
  },
- "remarques": ""
+ "remarques": "Philippines : dernier Nomad retiré à la base de Clark le 11 décembre 2026 (https://tribune.net.ph/2026/12/14/decommissioning-of-old-aircrafts-hail-modernization-of-paf)"
 }
