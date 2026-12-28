@@ -1,0 +1,136 @@
+{
+ "avion": "Mirage 5",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Mirage_5",
+ "pays": {
+  "ARE": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": {
+    "fr": "Abou Dhabi à l'origine",
+    "en": "Abu Dhabi originally"
+   },
+   "preuve": "United Arab Emirates,France,1972,,17,,Mirage-5,fighter/ground-attack aircraft,17,?,1973; 1974; 1976,New,For Abu Dhabi; Mirage-5AD version; incl 3 Mirage-5RAD reconnaissance and 2 Mirage-5DAD version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": 2015,
+   "note": null,
+   "preuve": "Argentina,Peru,1982,,10,,Mirage-5,fighter/ground-attack aircraft,10,,1982,Second hand,Second-hand; on loan during 1982 Falklands War; then bought; Mirage-5P version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": 1993,
+   "note": null,
+   "preuve": "Belgium,France,1968,,88,,Mirage-5,fighter/ground-attack aircraft,88,?,1970; 1971; 1972; 1973,New,Mirage-5BA version (with US avionics; incl 27 Mirage-5BR reconnaissance and 16 Mirage-5BD trainer/comba",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Belgium,1994,,20,,Mirage-5,fighter/ground-attack aircraft,20,,1995; 1996,Second hand but modernized,Second-hand but modernized to MIRSIP for Belgium but sold to Chile; part of $54 m deal; incl 5",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,France,1973,,17,?,Mirage-5,fighter/ground-attack aircraft,17,?,1975,New,Incl 3 Mirage-5DM version; Mirage-5M version; 6 more ordered but cancelled for financial reasons",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,France,1971,,18,,Mirage-5,fighter/ground-attack aircraft,18,?,1972; 1973,New,Mirage-5COA version; incl 2 Mirage-5COR reconnaissance and 2 Mirage-5COD version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,France,1973,,38,,Mirage-5,fighter/ground-attack aircraft,38,?,1973; 1974; 1975,New,Financed by Saudi Arabia; Mirage-5SDE version; incl 6 Mirage-5SB trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": 1994,
+   "note": null,
+   "preuve": "* {{flag|France}}: 50<ref name=\"Mirage III\">Dassault Aviation [https://web.archive.org/web/20151218081714/http://www.dassault-aviation.com/fr/passion/avions/dassault-militaires/mirage-iii/?xtmc=mirage",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_5",
+   "appui": "ref"
+  },
+  "GAB": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,France,1973,,5,,Mirage-5,fighter/ground-attack aircraft,5,,1978,New,Mirage-5G version; incl 2 Mirage-5DG version (2 more Mirage-5RG reconnaissance version cancelled)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,France,1970,,78,,Mirage-5,fighter/ground-attack aircraft,78,?,1971; 1972; 1973,New,Mirage-5D version; incl 10 Mirage-5DR reconnaissance version and 15 Mirage-5DD",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,France,1970,,30,,Mirage-5,fighter/ground-attack aircraft,30,?,1971; 1972,New,Mirage-5PA version; incl 2 Mirage-5DPA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,France,1968,,12,,Mirage-5,fighter/ground-attack aircraft,12,,1968,New,'Martello-1' deal; Mirage-5P version; incl 2 Mirage-5DP trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": {
+    "fr": "Derniers exemplaires convertis en Mirage 50",
+    "en": "Last ones converted to Mirage 50"
+   },
+   "preuve": "Venezuela,France,1971,,6,,Mirage-5,fighter/ground-attack aircraft,6,?,1973; 1974,New,Mirage-5V version; incl 2 Mirage-5D",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Israël": "IAI Nesher, copie d'une autre désignation",
+  "Afrique du Sud": "IAI Nesher seulement, désignation distincte",
+  "Équateur": "Mirage 50 seulement, désignation distincte",
+  "Liban": "Mirage III, pas Mirage 5"
+ },
+ "remarques": "Équateur (Mirage 50 reçus en 2009) à ajouter si le Mirage 50 est compté avec le Mirage 5"
+}

@@ -1,0 +1,60 @@
+{
+ "avion": "Soko G-2 Galeb",
+ "article": "https://en.wikipedia.org/wiki/Soko_G-2_Galeb",
+ "pays": {
+  "COD": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": null,
+   "note": {
+    "fr": "Pilotes mercenaires yougoslaves",
+    "en": "Flown by Yugoslav mercenaries"
+   },
+   "preuve": "DR Congo,Serbia,1996,?,2,?,G-2A Galeb,(armed) trainer aircraft,2,?,1997,Second hand,Ex-Yugoslav; operated by Yugoslav mercenaries",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Libyan Air Force]] − 14 as of December 2023{{sfn|Hoyle|2023|page=23}}",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-2_Galeb",
+   "appui": "ref"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Serbian Air Force]] − 1 as of December 2023{{sfn|Hoyle|2023|page=29}}",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-2_Galeb",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1999,
+   "note": null,
+   "preuve": "*[[SFR Yugoslav Air Force|Yugoslav Air Force]]<ref>{{cite web|url=http://avijacija.net/airplanes/main.htm|title=Aviation Photos|access-date=6 February 2015}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-2_Galeb",
+   "appui": "ref"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Zambian Air Force]],<ref name=\"JAWA82 p487\">Taylor 1982, p. 487.</ref> two aircraft delivered in 1971",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-2_Galeb",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "un appareil d'avionneur civil (IPTN)",
+  "Bosnie-Herzégovine": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Croatie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

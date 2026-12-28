@@ -1,0 +1,20 @@
+{
+ "avion": "IAR-99 Șoim",
+ "article": "https://en.wikipedia.org/wiki/IAR_99",
+ "pays": {
+  "ROU": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Romanian Air Force]] – 21 aircraft in service.<ref>{{Cite web |title=Eșecul IAR-99 în cifre. Cum explică oficialii că Avioane Craiova nu a modernizat niciun avion din cele 10 deși a primit o",
+   "source": "https://en.wikipedia.org/wiki/IAR_99",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Botswana": "projet de vente, jamais conclu",
+  "Mauritanie": "projet de vente, jamais conclu"
+ },
+ "remarques": ""
+}

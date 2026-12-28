@@ -1,0 +1,35 @@
+{
+ "avion": "Morane-Saulnier MS.733 Alcyon",
+ "article": "https://en.wikipedia.org/wiki/Morane-Saulnier_Alcyon",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[French Air Force]]: 145 '''MS.733''' trainer aircraft.<ref name=\"shortfinals.wordpress.com\"/> Several were converted to '''MS.733A''' COIN models; after the Algerian War they were either sold or",
+   "source": "https://en.wikipedia.org/wiki/Morane-Saulnier_Alcyon",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,France,1954,,15,?,MS-733 Alcyon,(armed) trainer aircraft,15,?,1955,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,France,1958,?,6,,MS-733 Alcyon,(armed) trainer aircraft,6,?,1958,Second hand,Second-hand; MS-733A armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

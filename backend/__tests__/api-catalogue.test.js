@@ -174,7 +174,7 @@ describe('GET /api/airplanes', () => {
     expect(res.body.data).toHaveLength(1);
 
     const mainCall = mockPool.query.mock.calls[1];
-    expect(mainCall[0]).toContain("search_vector @@ (websearch_to_tsquery('simple', $1) || to_tsquery('simple', $2))");
+    expect(mainCall[0]).toContain("search_index @@ (websearch_to_tsquery('simple', $1) || to_tsquery('simple', $2))");
     expect(mainCall[0]).toContain('ORDER BY ts_rank');
     expect(mainCall[1]).toEqual(expect.arrayContaining(['rafale', 'rafale:*']));
   });
@@ -187,7 +187,7 @@ describe('GET /api/airplanes', () => {
     const res = await request(app).get('/api/airplanes?search=');
     expect(res.status).toBe(200);
     const mainCall = mockPool.query.mock.calls[1];
-    expect(mainCall[0]).not.toContain('search_vector');
+    expect(mainCall[0]).not.toContain('search_index');
   });
 
   test('200 — search combinable avec filtres (AND)', async () => {
@@ -200,12 +200,12 @@ describe('GET /api/airplanes', () => {
 
     const countCall = mockPool.query.mock.calls[0];
     expect(countCall[0]).toContain('c.name = $1');
-    expect(countCall[0]).toContain('search_vector @@');
+    expect(countCall[0]).toContain('search_index @@');
     expect(countCall[0]).toContain('AND');
     // queryParams est muté post-appel (push de limit/offset), donc on
-    // vérifie seulement la présence des 2 premiers params de la recherche.
+    // vérifie seulement les premiers : pays, puis les deux formes de la recherche.
     expect(countCall[1][0]).toBe('USA');
-    expect(countCall[1][1]).toBe('F-22');
+    expect(countCall[1].slice(1, 3)).toEqual(['"f 22"', 'f <-> 22:*']);
   });
 
   test('200 — search trop long (>100 chars) ignoré', async () => {
@@ -216,7 +216,7 @@ describe('GET /api/airplanes', () => {
     const res = await request(app).get('/api/airplanes?search=' + 'a'.repeat(101));
     expect(res.status).toBe(200);
     const mainCall = mockPool.query.mock.calls[1];
-    expect(mainCall[0]).not.toContain('search_vector');
+    expect(mainCall[0]).not.toContain('search_index');
   });
 });
 
@@ -629,7 +629,8 @@ describe('Relations avions', () => {
       .mockResolvedValueOnce({ rows: [{ name: 'Missile MICA', description: 'IR/EM' }] }) // armement
       .mockResolvedValueOnce({ rows: [{ name: 'RBE2-AA', description: 'Radar AESA' }] }) // tech
       .mockResolvedValueOnce({ rows: [{ name: 'Supériorité aérienne', description: '' }] }) // missions
-      .mockResolvedValueOnce({ rows: [{ name: 'Opération Serval', date_start: '2013', date_end: '2014', description: '' }] }); // wars
+      .mockResolvedValueOnce({ rows: [{ name: 'Opération Serval', date_start: '2013', date_end: '2014', description: '' }] }) // wars
+      .mockResolvedValueOnce({ rows: [{ code: 'FRA', name: 'France', status: 'active' }] }); // pays utilisateurs
 
     const res = await request(app)
       .get('/api/airplanes/4/related')
@@ -641,6 +642,39 @@ describe('Relations avions', () => {
     expect(res.body).toHaveProperty('missions');
     expect(res.body).toHaveProperty('wars');
     expect(res.body.armament[0].name).toBe('Missile MICA');
+    expect(res.body.operators[0]).toMatchObject({ code: 'FRA', name: 'France' });
+  });
+
+  describe('GET /api/airplanes/:id/operators', () => {
+    const operator = (code, name, name_en, extra) => ({
+      code, name, name_en, status: 'active', year_start: null, year_end: null,
+      note: null, note_en: null, source: 'https://exemple.test', ...extra,
+    });
+    const ROWS = [
+      operator('ZAF', 'Afrique du Sud', 'South Africa', { status: 'retired', year_start: 1965, year_end: 1990 }),
+      operator('DEU', 'Allemagne', 'Germany', { note: 'Marine seulement', note_en: 'Navy only' }),
+      operator('ESP', 'Espagne', 'Spain'),
+      operator('EGY', 'Égypte', 'Egypt', { status: null }),
+    ];
+
+    test('200 — pays dans l’ordre alphabétique français (É rangé avec E)', async () => {
+      mockPool.query.mockResolvedValueOnce({ rows: ROWS });
+      const res = await request(app).get('/api/airplanes/1/operators');
+      expect(res.status).toBe(200);
+      expect(res.body.map((o) => o.name)).toEqual(['Afrique du Sud', 'Allemagne', 'Égypte', 'Espagne']);
+      expect(res.body[0]).toEqual({
+        code: 'ZAF', name: 'Afrique du Sud', status: 'retired', year_start: 1965, year_end: 1990,
+        note: null, source: 'https://exemple.test',
+      });
+    });
+
+    test('200 — traduits et retriés en anglais', async () => {
+      mockPool.query.mockResolvedValueOnce({ rows: ROWS });
+      const res = await request(app).get('/api/airplanes/1/operators?lang=en');
+      expect(res.body.map((o) => o.name)).toEqual(['Egypt', 'Germany', 'South Africa', 'Spain']);
+      expect(res.body[1].note).toBe('Navy only');
+      expect(res.body[1]).not.toHaveProperty('note_en');
+    });
   });
 
   test('GET /api/airplanes/:id/lineage — 200 (chaîne ordonnée par profondeur)', async () => {
@@ -788,6 +822,28 @@ describe('Favoris', () => {
       .set('Authorization', `Bearer ${tokenMember}`);
     expect(res.status).toBe(200);
     expect(res.body).toHaveLength(1);
+  });
+
+  test('GET /api/favorites — textes dans la langue demandée, noms français en clés stables', async () => {
+    const row = {
+      id: 1, name: 'F-22', name_en: null, complete_name: 'Lockheed F-22', complete_name_en: null,
+      little_description: 'Chasseur furtif', little_description_en: 'Stealth fighter',
+      country_name: 'États-Unis', country_name_en: 'United States', type_name: 'Chasseur', type_name_en: 'Fighter',
+    };
+    const list = async (lang) => {
+      mockPool.query.mockResolvedValueOnce({ rows: [{ ...row }] });
+      const res = await request(app).get(`/api/favorites?lang=${lang}`).set('Authorization', `Bearer ${tokenMember}`);
+      return res.body[0];
+    };
+    const keys = { country_name_fr: 'États-Unis', type_name_fr: 'Chasseur', country_name_en: 'United States' };
+    expect(await list('en')).toEqual({
+      id: 1, name: 'F-22', complete_name: 'Lockheed F-22', little_description: 'Stealth fighter',
+      country_name: 'United States', type_name: 'Fighter', ...keys,
+    });
+    expect(await list('fr')).toEqual({
+      id: 1, name: 'F-22', complete_name: 'Lockheed F-22', little_description: 'Chasseur furtif',
+      country_name: 'États-Unis', type_name: 'Chasseur', ...keys,
+    });
   });
 
   test('GET /api/favorites — 403 sans token', async () => {
@@ -1553,7 +1609,7 @@ describe('Filtres conflit et mission — GET /api/airplanes', () => {
     const res = await request(app).get('/api/airplanes?search=' + encodeURIComponent('rafale -mirage'));
     expect(res.status).toBe(200);
     const mainCall = mockPool.query.mock.calls[1];
-    expect(mainCall[0]).toContain("search_vector @@ websearch_to_tsquery('simple', $1)");
+    expect(mainCall[0]).toContain("search_index @@ websearch_to_tsquery('simple', $1)");
     expect(mainCall[0]).not.toContain("to_tsquery('simple', $2)");
   });
 });
@@ -1565,7 +1621,8 @@ describe('GET /api/airplanes/:id/related — clés de lien des conflits et missi
       .mockResolvedValueOnce({ rows: [] })
       .mockResolvedValueOnce({ rows: [] })
       .mockResolvedValueOnce({ rows: [{ name: 'Interception', name_en: 'Interception', description: 'd', description_en: 'd' }] })
-      .mockResolvedValueOnce({ rows: [{ name: "Guerre d'Indochine", name_en: 'First Indochina War', description: 'd', description_en: 'd', date_start: '1946-12-19', date_end: '1954-07-21' }] });
+      .mockResolvedValueOnce({ rows: [{ name: "Guerre d'Indochine", name_en: 'First Indochina War', description: 'd', description_en: 'd', date_start: '1946-12-19', date_end: '1954-07-21' }] })
+      .mockResolvedValueOnce({ rows: [] });
 
     const res = await request(app).get('/api/airplanes/7/related?lang=en');
     expect(res.status).toBe(200);
@@ -1585,7 +1642,8 @@ describe('GET /api/airplanes/:id/related — clés de lien des conflits et missi
       .mockResolvedValueOnce({ rows: [] })
       .mockResolvedValueOnce({ rows: [] })
       .mockResolvedValueOnce({ rows: [] })
-      .mockResolvedValueOnce({ rows: [{ ...WAR_WITH_ROLE }] });
+      .mockResolvedValueOnce({ rows: [{ ...WAR_WITH_ROLE }] })
+      .mockResolvedValueOnce({ rows: [] });
 
     const res = await request(app).get('/api/airplanes/7/related?lang=en');
     expect(res.status).toBe(200);
@@ -1599,7 +1657,8 @@ describe('GET /api/airplanes/:id/related — clés de lien des conflits et missi
       .mockResolvedValueOnce({ rows: [] })
       .mockResolvedValueOnce({ rows: [] })
       .mockResolvedValueOnce({ rows: [] })
-      .mockResolvedValueOnce({ rows: [{ ...WAR_WITH_ROLE }] });
+      .mockResolvedValueOnce({ rows: [{ ...WAR_WITH_ROLE }] })
+      .mockResolvedValueOnce({ rows: [] });
 
     const res = await request(app).get('/api/airplanes/7/related');
     expect(res.body.wars[0]).toMatchObject({ role: 'Frappe sur *Fordo*.', side_name: 'États-Unis' });

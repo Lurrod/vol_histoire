@@ -1,0 +1,65 @@
+{
+ "avion": "T-38 Talon",
+ "article": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+ "pays": {
+  "DEU": {
+   "statut": "en_service",
+   "debut": 1967,
+   "fin": null,
+   "note": {
+    "fr": "Basés aux États-Unis",
+    "en": "Based in the United States"
+   },
+   "preuve": "* [[German Air Force]] – 46 T-38A in 1968, now upgraded to T-38C. All aircraft are stationed at Sheppard AFB, Texas and are painted in US markings.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+   "appui": "ref"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 1993,
+   "note": null,
+   "preuve": "* [[Portuguese Air Force]] – 12 aircraft in 1977. Initially operated by [[201 Squadron (Portugal)|201 Sqn. \"''Falcões''\"]] (Falcons) at [[Monte Real Air Base|Air Base No. 5]], in 1980 they were",
+   "source": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1999,
+   "fin": 2009,
+   "note": null,
+   "preuve": "* [[Republic of Korea Air Force]] – 30 T-38A from the US in April 1999. All units were returned to the US by 2009 after near completion of production of [[KAI T-50 Golden Eagle|T-50 Golden Eagle]]",
+   "source": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Air Force]] – 68 T-38M in service.<ref name=\":0\">{{Cite web |title = 2025 World Air Forces directory |url =",
+   "source": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": 1998,
+   "note": null,
+   "preuve": "* [[Republic of China Air Force]] – former operator, all aircraft returned to the US in 1998.<ref>{{cite web |date=April 13, 2008 |title=Taiwan Air Power |url=http://www.taiwanairpower.org/af/f5.html",
+   "source": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Air Force]] – 485 T-38 trainers in service {{As of|2024|12|lc=y}}.<ref name=\":0\" />",
+   "source": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

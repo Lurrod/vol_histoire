@@ -1,0 +1,244 @@
+{
+ "avion": "Su-17",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan (Afghan Air Force) - Su-20, Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": ": {{flag|Angola}}: The [[National Air Force of Angola]] operates 10 Su-22 variants.<ref name=\":1\">{{Cite web |title=ProMedia Supplements",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "ARM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Armenia (Armenian Air Force) - Su-17, Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "AZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": {{flag|Azerbaijan|1991}}<ref name=\"gordp143\" />",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria, Bulgarski Voenno Vozdushni Sili (Bulgarian Air Defense Force Military Aviation) - Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "BLR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": {{flag|Belarus}}: The Belarusian Air Force inherited Su-17s from the Soviet Air Force.<ref name=\"gordp143\">{{harvnb|Gordon|2004|p=143}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia, Ceskoslovenske Letectvo (Czechoslovak Air Force) - Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "CZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2002,
+   "note": null,
+   "preuve": "Air Force]]. The Czech Air Force inherited 31 Su-22M4s and five Su-22UM3Ks. All were retired in 2002.<ref>{{cite web |title=Info about Czech Air Force |url=http://www.scramble.nl/cz.htm",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany, Luftstreitkräfte/Luftverteidigung (Air Force/Air Defense Force) - Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria, Al Quwwat al Jawwawiya al Jaza'eriya (Algerian Air Force) - Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt, Al Quwwat al Jawwiya il Misriya (Egyptian Air Force) - Su-20, Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary, Magyar Honvedseg Repülö Csapatai (Hungarian Air Defense Group) - Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "|archive-date=2018-07-26 |url-status=live}}</ref> Iran received 40 Su-20/22s from Iraq in 1991.<ref name=\"mycity-military.com\">{{Cite web",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Air Force's No. 1 Squadron was still equipped with 16 out of 18 Sukhoi Su-20s Iraq acquired in 1973.\"<ref name=\"CooperPhoenix\">{{cite",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": {{flag|Libya}}: The [[Libyan Air Force (1951–2011)|Libyan Air Force]] operated as many as 90 Su-22 aircraft, with around 40 Su-22M3 and Su-22UM3K aircraft in service at the beginning of 2011.",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru, Fuerza Aérea del Perú (Peruvian Air Force) - Su-20, Su-22",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2025,
+   "note": null,
+   "preuve": "Poland operated 27 Su-20s from 1974 until the 1990s. Poland retired all of its remaining Su-22s in September 2025.<ref>{{Cite web |date=2024-05-05 |title=Final chapter for Polish Air Force Sukhoi",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Russia, Voyenno Vozdushniye Sili (Russian Air Force) - Su-17",
+   "source": "https://www.aerospaceweb.org/aircraft/attack/su17/",
+   "appui": "autre"
+  },
+  "SVK": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "The [[Slovak Air Force]] inherited 18 Su-22M4 and three Su-22UM3K aircraft from Czechoslovakia in 1993. In 1999, six Su-22M4 followed by four Su-22M4 and one Su-22UM3K in 2001 were sold to Angola",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Des Su-22 signalés remis en vol en 2026",
+    "en": "Su-22s reported flying again in 2026"
+   },
+   "preuve": ": {{flag|Syria}}: Inherited aircraft from the [[Syrian Air Force#1960s|Syrian Arab Air Force]], but almost all aircraft were destroyed either through combat or by [[Israeli invasion of Syria",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2004,
+   "note": null,
+   "preuve": "by the [[Ukrainian Air Force]] from the Soviet Union. All were retired from active service by 2004. Some were scrapped and others put in storage. In 2005–2007, 24 S-17M4R/UM3s underwent overhaul and",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": {{flag|Uzbekistan}}: Su-17 aircraft were inherited by the [[Military of Uzbekistan]].<ref name=\"gordp143\" /> All are retired and stored at [[Chirchiq]].",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": {{flag|Vietnam}}: Three [[Aviation Regiment|regiments]] of Su-22UM3K and Su-22M4 aircraft served with the [[Vietnam Air Defence - Air Force|Vietnam Air Force]]. As of 2026, 20 Su-22s remained in",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "YEM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": {{flag|Yemen}}: The [[Yemeni Air Force]] inherited Su-22s from both [[Yemen Arab Republic|North]] and [[South Yemen]], following the [[Yemeni Civil War (1994)|1994 civil war]]. In 1996, the",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Air Force|People's Democratic Republic of Yemen Air Force]] received its first 12 Su-22s around 1976.<ref>{{harvnb|Cooper|2017|page=39}}</ref> In addition, 40 Su-22Ms, Su-22M3s and Su-22UM3Ks were",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Kazakhstan": "hérités de l'URSS mais jamais mis en service",
+  "Turkménistan": "hérités de l'URSS mais jamais mis en service",
+  "Allemagne": "hérités de la RDA pour essais et évaluation seulement",
+  "Géorgie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

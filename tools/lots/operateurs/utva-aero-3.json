@@ -1,0 +1,17 @@
+{
+ "avion": "UTVA Aero 3",
+ "article": "https://en.wikipedia.org/wiki/UTVA_Aero_3",
+ "pays": {
+  "YUG": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "[[Ikarus Aero 2]] then in service. One hundred ten were built, in Yugoslav Air Force service from 1958 to mid-1970s.<ref>[http://www.airwar.ru/enc/other/aero3.html Ugolok Neba]</ref> It was",
+   "source": "https://en.wikipedia.org/wiki/UTVA_Aero_3",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

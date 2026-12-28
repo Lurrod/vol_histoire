@@ -1,0 +1,17 @@
+{
+ "avion": "Shaanxi KJ-200",
+ "article": "https://en.wikipedia.org/wiki/Shaanxi_KJ-200",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "The KJ-200 aircraft entered service with the [[People's Liberation Army]] in 2007.<ref name=\"janes_2023-02\">{{cite web |last1= |first1= |date=10 February 2023 |title=China assessing improved KJ-200",
+   "source": "https://en.wikipedia.org/wiki/Shaanxi_KJ-200",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

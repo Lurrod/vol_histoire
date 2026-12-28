@@ -1,0 +1,17 @@
+{
+ "avion": "EF-111 Raven",
+ "article": "https://en.wikipedia.org/wiki/General_Dynamics–Grumman_EF-111A_Raven",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 1998,
+   "note": null,
+   "preuve": "'''[[United States Air Force]]'''<ref>[http://www.orbat.com/site/history/historical/usa/airforce1989.html \"USAF: Order of Battle, circa 1989 (Combat Units).\"]",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics–Grumman_EF-111A_Raven",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

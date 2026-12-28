@@ -1,0 +1,28 @@
+{
+ "avion": "Mirage IIICJ Shahak",
+ "article": "https://en.wikipedia.org/wiki/IAI_Nesher#Israeli_Mirage_IIICJ_Shahak",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": 2015,
+   "note": null,
+   "preuve": "Argentina,Israel,1982,,22,,Mirage-3C,fighter aircraft,22,?,1982; 1983,Second hand,Second-hand; Mirage-3CJ version (incl 3 Mirage-3BJ trainer/combat version)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,France,1961,,77,,Mirage-3C,fighter aircraft,77,?,1962; 1963; 1964; 1965; 1966,New,Mirage-3CJ version; incl 5 Mirage-3BJ trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Afrique du Sud": "cinq Nesher, autre fiche"
+ },
+ "remarques": "Article centré sur le Nesher : seuls les Mirage IIICJ livrés par la France puis revendus sont retenus"
+}

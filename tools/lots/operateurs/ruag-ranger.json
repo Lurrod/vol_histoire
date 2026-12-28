@@ -1,0 +1,26 @@
+{
+ "avion": "RUAG Ranger",
+ "article": "https://en.wikipedia.org/wiki/RUAG_Ranger",
+ "pays": {
+  "CHE": {
+   "statut": "retire",
+   "debut": 1999,
+   "fin": 2017,
+   "note": null,
+   "preuve": "system is in service with the [[Swiss Air Force]] under the designation ''ADS-95''. From 1988 to 1999, an earlier variant called ''ADS-90'' was in use. The Air Force's RANGERs are also used by Swiss",
+   "source": "https://en.wikipedia.org/wiki/RUAG_Ranger",
+   "appui": "ref"
+  },
+  "FIN": {
+   "statut": null,
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "Finland,Israel,1999,,6,,Ranger,reconnaissance drone,6,,2001,New,$20 m deal; ordered via Swiss company",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

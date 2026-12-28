@@ -1,0 +1,45 @@
+{
+ "avion": "Temco T-35 Buckaroo",
+ "article": "https://en.wikipedia.org/wiki/Temco_T-35_Buckaroo",
+ "pays": {
+  "GRC": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Un seul avion",
+    "en": "A single aircraft"
+   },
+   "preuve": "*[[Greek Air Force]] – One aircraft only.<ref>''Air-Britain Aviation World'' Spring 2018, pp. 36–37.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Temco_T-35_Buckaroo",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Un seul avion",
+    "en": "A single aircraft"
+   },
+   "preuve": "*[[Italian Air Force]] – One TE-1A only received in 1950<ref name=\"andrade167\" />",
+   "source": "https://en.wikipedia.org/wiki/Temco_T-35_Buckaroo",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United States,1951,?,10,,T-35 Buckaroo,(armed) trainer aircraft,10,,1952,New,Armed T-35A version; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "trois YT-35 pour évaluation seulement",
+  "Israël": "un exemplaire évalué puis retiré",
+  "Chili": "T-35 Pillán, autre avion"
+ },
+ "remarques": ""
+}

@@ -74,9 +74,10 @@
       container.innerHTML = `
         <div class="empty-state">
           <i class="fas fa-plane-slash"></i>
-          <h3>Aucun avion trouvé</h3>
-          <p>Essayez de modifier vos filtres ou votre recherche</p>
+          <h3 data-i18n="hangar.results_none">Aucun avion trouvé</h3>
+          <p data-i18n="hangar.empty_hint">Essayez de modifier vos filtres ou votre recherche</p>
         </div>`;
+      i18n.applyToDOM?.(container);
       return;
     }
 

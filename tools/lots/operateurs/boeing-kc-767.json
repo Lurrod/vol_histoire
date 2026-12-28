@@ -1,0 +1,35 @@
+{
+ "avion": "Boeing KC-767",
+ "article": "https://en.wikipedia.org/wiki/Boeing_KC-767",
+ "pays": {
+  "COL": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "The converted aircraft, nicknamed \"Jupiter\" (FAC-1202), was successfully tested in September 2010, and was delivered in November 2010.<ref name=\"Jupiter\"/> Colombia's KC-767 MMTT supported [[United",
+   "source": "https://en.wikipedia.org/wiki/Boeing_KC-767",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,2002,,4,,KC-767 GTTA,tanker/transport aircraft,4,,2011; 2012,New,$619 m deal (offsets up to $1.1 b incl assembly of 3 in Italy)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,2003,,4,,KC-767 GTTA,tanker/transport aircraft,4,,2008; 2009; 2010,New,'KC-X' programme; KC-767J version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

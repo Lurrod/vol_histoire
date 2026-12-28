@@ -1,0 +1,82 @@
+{
+ "avion": "ENAER T-35 Pillán",
+ "article": "https://en.wikipedia.org/wiki/ENAER_T-35_Pill%C3%A1n",
+ "pays": {
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United States,1980,,50,?,T-35 Pillan,trainer aircraft,43,?,1985; 1986; 1987; 1988; 1989,New,Developed for assembly/production under licence in Chile; T-35A and T-35B versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DOM": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Dominican Republic,Chile,1998,,8,,T-35 Pillan,trainer aircraft,8,,1999; 2000,New,Incl for coastal patrol and anti-narcotics operations",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Chile,2002,?,4,,T-35 Pillan,trainer aircraft,4,?,2002,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,Chile,1984,,40,,T-35 Pillan,trainer aircraft,40,?,1986; 1987; 1988; 1989,New,Ordered in exchange for Chilean order for C-101 trainer aircraft; assembled in Spain; T-35C version; Spanish designat",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GTM": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Guatemala,Chile,1998,?,5,,T-35 Pillan,trainer aircraft,5,,1998,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAN": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Panama,Chile,1987,,4,,T-35 Pillan,trainer aircraft,4,,1988,New,T-35D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,Chile,1991,,13,?,T-35 Pillan,trainer aircraft,13,?,1991; 1992,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SLV": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "El Salvador,Chile,1997,,5,,T-35 Pillan,trainer aircraft,5,,1998,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Arabie saoudite": "T-35 Buckaroo, autre avion"
+ },
+ "remarques": ""
+}

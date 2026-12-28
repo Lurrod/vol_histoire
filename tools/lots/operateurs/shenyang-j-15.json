@@ -1,0 +1,17 @@
+{
+ "avion": "Shenyang J-15",
+ "article": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "The aircraft entered active service with the PLAN in 2013.<ref name=\"key\">{{Cite web |date=27 September 2018 |title=China's J-15 replacement? |url=https://www.key.aero/article/chinas-j-15-replacement",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,29 @@
+{
+ "avion": "Tu-95",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-95",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1956,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Aerospace Forces]] – 55 Tu-95MS were in service {{as of|2020|lc=on}}.<ref name=\"auto\">The Military Balance 2017, p.217</ref><ref name=\"auto1\">{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-95",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2001,
+   "note": null,
+   "preuve": "29 Tu-95s. Under the [[Nunn–Lugar Cooperative Threat Reduction]] program, these were dismantled by 2001.<ref>{{Cite web |title=Ukraine Bomber Decommissioning and Transfer Chronology",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-95",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

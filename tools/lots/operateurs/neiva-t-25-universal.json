@@ -1,0 +1,44 @@
+{
+ "avion": "Neiva T-25 Universal",
+ "article": "https://en.wikipedia.org/wiki/Neiva_Universal",
+ "pays": {
+  "BOL": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,Brazil,2005,,6,,Universal,trainer aircraft,6,,2005,Second hand,Second-hand; gift",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Brazilian Air Force]]<ref>{{cite web | url=https://www2.fab.mil.br/afa/index.php/aeronaves/297-t-25a-1870 | title=T-25A - UNIVERSAL |website= Academia da Força Aérea | url-status=live",
+   "source": "https://en.wikipedia.org/wiki/Neiva_Universal",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": null,
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Brazil,1974,,10,,Universal,trainer aircraft,10,,1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,Chile,1983,?,5,,Universal,trainer aircraft,5,,1983,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

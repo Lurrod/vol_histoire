@@ -1,0 +1,17 @@
+{
+ "avion": "B-2 Spirit",
+ "article": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "United States : B-2, 19",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

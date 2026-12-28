@@ -1,0 +1,37 @@
+{
+ "avion": "IAI G550 CAEW",
+ "article": "https://en.wikipedia.org/wiki/EL/W-2085",
+ "pays": {
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Israeli Air Force]]<ref name=\":12\">{{Cite web |title=Page 21 - World Air Forces 2025 |url=https://www.flightglobal.com/download?ac=106507",
+   "source": "https://en.wikipedia.org/wiki/EL/W-2085",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": ": Operated by the [[Italian Air Force]] (with the CAEW aircraft, know locally as the E-550A).<ref>{{Cite web |title=G-550 CAEW |url=https://www.aeronautica.difesa.it/2024/06/27/g-550-caew-2/}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/EL/W-2085",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Singapore Air Force]]<ref name=\":1\">{{Cite web |title=Page 29 - World Air Forces 2025 |url=https://www.flightglobal.com/download?ac=106507",
+   "source": "https://en.wikipedia.org/wiki/EL/W-2085",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Corée du Sud": "radar retenu en 2025, aucun avion livré"
+ },
+ "remarques": ""
+}

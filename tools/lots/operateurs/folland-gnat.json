@@ -1,0 +1,38 @@
+{
+ "avion": "Folland Gnat",
+ "article": "https://en.wikipedia.org/wiki/Folland_Gnat",
+ "pays": {
+  "FIN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "received the first of its 13 Gnats (11 fighters and 2 photo-reconnaissance planes) on 30 July 1958. It was soon found to be a problematic aircraft in service and required a lot of ground maintenance.",
+   "source": "https://en.wikipedia.org/wiki/Folland_Gnat",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1979,
+   "note": null,
+   "preuve": "The first production Gnat T.1s for the [[Royal Air Force]] (RAF) were delivered in February 1962 to the [[Central Flying School]] at [[RAF Little Rissington]]. The major operator of the type was",
+   "source": "https://en.wikipedia.org/wiki/Folland_Gnat",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United Kingdom,1956,,144,?,Gnat,fighter aircraft,144,?,1957; 1958; 1959; 1960; 1961; 1962; 1963; 1964; 1965; 1966,New,Most produced in India; Gnat Mk-1 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Yougoslavie": "deux Gnat F.1 pour évaluation, pas de commande",
+  "Turquie": "I-Gnat, drone sans rapport"
+ },
+ "remarques": ""
+}

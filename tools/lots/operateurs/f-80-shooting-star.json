@@ -1,0 +1,71 @@
+{
+ "avion": "F-80 Shooting Star",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star",
+ "pays": {
+  "BRA": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1973,
+   "note": null,
+   "preuve": ";{{flagu|Brazil|1968}}: 33 F-80Cs delivered starting in 1958, withdrawn from service in 1973.<ref>Andrade 1982, p. 81.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1974,
+   "note": null,
+   "preuve": ";{{Flagu|Chile}}: around 30 F-80Cs delivered from 1958 on, last ones retired from service in 1974.<ref>Andrade 1982, p. 126.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star",
+   "appui": "ref"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1966,
+   "note": null,
+   "preuve": ";{{Flagu|Colombia}}: 25 F-80Cs delivered starting in 1958, retired by 1966.<ref>Andrade 1982, p. 143.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": ";{{Flagu|Ecuador}}: 16 F-80Cs delivered between 1957 and 1960, six returned to the United States in 1965.<ref>Andrade 1982, p. 167.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1973,
+   "note": null,
+   "preuve": ";{{Flagu|Peru}}: 16 F-80Cs delivered starting in 1958, used by the 13th Fighter-Bomber Group until the type was phased out in 1973.<ref>Andrade 1982, p. 239.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star",
+   "appui": "ref"
+  },
+  "URY": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1972,
+   "note": null,
+   "preuve": ";{{Flagu|Uruguay}}: at least 18 F-80Cs delivered in 1958, withdrawn from use in 1972.<ref>Andrade 1982, p. 263.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1945,
+   "fin": 1959,
+   "note": null,
+   "preuve": "[[Lockheed Corporation|Lockheed]]. It was the first jet aircraft to be used operationally by the [[United States Army Air Forces]] (USAAF), flying active missions during the latter months of [[World",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Les lignes T-33A du registre ne sont pas retenues (avion distinct)"
+}

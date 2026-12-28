@@ -1,0 +1,35 @@
+{
+ "avion": "F-102 Delta Dagger",
+ "article": "https://en.wikipedia.org/wiki/Convair_F-102_Delta_Dagger",
+ "pays": {
+  "GRC": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 1977,
+   "note": null,
+   "preuve": "Greece,United States,1969,?,24,,F-102A Delta Dagger,fighter aircraft,24,,1969,Second hand,Second-hand; 'MAP' aid; incl 5 TF-102A trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 1979,
+   "note": null,
+   "preuve": "Turkiye,United States,1968,?,47,?,F-102A Delta Dagger,fighter aircraft,45,?,1968; 1969,Second hand,Second-hand; 'MAP' aid; incl 5 to 7 TF-102A trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1976,
+   "note": null,
+   "preuve": "In June 1956, operational use of the F-102A commenced, the first unit to be equipped with the type being the [[327th Fighter-Interceptor Squadron]], which was initially based at [[George Air Force",
+   "source": "https://en.wikipedia.org/wiki/Convair_F-102_Delta_Dagger",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

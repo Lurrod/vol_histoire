@@ -1,0 +1,20 @@
+{
+ "avion": "Myasishchev M-55",
+ "article": "https://en.wikipedia.org/wiki/Myasishchev_M-55",
+ "pays": {
+  "RUS": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Surtout employé pour la recherche civile",
+    "en": "Mostly used for civil research"
+   },
+   "preuve": "to service<ref name=\"Newdick\">{{Cite news |last=Newdick |first=Thomas |date=2023-11-21 |title=Soviet-Era M-55 Spy Plane May Be Headed To Support The War In Ukraine",
+   "source": "https://en.wikipedia.org/wiki/Myasishchev_M-55",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "M-55 : la mise en service réelle dans l'armée de l'air est douteuse (annuaire FlightGlobal cité par la recherche) ; à trancher"
+}

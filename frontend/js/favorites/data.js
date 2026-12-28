@@ -24,6 +24,7 @@
       if (!response.ok) throw new Error('Erreur serveur');
 
       const data = await response.json();
+      if (i18n.isLoaded === false) await i18n.ready();
       state.favorites = Array.isArray(data) ? data : [];
       VH.favorites.toolbar.populateFilterOptions(state);
       VH.favorites.render.applyFiltersAndRender(state);

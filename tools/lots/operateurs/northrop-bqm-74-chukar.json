@@ -1,0 +1,109 @@
+{
+ "avion": "Northrop BQM-74 Chukar",
+ "article": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+ "pays": {
+  "DEU": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "were built, mostly for the US Navy, but other customers included NATO, the United Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]], and Spain. India also",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]], and Spain. India also operated the drone under the local designation Chakor, from 1978 to",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "least 1,400 Chukar IIs were built, mostly for the US Navy, but other customers included NATO, the United Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]],",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "mostly for the US Navy, but other customers included NATO, the United Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]], and Spain. India also operated the",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 1998,
+   "note": null,
+   "preuve": "Arabia]], and Spain. India also operated the drone under the local designation Chakor, from 1978 to 1998.<ref>{{Cite web |last=Gupta |first=Anchit |date=2025-05-20 |title=The Partridge That Fooled",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "the US Navy, but other customers included NATO, the United Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]], and Spain. India also operated the drone under",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Navy, but other customers included NATO, the United Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]], and Spain. India also operated the drone under the",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "but other customers included NATO, the United Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]], and Spain. India also operated the drone under the local",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "customers included NATO, the United Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]], and Spain. India also operated the drone under the local designation",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "NATO, the United Kingdom, [[West Germany]], Greece, [[Iran]], Italy, Japan, the Netherlands, [[Saudi Arabia]], and Spain. India also operated the drone under the local designation Chakor, from 1978",
+   "source": "https://en.wikipedia.org/wiki/Northrop_BQM-74_Chukar",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "About 3200 MQM-74A/C targets have been built for the U.S. Navy, plus many more for NATO and other countries.",
+   "source": "https://designation-systems.net/dusrm/m-74.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Israël": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "B-1 Lancer",
+ "article": "https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "United States : B-1B, 59",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

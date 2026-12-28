@@ -1,0 +1,39 @@
+{
+ "avion": "Atlas Impala",
+ "article": "https://en.wikipedia.org/wiki/Atlas_Impala",
+ "pays": {
+  "BRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2010,
+   "note": null,
+   "preuve": "and 12 Atlas Impala ex-South African Air Force. The last examples were retired on 2 December 2010.<ref>{{cite web |url =",
+   "source": "https://en.wikipedia.org/wiki/Atlas_Impala",
+   "appui": "ref"
+  },
+  "CMR": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Cameroon Air Force]]: Six ex-[[South African Air Force|SAAF]] Impala Mk I and IIs<ref>[http://www.defenceweb.co.za/index.php?option=com_content&view=article&id=26044&catid=74&Itemid=30 \"Cameroon",
+   "source": "https://en.wikipedia.org/wiki/Atlas_Impala",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "[[South Africa]] obtained a license to produce the ''MB-326M'' (similar to the 'G' model), as the ''Impala'' Mk I in 1964 with production starting in 1966.<ref name=\"Steenkamp W. 1980\">Potgieter,",
+   "source": "https://en.wikipedia.org/wiki/Atlas_Impala",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Italie": "MB-326 italiens, pas des Impala",
+  "Australie": "MB-326H, pas des Impala",
+  "Argentine": "MB-326 et EMB-326, pas des Impala"
+ },
+ "remarques": ""
+}

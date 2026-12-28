@@ -1,0 +1,17 @@
+{
+ "avion": "Shenyang J-11",
+ "article": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "of|2018||lc=on}})<ref name=\"air force\">{{cite book |last1=Rupprecht |first1=Andreas |title=Modern Chinese Warplane: Chinese Air Force - Aircraft and Units |date=29 October 2018 |publisher=Harpia",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

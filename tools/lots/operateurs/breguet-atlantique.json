@@ -1,0 +1,53 @@
+{
+ "avion": "Breguet Atlantique",
+ "article": "https://en.wikipedia.org/wiki/Breguet_Atlantique",
+ "pays": {
+  "DEU": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,France,1959,,20,,Atlantic,anti-submarine aircraft,20,?,1965; 1966; 1967; 1968; 1969,New,Financed by NATO; incl production of components in FRG",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[French Naval Aviation]] – The original model was retired in 1996. Second generation ''Atlantique'' 2 in service. To be replaced by [[Airbus_A321neo#A321MPA|Airbus A321MPA]].<ref>{{cite web |",
+   "source": "https://en.wikipedia.org/wiki/Breguet_Atlantique",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 2017,
+   "note": null,
+   "preuve": "Italy,France,1968,?,18,,Atlantic,anti-submarine aircraft,18,?,1971; 1972; 1973,New,Incl production of components in Italy",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Netherlands,France,1968,,9,,Atlantic,anti-submarine aircraft,2,?,1969,New,Incl some assembled from kits in Netherlands",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 2012,
+   "note": null,
+   "preuve": "Pakistan,France,1974,,3,,Atlantic,anti-submarine aircraft,3,,1975; 1976,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

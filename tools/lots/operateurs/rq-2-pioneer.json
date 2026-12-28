@@ -1,0 +1,23 @@
+{
+ "avion": "RQ-2 Pioneer",
+ "article": "https://en.wikipedia.org/wiki/AAI_RQ-2_Pioneer",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": 2007,
+   "note": null,
+   "preuve": "United States,Israel,1986,?,48,,Pioneer,reconnaissance drone,36,?,1987; 1988; 1989,New,US designation RQ-2; possibly incl assembly or licensed production in USA",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Malaisie": "Scottish Aviation Pioneer, autre avion",
+  "Oman": "Scottish Aviation Pioneer, autre avion",
+  "Népal": "Scottish Aviation Twin Pioneer, autre avion",
+  "Indonésie": "Scottish Aviation Twin Pioneer, autre avion",
+  "Sri Lanka": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

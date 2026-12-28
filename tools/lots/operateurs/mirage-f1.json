@@ -1,0 +1,140 @@
+{
+ "avion": "Mirage F1",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Mirage_F1",
+ "pays": {
+  "COG": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,South Africa,2008,?,4,,Mirage F-1A,fighter/ground-attack aircraft,4,,2010; 2012,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2011,
+   "note": null,
+   "preuve": "Ecuador,France,1977,,18,,Mirage F-1C,fighter/ground-attack aircraft,18,?,1979; 1980; 1981; 1982,New,Mirage F-1JA version; incl 2 Mirage F-1JE version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 2013,
+   "note": null,
+   "preuve": "Spain,France,1973,,15,,Mirage F-1C,fighter/ground-attack aircraft,15,,1975,New,$86 m deal; Mirage F-1CE version; Spanish designation C-14A",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 2014,
+   "note": null,
+   "preuve": "received 246 aircraft. The last squadron flying the aircraft was officially disbanded on 13 June 2014.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_F1",
+   "appui": "ref"
+  },
+  "GAB": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,South Africa,2006,,6,?,Mirage F-1A,fighter/ground-attack aircraft,2,,2006,Second hand but modernized,Second-hand but modernized before delivery; Mirage F-1AZ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,France,1974,,40,,Mirage F-1C,fighter/ground-attack aircraft,40,,1975; 1976; 1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": {
+    "fr": "Appareils irakiens réfugiés en 1991, saisis",
+    "en": "Iraqi aircraft flown in in 1991, seized"
+   },
+   "preuve": "Iran : Mirage F1EQ, 9",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,France,1977,,30,,Mirage F-1E,fighter/ground-attack aircraft,30,?,1980; 1981; 1982,New,Mirage F-1EQ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,France,1979,,19,,Mirage F-1C,fighter/ground-attack aircraft,19,?,1981; 1982,New,Financed by Saudi Arabia; Mirage F-1CJ version; incl 2 Mirage F-1BJ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Kuwait,France,1974,,20,,Mirage F-1C,fighter/ground-attack aircraft,20,,1976; 1977,New,Mirage F-1CK version; incl 2 Mirage F-1BK; ordered after border dispute with Iraq",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,France,1975,?,16,,Mirage F-1A,fighter/ground-attack aircraft,16,?,1978; 1979,New,Mirage F-1AD version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,France,1975,,25,,Mirage F-1C,fighter/ground-attack aircraft,25,?,1978; 1979,New,FFR1.25 b ($308 m) deal; Mirage F-1CH version; incl 2 Mirage F-1BH",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "QAT": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Qatar,France,1980,,14,,Mirage F-1E,fighter/ground-attack aircraft,14,?,1983; 1984,New,Mirage F-1EDA version; incl 2 Mirage F-1DDA",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 1997,
+   "note": null,
+   "preuve": "South Africa,France,1971,,16,?,Mirage F-1C,fighter/ground-attack aircraft,16,?,1975; 1976,New,Assembled from kits in South Africa",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Argentine": "achat de F1M espagnols annulé en 2014, rien de livré",
+  "États-Unis": "sociétés privées (Draken, ATAC)"
+ },
+ "remarques": ""
+}

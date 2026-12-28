@@ -1,0 +1,17 @@
+{
+ "avion": "F-22 Raptor",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "The [[United States Air Force]] is the only operator of the F-22. As of August 2022, it has 178 active aircraft in its inventory.<ref>Flight International, World Air Forces 2025 (FlightGlobal, 2025):",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

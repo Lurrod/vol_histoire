@@ -1,0 +1,59 @@
+{
+ "avion": "KAI FA-50",
+ "article": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+ "pays": {
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": {
+    "fr": "T-50IQ, variante du FA-50",
+    "en": "T-50IQ, an FA-50 variant"
+   },
+   "preuve": "* [[Iraqi Air Force]] – 24 T-50IQ light fighters were delivered by November 2019.<ref>{{cite web |last1=Jennings |first1=Gareth |date=29 November 2019 |title=Iraq receives final T-50IQ light fighter",
+   "source": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+   "appui": "ref"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "Block 70 on order.<ref name=\"Defencesecurityasia_RMAF\" /> First aircraft was delivered in October 2026.<ref>{{Cite news |date=30 October",
+   "source": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+   "appui": "ref"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Philippine Air Force]] – 12 FA-50PH Block 50 light fighters were delivered by May 2017.<ref name=\"JanesPhilippinesComplete\" /> 11 aircraft are in service as of March 2025.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,South Korea,2022,,12,,FA-50,fighter/ground-attack aircraft,12,,2023,New,Part of PLN13 b ($3 b) deal; part of 'Harpia' programme; 12 FA-50GF (FA-50 Block-10) version; in production for South Kor",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Korea Air Force]] – 50 T-50s, 10 T-50Bs, 22 TA-50s,<ref>{{cite web |title=Domestic light aircraft FA-50, delivered to the Air Force this month / 예천 비행단 무장훈련용으로 TA-50 22대 전력화(TA-50",
+   "source": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "T-50i d'entraînement, fiche T-50 Golden Eagle",
+  "Thaïlande": "T-50TH ; FA-50TH commandés, livraison non confirmée"
+ },
+ "remarques": "THA : le tableau de l'article donne 4 FA-50 (dont 2 T-50 convertis) ; à trancher"
+}

@@ -1,0 +1,119 @@
+{
+ "avion": "C-119 Flying Boxcar",
+ "article": "https://en.wikipedia.org/wiki/Fairchild_C-119_Flying_Boxcar",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,United States,1951,?,18,,C-119 Packet,transport aircraft,18,,1952,New,'MDAP' aid; C-119F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United States,1960,?,6,,C-119 Packet,transport aircraft,6,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada,United States,1951,?,35,,C-119 Packet,transport aircraft,35,?,1952; 1953,New,C-119F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,United States,1970,?,17,,C-119K Packet,transport aircraft,17,,1970; 1971,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United States,1954,?,26,,C-119 Packet,transport aircraft,26,,1954; 1955,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1979,
+   "note": null,
+   "preuve": "|url-status=dead }}</ref> The last one flew in 1979.<ref>{{Cite web|title=Aerei. Accadde oggi: l'ultimo volo del glorioso C-119 - Concluse l'epopea di un grande protagonista della nostra storia -2",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-119_Flying_Boxcar",
+   "appui": "ref"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,United States,1972,?,3,,C-119K Packet,transport aircraft,3,,1972,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,United States,1961,?,6,?,C-119 Packet,transport aircraft,6,?,1962,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,Belgium,1954,?,8,,C-119 Packet,transport aircraft,8,,1956,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1997,
+   "note": null,
+   "preuve": "Taiwan,United States,1960,?,14,?,C-119 Packet,transport aircraft,14,?,1961; 1966,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": null,
+   "preuve": "In December 1950, after [[People's Republic of China]] Expeditionary [[People's Volunteer Army]] troops blew up a bridge {{#tag:ref|The Chinese actually blew up three bridges in succession at the",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-119_Flying_Boxcar",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "South Vietnam,United States,1968,?,90,,C-119 Packet,transport aircraft,35,?,1968; 1969,Second hand,Second-hand; aid; incl some for MP",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Espagne": "dix C-119F livrés puis tous refusés",
+  "France": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "FRA : prêt USAF en Indochine, équipages français et CAT ; preuve à confirmer"
+}

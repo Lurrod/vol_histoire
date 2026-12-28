@@ -1,0 +1,55 @@
+{
+ "avion": "UTVA-66",
+ "article": "https://en.wikipedia.org/wiki/Utva_66",
+ "pays": {
+  "BIH": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Army of the Republic of Bosnia and Herzegovina]]{{sfn|Ripley|2013|page=81}}",
+   "source": "https://en.wikipedia.org/wiki/Utva_66",
+   "appui": "ref"
+  },
+  "HRV": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Croatian Air Force]]{{sfn|Rendall|1996|page=215}}",
+   "source": "https://en.wikipedia.org/wiki/Utva_66",
+   "appui": "ref"
+  },
+  "MKD": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[North Macedonia Air Brigade]]<ref name=\"RedStar\" />",
+   "source": "https://en.wikipedia.org/wiki/Utva_66",
+   "appui": "ref"
+  },
+  "SVN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Slovenian Air Force]]{{sfn|Rendall|1996|page=215}}",
+   "source": "https://en.wikipedia.org/wiki/Utva_66",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1999,
+   "note": null,
+   "preuve": "Wars]], some aircraft fell into [[Slovenia]]n and [[Croatia]]n hands.{{sfn|Rendall|1996|page=215}} The last examples were withdrawn from military service in 1999.<ref name=\"UTVA-history\"",
+   "source": "https://en.wikipedia.org/wiki/Utva_66",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "République serbe de Bosnie": "entité non reconnue"
+ },
+ "remarques": ""
+}

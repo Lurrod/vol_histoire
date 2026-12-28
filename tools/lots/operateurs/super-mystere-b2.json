@@ -1,0 +1,35 @@
+{
+ "avion": "Super Mystère B2",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Super_Myst%C3%A8re",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "the first examples were delivered to the 10th Creil Fighter Wing in May of 1958.",
+   "source": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/super-mystere/",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": 1996,
+   "note": null,
+   "preuve": "with [[Sandinista National Liberation Front|Sandinistan]] Nicaragua, and served until in 1996, replaced by 12 Northrop [[F-5E]]s. One Super Mystère was transferred to the Honduras Air Museum, and the",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Super_Myst%C3%A8re",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "The [[Israeli Air Force]] acquired 24 Super Mystères in 1958.<ref name=\":0\" />",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Super_Myst%C3%A8re",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

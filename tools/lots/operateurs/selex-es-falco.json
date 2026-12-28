@@ -1,0 +1,64 @@
+{
+ "avion": "Selex ES Falco",
+ "article": "https://en.wikipedia.org/wiki/Selex_ES_Falco",
+ "pays": {
+  "BGD": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,Italy,2020,?,3,,Falco,reconnaissance drone,3,?,2022,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Italy,2013,,4,,Falco,reconnaissance drone,4,?,2014,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Lebanon,Italy,2013,?,3,?,Falco,reconnaissance drone,3,?,2014,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,Italy,2006,,25,?,Falco,reconnaissance drone,25,?,2008; 2009,New,Incl assembly in Pakistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,Italy,2011,?,4,?,Falco,reconnaissance drone,4,?,2012,New,Lease",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TKM": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkmenistan,Italy,2010,,3,,Falco,reconnaissance drone,3,,2011,New,EUR8.7 m deal; Falco-XN version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Libye": "vente en attente d'autorisation en 2009, aucune livraison"
+ },
+ "remarques": "Deux livraisons à un pays du Moyen-Orient non nommé (SIPRI 2017-2018)"
+}

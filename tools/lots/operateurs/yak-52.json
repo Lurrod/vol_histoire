@@ -1,0 +1,82 @@
+{
+ "avion": "Yak-52",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-52",
+ "pays": {
+  "ARM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Під час тренувального польоту розбився літак Як-52 Військово-повітряних сил Вірменії.",
+   "source": "https://militarnyi.com/uk/news/u-virmeniyi-rozbyvsya-vijskovyj-litak-an-2-ye-zagybli/",
+   "appui": "autre"
+  },
+  "BLR": {
+   "statut": null,
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Belarus,Russia,2015,?,1,,Yak-52,trainer aircraft,1,,2015,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Romania,1994,,12,,Yak-52,trainer aircraft,12,,1994,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1984,,14,?,Yak-52,trainer aircraft,14,?,1985; 1986; 1987,New,Produced under licence in Romania (more produced after 1991 under licence from Russia)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Soviet Union,Romania,1976,,1500,?,Yak-52,trainer aircraft,1455,?,1979; 1980; 1981; 1982; 1983; 1984; 1985; 1986; 1987; 1988; 1989,New,Incl for DOSAAF para-military training units",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "As of June 2024, multiple Yak-52 operated by the [[Armed Forces of Ukraine]] feature numerous drone [[kill mark]]s, depicting both strike and reconnaissance drones, indicating that the use of the",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-52",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": null,
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Romania,1997,?,12,,Yak-52,trainer aircraft,12,?,1997,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Transnistrie": "entité non reconnue",
+  "Abkhazie": "entité non reconnue",
+  "Bulgarie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Géorgie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Lettonie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Lituanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Turkménistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

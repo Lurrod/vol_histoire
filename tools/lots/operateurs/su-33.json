@@ -1,0 +1,17 @@
+{
+ "avion": "Su-33",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-33",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Russian Navy]] – 40+ Su-33 in service as of 2022<ref name=\"IISS212\">{{cite journal |author=International Institute for Strategic Studies (IISS) |author-link=International Institute for Strategic",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-33",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

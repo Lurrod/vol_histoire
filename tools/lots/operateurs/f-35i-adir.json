@@ -1,0 +1,17 @@
+{
+ "avion": "F-35I Adir",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II#Israel",
+ "pays": {
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,United States,2010,,19,,F-35A Lightning-2,fighter/ground-attack aircraft,19,?,2016; 2017; 2018; 2019,New,$2.7 b 'FMF' aid; incl production of components in Israel; F-35I version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

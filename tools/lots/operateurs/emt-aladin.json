@@ -1,0 +1,26 @@
+{
+ "avion": "EMT Aladin",
+ "article": "https://en.wikipedia.org/wiki/EMT_Aladin",
+ "pays": {
+  "DEU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Die Bundeswehr setzt die Drohne ALADIN hauptsächlich in den Auslandseinsätzen",
+   "source": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/drohne-aladin",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Dutch defence ministry has purchased five Aladin mini unmanned air vehicle systems",
+   "source": "https://www.flightglobal.com/aladin-uavs-to-support-netherlands-troops-in-afghanistan/67069.article",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Pays-Bas : achat de 2006 lu dans l’article complet et FlightGlobal ; retrait probable après le Raven B (2008)"
+}

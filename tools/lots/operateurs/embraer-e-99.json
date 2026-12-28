@@ -1,0 +1,47 @@
+{
+ "avion": "Embraer E-99",
+ "article": "https://en.wikipedia.org/wiki/Embraer_R-99",
+ "pays": {
+  "BRA": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Brazilian Air Force]] – 5 E-99Ms and 3 R-99s.<ref name=\":1\" /> The five E-99Ms (modernized E-99) were delivered between 2020 and 2023.<ref name=\":2\">{{Cite press release |title=Embraer delivers",
+   "source": "https://en.wikipedia.org/wiki/Embraer_R-99",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,Brazil,1999,,4,,EMB-145AEW,airborne early-warning aircraft,4,,2008,New,Part of $476-676 m deal (incl PS-890 Erieye radar fitted in Sweden); EMB-145H version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": {
+    "fr": "Cellules EMB-145 à radar indien Netra",
+    "en": "EMB-145 airframes with Indian Netra radar"
+   },
+   "preuve": "receiver]] (RWR), and other systems. The first aircraft was delivered from Brazil on 16 August 2012 while the second followed in December 2012.<ref>{{cite web |url =",
+   "source": "https://en.wikipedia.org/wiki/Embraer_R-99",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Brazil,2001,,1,,EMB-145AEW,airborne early-warning aircraft,1,,2004,New,Part of $230-250 m deal; incl for SIGINT; mainly for anti-narcotics operations",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

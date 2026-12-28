@@ -1,0 +1,35 @@
+{
+ "avion": "Guizhou JL-9",
+ "article": "https://en.wikipedia.org/wiki/Guizhou_JL-9",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "**[[People's Liberation Army Air Force]] – 30 JL-9<ref>{{cite book |title=The Military Balance 2021 |publisher=International Institute for Strategic Studies |page=255}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Guizhou_JL-9",
+   "appui": "ref"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "**[[Myanmar Air Force]] — 12 delivered (unknown number ordered)<ref>{{Cite web |date=2022-10-18 |title=Myanmar Regime Buys FTC-2000G Fighter Jets From China",
+   "source": "https://en.wikipedia.org/wiki/Guizhou_JL-9",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Jane's 360|access-date=16 May 2018|date=16 May 2018|archive-url=https://web.archive.org/web/20180517005336/http://www.janes.com/article/80108/sudan-s-new-ftc-2000-jets-arrive/|archive-date=17 May",
+   "source": "https://en.wikipedia.org/wiki/Guizhou_JL-9",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

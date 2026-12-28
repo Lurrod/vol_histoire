@@ -1,0 +1,39 @@
+{
+ "avion": "Fiat G.91",
+ "article": "https://en.wikipedia.org/wiki/Fiat_G.91",
+ "pays": {
+  "DEU": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1982,
+   "note": null,
+   "preuve": "Germany,Italy,1959,,344,,G-91R,fighter/ground-attack aircraft,344,?,1960; 1961; 1962; 1963; 1964; 1965; 1966,New,Incl 294 assembled/produced in FRG",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1995,
+   "note": null,
+   "preuve": "* [[Italian Air Force]] – operated 31 Fiat G.91, 97 Fiat G.91R and 103 Fiat G.91T/1 retired in 1995<ref>{{Cite web|url=http://www.aeroflight.co.uk/waf/italy/af/ital-af2-all-time.htm|title=Italian Air",
+   "source": "https://en.wikipedia.org/wiki/Fiat_G.91",
+   "appui": "ref"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1993,
+   "note": null,
+   "preuve": "Portugal,Germany,1965,,40,,G-91R,fighter/ground-attack aircraft,40,,1966,New,Second-hand (but only few years old); G-91R/4 version; for use in wars against rebels in Portugese African colonies; exchan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Grèce": "G.91R/4 en évaluation seulement, jamais adoptés",
+  "Turquie": "G.91R/4 en évaluation seulement, jamais adoptés",
+  "États-Unis": "évaluation par l'US Army et l'USAF"
+ },
+ "remarques": ""
+}

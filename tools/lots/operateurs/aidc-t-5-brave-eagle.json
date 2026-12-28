@@ -1,0 +1,17 @@
+{
+ "avion": "AIDC T-5 Brave Eagle",
+ "article": "https://en.wikipedia.org/wiki/AIDC_T-5_Brave_Eagle",
+ "pays": {
+  "TWN": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of China Air Force]] – 56 delivered as of May 2026 of 66 planned<ref>https://def.ltn.com.tw/article/breakingnews/5424820</ref><ref name=\"fdrrecovery\">{{cite news |last1=Lu",
+   "source": "https://en.wikipedia.org/wiki/AIDC_T-5_Brave_Eagle",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

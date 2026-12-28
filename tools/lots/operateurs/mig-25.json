@@ -1,0 +1,121 @@
+{
+ "avion": "MiG-25",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+ "pays": {
+  "ARM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Armenian Air Force]] − Operated a MiG-25 as late as 2011{{sfn|Wragg|2011|page=57}}",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": 1991,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1982,,4,,MiG-25RB,reconnaissance aircraft,4,,1982,New,Incl 1 MiG-25RU version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BLR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1995,
+   "note": null,
+   "preuve": "* [[Belarus Air Force]] – Had up to 50 MiG-25s, including 13 MiG-25PDs; by 1995 the type had been withdrawn.<ref name=\"gfoxp112\">Gordon 2007, p. 112.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 2022,
+   "note": null,
+   "preuve": "* [[Algerian Air Force]]<ref>{{Cite web |last=Akramov |date=2022-07-06 |title=الميغ 25 :واخيرا تقاعدت الاسطورة الجزائرية",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 2006,
+   "note": null,
+   "preuve": "* [[Indian Air Force]] – Took delivery of six MiG-25RBKs and two MiG-25RUs in 1981. They were operated by [[No. 102 Squadron IAF|No. 102 Squadron]] \"Trisonics\" based at [[Bakshi Ka Talab]] AB in",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Iraqi Air Force]] – Had seven MiG-25PUs, nine MiG-25RBs, and 19 MiG-25PD/PDSs as of January 1991. During the [[Gulf War]] (Operation Desert Storm) most of them were destroyed on the",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ";{{KAZ}}<ref>{{cite web|url=http://www.flightglobal.com/airspace/media/reports_pdf/world-air-forces-2014-108161.aspx|title=AirSpace|publisher=Reed Business Information",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,Soviet Union,1978,?,16,?,MiG-25RB,reconnaissance aircraft,16,?,1978; 1979; 1980; 1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique puis Russie",
+    "en": "Soviet Union, then Russia"
+   },
+   "preuve": "[[NATO]] obtained a better understanding of the MiG-25's capabilities on 6 September 1976, when a [[Soviet Air Defence Forces]] pilot, Lt. [[Viktor Belenko]], [[Defection of Viktor",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2024,
+   "note": null,
+   "preuve": "All remaining aircraft were destroyed by the [[Israeli Air Force]] after the [[fall of the Assad regime]] in early December 2024.<ref name=\"WAF2026\"",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "TKM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Turkmenistan]] − 24 MiG-25 in 1995<ref>{{cite book |last1=International Institute for Strategic Studies |title=The Military Balance 1995–1996 |date=1995 |publisher=Oxford University",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ukrainian Air Force]] – Inherited 79 aircraft after the breakup of the USSR. They were withdrawn from service soon after Ukrainian independence.<ref",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "un exemplaire irakien exposé au musée"
+ },
+ "remarques": ""
+}

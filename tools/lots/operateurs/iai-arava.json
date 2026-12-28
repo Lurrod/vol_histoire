@@ -1,0 +1,146 @@
+{
+ "avion": "IAI Arava",
+ "article": "https://en.wikipedia.org/wiki/IAI_Arava",
+ "pays": {
+  "BOL": {
+   "statut": null,
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Bolivian Air Force]] – Six purchased 1975–76. One seized by Nicaragua during delivery, one in use 1987.<ref>Siegrist 1987, p. 176.</ref>",
+   "source": "https://en.wikipedia.org/wiki/IAI_Arava",
+   "appui": "ref"
+  },
+  "CMR": {
+   "statut": null,
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Cameroon,Israel,1985,,1,?,Arava,transport aircraft,1,,1985,New,IAI-202 version; no. could be up to 4",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2022,
+   "note": null,
+   "preuve": "* [[Colombian Air Force]] – Former operator, last aircraft retired in September 2022.<ref>{{cite web|url=https://www.webinfomil.com/2022/09/la-fuerza-aerea-colombiana-retiro-del.html|title=IAI ARAVA",
+   "source": "https://en.wikipedia.org/wiki/IAI_Arava",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Israel,1974,,6,,Arava,transport aircraft,6,?,1974; 1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GTM": {
+   "statut": null,
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Guatemala,Israel,1974,,10,,Arava,transport aircraft,10,,1975; 1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,Israel,1976,,2,,Arava,transport aircraft,2,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HTI": {
+   "statut": null,
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Haiti,Israel,1980,?,1,?,Arava,transport aircraft,1,,1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2004,
+   "note": null,
+   "preuve": "In 2004, Dan Halutz, then commander of the air force, decided to send the plane into retirement.",
+   "source": "https://www.globalsecurity.org/military/world/israel/arava.htm",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "- Ordered 16 which were given the registrations \"2001\" to \"2016.\" The first were ordered in 1973. In the 90s, they were re-registered \"3001\" to \"3015.\" At least 2 were destroyed in incidents along",
+   "source": "https://en.wikipedia.org/wiki/IAI_Arava",
+   "appui": "ref"
+  },
+  "NIC": {
+   "statut": null,
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,Israel,1973,?,2,,Arava,transport aircraft,2,?,1973,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PNG": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Papua New Guinea Defence Force]] – 3 in use as of December 2015<ref>Hoyle 2018, p. 53.</ref> but since retired.",
+   "source": "https://en.wikipedia.org/wiki/IAI_Arava",
+   "appui": "ref"
+  },
+  "SLV": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "El Salvador,Israel,1973,,4,,Arava,transport aircraft,4,,1974; 1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWZ": {
+   "statut": null,
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "eSwatini,Israel,1979,?,2,,Arava,transport aircraft,2,?,1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Thai Air Force]] – 3 delivered from 1981.<ref>Pocock 1986, p. 115.</ref> 3 remain in use as of December 2018.<ref name=\"fi15 p50\">Hoyle 2015, p. 50.</ref>",
+   "source": "https://en.wikipedia.org/wiki/IAI_Arava",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,Israel,1979,,3,,Arava,transport aircraft,3,,1980,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Argentine": "exemplaires de gouvernements provinciaux, usage civil",
+  "Liberia": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

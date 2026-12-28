@@ -1,0 +1,67 @@
+{
+ "avion": "Saab JAS 39 Gripen",
+ "article": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen",
+ "pays": {
+  "BRA": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "The first Brazilian F-39E Gripen flight took place on 26 August 2019, from Saab's facility in Linköping, Sweden.<ref>{{cite news |date=26 August 2019 |title=First Brazilian Gripen E Completes its",
+   "source": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen",
+   "appui": "ref"
+  },
+  "CZE": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechia,Sweden,2004,,14,,JAS-39C Gripen,fighter/ground-attack aircraft,14,,2005,New,Originally produced for Sweden but declared surplus; CZK19.7 b ($775 m) 10-year lease (offsets 130%; lease renewed 2",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Sweden,2001,,14,,JAS-39C Gripen,fighter/ground-attack aircraft,8,,2006,New,$924 m 10-year lease (2006-2016; offsets 110%; lease extended 2012 to 2016-2026); Second-hand aircraft rebuilt to JAS",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "the Royal Swedish Air Force}}</ref> in three batches. The first delivery occurred on 8&nbsp;June 1993, when 39102 was handed over to the Flygvapnet during a ceremony at Linköping;<ref>{{cite magazine",
+   "source": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Sweden,2008,,6,,JAS-39C Gripen,fighter/ground-attack aircraft,6,,2011,New,Part of THB18.4 b ($570-600 m) deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,Sweden,1999,,9,,JAS-39C Gripen,fighter/ground-attack aircraft,9,,2008; 2009,New,Part of $1.2 b deal (offsets $8.7 b incl $1.5 b for arms industry); JAS-39D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Royaume-Uni": "Gripen D loué avec soutien à l'école des pilotes d'essais (ETPS)",
+  "Colombie": "commandé en 2025, livraisons prévues à partir de 2028",
+  "Ukraine": "don annoncé en 2026, aucune livraison établie",
+  "Pérou": "achat annoncé mais jamais formalisé"
+ },
+ "remarques": "Royaume-Uni (ETPS, wet lease depuis 1999, W283) à trancher"
+}

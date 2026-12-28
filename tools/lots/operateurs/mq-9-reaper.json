@@ -1,0 +1,121 @@
+{
+ "avion": "MQ-9 Reaper",
+ "article": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+ "pays": {
+  "BEL": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,United States,2020,,4,,MQ-9 Reaper,reconnaissance drone,1,?,2025,New,$189 m deal; MQ-9B SkyGuardian version; delivery planned by 2026",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,United States,2016,,4,,MQ-9 Reaper,armed drone,4,,2019; 2020,New,EUR158-161 m deal; incl for ASW; Spanish designation NR.05",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,2013,,6,,MQ-9 Reaper,reconnaissance drone,6,,2013; 2015; 2016; 2017,New,$600 m deal; MQ-9 Block-1 version (to be modified to armed version 2019-2020)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": {
+    "fr": "MQ-9A retiré en 2025, remplacé par le Protector",
+    "en": "MQ-9A retired 2025, now Protector"
+   },
+   "preuve": "United Kingdom,United States,2006,,3,,MQ-9 Reaper,armed drone,3,,2007; 2008,New,Part of $77 m 'Project Dabinett'; for use in Afghanistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United States,2020,,2,,MQ-9 Reaper,reconnaissance drone,2,,2020,New,Lease",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,2008,?,2,,MQ-9 Reaper,reconnaissance drone,2,,2010,New,RQ-9 (RQ-1B) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": {
+    "fr": "Garde côtière",
+    "en": "Coast Guard"
+   },
+   "preuve": "* [[Japan Coast Guard]] – 3 SeaGuardians in operational use since October 2022.<ref>{{Cite web |title=海上保安庁、無人機シーガーディアンの3機運用開始 24時間365日監視可能に |url=https://www.aviationwire.jp/archives/277271",
+   "source": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Netherlands,United States,2018,,4,,MQ-9 Reaper,armed drone,4,,2022,New,MQ-9A Block-5 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,United States,2022,,2,?,MQ-9 Reaper,reconnaissance drone,2,?,2022,Second hand,Second-hand; $71 m lease",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of China Air Force]] – 4 MQ-9B SkyGuardian ordered, with 2 received in March 2026, and 2 to be delivered in 2027.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "combat aerial vehicle]] (UCAV) use.<ref>{{cite news |url=http://www.airforcetimes.com/news/2007/07/ap_reaper_070715/ |title=Unmanned Reapers bound for Iraq, Afghanistan |author=Charles J. Hanley",
+   "source": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "commandé, livraisons à partir de 2028",
+  "Danemark": "commandé, non livré",
+  "Allemagne": "demande d'achat sans suite",
+  "Grèce": "discussions d'achat",
+  "Maroc": "vente envisagée",
+  "Émirats arabes unis": "vente approuvée, pas de livraison",
+  "République dominicaine": "Predator sous contrôle américain"
+ },
+ "remarques": ""
+}

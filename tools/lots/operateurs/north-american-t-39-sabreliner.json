@@ -1,0 +1,47 @@
+{
+ "avion": "North American T-39 Sabreliner",
+ "article": "https://en.wikipedia.org/wiki/North_American_Sabreliner",
+ "pays": {
+  "ARG": {
+   "statut": null,
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,United States,1975,?,2,,Sabreliner-60,light transport aircraft,2,?,1977,New,For VIP transport; Sabreliner-75A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "North American Rockwell NA-282 Sabreliner 40 - Ecuador - Air Force",
+   "source": "https://www.airhistory.net/photo/554192/FAE-043",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": null,
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Sweden,United States,1980,?,2,,Sabreliner-40,light transport aircraft,2,,1980; 1982,Second hand,Second-hand; for ECM training and testing of EW and radar systems; Sabreliner-40A version; Swedish desig",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "States Air Force]] (USAF) to fulfil its Utility Trainer Experimental (UTX) program. Introduced in 1962 under the '''T-39 Sabreliner''' designation, multiple military variants were operated by the",
+   "source": "https://en.wikipedia.org/wiki/North_American_Sabreliner",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Bolivie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Mexique": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Fiche T-39 : Argentine, Suède, Équateur, Bolivie, Mexique ont des Sabreliner civils-désignation 40/60/75, pas des T-39 à proprement parler ; à trancher"
+}

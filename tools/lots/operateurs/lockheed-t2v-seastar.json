@@ -1,0 +1,17 @@
+{
+ "avion": "Lockheed T2V SeaStar",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_T2V_SeaStar",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Starting in 1949, the U.S. Navy used the Lockheed T-33 for land-based jet aircraft training. The T-33 was a derivative of the [[Lockheed P-80 Shooting Star|Lockheed P-80/F-80]] fighter and was first",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T2V_SeaStar",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

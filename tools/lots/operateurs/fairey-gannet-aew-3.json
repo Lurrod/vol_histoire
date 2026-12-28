@@ -1,0 +1,17 @@
+{
+ "avion": "Fairey Gannet AEW.3",
+ "article": "https://en.wikipedia.org/wiki/Fairey_Gannet_AEW.3",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1978,
+   "note": null,
+   "preuve": "| retired = 15 December 1978<ref group=\"note\">849 Naval Air Squadron flying Gannet COD.4 aircraft from ''Ark Royal'' and [[RAF Lossiemouth]]</ref>",
+   "source": "https://en.wikipedia.org/wiki/Fairey_Gannet_AEW.3",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

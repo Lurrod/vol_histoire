@@ -1,0 +1,26 @@
+{
+ "avion": "AMX International AMX",
+ "article": "https://en.wikipedia.org/wiki/AMX_International_AMX",
+ "pays": {
+  "BRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2024,
+   "note": null,
+   "preuve": "*[[Brazilian Air Force]] operated 24 AMX fighters until 2024.<ref name=\"IISS2024\">{{cite book |last1=International Institute for Strategic Studies |author1-link=International Institute for Strategic",
+   "source": "https://en.wikipedia.org/wiki/AMX_International_AMX",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1989,
+   "fin": 2024,
+   "note": null,
+   "preuve": "Starting in November 2009, four Italian AMXs were deployed overseas for operations in Afghanistan, replacing the same number of Italian Tornado IDS in the reconnaissance role.<ref>Peruzzi, Luca.",
+   "source": "https://en.wikipedia.org/wiki/AMX_International_AMX",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

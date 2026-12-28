@@ -1,0 +1,17 @@
+{
+ "avion": "B-66 Destroyer",
+ "article": "https://en.wikipedia.org/wiki/Douglas_B-66_Destroyer",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1975,
+   "note": null,
+   "preuve": "|retired= 1975<ref name = \"bomber 164\"/>",
+   "source": "https://en.wikipedia.org/wiki/Douglas_B-66_Destroyer",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

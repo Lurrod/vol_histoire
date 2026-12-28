@@ -1,0 +1,96 @@
+{
+ "avion": "Saab MFI-17 Supporter",
+ "article": "https://en.wikipedia.org/wiki/Saab_Safari",
+ "pays": {
+  "DNK": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Denmark,Sweden,1975,,32,,MFI-17 Supporter,(armed) trainer aircraft,32,?,1976; 1977,New,DKR25 m deal; Danish designation T-17 Supporter",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": {
+    "fr": "Version Mushshak construite au Pakistan",
+    "en": "Pakistani-built Mushshak version"
+   },
+   "preuve": "Iran,Pakistan,1989,,25,,MFI-17 Supporter,(armed) trainer aircraft,3,?,1989,New,Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": null,
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,Sweden,1981,,16,,MFI-17 Supporter,(armed) trainer aircraft,16,,1981,New,MFI-15 Safari version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": null,
+   "debut": 1994,
+   "fin": null,
+   "note": {
+    "fr": "Version Mushshak",
+    "en": "Mushshak version"
+   },
+   "preuve": "Oman,Pakistan,1994,,3,,MFI-17 Supporter,(armed) trainer aircraft,3,,1994,New,Aid; Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,Sweden,1974,,259,?,MFI-17 Supporter,(armed) trainer aircraft,201,?,1974; 1975; 1976; 1977; 1978; 1979; 1980; 1981; 1982; 1983; 1984; 1985; 1986; 1987; 1988; 1989,New,Most assembled from kits",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SLE": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Sierra Leone,Sweden,1972,?,2,,MFI-17 Supporter,(armed) trainer aircraft,2,,1973,New,MFI-15 Safari version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SYR": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": {
+    "fr": "Version Mushshak",
+    "en": "Mushshak version"
+   },
+   "preuve": "Syria,Pakistan,1994,,6,,MFI-17 Supporter,(armed) trainer aircraft,6,,1994,New,Aid; Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Sweden,1975,,20,,MFI-17 Supporter,(armed) trainer aircraft,20,?,1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Arabie saoudite": "Super Mushshak, fiche distincte",
+  "Azerbaïdjan": "Super Mushshak, fiche distincte",
+  "Irak": "Super Mushshak, fiche distincte",
+  "Nigeria": "Super Mushshak, fiche distincte",
+  "Qatar": "Super Mushshak, fiche distincte",
+  "Turquie": "Super Mushshak, fiche distincte"
+ },
+ "remarques": "Mushshak (MFI-17 sous licence) compté ici ; Super Mushshak exclu"
+}

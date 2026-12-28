@@ -1,0 +1,17 @@
+{
+ "avion": "Douglas C-124 Globemaster II",
+ "article": "https://en.wikipedia.org/wiki/Douglas_C-124_Globemaster_II",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1974,
+   "note": null,
+   "preuve": "*[[1501st Air Transport Wing]] / [[60th Airlift Wing|60th Military Airlift Wing]]<ref>Berlin 2000, pp. 14–22.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Douglas_C-124_Globemaster_II",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

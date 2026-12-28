@@ -1,0 +1,17 @@
+{
+ "avion": "Iliouchine Il-22",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-18",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Russia : Il-22 (EW), 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Seule la version Il-22 est retenue ; le dossier couvre toute la famille Il-18"
+}

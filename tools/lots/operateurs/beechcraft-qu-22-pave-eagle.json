@@ -1,0 +1,17 @@
+{
+ "avion": "Beechcraft QU-22 Pave Eagle",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_QU-22_Pave_Eagle",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 1972,
+   "note": null,
+   "preuve": "signals from ground sensors to the Information Surveillance Center at [[Nakhon Phanom Royal Thai Navy Base]].<ref name=\":0\" /> Though the aircraft was designed to operate as an [[optionally piloted",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_QU-22_Pave_Eagle",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

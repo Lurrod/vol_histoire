@@ -1,0 +1,71 @@
+{
+ "avion": "KAI T-50 Golden Eagle",
+ "article": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+ "pays": {
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,South Korea,2011,,16,,T-50 Golden Eagle,trainer/combat aircraft,16,,2013; 2014,New,$400 m deal; T-50i version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,South Korea,2013,,24,,T-50 Golden Eagle,trainer/combat aircraft,24,?,2016; 2017,New,$1.1 b deal (incl paid with oil; not including $0.9-1 b for 20 years support and training); T-50IQ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "Block 70 on order.<ref name=\"Defencesecurityasia_RMAF\" /> First aircraft was delivered in October 2026.<ref>{{Cite news |date=30 October",
+   "source": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+   "appui": "ref"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Philippine Air Force]] – 12 FA-50PH Block 50 light fighters were delivered by May 2017.<ref name=\"JanesPhilippinesComplete\" /> 11 aircraft are in service as of March 2025.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "On 22 July 2022, Poland's Defense Minister [[Mariusz Błaszczak]] said in a media interview that the country would buy 48 FA-50 fighters;<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Korea Air Force]] – 50 T-50s, 10 T-50Bs, 22 TA-50s,<ref>{{cite web |title=Domestic light aircraft FA-50, delivered to the Air Force this month / 예천 비행단 무장훈련용으로 TA-50 22대 전력화(TA-50",
+   "source": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,South Korea,2015,,4,,T-50 Golden Eagle,trainer/combat aircraft,4,,2018,New,THB3.7b ($100-117 m) deal; T-50TH version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Fiche générale : les opérateurs du FA-50 (Philippines, Pologne, Malaisie) sont comptés"
+}

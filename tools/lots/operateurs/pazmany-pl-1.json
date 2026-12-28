@@ -1,0 +1,23 @@
+{
+ "avion": "Pazmany PL-1",
+ "article": "https://en.wikipedia.org/wiki/Pazmany_PL-1",
+ "pays": {
+  "TWN": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1968,,36,,PL-1B,trainer aircraft,1,,1968,New,Assembled from kits in Taiwan; incl 1 PL-1A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "PL-2 (LT-200), autre désignation",
+  "Corée du Sud": "PL-2, autre désignation",
+  "Viêt Nam": "PL-2, autre désignation (Sud-Vietnam)",
+  "Sri Lanka": "PL-2, autre désignation",
+  "Thaïlande": "PL-2 assemblés pour évaluation"
+ },
+ "remarques": "À trancher : faut-il compter les PL-2 (IDN, KOR, VNS, LKA) dans cette fiche"
+}

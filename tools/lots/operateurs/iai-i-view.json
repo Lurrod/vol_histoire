@@ -1,0 +1,19 @@
+{
+ "avion": "IAI I-View",
+ "article": "https://en.wikipedia.org/wiki/IAI_I-View",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": ": 8 systems purchased by Russia.<ref>{{Cite web |title=Arms transfer database |url=https://armstransfers.sipri.org/ArmsTransfer/TransferData/transferDetail?entityId=262680 |access-date=2024-10-17",
+   "source": "https://en.wikipedia.org/wiki/IAI_I-View",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Australie": "contrat annulé en 2008 avant toute livraison"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Westland Wyvern",
+ "article": "https://en.wikipedia.org/wiki/Westland_Wyvern",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1958,
+   "note": null,
+   "preuve": "Despite this, when the Wyvern S.4 entered service with [[813 Naval Air Squadron]] in May 1953, it had not obtained clearance for carrier operations, this being obtained only in April 1954.<ref",
+   "source": "https://en.wikipedia.org/wiki/Westland_Wyvern",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

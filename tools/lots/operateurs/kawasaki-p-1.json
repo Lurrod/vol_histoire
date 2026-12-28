@@ -1,0 +1,17 @@
+{
+ "avion": "Kawasaki P-1",
+ "article": "https://en.wikipedia.org/wiki/Kawasaki_P-1",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Self-Defense Force]] (JMSDF) as a replacement for the [[Lockheed P-3|P-3C Orion]]. In March 2013, the JMSDF took delivery of the first two operational P-1 aircraft.<ref name=\"japantimes.co.jp\"/>",
+   "source": "https://en.wikipedia.org/wiki/Kawasaki_P-1",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

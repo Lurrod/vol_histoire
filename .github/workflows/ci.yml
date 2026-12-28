@@ -98,6 +98,17 @@ jobs:
           fi
           echo "✓ zz_armement.sql conforme à ses sources"
 
+      # Et pour les pays utilisateurs de chaque avion.
+      - name: Pays utilisateurs conformes à leurs sources
+        run: |
+          python3 -X utf8 tools/lots/operateurs_build.py > /dev/null
+          if ! git diff --quiet -- backend/db_backup/zz_operateurs.sql; then
+            echo "::error::zz_operateurs.sql ne correspond pas à tools/lots/operateurs/*.json : lancer « python tools/lots/operateurs_build.py » et committer le résultat."
+            git --no-pager diff --stat -- backend/db_backup/zz_operateurs.sql
+            exit 1
+          fi
+          echo "✓ zz_operateurs.sql conforme à ses sources"
+
       # La version de package.json doit se retrouver partout où elle est
       # recopiée (backend, e2e, verrou, service worker, OpenAPI, badge) et
       # avoir son entrée datée dans CHANGELOG.md.
@@ -301,6 +312,11 @@ jobs:
       - name: Load weapon pages
         run: |
           PGPASSWORD=testpassword psql -h localhost -U vol_user -d vol_histoire_test -v ON_ERROR_STOP=1 -f backend/db_backup/zz_armement.sql
+
+      # Pays utilisateurs : sans eux, la section reste masquée sur les fiches.
+      - name: Load operators
+        run: |
+          PGPASSWORD=testpassword psql -h localhost -U vol_user -d vol_histoire_test -v ON_ERROR_STOP=1 -f backend/db_backup/zz_operateurs.sql
 
       - name: Install E2E dependencies
         run: cd e2e && npm ci

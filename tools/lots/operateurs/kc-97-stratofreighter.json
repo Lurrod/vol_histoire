@@ -1,0 +1,38 @@
+{
+ "avion": "KC-97 Stratofreighter",
+ "article": "https://en.wikipedia.org/wiki/Boeing_KC-97_Stratofreighter",
+ "pays": {
+  "ESP": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": 1976,
+   "note": null,
+   "preuve": "Spain,United States,1973,?,3,,KC-97 Stratofreighter,tanker/transport aircraft,3,,1973,Second hand,Second-hand; 2 more for spares only",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": {
+    "fr": "Versions C-97, dont des ravitailleurs KC-97G",
+    "en": "C-97 variants, incl. KC-97G tankers"
+   },
+   "preuve": "Israel,United States,1965,?,8,,C-97 Stratofreighter,transport aircraft,8,?,1966; 1967,New,Second-hand; incl some KC-97G tanker version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1978,
+   "note": null,
+   "preuve": "The USAF began operating the KC-97 in 1950. It received 811 KC-97s from Boeing,<ref name=\"ReferenceC\"/><ref name= \"Bach p. 12\">Bach, p. 12</ref><ref>Bowers 1989, p. 358-359.</ref> and 74 of the C-97",
+   "source": "https://en.wikipedia.org/wiki/Boeing_KC-97_Stratofreighter",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

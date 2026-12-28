@@ -1,0 +1,62 @@
+{
+ "avion": "Jaguar",
+ "article": "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+ "pays": {
+  "ECU": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 2002,
+   "note": null,
+   "preuve": "The Jaguars were withdrawn from frontline service in 2002 and placed in warm storage",
+   "source": "https://armyrecognition.com/news/aerospace-news/2026/india-turns-to-ecuador-to-keep-aging-jaguar-strike-aircraft-fleet-operational-until-2035",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 2005,
+   "note": null,
+   "preuve": "Re-equipped with Jaguars in May 1973 and declared operational September 1974.{{sfn|Jackson|1992|p=100}} It discarded the Jaguar in July 2005, the last French squadron to operate the Jaguar.",
+   "source": "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2007,
+   "note": null,
+   "preuve": "entering RAF service in 1974 and flying combat operations in the 1991 Gulf War and over Iraq and the Balkans through the 1990s before its retirement in 2007",
+   "source": "https://ukdefencejournal.org.uk/uk-has-42-jaguar-jets-two-decades-after-retirement/",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "inducted into IAF service from 1979 onwards, the Jaguar continues to equip squadrons at Ambala, Gorakhpur and Jamnagar",
+   "source": "https://m.thewire.in/article/security/india-is-importing-more-retired-british-jaguars-to-keep-its-ageing-strike-fleet-airborne",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": 1991,
+   "note": null,
+   "preuve": "with delivery from 1984, being operated by a squadron at [[Makurdi]].{{sfn|Jackson|1992|p=111}}{{sfn|Taylor|1989|p=143}} Withdrawn from use in 1991 as an economy measure.",
+   "source": "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+   "appui": "ref"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 2014,
+   "note": null,
+   "preuve": "Oman's last four operational Jaguars were retired on 6 August 2014.",
+   "source": "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Équateur : retiré des escadrons en 2002, la même page date la fin officielle de 2006."
+}

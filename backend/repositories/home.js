@@ -10,7 +10,7 @@
 const COMPARE_NAMES = [
   { name: 'Rafale' },
   { name: 'Mirage 2000' },
-  { name: 'Eurofighter Typhoon Anglais', label: 'Eurofighter Typhoon' },
+  { name: 'Eurofighter Typhoon' },
   { name: 'Saab JAS 39 Gripen', label: 'Gripen' },
   { name: 'F-15 Eagle' },
   { name: 'F-16 Fighting Falcon' },

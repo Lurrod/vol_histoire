@@ -1,0 +1,20 @@
+{
+ "avion": "Beechcraft T-44 Pegasus",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_King_Air",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "(USAF) pilots to fly multi-engine aircraft. A total of 61 were delivered to the US Navy between 1977 and 1980. In August 2006, the Navy announced that after 29 years of operation, the T-44A fleet",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_King_Air",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Japon": "TC-90, désignation distincte du T-44",
+  "Philippines": "TC-90 loués au Japon, pas des T-44"
+ },
+ "remarques": "Dossier couvrant toute la famille King Air : seuls les T-44 sont retenus"
+}

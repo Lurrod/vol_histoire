@@ -1,0 +1,213 @@
+{
+ "avion": "T-34 Mentor",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_T-34_Mentor",
+ "pays": {
+  "ARG": {
+   "statut": "en_service",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,United States,1956,?,90,,T-34 Mentor,trainer aircraft,90,?,1957; 1958; 1959; 1960; 1961; 1962; 1963; 1964; 1965,New,Incl 65-75 assembled from kits in Argentina",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BOL": {
+   "statut": "retire",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,Uruguay,2000,,11,,T-34 Mentor,trainer aircraft,11,,2000,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Chilean Air Force]]<ref>Wheeler ''Flight International'' 4 October 1980, p. 1329.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_T-34_Mentor",
+   "appui": "ref"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 2013,
+   "note": null,
+   "preuve": "in 1954, with six more acquired in 1970 and 10 in 1977. The final T-34 was retired in December 2013.<ref>Rivas, Salvador. \"Columbia Retires the Mentor\". ''[[Air International]]'', Vol. 86, No. 2.",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_T-34_Mentor",
+   "appui": "ref"
+  },
+  "DOM": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Dominican Republic,United States,1981,,12,,T-34 Mentor,trainer aircraft,12,,1982,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,United States,1978,?,6,,T-34C Turbo Mentor,(armed) trainer aircraft,6,,1978,New,Offically delivered for civilian use but used by air force",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,United States,1976,,21,,T-34C Turbo Mentor,(armed) trainer aircraft,21,?,1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,United States,1957,?,25,,T-34 Mentor,trainer aircraft,25,,1958,New,'MDAP' aid; Spanish designation E.17",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GAB": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": {
+    "fr": "Garde présidentielle",
+    "en": "Presidential guard"
+   },
+   "preuve": "Gabon,United States,1982,,4,,T-34C Turbo Mentor,(armed) trainer aircraft,4,,1982,New,For presidential guard; T-34C-1 armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Japan,1958,?,1,,T-34 Mentor,trainer aircraft,1,,1959,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1952,?,9,,T-34 Mentor,trainer aircraft,9,,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,United States,1975,,12,,T-34C Turbo Mentor,(armed) trainer aircraft,12,,1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,United States,1958,?,10,,T-34 Mentor,trainer aircraft,10,?,1959,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1968,?,6,?,T-34 Mentor,trainer aircraft,6,?,1968,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,Japan,1958,,36,,T-34 Mentor,trainer aircraft,36,?,1958; 1959,New,$3 m 'War Reparations Programme' (for WW-2) aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United States,1956,?,10,?,T-34 Mentor,trainer aircraft,10,?,1957,New,Probably second-hand (but maximum only few years old)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "El Salvador,United States,1954,?,3,,T-34 Mentor,trainer aircraft,3,,1954,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Air Force]] - ex Canadian T-34As<ref name=\"pelp101,3\">Pelletier 1995, pp. 101,104</ref>",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_T-34_Mentor",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1984,,42,,T-34C Turbo Mentor,(armed) trainer aircraft,42,?,1984; 1985; 1986,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "en_service",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Uruguay,United States,1965,?,1,,T-34 Mentor,trainer aircraft,1,,1966,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "which would prove to be close to the production version. Production did not begin until 1953, when Beechcraft began delivering '''T-34As''' to the [[United States Air Force]] (USAF) and similar",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_T-34_Mentor",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United States,1958,?,34,,T-34 Mentor,trainer aircraft,34,,1959,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Canada": "25 T-34A évalués puis donnés à d’autres pays (1954-1956)",
+  "Chine": "ligne SIPRI « China » de 1955 sans confirmation, probablement erronée",
+  "France": "cité sans preuve ni détail"
+ },
+ "remarques": ""
+}

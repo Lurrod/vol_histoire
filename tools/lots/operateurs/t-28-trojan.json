@@ -1,0 +1,247 @@
+{
+ "avion": "T-28 Trojan",
+ "article": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Argentine Air Force]] - 34 T-28A<ref name=\"ArgAF\">{{cite web|last=Ay|first=Carlos|url=http://www.gacetaeronautica.com/gaceta/wp-102/?p=2199|title=The Illustrated Catalogue to Argentine Air Force",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "BOL": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bolivian Air Force]] at least six T-28Ds.<ref name=\"Taylor1973\" /><ref name=\"Krivinyi\">Krivinyi 1977, p. 178.</ref><ref name=\"Militair28\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Brazilian Navy]] - 18 T-28C<ref name=\"Taylor1973\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Air Force of the Democratic Republic of the Congo]] - 14 T-28C, 3 T-28B, 10 T-28D<ref>Air-Britain Aeromilitaria, March 2015</ref>",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "DOM": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Dominican Air Force]]<ref name=\"Krivinyi\" /><ref name=\"Fitzsimons\" /><ref name=\"Militair56\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Ecuadorian Air Force]] - nine T-28A<ref name=\"Taylor1973\" /><ref name=\"Militair58\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Ethiopian Air Force]] - 12 T-28A and 12 T-28D<ref name=\"Taylor1973\" /><ref name=\"Krivinyi\" /><ref name=\"Fitzsimons\" /><ref name=\"Militair62\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": ":Former USAF T-28As were converted in 1959 for use by the French [[Armée de l'Air]], replacing the [[Morane-Saulnier Alcyon|Morane-Saulnier MS.733A]]. They were flown by the ''[[Escadrille d'Aviation",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,United States,1966,?,4,?,T-28D,trainer/combat aircraft,4,?,1966,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HTI": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Haiti Air Corps|Haitian Air Force]] - 12 ex-French Air Force<ref name=\"Taylor1973\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Japanese Air Self-Defense Force]] - one T-28B<ref name=\"Green1956\">Green 1956, p. 238.</ref><ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,United States,1963,?,12,,T-28D,trainer/combat aircraft,12,,1963,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Laos,United States,1961,?,100,?,T-28D,trainer/combat aircraft,95,?,1962; 1963; 1964; 1965; 1966; 1967; 1968; 1969,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Moroccan Air Force]] - 25 ''Fennec'' aircraft <ref name=\"Taylor1973\" /><ref name=\"Krivinyi\" /><ref name=\"Fitzsimons\" /><ref name=\"Militair97\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Mexican Air Force]] - 32 T-28A<ref name=\"Taylor1973\" /><ref name=\"Fitzsimons\" /><ref name=\"Militair156\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "NIC": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Nicaraguan Air Force]] - six T-28D<ref name=\"Taylor1973\" /><ref name=\"Fitzsimons\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1994,
+   "note": null,
+   "preuve": "Philippines,United States,1959,,20,?,T-28A Trojan,trainer aircraft,20,?,1959; 1960,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Republic of Korea Air Force]]<ref name=\"Taylor1973\" /><ref name=\"Fitzsimons\" /><ref name=\"Militair143\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Saudi Air Force]]<ref>{{harvnb|Cooper|2017|page=14}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1984,
+   "note": null,
+   "preuve": "Thailand,United States,1961,?,88,?,T-28D,trainer/combat aircraft,88,?,1962; 1963; 1964,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Tunisian Air Force]] - Fennec<ref name=\"Taylor1973\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[ROC Air Force]]<ref name=\"Taylor1973\" /><ref name=\"Fitzsimons\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "URY": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Uruguayan Naval Aviation]] - ''Fennec'' <ref name=\"Fitzsimons\" /><ref name=\"Militair336\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1984,
+   "note": null,
+   "preuve": "*[[United States Air Force]] - 1194 T-28A, of which 360 converted to \"D\"<ref name=\"Taylor1973\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": {
+    "fr": "Un T-28 laotien passé au Nord-Vietnam",
+    "en": "A Lao T-28 flown over to North Vietnam"
+   },
+   "preuve": "In 1963, a [[Royal Lao Air Force]] T-28 piloted by Lieutenant Chert Saibory, a Thai national, defected to [[North Vietnam]]. Saibory was immediately imprisoned and his aircraft was impounded. Within",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Republic of Vietnam Air Force]]<ref name=\"Fitzsimons\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-28_Trojan",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Cuba": "T-28 commandés non livrés ; un exemplaire exposé, sans preuve de service"
+ },
+ "remarques": "Japon : un seul T-28B à la JASDF, peut-être acquis pour évaluation, à trancher"
+}

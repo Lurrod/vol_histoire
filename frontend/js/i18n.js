@@ -64,6 +64,18 @@ const i18n = (() => {
     window.history.replaceState(window.history.state, '', url.toString());
   }
 
+  /**
+   * Résout quand le dictionnaire est chargé, ou après `timeoutMs`. Une page
+   * rendue avant lui afficherait les clés (« hangar.results »).
+   */
+  function ready(timeoutMs = 3000) {
+    if (isLoaded) return Promise.resolve();
+    return new Promise((resolve) => {
+      const timer = setTimeout(resolve, timeoutMs);
+      window.addEventListener('i18nReady', () => { clearTimeout(timer); resolve(); }, { once: true });
+    });
+  }
+
   /** Load JSON translation file */
   async function loadTranslations(lang) {
     try {
@@ -174,6 +186,20 @@ const i18n = (() => {
       const key = el.getAttribute('data-i18n-aria');
       const translated = t(key);
       if (translated !== key) el.setAttribute('aria-label', translated);
+    });
+
+    // alt (texte d'une image)
+    root.querySelectorAll('[data-i18n-alt]').forEach(el => {
+      const key = el.getAttribute('data-i18n-alt');
+      const translated = t(key);
+      if (translated !== key) el.alt = translated;
+    });
+
+    // title (info-bulle)
+    root.querySelectorAll('[data-i18n-title]').forEach(el => {
+      const key = el.getAttribute('data-i18n-title');
+      const translated = t(key);
+      if (translated !== key) el.title = translated;
     });
 
     // <title>
@@ -341,6 +367,7 @@ const i18n = (() => {
     t,
     setLang,
     applyToDOM,
+    ready,
     get currentLang() { return currentLang; },
     get isLoaded() { return isLoaded; },
     SUPPORTED_LANGS

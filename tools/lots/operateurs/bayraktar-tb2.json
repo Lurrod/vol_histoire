@@ -1,0 +1,289 @@
+{
+ "avion": "Bayraktar TB2",
+ "article": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+ "pays": {
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Turkey}} [2014]<ref name=\":4\">",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Qatar}} [2019]<ref name=\":4\" />''' ** [[Qatar Armed Forces|Reconnaissance and Surveillance Center]] – 6 operational.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Libya}} [2019]<ref name=\":4\" />''' ** [[Libyan Air Force]]<ref",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Ukraine}} [2019]<ref name=\":4\" />''' ** [[Ukrainian Air Force]] – 6 operational and 48 more have been ordered (as of 2020).",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Azerbaijan}} [2020]<ref name=\":4\" />''' ** [[Azerbaijani Air Force]] had confirmed its use.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "TKM": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Turkmenistan}} [2021]<ref name=\":4\" />''' ** [[Turkmen Air Force]]<ref>",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Morocco}} [2021]<ref name=\":4\" />''' ** [[Moroccan Air Force]] – 19 drones have been ordered.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Ethiopian Air Force]] – 4 ordered in August 2021, delivered in November 2021.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "KGZ": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": {
+    "fr": "Garde-frontières seulement",
+    "en": "Border guard only"
+   },
+   "preuve": "** [[State Border Guard Service of Kyrgyzstan|State Border Guard Service]] – Ordered 3 units. Deliveries started.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Somalia}} [2021]<ref>{{cite web |last=Straturka |date=2021-12-10 |title=Somalia has received the first batch of Bayraktar TB2 drones",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Pakistan Army]] and [[Pakistan Air Force]] – 24 in service (Janes assessment).",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "DJI": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{Flag|Djibouti}} [2022]<ref name=\":4\" />''' ** [[Djibouti Air Force]]<ref>",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "BFA": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Burkina Faso}} [2022]<ref name=\":4\" />''' ** [[Burkina Faso Air Force]]",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "RWA": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Rwanda}} [2022]<ref name=\":4\" />''' ** [[Rwandan Air Force|Air Force]]",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "TGO": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Togo}} [2022]<ref name=\":4\" />''' ** [[Togolese Armed Forces|Air Force]]",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "NER": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Niger Air Force]] – 6 units delivered as of May 2022.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Nigeria}} [2022]<ref name=\":4\" />''' ** [[Nigerian Air Force]] - Unknown number in service",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "All drones were delivered in May 2024.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Malian Air Force]] – at least three delivered in 2022, three more delivered in 2023.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "In September 2022, ''[[Reuters]]'' reported that Baykar has delivered 20 armed Bayraktar drones to the United Arab Emirates and could sell more in the future.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "The Bangladesh Army Aviation took six Bayraktar TB2 Unmanned Aerial Systems (UAS) on charge.",
+   "source": "https://www.scramble.nl/military-news/bangladesh-gets-bayraktar-tb-2",
+   "appui": "autre"
+  },
+  "XKX": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "In May 2023, it was announced that Kosovo security forces received five TB2s almost seven months after the initial agreement was signed with Baykar.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "The first Romanian Bayraktar drone was presented at the military parade during [[Great Union Day]] on 1 December 2023.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "ALB": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "In March 2024, TB2 drones arrived to Albania and were placed at the [[Kuçovë Aerodrome|Kuçovë Air Base]].",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "MDV": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''{{flag|Maldives}} [2024]''' ** [[Maldives National Defence Force]] – 6 Bayraktar TB2s.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "TB2s were spotted in a military hangar in Kenya, displaying the Kenyan flag.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "KWT": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "The Kuwait Armed Forces announced the arrival of its first Bayraktar TB2 unmanned aerial vehicles (UAVs) on 17 July.",
+   "source": "https://www.janes.com/osint-insights/defence-news/air/kuwait-announces-arrival-of-bayraktar-tb2-uavs",
+   "appui": "autre"
+  },
+  "HRV": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Entire system was put into operational use by the end of September 2025.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "A source familiar with the situation told MEE that Turkish Bayraktar TB2 drones conducted strikes on RSF logistics convoys, artillery batteries and response units.",
+   "source": "https://www.middleeasteye.net/news/turkeys-drones-boost-sudanese-army-against-rsf",
+   "appui": "autre"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Uzbekistan has been shown to be an operator of the Turkish-built Baykar Bayraktar TB2 unmanned combat aerial vehicle (UCAV)",
+   "source": "https://www.janes.com/osint-insights/defence-news/air/uzbekistan-fielding-bayraktar-tb2-ucavs",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Tunisie": "l'article la cite, mais elle a acheté l'Anka-S (TAI), pas le TB2 ; aucune livraison de TB2 trouvée",
+  "Irak": "huit commandés en 2021, jamais livrés ; Shephard (2026) tient le contrat pour annulé",
+  "Japon": "exemplaires d'essai et d'évaluation seulement (2023-2025), aucun achat de série",
+  "Bosnie-Herzégovine": "don de deux TB2 non livré : encore attendus en mai 2026 (RSE) ; arrivée annoncée pour le 22 décembre 2026 (Telegraf.rs), sans confirmation trouvée",
+  "Lituanie": "exemplaire financé par une collecte et remis à l'Ukraine",
+  "Égypte": "hors article : vente annoncée en 2024 et TB2 exposé au salon EDEX, aucune livraison confirmée",
+  "Tadjikistan": "hors article : achat évoqué en 2022, aucune livraison confirmée"
+ },
+ "remarques": "Soudan et Ouzbékistan ne figurent pas dans l'article : ajoutés sur Middle East Eye (livraison d'octobre 2024) et Janes (novembre 2023) ; kun.uz signale encore une unité ouzbèke de Bayraktar en service en janvier 2026. Rwanda : l'article ne cite qu'Oryx, mais Janes (9 janvier 2025) écrit que l'armée rwandaise base ses TB2 à Kamembe ; Shephard doute du contrat. Années : première livraison ou première présence connue selon Oryx. Bosnie-Herzégovine à revoir dès janvier 2027."
+}

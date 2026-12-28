@@ -1,0 +1,124 @@
+{
+ "avion": "Alpha Jet",
+ "article": "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 2019,
+   "note": null,
+   "preuve": "Deliveries took place between 1978 and 1980.<ref name = \"flight 1978\"/>",
+   "source": "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+   "appui": "ref"
+  },
+  "CIV": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "FACI received six Alpha Jets in October 1980.",
+   "source": "https://acig.org/artman/publish/printer_463.shtml",
+   "appui": "autre"
+  },
+  "CMR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "CAMEROON, Cameroon Air Force: Training aircraft/helicopters, Alpha Jet 6",
+   "source": "https://edition.pagesuite.com/html5/reader/production/default.aspx?pubname=&edid=5215e16c-dd40-499f-ac63-d671a0b30afa",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 1998,
+   "note": null,
+   "preuve": "The rest of the Luftwaffe's Alpha Jets were gradually phased out, the last leaving service in 1998, and customers were sought to buy them.<ref>",
+   "source": "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "EGYPT, Egyptian Air Force: Combat aircraft, Alpha Jet 13; Training aircraft/helicopters, Alpha Jet 27",
+   "source": "https://edition.pagesuite.com/html5/reader/production/default.aspx?pubname=&edid=5215e16c-dd40-499f-ac63-d671a0b30afa",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "The initial deliveries to France for service trials took place in 1978, lead to the type being introduced to line service in May 1979.",
+   "source": "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+   "appui": "ref"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Between 1979 and 1981, the [[Royal Moroccan Air Force]] received 24 Alpha Jets",
+   "source": "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "The Alpha Jet has been a key asset in the Nigerian Air Force since 1982, used for both pilot training and light strike missions against terrorist and insurgent groups.",
+   "source": "https://defensemirror.com/news/39122",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 2018,
+   "note": null,
+   "preuve": "50 (Alpha Jet A, former ''Luftwaffe'' aircraft) acquired 1993. Retired 13 January 2018.<ref>",
+   "source": "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The service has over this time also operated the Hawker Hunter, Dassault/Dornier Alpha Jet, Dassault Mirage F1 and Mirage 2000-5 in the combat role.",
+   "source": "https://www.flightglobal.com/fixed-wing/2024/03/qatars-air-force-nears-completion-of-its-fighter-fleet-expansion/",
+   "appui": "autre"
+  },
+  "TGO": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "TOGO, Togolese Air Force: Training aircraft/helicopters, Alpha Jet 5",
+   "source": "https://edition.pagesuite.com/html5/reader/production/default.aspx?pubname=&edid=5215e16c-dd40-499f-ac63-d671a0b30afa",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1999, 25 Alpha Jets were sold to Thailand at 1 million baht ($27,000) each",
+   "source": "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "Top Aces, société privée sous contrat",
+  "Australie": "Air Affairs / Top Aces, société privée sous contrat",
+  "Royaume-Uni": "DERA puis QinetiQ : avions d'essais et d'accompagnement, jamais dans les forces",
+  "Émirats arabes unis": "vente de 32 avions d'occasion citée, « details are unclear » : ni livraison ni mise en service prouvées",
+  "Pologne": "42 avions proposés en 1995, jamais achetés",
+  "États-Unis": "propriétaires privés seulement",
+  "Autriche": "Flying Bulls, propriétaire privé"
+ },
+ "remarques": "Cameroun, Égypte et Togo : preuve transcrite d'un tableau de l'annuaire FlightGlobal World Air Forces 2027 (novembre 2026), pas une phrase. Qatar : l'annuaire compte encore 6 avions actifs, mais FlightGlobal en parle au passé en 2024 ; statut laissé à null. Togo : 5 avions actifs selon l'annuaire, mais un résultat de recherche non ouvert (MiGFlug, 2026) les dit stockés et deux pertes sont citées (1985, 1989) ; à trancher. Côte d'Ivoire : dernier avion vu en état de vol en avril 1994, aucun en état en septembre 2002, retrait officiel non daté."
+}

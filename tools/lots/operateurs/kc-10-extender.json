@@ -1,0 +1,28 @@
+{
+ "avion": "KC-10 Extender",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas_KC-10_Extender",
+ "pays": {
+  "NLD": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": 2021,
+   "note": null,
+   "preuve": "retrieved from an Archive. today capture made on 17 Jul 2017 22:36:58 UTC |access-date=1 August 2021}}</ref> A DC-10 transport, registered T-255 served for three years before being withdrawn from",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_KC-10_Extender",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 2024,
+   "note": null,
+   "preuve": "*[[United States Air Force]] – Final KC-10 retired on 26 September 2024.<ref name=\"Retirement\"/>",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_KC-10_Extender",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "États-Unis (Omega)": "société privée de ravitaillement"
+ },
+ "remarques": ""
+}

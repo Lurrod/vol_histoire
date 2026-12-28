@@ -1,0 +1,29 @@
+{
+ "avion": "Beriev Be-6",
+ "article": "https://en.wikipedia.org/wiki/Beriev_Be-6",
+ "pays": {
+  "CHN": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1953,?,20,?,Be-6,maritime patrol aircraft,20,?,1954; 1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Be-6 fløy første gang i 1949, og ble levert den sovjetiske marinen fra 1950.",
+   "source": "https://snl.no/Be-6",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,92 @@
+{
+ "avion": "Hawker Sea Fury",
+ "article": "https://en.wikipedia.org/wiki/Hawker_Sea_Fury",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": null,
+   "preuve": "Royal Australian Navy received about 50 ex-FAA ''Sea Furies'' during 1949 and 1950.<ref name=\"Sea Fury History\">{{Cite web|url=http://www.unlimitedair.com/Hawker_Sea_Fury_History.htm|title=Sea Fury",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Sea_Fury_operators",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1956,
+   "note": null,
+   "preuve": "both a carrier- and land-based aircraft. It was operated by countries including Australia, Burma, Canada, Cuba, Egypt, the Netherlands, West Germany, Iraq, and Pakistan. The type acquitted itself",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Sea_Fury",
+   "appui": "ref"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,United Kingdom,1958,,17,,Sea Fury,fighter aircraft,17,,1958; 1959,Second hand but modernized,Second-hand but modernized before delivery; incl 2 Fury T-20 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,United Kingdom,1949,,12,,Sea Fury,fighter aircraft,12,?,1950; 1951,New,Fury FB-11 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1955,
+   "note": null,
+   "preuve": "*[[778 Naval Air Squadron]] - F.10 & FB.11 (1947 & 1948-49){{sfn|Sturtivant|Ballance|1994|p=99}}",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Sea_Fury_operators",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": null,
+   "preuve": "T.52'' trainers in December 1946; the first batch of nine aircraft arrived in Iraq in November 1947.{{sfn|Sipos|Cooper|2020|p=34}} 20 additional Fury F.1s were bought in",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Sea_Fury_operators",
+   "appui": "ref"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1968,
+   "note": null,
+   "preuve": "Burma received 18 ex-FAA ''Sea Fury FB.11''s and three ''Sea Fury T.20''s in 1958.<ref name=\"Sea Fury History\"/>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Sea_Fury_operators",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1957,
+   "note": null,
+   "preuve": "The Dutch also ordered 12 of the later '''Fury FB.50'''s in 1948, and these were delivered in 1950. They were used on the aircraft carrier {{HNLMS|Karel Doorman|R81|6}}",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Sea_Fury",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,United Kingdom,1949,,90,?,Sea Fury,fighter aircraft,90,?,1950; 1951; 1952,New,Sea Fury Mk-60 version; incl 5 T-61 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "remorqueurs de cibles exploités par une société civile sous contrat",
+  "Maroc": "quatre Fury offerts par l'Irak, jamais mis en service"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "UTVA Gavran 145",
+ "article": "https://en.wikipedia.org/wiki/Gavran_145",
+ "pays": {
+  "SRB": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Serbia}} – [[Serbian Army]]<ref>https://tangosix.rs/2025/25/09/partner-2025-lutajuca-municija-gavran-145-pred-ulaskom-u-serijsku-proizvodnju-i-naoruzanje/</ref>",
+   "source": "https://en.wikipedia.org/wiki/Gavran_145",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

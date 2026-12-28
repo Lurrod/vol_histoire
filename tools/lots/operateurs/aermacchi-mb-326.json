@@ -1,0 +1,142 @@
+{
+ "avion": "Aermacchi MB-326",
+ "article": "https://en.wikipedia.org/wiki/Aermacchi_MB-326",
+ "pays": {
+  "ARE": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": {
+    "fr": "Dubaï d'abord",
+    "en": "Dubai first"
+   },
+   "preuve": "United Arab Emirates,Italy,1974,,4,,MB-326K,ground-attack aircraft,4,?,1976; 1977,New,For Dubai; incl 1 MB-326L armed trainer and 3 MB-326KD version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": {
+    "fr": "Aéronavale",
+    "en": "Naval aviation"
+   },
+   "preuve": "Argentina,Italy,1968,,8,,MB-326GB,trainer/combat aircraft,6,?,1969,New,Original order for 6 later increased to 8",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 2001,
+   "note": null,
+   "preuve": "The [[Royal Australian Air Force]] (RAAF) used the ''MB-326H'' as a jet trainer. A total of 97 were ordered: 12 were delivered by Macchi, 18 assembled from kits in Australia, and another 67 were",
+   "source": "https://en.wikipedia.org/wiki/Aermacchi_MB-326",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 2010,
+   "note": null,
+   "preuve": "Brazil,Italy,1969,,166,,MB-326GB,trainer/combat aircraft,166,?,1971; 1972; 1973; 1974; 1975; 1976; 1977; 1978; 1979; 1980; 1982; 1983,New,Brazilian designation EMB-326 Xavante or AT-26; incl for comba",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CMR": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Cameroon,South Africa,1996,,2,?,MB-326GB,trainer/combat aircraft,2,?,1997,Second hand,Second-hand; Impala-1 (MB-326M) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,Italy,1969,?,17,,MB-326GB,trainer/combat aircraft,10,?,1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GAB": {
+   "statut": null,
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,South Africa,2013,?,2,,MB-326GB,trainer/combat aircraft,2,,2013,Second hand,Second-hand; MB-326M Impala version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,Italy,1966,,7,,MB-326B,trainer/combat aircraft,7,,1966,New,MB-326F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "these were temporarily fielded at [[Brindisi]], [[Apulia]].<ref name = \"fi 492\"/> On 22 March 1962, the MB-326 formally entered squadron service with 43° Flyer course. The type was soon used to",
+   "source": "https://en.wikipedia.org/wiki/Aermacchi_MB-326",
+   "appui": "ref"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,Brazil,1978,,10,,MB-326GB,trainer/combat aircraft,10,?,1978; 1980; 1981,New,EMB-326 Xavante version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TGO": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Togo,Brazil,1975,,3,,MB-326GB,trainer/combat aircraft,3,,1976,New,$8 m deal (incl $2.1 m for training and support); EMB-326 Xavante version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUN": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Tunisia,Italy,1965,,8,,MB-326B,trainer/combat aircraft,8,,1965,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,Italy,1965,?,151,,MB-326GB,trainer/combat aircraft,64,?,1966; 1967; 1968; 1969,New,MB-326M version; incl 30 assembled and 105 produced in South Africa (up to 80% South African content); S",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 2025,
+   "note": null,
+   "preuve": "Zambia,Italy,1969,?,6,,MB-326GB,trainer/combat aircraft,6,?,1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "école civile de pilotes d'essai"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,29 @@
+{
+ "avion": "AVIC Cloud Shadow",
+ "article": "https://en.wikipedia.org/wiki/Chengdu_WZ-10",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "WZ-10: 12 as of 2018<ref name=\"Harpia\">{{cite book |last1=Rupprecht |first1=Andreas |title=Modern Chinese Warplanes:Chinese Air Force - Aircraft and Units |date=29 October 2018 |publisher=Harpia",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_WZ-10",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Version WL-10B",
+    "en": "WL-10B version"
+   },
+   "preuve": "*[[Royal Saudi Air Force]]: Wing Loong-10B: Believed to be in service as of 2024.<ref>{{cite web|url=https://www.janes.com/osint-insights/defence-news/air/wds-2024-avic-wl-10b-to-be-delivered-to-royal",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_WZ-10",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

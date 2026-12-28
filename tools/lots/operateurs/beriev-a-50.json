@@ -1,0 +1,31 @@
+{
+ "avion": "Beriev A-50",
+ "article": "https://en.wikipedia.org/wiki/Beriev_A-50",
+ "pays": {
+  "IND": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Uzbekistan,2004,,3,,A-50EhI,airborne early-warning aircraft,3,,2009; 2010; 2011,New,Part of $1.1 b deal (incl $350 m advance payment); ordered via Israel and Russia; fitted with Israeli Phalcon",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "on a modified Boeing 707, which was already flying. | df = dmy-all}}</ref> It entered service in 1985, with about 42 produced by 1992 when the [[breakup of the Soviet Union]] ended production.<ref",
+   "source": "https://en.wikipedia.org/wiki/Beriev_A-50",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Chine": "A-50I privé de radar israélien, devenu le KJ-2000, autre désignation"
+ },
+ "remarques": "L'annuaire 2020 liste pourtant un « Il-76 (A50I) » chinois (F406)"
+}

@@ -1,0 +1,303 @@
+{
+ "avion": "F-16 Fighting Falcon",
+ "article": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "The 388th Tactical Fighter Wing received its first operational F-16 on January 6, 1979.",
+   "source": "https://www.hill.af.mil/News/Article-Display/Article/2208852/the-388th-tactical-fighter-wing-and-arrival-of-the-f-16-at-hill-afb/",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "It was accepted by the Belgian AF on January 29th, 1979, being the first locally built F-16 to be delivered to a European Operator.",
+   "source": "https://www.f-16.net/f-16_users_article2.html",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2026,
+   "note": null,
+   "preuve": "After 46 years of service, the Royal Danish Air Force officially retired its fleet of F-16s on 18 January 2026.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2024,
+   "note": null,
+   "preuve": "The [[Royal Netherlands Air Force]] (RNLAF) retired its fleet of F-16s on 27 September 2024",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2022,
+   "note": null,
+   "preuve": "its 57 remaining F-16AM/BM aircraft, first received in 1980, had been fully replaced by the F-35A",
+   "source": "https://www.janes.com/osint-insights/defence-news/defence/norway-retires-f-16-as-f-35-takes-on-national-air-defence",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "The first eight F-16s were delivered by December 2025.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "The first aircraft arrived in Greece in January 1989 and deliveries lasted until January 1990.",
+   "source": "https://en.protothema.gr/2018/01/04/hellenic-f-16-from-1989-to-today-the-greek-vipers-part-one-photos/",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "The aircraft will be built in Fort Worth, Texas, and deliveries started in 2006.",
+   "source": "https://www.f-16.net/f-16_users_article15.html",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "The acceptance ceremony for the first 2 aircraft was held on February 18th, 1994, and the first 4 aircraft were delivered on July 18th in the same year.",
+   "source": "https://www.f-16.net/f-16_users_article16.html",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "On 27 September 2016, the first six F-16 MLUs entered service with the Romanian Air force.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "SVK": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "and delivered the first jets in January 2024.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "The first Turkish F-16C/D's arrived at Murted AB in October of 1987",
+   "source": "https://www.f-16.net/f-16_users_article21.html",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "On 1 August 2024, Ukraine received its first F-16s, according to [[Associated Press]].",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "BHR": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "The first four aircraft arrived in Bahrain on May 23rd, 1990, flown by Bahraini pilots.",
+   "source": "https://www.f-16.net/f-16_users_article1.html",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "with the first six planes arriving in Egypt on March 16th of that year",
+   "source": "https://www.f-16.net/f-16_users_article4.html",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "arrived in Israel in July of 1980 after an 11 hour delivery flight",
+   "source": "https://www.f-16.net/f-16_users_article7.html",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Four F-16IQs were delivered to Balad Air Base on 13 July 2015.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "JOR": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "The program was successful, providing Jordan with 16 F-16A/B ADF fighters in 1997 and 1998 under ''Peace Falcon I'' program",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "OMN": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "These two aircraft were ferried to Oman in mid- October 2005 to support the 35th National Day celebrations on November 18th.",
+   "source": "https://www.f-16.net/f-16_users_article13.html",
+   "appui": "autre"
+  },
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "The first ten Block 60 F-16s arrived in the United Arab Emirates in grand style on 3 May 2005",
+   "source": "https://www.codeonemagazine.com/article.html?item_id=46",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "deliveries commenced in July 2011.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Starting in December 1989, Indonesia received a single allotment of eight F-16As and four F-16Bs.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "landed in Pakistan at Sargodha Air Base on January 15th, 1983 as part of a package of 6 'Peace Gate I' aircraft",
+   "source": "https://www.f-16.net/f-16_users_article14.html",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "The aircraft were delivered to Singapore in 1990.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Peace Bridge I F-16C Block 32 30 85-574/85-583 86-586/86-597 87-653/87-660 1986-1992",
+   "source": "https://www.f-16.net/f-16_users_article18.html",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Peace Fenghuang F-16A Block 20 120 6601/6720 1997-2001",
+   "source": "https://www.f-16.net/f-16_users_article19.html",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Peace Naresuan I F-16A Block 15OCU 8 10305/10312 1988",
+   "source": "https://www.f-16.net/f-16_users_article20.html",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "first six F-16AM/BM MLU (Mid-Life Upgrade) Block 15s reached the country on Dec. 5, 2025",
+   "source": "https://theaviationist.com/2025/12/06/argentina-receives-its-first-six-f-16s/",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "On 31 January 2006, the Chilean Air Force received the first of 10 F16 Block 50 fighters",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Deliveries of 18 ‘A’ models and six ‘B’ models began in September 1983 and were completed in 1985.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 2003,
+   "fin": 2012,
+   "note": {
+    "fr": "Loués aux États-Unis",
+    "en": "Leased from the United States"
+   },
+   "preuve": "used up to 30 F-16As and 4 F-16Bs of the Block 15 ADF variant, leased from the U.S. Air Force, from 2003 to 2012.",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Pérou": "24 commandés en 2026, premières livraisons attendues en 2029",
+  "Philippines": "vente approuvée par Washington en 2021 puis 2025, aucun contrat",
+  "Viêt Nam": "achat évoqué par la presse en 2025, aucun contrat",
+  "Croatie": "achat de F-16 israéliens annulé en 2019",
+  "Iran": "commande de 1976 annulée en 1979, aucune livraison",
+  "Nouvelle-Zélande": "location de 28 avions annulée en 2000",
+  "Australie": "évaluation, F/A-18 retenu",
+  "Bangladesh": "demande refusée dans les années 1990",
+  "Brésil": "évaluation et négociation, aucun contrat",
+  "Colombie": "offre non retenue, Gripen choisi en 2025",
+  "Inde": "offre non retenue",
+  "Canada": "Top Aces, société privée (F-16 ex-israéliens)"
+ },
+ "remarques": "Année = arrivée des premiers avions dans le pays quand la source la donne (réception aux États-Unis plus tôt : Irak 2014, Singapour 1988, Pakistan 1982, Grèce 1988, Émirats 2004). Argentine : la cellule arrivée en décembre 2024 sert à l'instruction au sol, les premiers avions de vol datent du 5 décembre 2025. Venezuela : quelques avions encore en vol en 2026. Belgique : retrait prévu d'ici à fin 2029. États-Unis : la NASA et les sociétés privées ne comptent pas."
+}

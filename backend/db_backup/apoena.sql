@@ -34,8 +34,8 @@ INSERT INTO airplanes (
     'Petit drone brésilien d''observation à longue endurance, aux volets à fente rares à cette taille',
     'Small Brazilian long-endurance observation drone with slotted flaps, rare at this size',
     '/assets/airplanes/xmobots-apoena.jpg',
-    E'## Genèse\nL''**Apoena** est un drone brésilien à basse altitude et longue endurance (en anglais *Low Altitude Long Endurance*, LALE), conçu et construit par **XMobots** pour des missions de détection variées.\n\n## Conception\nC''est un petit monoplan à structure en composite et en bois. Un moteur deux-temps de 5,5 ch, placé à l''avant, entraîne une hélice bipale tractive. L''**Apoena 1000** a un train rétractable et peut emporter jusqu''à 10 kg de charge utile. Il emploie un système hypersustentateur à volets à fente, une solution très rare dans cette catégorie de drones. Il mesure 2,66 m de long pour 2,51 m d''envergure, et pèse au maximum 35 kg au décollage.\n\n## Carrière opérationnelle\nL''Apoena 1000 effectue son premier vol le 18 novembre 2008. Il croise à 115 km/h, décroche à 58 km/h, monte jusqu''à 3 000 m et reste en l''air de 5 à 8 heures, pour une portée de 60 km. La série est présentée comme étant en production ; aucun opérateur ni engagement précis n''est documenté.\n\n## Place dans l''histoire\nL''Apoena fait partie des drones brésiliens d''observation de petite taille issus de l''industrie civile, sans rôle militaire documenté à ce jour.',
-    E'## Genesis\nThe **Apoena** is a Brazilian Low Altitude Long Endurance (LALE) unmanned aerial vehicle, designed and built by **XMobots** for several kinds of sensing roles.\n\n## Design\nIt is a small monoplane with a composite and wood structure. A 5.5 hp two-stroke engine mounted at the front drives a two-bladed tractor propeller. The **Apoena 1000** has a retractable landing gear and can carry a payload of up to 10 kg. It uses a slotted-flap high-lift system, something very rarely seen in this class of drone. It is 2.66 m long with a 2.51 m wingspan, and weighs at most 35 kg at take-off.\n\n## Operational career\nThe Apoena 1000 first flew on 18 November 2008. It cruises at 115 km/h, stalls at 58 km/h, climbs to 3,000 m and stays aloft for 5 to 8 hours, with a range of 60 km. The series is listed as in production; no operator or specific deployment is documented.\n\n## Place in history\nThe Apoena is one of the small Brazilian observation drones to come out of the civil industry, with no documented military role to date.',
+    E'## Genèse\nL''**Apoena** est un drone brésilien à basse altitude et longue endurance (en anglais *Low Altitude Long Endurance*, LALE), conçu et construit par **XMobots** pour des missions de détection variées.\n\n## Conception\nC''est un petit monoplan à structure en composite et en bois. Un moteur deux-temps de 5,5 ch, placé à l''avant, entraîne une hélice bipale tractive. L''**Apoena 1000** a un train rétractable et peut emporter jusqu''à 10 kg de charge utile. Il emploie un système hypersustentateur à volets à fente, une solution très rare dans cette catégorie de drones. Il mesure 2,66 m de long pour 2,51 m d''envergure, et pèse au maximum 35 kg au décollage.\n\n## Carrière opérationnelle\nL''Apoena 1000 effectue son premier vol le 18 novembre 2008. Il croise à 115 km/h, décroche à 58 km/h, monte jusqu''à 3 000 m et reste en l''air de 5 à 8 heures, pour une portée de 60 km. À partir d''août 2010, XMobots s''en sert pour surveiller le déboisement autour du barrage de Jirau, en Amazonie, à la demande du consortium qui le construit. L''entreprise en arrête la production en 2011 et passe au **Nauru 500A**, deux fois plus léger, lancé en 2012.\n\n## Place dans l''histoire\nL''Apoena fait partie des drones brésiliens d''observation de petite taille issus de l''industrie civile, sans rôle militaire documenté à ce jour.',
+    E'## Genesis\nThe **Apoena** is a Brazilian Low Altitude Long Endurance (LALE) unmanned aerial vehicle, designed and built by **XMobots** for several kinds of sensing roles.\n\n## Design\nIt is a small monoplane with a composite and wood structure. A 5.5 hp two-stroke engine mounted at the front drives a two-bladed tractor propeller. The **Apoena 1000** has a retractable landing gear and can carry a payload of up to 10 kg. It uses a slotted-flap high-lift system, something very rarely seen in this class of drone. It is 2.66 m long with a 2.51 m wingspan, and weighs at most 35 kg at take-off.\n\n## Operational career\nThe Apoena 1000 first flew on 18 November 2008. It cruises at 115 km/h, stalls at 58 km/h, climbs to 3,000 m and stays aloft for 5 to 8 hours, with a range of 60 km. From August 2010 XMobots used it to monitor forest clearance around the Jirau dam in the Amazon, for the consortium building it. The company ended production in 2011 and moved on to the **Nauru 500A**, half the weight, launched in 2012.\n\n## Place in history\nThe Apoena is one of the small Brazilian observation drones to come out of the civil industry, with no documented military role to date.',
     (SELECT id FROM countries WHERE code = 'BRA'),
     NULL,
     '2008-11-18',
@@ -45,8 +45,8 @@ INSERT INTO airplanes (
     (SELECT id FROM manufacturer WHERE code = 'XMOB'),
     (SELECT id FROM generation WHERE generation = 5),
     (SELECT id FROM type WHERE name = 'Reconnaissance'),
-    'En service',
-    'In service'
+    'Retiré',
+    'Retired'
 );
 
 -- Missions
@@ -82,7 +82,7 @@ UPDATE airplanes SET
 
   -- Strate 3 : production & service
   production_start  = NULL,
-  production_end    = NULL,
+  production_end    = 2011,
   units_built       = NULL,
   unit_cost_usd     = NULL,
   unit_cost_year    = NULL,

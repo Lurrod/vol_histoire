@@ -1,0 +1,48 @@
+{
+ "avion": "Su-35",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Russia,2015,,24,,Su-35S,fighter/ground-attack aircraft,24,,2016; 2017; 2018,New,$2 b deal; Su-35S version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Russia,2024,?,14,?,Su-35S,fighter/ground-attack aircraft,1,?,2025,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ethiopian Air Force]] - 12 aircraft delivered.<ref>{{Cite news |date=2026-10-28 |title=Ethiopia says it has taken delivery of 12 Russian Su-35 fighter jets",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Russian Aerospace Forces]] – 110 aircraft in inventory as of December 2022.<ref>{{cite web|url=https://regnum.ru/news/polit/2827280.html|title=Почему ВВС России в 2019 году получили мало новой",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Égypte": "appareils produits mais jamais livrés",
+  "Indonésie": "commande annulée, non livrée",
+  "Iran": "accord annoncé, aucune livraison confirmée"
+ },
+ "remarques": ""
+}

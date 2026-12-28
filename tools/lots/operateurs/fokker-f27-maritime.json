@@ -1,0 +1,93 @@
+{
+ "avion": "Fokker F27 Maritime",
+ "article": "https://en.wikipedia.org/wiki/Fokker_F27_Friendship",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Netherlands,1980,,1,,F-27 Maritime,maritime patrol aircraft,1,,1980,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2013,
+   "note": null,
+   "preuve": "Spain,Netherlands,1978,,3,,F-27 Maritime,maritime patrol aircraft,3,,1979,New,F-27 Mk-200 Maritime Mk-1 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Iran : F27 (MPA), 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Netherlands,1982,?,2,,F-27 Maritime,maritime patrol aircraft,2,,1986,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 2000,
+   "note": null,
+   "preuve": "and VIP transport and the F27-300M for military transport. The two F27-200MARs were delivered in 1981 and 1982 for maritime patrol duties in the [[Netherlands Antilles]] and were retired in 2000. The",
+   "source": "https://en.wikipedia.org/wiki/List_of_Fokker_F27_operators",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2020,
+   "note": null,
+   "preuve": "Airlines]], as well as aircraft previously operated by the Pakistan Air Force and Pakistan Maritime Security Agency. The F27 fleet was formally retired in January 2020.<ref",
+   "source": "https://en.wikipedia.org/wiki/List_of_Fokker_F27_operators",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Netherlands,1976,,2,,F-27 Maritime,maritime patrol aircraft,2,,1977; 1978,New,F-27 Mk-400 Maritime Mk-1 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 2026,
+   "note": null,
+   "preuve": "Philippines,Netherlands,1980,,3,,F-27 Maritime,maritime patrol aircraft,3,,1981; 1982,New,$8.5 m deal; option for 2 more not used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Netherlands,1982,,3,,F-27 Enforcer,anti-submarine aircraft,3,,1984,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Islande": "F27-200 utilisé en surveillance, pas la version Maritime",
+  "Singapour": "Fokker 50 Enforcer, autre avion",
+  "Inde": "F27-100 de série, pas la version Maritime"
+ },
+ "remarques": ""
+}

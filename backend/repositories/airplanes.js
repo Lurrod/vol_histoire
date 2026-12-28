@@ -8,7 +8,7 @@
 // de la réponse restent dans routes/airplanes/. SQL paramétré uniquement.
 // -----------------------------------------------------------------------------
 
-const { prefixTsquery } = require('../utils/search');
+const { buildSearch } = require('../utils/search');
 const WEAPON_CATEGORIES = require('../utils/weapon-categories');
 const { AIRPLANE_COLUMNS, toDbValue, toDbValues, presentFields } = require('../utils/airplane-fields');
 
@@ -80,20 +80,21 @@ function buildListFilters({ country, generation, type, war, mission, decade, sea
     conditions.push(`EXTRACT(YEAR FROM COALESCE(a.date_operationel, a.date_first_fly))::int / 10 * 10 = $${params.length}`);
   }
 
-  // Plein texte sur search_vector (tsvector généré côté base).
+  // Plein texte sur search_index (tsvector généré côté base).
   // websearch_to_tsquery accepte "F-16 chasseur", "rafale -mirage", "\"exact phrase\"" ;
   // on y ajoute en OU la variante « préfixe » (dernier mot incomplet : « mira »
-  // trouve le Mirage) ; voir utils/search.js.
+  // trouve le Mirage). La saisie est normalisée comme la fiche : « F16 » et
+  // « Algerie » trouvent « F-16 » et « Algérie » (utils/search.js).
   let tsquerySql = null;
   if (search) {
-    params.push(search);
+    const { web, prefix } = buildSearch(search);
+    params.push(web);
     tsquerySql = `websearch_to_tsquery('simple', $${params.length})`;
-    const prefix = prefixTsquery(search);
     if (prefix) {
       params.push(prefix);
       tsquerySql = `(${tsquerySql} || to_tsquery('simple', $${params.length}))`;
     }
-    conditions.push(`a.search_vector @@ ${tsquerySql}`);
+    conditions.push(`a.search_index @@ ${tsquerySql}`);
   }
 
   return { conditions, params, tsquerySql };
@@ -111,7 +112,7 @@ async function findPage(db, filters) {
 
   // Avec une recherche, tri par pertinence (ts_rank) ; sinon le tri demandé.
   const orderBy = tsquerySql
-    ? ` ORDER BY ts_rank(a.search_vector, ${tsquerySql}) DESC, a.id ASC`
+    ? ` ORDER BY ts_rank(a.search_index, ${tsquerySql}) DESC, a.id ASC`
     : ' ORDER BY ' + (Object.hasOwn(SORT_SQL, filters.sort) ? SORT_SQL[filters.sort] : 'a.id ASC');
 
   const countResult = await db.query(COUNT_FROM + where, params);
@@ -143,8 +144,12 @@ async function loadFilterValues(db) {
 
 /** Fiche complète avec ses jointures (constructeur, génération, filiation…). */
 async function findById(db, id) {
+  // operators_listed : longueur de la liste des pays (zz_operateurs.sql), NULL
+  // sans liste. Champ à part : operators_count reste la valeur saisie, que le
+  // formulaire d'édition renvoie telle quelle.
   const result = await db.query(
     `SELECT airplanes.*,
+            (SELECT NULLIF(count(*), 0)::int FROM airplane_operators o WHERE o.id_airplane = airplanes.id) AS operators_listed,
             manufacturer.name AS manufacturer_name, manufacturer.name_en AS manufacturer_name_en,
             manufacturer.history IS NOT NULL AS has_manufacturer_page,
             generation.generation,
@@ -165,7 +170,11 @@ async function findById(db, id) {
      WHERE airplanes.id = $1`,
     [id]
   );
-  return result.rows[0] || null;
+  if (!result.rows[0]) return null;
+  // Index de recherche (deux colonnes tant que l'ancienne n'est pas retirée) :
+  // jusqu'à la moitié du poids de la réponse, et rien ne les lit.
+  const { search_vector: _old, search_index: _index, ...airplane } = result.rows[0];
+  return airplane;
 }
 
 // --- Liaisons n-n -------------------------------------------------------------
@@ -199,6 +208,14 @@ const WARS_SQL = `SELECT wars.name, wars.name_en, wars.date_start, wars.date_end
      LEFT JOIN war_sides ON war_sides.id = airplane_wars.side_id
      WHERE airplane_wars.id_airplane = $1`;
 
+// Pays utilisateurs (zz_operateurs.sql). L'ordre alphabétique dépend de la
+// langue : il est donné par la route.
+const OPERATORS_SQL = `SELECT c.code, c.name, c.name_en, o.status, o.year_start, o.year_end,
+            o.note, o.note_en, o.source
+     FROM airplane_operators o
+     JOIN countries c ON c.id = o.id_country
+     WHERE o.id_airplane = $1`;
+
 async function findArmament(db, id) {
   return (await db.query(ARMAMENT_SQL, [id])).rows;
 }
@@ -216,15 +233,20 @@ async function findWars(db, id, { ordered = false } = {}) {
   return (await db.query(ordered ? `${WARS_SQL}\n     ORDER BY wars.date_start` : WARS_SQL, [id])).rows;
 }
 
-/** Les quatre liaisons d'un appareil, en parallèle. */
+async function findOperators(db, id) {
+  return (await db.query(OPERATORS_SQL, [id])).rows;
+}
+
+/** Les cinq liaisons d'un appareil, en parallèle. */
 async function findRelated(db, id) {
-  const [armament, tech, missions, wars] = await Promise.all([
+  const [armament, tech, missions, wars, operators] = await Promise.all([
     findArmament(db, id),
     findTech(db, id),
     findMissions(db, id),
     findWars(db, id, { ordered: true }),
+    findOperators(db, id),
   ]);
-  return { armament, tech, missions, wars };
+  return { armament, tech, missions, wars, operators };
 }
 
 // --- Filiation ----------------------------------------------------------------
@@ -355,6 +377,7 @@ module.exports = {
   findTech,
   findMissions,
   findWars,
+  findOperators,
   findRelated,
   findLineage,
   checkForeignKeys,

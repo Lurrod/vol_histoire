@@ -1,0 +1,110 @@
+{
+ "avion": "Percival Pembroke",
+ "article": "https://en.wikipedia.org/wiki/Percival_Pembroke",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1976,
+   "note": null,
+   "preuve": "*[[Belgian Air Force]] operated 12 C.51s from 1954 to 1976. In 1977, several were flown to the United States by an aircraft dealer styling itself \"Air America\" (no relation to the [[Air America",
+   "source": "https://en.wikipedia.org/wiki/Percival_Pembroke",
+   "appui": "ref"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,United Kingdom,1962,?,4,,Pembroke,light transport aircraft,4,,1963,Second hand,Second-hand; Pembroke C-54 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,United Kingdom,1956,,33,,Pembroke,light transport aircraft,33,?,1957; 1958,New,Pembroke C-Mk-54 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Denmark,United Kingdom,1954,?,7,,Pembroke,light transport aircraft,7,,1956,New,Pembroke C-52 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1968,
+   "note": null,
+   "preuve": "The [[Finnish Air Force]] operated two aircraft for [[aerial photography]] between 1956 and 1968, on behalf of the [[National Land Survey of Finland]]. One of the aircraft was destroyed when it hit a",
+   "source": "https://en.wikipedia.org/wiki/Percival_Pembroke",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1988,
+   "note": null,
+   "preuve": "The Pembroke had a long service career with the Royal Air Force, spanning from 1953 to 1988.",
+   "source": "https://www.rafseletarandtengah.org.uk/flying-squadrons/percival-pembroke/",
+   "appui": "autre"
+  },
+  "MWI": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Malawi,United Kingdom,1964,?,2,,Pembroke,light transport aircraft,2,?,1964,Second hand,Second-hand; Pembroke C-52 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,United Kingdom,1959,?,2,,Pembroke,light transport aircraft,2,,1960,New,Incl 1 from for VIP transport; Pembroke C-55 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Sweden,United Kingdom,1955,,16,?,Pembroke,light transport aircraft,16,?,1955; 1956,New,Pembroke C-52 version; Swedish designation Tp-83",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Zimbabwe,1964,,2,,Pembroke,light transport aircraft,2,,1964,Second hand,Ex-Rhodesian; taken over on independence; Pembroke C-Mk-54 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "Zimbabwe,United Kingdom,1955,?,2,?,Pembroke,light transport aircraft,2,?,1956,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

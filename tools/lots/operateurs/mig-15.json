@@ -1,0 +1,376 @@
+{
+ "avion": "MiG-15",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1956,?,6,,MiG-15UTI,(armed) trainer aircraft,6,,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Cuba,1975,,1,?,MiG-15UTI,(armed) trainer aircraft,1,?,1975,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ALB": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Albania,Soviet Union,1954,,24,,MiG-15,fighter aircraft,24,,1955,Second hand,Second-hand (but maximum only few years old); MiG-15bis version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,China,1974,?,4,,MiG-15UTI,(armed) trainer aircraft,4,,1975,Second hand,Probably Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1952,?,120,?,MiG-15,fighter aircraft,120,?,1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1949,?,750,?,MiG-15,fighter aircraft,750,?,1950; 1951; 1952,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,Cuba,1978,?,2,?,MiG-15UTI,(armed) trainer aircraft,2,?,1978,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1949,?,130,?,MiG-15,fighter aircraft,130,?,1951; 1952; 1953; 1954,New,Incl assembly/production in Czechoslovakia as S-102",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1960,?,30,?,MiG-15UTI,(armed) trainer aircraft,30,?,1960; 1961,New,From Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1956,?,70,?,MiG-15,fighter aircraft,70,?,1956; 1957,Second hand,Probably Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Egypt,1962,?,5,,MiG-15,fighter aircraft,5,,1963,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Soviet Union,1955,,86,,MiG-15,fighter aircraft,86,?,1955; 1956,New,MiG-15bis version; from Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Finland,Soviet Union,1961,?,4,,MiG-15UTI,(armed) trainer aircraft,4,,1962,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GIN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea,Soviet Union,1959,?,2,?,MiG-15UTI,(armed) trainer aircraft,2,?,1960,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GNB": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea-Bissau,Soviet Union,1975,?,2,?,MiG-15UTI,(armed) trainer aircraft,2,?,1975,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1952,?,300,?,MiG-15,fighter aircraft,300,?,1953; 1954,New,Hungarian designation Jaguar",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Soviet Union,1958,,15,?,MiG-15UTI,(armed) trainer aircraft,15,?,1958; 1959,New,CS-102 version from Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1958,?,19,,MiG-15,fighter aircraft,19,,1958,Second hand,Probably Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,China,1966,?,8,,MiG-15,fighter aircraft,8,,1966,Second hand,Second-hand; aid; MiG-15bis version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,Soviet Union,1971,,1,,MiG-15UTI,(armed) trainer aircraft,1,,1971,Second hand,Second-hand; aid against JVP rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,Soviet Union,1960,?,2,,MiG-15UTI,(armed) trainer aircraft,2,,1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1966,?,1,,MiG-15UTI,(armed) trainer aircraft,1,?,1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Mongolia,Soviet Union,1969,?,4,?,MiG-15UTI,(armed) trainer aircraft,4,?,1969,Second hand,Second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,Soviet Union,1980,?,1,?,MiG-15UTI,(armed) trainer aircraft,1,?,1980,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Poland,1965,?,6,,MiG-15UTI,(armed) trainer aircraft,6,,1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,China,1965,?,4,?,MiG-15UTI,(armed) trainer aircraft,4,?,1966; 1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1950,?,277,?,MiG-15,fighter aircraft,277,?,1951; 1952; 1953; 1954,New,Incl assembly/production under licence in Poland as LIM-1",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea : MiG-15, 4",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1951,?,59,,MiG-15UTI,(armed) trainer aircraft,59,?,1952; 1953; 1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "the first production example flew on 31 December 1948. It entered [[Soviet Air Force]] service in 1949 and subsequently received the [[NATO reporting name]] \"Fagot\". Early production examples had a",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,China,1968,?,4,?,MiG-15UTI,(armed) trainer aircraft,4,?,1968; 1969,New,Possibly second-hand; FT-2 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,Soviet Union,1963,?,20,?,MiG-15,fighter aircraft,20,?,1963; 1965; 1966,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Soviet Union,1955,,25,?,MiG-15,fighter aircraft,25,?,1955; 1956,New,From Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,China,1972,?,2,,MiG-15UTI,(armed) trainer aircraft,2,,1973,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UGA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Uganda,Czechoslovakia,1965,?,2,,MiG-15UTI,(armed) trainer aircraft,2,,1966,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1963,?,50,?,MiG-15,fighter aircraft,50,?,1964; 1965; 1966; 1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "Yemen Arab Republic (North Yemen),Soviet Union,1967,?,1,?,MiG-15UTI,(armed) trainer aircraft,1,?,1967,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "South Yemen,Soviet Union,1968,?,2,,MiG-15UTI,(armed) trainer aircraft,2,,1969,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Yugoslavia,Soviet Union,1961,,18,?,MiG-15UTI,(armed) trainer aircraft,18,?,1962,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,China,1977,?,2,?,MiG-15UTI,(armed) trainer aircraft,2,?,1977,New,Possibly second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "J-4 chinois et MiG-15 pour essais de défense aérienne et rôle d'adversaire"
+ },
+ "remarques": ""
+}

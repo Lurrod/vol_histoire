@@ -1,0 +1,20 @@
+{
+ "avion": "Tupolev Tu-12",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-12",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "The five aircraft modified by the factory were given the Klimov RD-45 engine, the Soviet unlicensed copy of the Nene engine, and all six aircraft were used by the VVS for aircrew familiarization and",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-12",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

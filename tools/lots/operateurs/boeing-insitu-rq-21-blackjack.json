@@ -1,0 +1,80 @@
+{
+ "avion": "Boeing Insitu RQ-21 Blackjack",
+ "article": "https://en.wikipedia.org/wiki/Boeing_Insitu_RQ-21_Blackjack",
+ "pays": {
+  "AUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Australian Navy]]<ref>{{Cite web | title=Navy launches new eye in the sky {{!}} Defence | url=https://www.defence.gov.au/news-events/news/2025-10-03/navy-launches-new-eye-sky |",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_RQ-21_Blackjack",
+   "appui": "ref"
+  },
+  "BEL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Integrator is a tactical unmanned aerial system deployed by the",
+   "source": "https://www.insitu.com/news/belgian-defence-the-integrator-sustained-aerial-reconnaissance-as-operational-added-value",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bangladesh Army]] and [[Bangladesh Navy]] – Jointly operated.<ref name=\"US-Bangladesh to hold joint military drills, launch RQ-21 system\">{{cite web |last1=Bonik Barta Online |title=US-Bangladesh",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_RQ-21_Blackjack",
+   "appui": "ref"
+  },
+  "BRN": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Brunei Air Force]] - 5 systems acquired in 2022.<ref>{{cite web | url=https://thescoop.co/2021/05/31/rbaf-to-use-drones-for-maritime-security-surveillance/ | title=RBAF to use drones for",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_RQ-21_Blackjack",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Canadian Army]] – 5 systems <ref name=\"Military Balance 2025\">{{cite book |title=The Military Balance |date=2025 |publisher=[[International Institute for Strategic Studies]]",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_RQ-21_Blackjack",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Integrator capability is the result of a collaborative effort between Belgium, the Netherlands, and Luxembourg.",
+   "source": "https://www.insitu.com/news/belgian-defence-the-integrator-sustained-aerial-reconnaissance-as-operational-added-value",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Polish Land Forces]] – Order for an unknown number of systems placed in February 2018.<ref>{{cite web|last1=Jennings|first1=Gareth|title=Poland to acquire Integrator",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_RQ-21_Blackjack",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Navy]] – 25 systems on order each with five air vehicles each.<ref name=\"aviationweek12may14\"/>",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_RQ-21_Blackjack",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

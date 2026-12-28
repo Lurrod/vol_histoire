@@ -179,24 +179,14 @@ WHERE name = 'Airbus C295'
        (SELECT id FROM airplanes WHERE name = 'Alenia C-27J Spartan'));
 
 UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'Embraer EMB-326 Xavante'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'),
-  rival_id       = NULL
-WHERE name = 'AMX A-1 Brésilien'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'Embraer EMB-326 Xavante'),
-       (SELECT id FROM airplanes WHERE name = 'Saab JAS 39 Gripen'), NULL);
-
-UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Fiat G.91'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'),
+  successor_id   = (SELECT id FROM airplanes WHERE name = 'F-35 Lightning II'),
   rival_id       = NULL
 WHERE name = 'AMX International AMX'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Fiat G.91'),
-       (SELECT id FROM airplanes WHERE name = 'F-35 Lightning II Italien'),
+       (SELECT id FROM airplanes WHERE name = 'F-35 Lightning II'),
        NULL);
 
 UPDATE airplanes SET
@@ -252,13 +242,13 @@ WHERE name = 'Aermacchi MB-326'
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Aermacchi MB-326'),
   successor_id   = (SELECT id FROM airplanes WHERE name = 'M-346 Master'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand')
+  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet')
 WHERE name = 'Aermacchi MB-339'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Aermacchi MB-326'),
        (SELECT id FROM airplanes WHERE name = 'M-346 Master'),
-       (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'));
+       (SELECT id FROM airplanes WHERE name = 'Alpha Jet'));
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Aero L-39 Albatros'),
@@ -323,7 +313,7 @@ UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Fiat G.91'),
   successor_id   = NULL,
   rival_id       = (SELECT id FROM airplanes WHERE name = 'Aermacchi MB-339')
-WHERE name = 'Alpha Jet Allemand'
+WHERE name = 'Alpha Jet'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Fiat G.91'), NULL,
@@ -562,13 +552,13 @@ WHERE name = 'BAE Hawk'
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Harrier'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'),
+  successor_id   = (SELECT id FROM airplanes WHERE name = 'F-35B Lightning II'),
   rival_id       = (SELECT id FROM airplanes WHERE name = 'Yak-38')
 WHERE name = 'BAE Sea Harrier'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Hawker Siddeley Harrier'),
-       (SELECT id FROM airplanes WHERE name = 'F-35B Lightning II Anglais'),
+       (SELECT id FROM airplanes WHERE name = 'F-35B Lightning II'),
        (SELECT id FROM airplanes WHERE name = 'Yak-38'));
 
 UPDATE airplanes SET
@@ -1131,14 +1121,14 @@ WHERE name = 'Embraer EMB-314 Super Tucano'
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Aermacchi MB-326'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand')
+  successor_id   = (SELECT id FROM airplanes WHERE name = 'AMX International AMX'),
+  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet')
 WHERE name = 'Embraer EMB-326 Xavante'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Aermacchi MB-326'),
-       (SELECT id FROM airplanes WHERE name = 'AMX A-1 Brésilien'),
-       (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'));
+       (SELECT id FROM airplanes WHERE name = 'AMX International AMX'),
+       (SELECT id FROM airplanes WHERE name = 'Alpha Jet'));
 
 UPDATE airplanes SET
   predecessor_id = NULL,
@@ -1171,34 +1161,14 @@ WHERE name = 'English Electric Lightning'
        (SELECT id FROM airplanes WHERE name = 'Su-15'));
 
 UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'F-4 Phantom II Allemand'),
-  successor_id   = NULL,
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Rafale')
-WHERE name = 'Eurofighter Typhoon Allemand'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'F-4 Phantom II Allemand'),
-       NULL, (SELECT id FROM airplanes WHERE name = 'Rafale'));
-
-UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Panavia Tornado'),
   successor_id   = NULL,
   rival_id       = (SELECT id FROM airplanes WHERE name = 'Rafale')
-WHERE name = 'Eurofighter Typhoon Anglais'
+WHERE name = 'Eurofighter Typhoon'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Panavia Tornado'), NULL,
        (SELECT id FROM airplanes WHERE name = 'Rafale'));
-
-UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'F-104S Starfighter Italien'),
-  successor_id   = NULL,
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Rafale')
-WHERE name = 'Eurofighter Typhoon Italien'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'F-104S Starfighter Italien'),
-       NULL, (SELECT id FROM airplanes WHERE name = 'Rafale'));
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'F-86 Sabre'),
@@ -1244,24 +1214,13 @@ WHERE name = 'F-104 Starfighter'
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'F-104 Starfighter'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'F-4 Phantom II Allemand'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand')
-WHERE name = 'F-104 Starfighter Allemand'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'F-104 Starfighter'),
-       (SELECT id FROM airplanes WHERE name = 'F-4 Phantom II Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'));
-
-UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'F-104 Starfighter'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'),
+  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon'),
   rival_id       = (SELECT id FROM airplanes WHERE name = 'MiG-21')
-WHERE name = 'F-104S Starfighter Italien'
+WHERE name = 'F-104S Starfighter'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'F-104 Starfighter'),
-       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'),
+       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon'),
        (SELECT id FROM airplanes WHERE name = 'MiG-21'));
 
 UPDATE airplanes SET
@@ -1417,20 +1376,10 @@ WHERE name = 'F-35 Lightning II'
        NULL, (SELECT id FROM airplanes WHERE name = 'Chengdu J-20'));
 
 UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'AMX International AMX'),
-  successor_id   = NULL,
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Su-57')
-WHERE name = 'F-35 Lightning II Italien'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'AMX International AMX'),
-       NULL, (SELECT id FROM airplanes WHERE name = 'Su-57'));
-
-UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'BAE Sea Harrier'),
   successor_id   = NULL,
   rival_id       = NULL
-WHERE name = 'F-35B Lightning II Anglais'
+WHERE name = 'F-35B Lightning II'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'BAE Sea Harrier'), NULL, NULL);
@@ -1454,17 +1403,6 @@ WHERE name = 'F-4 Phantom II'
       ((SELECT id FROM airplanes WHERE name = 'F3H Demon'),
        (SELECT id FROM airplanes WHERE name = 'F-14 Tomcat'),
        (SELECT id FROM airplanes WHERE name = 'MiG-21'));
-
-UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'F-104 Starfighter Allemand'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'MiG-23 Allemand')
-WHERE name = 'F-4 Phantom II Allemand'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'F-104 Starfighter Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'MiG-23 Allemand'));
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Mirage IIICJ Shahak'),
@@ -1745,11 +1683,11 @@ WHERE name = 'FMA IA 58 Pucará'
 UPDATE airplanes SET
   predecessor_id = NULL,
   successor_id   = NULL,
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand')
+  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet')
 WHERE name = 'FMA IA 63 Pampa'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
-      (NULL, NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'));
+      (NULL, NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet'));
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Fairey Delta 1'),
@@ -1819,12 +1757,12 @@ WHERE name = 'Folland Gnat'
 
 UPDATE airplanes SET
   predecessor_id = NULL,
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'),
+  successor_id   = (SELECT id FROM airplanes WHERE name = 'Alpha Jet'),
   rival_id       = (SELECT id FROM airplanes WHERE name = 'Aermacchi MB-326')
 WHERE name = 'Fouga CM.170 Magister'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
-      (NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'),
+      (NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet'),
        (SELECT id FROM airplanes WHERE name = 'Aermacchi MB-326'));
 
 UPDATE airplanes SET
@@ -2583,16 +2521,6 @@ WHERE name = 'MiG-21'
 
 UPDATE airplanes SET
   predecessor_id = NULL,
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'MiG-23 Allemand'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'F-104 Starfighter Allemand')
-WHERE name = 'MiG-21 Allemand'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      (NULL, (SELECT id FROM airplanes WHERE name = 'MiG-23 Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'F-104 Starfighter Allemand'));
-
-UPDATE airplanes SET
-  predecessor_id = NULL,
   successor_id   = (SELECT id FROM airplanes WHERE name = 'HAL Tejas Mk1'),
   rival_id       = (SELECT id FROM airplanes WHERE name = 'Chengdu J-7')
 WHERE name = 'MiG-21 Bison'
@@ -2610,17 +2538,6 @@ WHERE name = 'MiG-23'
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'MiG-21'), (SELECT id FROM airplanes WHERE name = 'MiG-29'),
        (SELECT id FROM airplanes WHERE name = 'F-4 Phantom II'));
-
-UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'MiG-29 Allemand'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'F-4 Phantom II Allemand')
-WHERE name = 'MiG-23 Allemand'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'MiG-21 Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'MiG-29 Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'F-4 Phantom II Allemand'));
 
 UPDATE airplanes SET
   predecessor_id = NULL,
@@ -2650,17 +2567,6 @@ WHERE name = 'MiG-29'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'MiG-23'), (SELECT id FROM airplanes WHERE name = 'MiG-35'),
-       (SELECT id FROM airplanes WHERE name = 'F-16 Fighting Falcon'));
-
-UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'MiG-23 Allemand'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'F-16 Fighting Falcon')
-WHERE name = 'MiG-29 Allemand'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'MiG-23 Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand'),
        (SELECT id FROM airplanes WHERE name = 'F-16 Fighting Falcon'));
 
 UPDATE airplanes SET
@@ -3073,35 +2979,13 @@ WHERE name = 'PZL-130 Orlik'
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Anglais'),
+  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon'),
   rival_id       = (SELECT id FROM airplanes WHERE name = 'Su-24')
 WHERE name = 'Panavia Tornado'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Blackburn Buccaneer'),
-       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Anglais'),
-       (SELECT id FROM airplanes WHERE name = 'Su-24'));
-
-UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'F-104 Starfighter Allemand'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Su-24')
-WHERE name = 'Panavia Tornado Allemand'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'F-104 Starfighter Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand'),
-       (SELECT id FROM airplanes WHERE name = 'Su-24'));
-
-UPDATE airplanes SET
-  predecessor_id = (SELECT id FROM airplanes WHERE name = 'F-104S Starfighter Italien'),
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'),
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Su-24')
-WHERE name = 'Panavia Tornado Italien'
-  AND (predecessor_id, successor_id, rival_id)
-      IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'F-104S Starfighter Italien'),
-       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Italien'),
+       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon'),
        (SELECT id FROM airplanes WHERE name = 'Su-24'));
 
 UPDATE airplanes SET
@@ -3135,22 +3019,22 @@ WHERE name = 'RQ-4 Global Hawk'
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Mirage 2000'),
   successor_id   = NULL,
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand')
+  rival_id       = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon')
 WHERE name = 'Rafale'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), NULL,
-       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand'));
+       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon'));
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Mirage 2000'),
   successor_id   = NULL,
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand')
+  rival_id       = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon')
 WHERE name = 'Rafale EH'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
       ((SELECT id FROM airplanes WHERE name = 'Mirage 2000'), NULL,
-       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Allemand'));
+       (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon'));
 
 UPDATE airplanes SET
   predecessor_id = NULL,
@@ -3247,12 +3131,12 @@ WHERE name = 'SNCASO Trident'
 
 UPDATE airplanes SET
   predecessor_id = NULL,
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'),
+  successor_id   = (SELECT id FROM airplanes WHERE name = 'Alpha Jet'),
   rival_id       = (SELECT id FROM airplanes WHERE name = 'Scottish Aviation Bulldog')
 WHERE name = 'SOCATA TB-30 Epsilon'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
-      (NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'),
+      (NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet'),
        (SELECT id FROM airplanes WHERE name = 'Scottish Aviation Bulldog'));
 
 UPDATE airplanes SET
@@ -3268,11 +3152,11 @@ WHERE name = 'SR-71 Blackbird'
 UPDATE airplanes SET
   predecessor_id = NULL,
   successor_id   = NULL,
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand')
+  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet')
 WHERE name = 'Saab 105'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
-      (NULL, NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'));
+      (NULL, NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet'));
 
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'Saab 21R'),
@@ -5259,12 +5143,12 @@ WHERE name = 'Bristol Freighter'
 
 UPDATE airplanes SET
   predecessor_id = NULL,
-  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Anglais'),
+  successor_id   = (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon'),
   rival_id       = (SELECT id FROM airplanes WHERE name = 'Rafale A')
 WHERE name = 'British Aerospace EAP'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
-      (NULL, (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon Anglais'), (SELECT id FROM airplanes WHERE name = 'Rafale A'));
+      (NULL, (SELECT id FROM airplanes WHERE name = 'Eurofighter Typhoon'), (SELECT id FROM airplanes WHERE name = 'Rafale A'));
 
 UPDATE airplanes SET
   predecessor_id = NULL,
@@ -8644,11 +8528,11 @@ WHERE name = 'T-2 Buckeye'
 UPDATE airplanes SET
   predecessor_id = (SELECT id FROM airplanes WHERE name = 'T-2 Buckeye'),
   successor_id   = NULL,
-  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand')
+  rival_id       = (SELECT id FROM airplanes WHERE name = 'Alpha Jet')
 WHERE name = 'T-45 Goshawk'
   AND (predecessor_id, successor_id, rival_id)
       IS DISTINCT FROM
-      ((SELECT id FROM airplanes WHERE name = 'T-2 Buckeye'), NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet Allemand'));
+      ((SELECT id FROM airplanes WHERE name = 'T-2 Buckeye'), NULL, (SELECT id FROM airplanes WHERE name = 'Alpha Jet'));
 
 UPDATE airplanes SET
   predecessor_id = NULL,
@@ -9218,9 +9102,7 @@ WHERE w.name = 'Intervention en Libye' AND a.name IN (
   'Mirage 2000',
   'Super Étendard',
   'Panavia Tornado',
-  'Panavia Tornado Italien',
-  'Eurofighter Typhoon Anglais',
-  'Eurofighter Typhoon Italien',
+  'Eurofighter Typhoon',
   'F-16 Fighting Falcon',
   'B-2 Spirit'
 )
@@ -9260,7 +9142,35 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre civile syrienne' AND a.name IN (
-  'F-35B Lightning II Anglais'
+  'F-35B Lightning II'
+)
+ON CONFLICT DO NOTHING;
+
+-- Fiches nationales réunies à la fiche générale (2026-12-28, migration 011) :
+-- l'engagement que racontait la fiche nationale suit dans la fiche générale.
+
+INSERT INTO airplane_wars (id_airplane, id_wars)
+SELECT a.id, w.id FROM airplanes a, wars w
+WHERE w.name = 'Guerre froide' AND a.name IN (
+  'F-4 Phantom II',
+  'MiG-21',
+  'MiG-23',
+  'MiG-29',
+  'Panavia Tornado'
+)
+ON CONFLICT DO NOTHING;
+
+INSERT INTO airplane_wars (id_airplane, id_wars)
+SELECT a.id, w.id FROM airplanes a, wars w
+WHERE w.name = 'Guerre du Sahara occidental' AND a.name IN (
+  'Alpha Jet'
+)
+ON CONFLICT DO NOTHING;
+
+INSERT INTO airplane_wars (id_airplane, id_wars)
+SELECT a.id, w.id FROM airplanes a, wars w
+WHERE w.name = 'Guerre d''Afghanistan' AND a.name IN (
+  'F-35B Lightning II'
 )
 ON CONFLICT DO NOTHING;
 
@@ -9652,12 +9562,9 @@ WHERE w.name = 'Guerre contre l''État islamique' AND a.name IN (
   'EA-6B Prowler',
   'Rafale',
   'Super Étendard',
-  'Panavia Tornado Allemand',
-  'Panavia Tornado Italien',
-  'Eurofighter Typhoon Italien',
-  'Aero L-159 ALCA',
   'Panavia Tornado',
-  'Eurofighter Typhoon Anglais',
+  'Eurofighter Typhoon',
+  'Aero L-159 ALCA',
   'F-22 Raptor',
   'Breguet Atlantique',
   'Airbus A330 MRTT',
@@ -9675,7 +9582,7 @@ WHERE w.name = 'Guerre civile yéménite' AND a.name IN (
   'Panavia Tornado',
   'MQ-9 Reaper',
   'B-2 Spirit',
-  'Eurofighter Typhoon Anglais',
+  'Eurofighter Typhoon',
   'F/A-18E Super Hornet',
   'F-16 Fighting Falcon'
 )
@@ -9810,7 +9717,7 @@ ON CONFLICT DO NOTHING;
 INSERT INTO airplane_wars (id_airplane, id_wars)
 SELECT a.id, w.id FROM airplanes a, wars w
 WHERE w.name = 'Guerre d''Afghanistan' AND a.name IN (
-  'Panavia Tornado Italien',
+  'Panavia Tornado',
   'MQ-1 Predator',
   'F-14 Tomcat',
   'Super Étendard',

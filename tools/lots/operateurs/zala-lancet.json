@@ -1,0 +1,19 @@
+{
+ "avion": "ZALA Lancet",
+ "article": "https://en.wikipedia.org/wiki/ZALA_Lancet",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "is an [[unmanned aerial vehicle]] (UAV) and [[loitering munition]] developed by the Russian company [[ZALA Aero Group]] (part of [[Kalashnikov Concern]]) for the [[Russian Armed Forces]]. It was",
+   "source": "https://en.wikipedia.org/wiki/ZALA_Lancet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Iran": "copie nationale revendiquée, pas des Lancet livrés"
+ },
+ "remarques": ""
+}

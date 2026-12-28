@@ -1422,13 +1422,14 @@
       "side": "occident",
       "attested": true,
       "role": {
-        "fr": "Le 83rd FIS de l’USAF tient l’alerte à Taïwan en septembre-octobre 1958 face à la Chine ; pendant la crise de Berlin, une soixantaine de F-104A de la Garde nationale rejoignent Ramstein fin 1961 ; quinze aviations de l’OTAN et alliées l’alignent ensuite.",
-        "en": "The USAF’s 83rd FIS stood alert on Taiwan in September–October 1958 facing China; during the Berlin crisis some sixty Air National Guard F-104As reached Ramstein in late 1961; fifteen NATO and allied air forces went on to fly it."
+        "fr": "Le 83rd FIS de l’USAF tient l’alerte à Taïwan en septembre-octobre 1958 face à la Chine ; pendant la crise de Berlin, une soixantaine de F-104A de la Garde nationale rejoignent Ramstein fin 1961. La Bundeswehr en engage 916 à partir de 1960 dans le dispositif de l’OTAN, en chasse, en reconnaissance, en attaque antinavire et en frappe, y compris nucléaire (JaboG 31, opérationnelle dès 1962).",
+        "en": "The USAF’s 83rd FIS stood alert on Taiwan in September–October 1958 facing China; during the Berlin crisis some sixty Air National Guard F-104As reached Ramstein in late 1961. From 1960 the Bundeswehr fielded 916 within NATO, as fighters, reconnaissance aircraft, anti-ship attackers and strike aircraft, including nuclear (JaboG 31, operational from 1962)."
       },
       "sources": [
-        "https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter"
+        "https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter",
+        "https://de.wikipedia.org/wiki/Lockheed_F-104"
       ],
-      "note": "Doublons partiels : les usages allemand, japonais et italien ont leurs fiches (« F-104 Starfighter Allemand », « Mitsubishi F-104J », « F-104S Starfighter Italien ») ; la fiche générique garde l’USAF, le Canada et les autres alliés. Ses combats pakistanais relèvent des pages des guerres indo-pakistanaises."
+      "note": "Emplois américain et allemand réunis ; le Japon (« Mitsubishi F-104J ») et l'Italie (« F-104S Starfighter ») gardent leur fiche. La Wikipédia allemande ne dit pas quelles escadres tenaient l'alerte nucléaire. Les combats pakistanais relèvent des guerres indo-pakistanaises."
     },
     {
       "name": "F-101 Voodoo",
@@ -1776,7 +1777,7 @@
       "note": "Engagement marginal, attesté par le témoignage d’un pilote suédois rapporté par 19FortyFive (presse de vulgarisation). Aucun rôle documenté pour les Draken danois, finlandais et autrichiens."
     },
     {
-      "name": "MiG-21 Allemand",
+      "name": "MiG-21",
       "side": "bloc-sovietique",
       "attested": true,
       "role": {
@@ -1789,19 +1790,6 @@
         "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21_operators"
       ],
       "note": "Aucune interception d’avion de l’OTAN documentée dans les sources consultées. Selon Wikipédia, 251 MiG-21 passent à la Luftwaffe en 1990 et sont vite retirés."
-    },
-    {
-      "name": "F-104 Starfighter Allemand",
-      "side": "occident",
-      "attested": true,
-      "role": {
-        "fr": "De 1960 à 1991, 916 F-104G servent la Bundeswehr : chasse (JG 71, JG 74), reconnaissance (AG 51, AG 52), attaque antinavire (MFG 1, MFG 2) et frappe, y compris nucléaire, dans le cadre de l’OTAN (JaboG 31, opérationnelle dès 1962, à JaboG 36) ; 269 sont perdus par accident.",
-        "en": "From 1960 to 1991, 916 F-104Gs served the Bundeswehr: fighters (JG 71, JG 74), reconnaissance (AG 51, AG 52), anti-ship strike (MFG 1, MFG 2) and strike, including nuclear, within NATO (JaboG 31, operational from 1962, to JaboG 36); 269 were lost in crashes."
-      },
-      "sources": [
-        "https://de.wikipedia.org/wiki/Lockheed_F-104"
-      ],
-      "note": "La Wikipédia allemande présente le Starfighter comme porteur d’armes nucléaires au titre de la participation nucléaire de l’OTAN sans dire quelles escadres la tenaient ; elle parle ailleurs d’« un tiers » d’appareils perdus (269 sur 916, soit 29,4 %)."
     },
     {
       "name": "Mitsubishi F-104J",
@@ -1833,7 +1821,7 @@
       "note": "Le pilote Per-Olof Eldh revendique cinq interceptions « chaudes » de SR-71 ; d’autres chiffres (51 accrochages sur 322 vols entre 1977 et 1988) circulent sans source primaire consultée. La présence de MiG-25 soviétiques le 29 juin 1987, avancée par certains médias, n’est pas reprise par Sandboxx."
     },
     {
-      "name": "MiG-23 Allemand",
+      "name": "MiG-23",
       "side": "bloc-sovietique",
       "attested": true,
       "role": {
@@ -1848,7 +1836,7 @@
       "note": "Inventaire de 1989 : 43 MiG-23MF/ML/UB et 22 MiG-23BN selon Wikipédia anglais ; 47 et 18 selon Wikipédia allemand. Aucune interception documentée."
     },
     {
-      "name": "F-104S Starfighter Italien",
+      "name": "F-104S Starfighter",
       "side": "occident",
       "attested": true,
       "role": {
@@ -1876,7 +1864,7 @@
       "note": "Ces épisodes concernent le F-4EJ ; la modernisation Kai date des années 1980. La Wikipédia japonaise ne parle pas d’échec formel en 1976 : le MiG-25, volant bas, n’est vu qu’à Hakodate."
     },
     {
-      "name": "F-4 Phantom II Allemand",
+      "name": "F-4 Phantom II",
       "side": "occident",
       "attested": true,
       "role": {
@@ -1891,37 +1879,23 @@
       "note": "La page de la Bundeswehr décrit l’alerte de la guerre froide sans nommer d’appareil (le F-4F n’y figure qu’en légende) ; aucune interception datée trouvée. Le F-4F n’avait pas de rôle nucléaire."
     },
     {
-      "name": "Panavia Tornado Allemand",
+      "name": "Panavia Tornado",
       "side": "occident",
       "attested": true,
       "role": {
-        "fr": "Conçu pour frapper à très basse altitude, avec des armes classiques ou nucléaires, les forces du pacte de Varsovie, le Tornado de la Luftwaffe peut emporter la bombe américaine B61, mission de la JaboG 33 de Büchel dès 1985 ; ceux de la Marine visent les navires avec le missile Kormoran.",
-        "en": "Designed to strike Warsaw Pact forces at very low level with conventional or nuclear weapons, the Luftwaffe Tornado could carry the US B61 bomb, the mission of JaboG 33 at Büchel from 1985; the Navy’s Tornados targeted ships with the Kormoran missile."
+        "fr": "Conçu pour frapper à très basse altitude les forces du pacte de Varsovie, avec des armes classiques ou nucléaires. En Allemagne, la JaboG 33 de Büchel peut emporter la bombe américaine B61 dès 1985 et les Tornado de la Marine visent les navires avec le missile Kormoran ; en Italie, le 6e Stormo de Ghedi, équipé en 1982, tient la même mission nucléaire pour l’OTAN.",
+        "en": "Designed to strike Warsaw Pact forces at very low level with conventional or nuclear weapons. In Germany, JaboG 33 at Büchel could carry the US B61 bomb from 1985 and the Navy’s Tornados targeted ships with the Kormoran missile; in Italy, 6° Stormo at Ghedi, equipped in 1982, held the same nuclear mission for NATO."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Panavia_Tornado",
         "https://en.wikipedia.org/wiki/B%C3%BCchel_Air_Base",
-        "https://en.wikipedia.org/wiki/Nuclear_sharing"
+        "https://en.wikipedia.org/wiki/Nuclear_sharing",
+        "https://it.wikipedia.org/wiki/6%C2%BA_Stormo"
       ],
-      "note": "Les sources consultées décrivent la mission et l’équipement, pas une alerte nucléaire datée."
+      "note": "Emplois allemand et italien réunis. Les sources décrivent la mission et l'équipement, pas une alerte nucléaire datée. Première livraison italienne le 25 septembre 1981 selon la Wikipédia anglaise ; arrivée à Ghedi en 1982 selon l'italienne."
     },
     {
-      "name": "Panavia Tornado Italien",
-      "side": "occident",
-      "attested": true,
-      "role": {
-        "fr": "Arrivés en 1982 au 6e Stormo de Ghedi, escadre qualifiée « Strike » (bombardement nucléaire) depuis 1964, les Tornado IDS italiens reprennent l’emport des bombes américaines B61 de la participation nucléaire de l’OTAN, gardées en zone d’alerte par des Italiens et des Américains.",
-        "en": "Arriving in 1982 with 6° Stormo at Ghedi, a wing qualified for nuclear “Strike” since 1964, Italy’s Tornado IDS took over the carriage of US B61 bombs under NATO nuclear sharing, kept in an alert area guarded by Italian and American personnel."
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/6%C2%BA_Stormo",
-        "https://en.wikipedia.org/wiki/Panavia_Tornado",
-        "https://en.wikipedia.org/wiki/Nuclear_sharing"
-      ],
-      "note": "La Wikipédia anglaise date la première livraison italienne du 25 septembre 1981 ; la Wikipédia italienne fait arriver les Tornado à Ghedi en 1982."
-    },
-    {
-      "name": "MiG-29 Allemand",
+      "name": "MiG-29",
       "side": null,
       "attested": true,
       "role": {
@@ -2372,7 +2346,7 @@
       "note": "L'Afghanistan et Kargil ont leurs pages."
     },
     {
-      "name": "Alpha Jet Allemand",
+      "name": "Alpha Jet",
       "side": "occident",
       "attested": true,
       "role": {

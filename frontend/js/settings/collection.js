@@ -1,7 +1,7 @@
 /* Paramètres — « Ma collection » (remplace le tableau de bord, 2026-11-20).
  *
  * Données : GET /api/favorites (plus récents d'abord : id, name, image_url,
- * date_operationel, country_name(_en), country_code…). On montre :
+ * date_operationel, country_name(_en, _fr), country_code…). On montre :
  *   - les derniers ajouts en vignettes (lien vers la fiche, data-morph-id :
  *     la photo vole de la vignette à la fiche, js/shared/view-morph.js) ;
  *   - la répartition par décennie de mise en service (histogramme) ;
@@ -54,7 +54,7 @@
   function countryStats(list, language) {
     const map = new Map();
     list.forEach((fav) => {
-      const name = (language === 'en' && fav.country_name_en) || fav.country_name;
+      const name = (language === 'en' ? fav.country_name_en : fav.country_name_fr) || fav.country_name;
       if (!name) return;
       const entry = map.get(name) || { name, code: fav.country_code || null, count: 0 };
       entry.count += 1;
@@ -201,6 +201,7 @@
       const response = await auth.authFetch(`${VH.settings.ui.API_BASE}/favorites`);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const body = await response.json();
+      if (i18n.isLoaded === false) await i18n.ready();
       favorites = Array.isArray(body) ? body : [];
       render(favorites);
       VH.settings.identity?.setFavoriteCount(favorites.length);

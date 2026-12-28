@@ -1,0 +1,17 @@
+{
+ "avion": "Saab 37 Viggen",
+ "article": "https://en.wikipedia.org/wiki/Saab_37_Viggen",
+ "pays": {
+  "SWE": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 2007,
+   "note": null,
+   "preuve": "In July 1971, the first production AJ 37 Viggen was delivered to the Swedish Air Force.<ref name = \"saab 70s\" /> The [[Skaraborg Wing]] (F 7) became the first [[wing (military aviation unit)|wing]]",
+   "source": "https://en.wikipedia.org/wiki/Saab_37_Viggen",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

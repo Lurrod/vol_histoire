@@ -1,0 +1,20 @@
+{
+ "avion": "F-117 Nighthawk",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": 2008,
+   "note": {
+    "fr": "Retiré du combat en 2008, revole pour l'entraînement",
+    "en": "Still flown for training"
+   },
+   "preuve": "retired to Tonopah in seven waves from 13 March 2007 until the last wave's arrival on 22 April 2008.<ref name=\"LATRetire\" /><ref name=\"loganlong\" /> Four aircraft were kept flying beyond April by the",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

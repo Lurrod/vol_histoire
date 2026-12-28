@@ -21,6 +21,9 @@ const REQUIRED_MIGRATIONS = Object.freeze([
   '006_pages_constructeurs',
   '007_pages_armement',
   '008_photos_armes',
+  '009_recherche',
+  '010_pays_utilisateurs',
+  '011_fiches_nationales',
 ]);
 
 /** Migrations requises absentes de la base (toutes si la table n'existe pas). */

@@ -1,0 +1,119 @@
+{
+ "avion": "Canadair Sabre",
+ "article": "https://en.wikipedia.org/wiki/Canadair_Sabre",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1962,
+   "note": null,
+   "preuve": "Canada,United States,1949,,367,?,F-86 Sabre,fighter aircraft,367,?,1952; 1953,New,F-86E and F-86F versions; Canadian designations CL-13 Sabre Mk-2 and Sabre Mk-4; produced in Canada",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Canada,1954,?,6,,F-86 Sabre,fighter aircraft,6,,1956,New,CL-13 Sabre-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1983,
+   "note": null,
+   "preuve": "* [[German Air Force]] - operated 75 Canadair Sabre Mk 5 and 225 Canadair Sabre Mk 6, 1957–1964, flown by [[Taktisches Luftwaffengeschwader 71 \"Richthofen\"|JG 71]], JG 72, and JG 73. The last Mk 6",
+   "source": "https://en.wikipedia.org/wiki/Canadair_Sabre",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1956,
+   "note": null,
+   "preuve": "United Kingdom,United States,1952,,430,,F-86 Sabre,fighter aircraft,430,?,1952; 1953; 1954,New,Financed by USA 'MDAP' aid and Canada; CL-13 Sabre Mk-2 and Mk-4 (F-86E) version; from Canadian productio",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1965,
+   "note": null,
+   "preuve": "Greece,United Kingdom,1953,?,104,?,F-86 Sabre,fighter aircraft,104,?,1954; 1955,Second hand,Second-hand; aid; CL-13 Sabre Mk-2 and Sabre Mk-4 versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Honduran Air Force]] Received 10 Ex-Yugoslav Air Force Sabres in 1976.<ref name=\"paluba.info\">{{cite web|url=http://www.paluba.info/smf/index.php/topic,14376.0.html|title=Letelice North American",
+   "source": "https://en.wikipedia.org/wiki/Canadair_Sabre",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1976,
+   "note": null,
+   "preuve": "CL-13 Sabre Mk.4 supplied by the [[Mutual Defense Aid Program]], redesignated F-86E(M) from 1956 until 1976<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Canadair_Sabre",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1980,
+   "note": null,
+   "preuve": "* [[Pakistan Air Force]] - Operated 90 [[German Air Force|Ex-Luftwaffe]] CL-13B Mk.6s from 1966 to 1980 which were obtained via [[Iran]].<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Canadair_Sabre",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1968,
+   "note": null,
+   "preuve": "* [[Turkish Air Force]] acquired ex-RCAF 107 Canadair CL-13 Sabre Mk.2 \"F-86E(M)\" in 1954, retired 1968.<ref>{{Cite web|title=Canadair F-86E",
+   "source": "https://en.wikipedia.org/wiki/Canadair_Sabre",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Canada,1951,,60,,F-86 Sabre,fighter aircraft,60,,1952,New,CL-13 Sabre Mk-2 (F-86E) version; designed in USA produced in Canada for USA",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[SFR Yugoslav Air Force|JRV Yugoslav Air Force]] Received 46 former RAF Canadair CL-13 Mk.IV in 1956/57 through [[Mutual Defense Aid Program]], and bought another 78 ex-RAF machines from MDAP in",
+   "source": "https://en.wikipedia.org/wiki/Canadair_Sabre",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,United States,1954,,34,,F-86 Sabre,fighter aircraft,34,,1956,New,CL-13B Sabre Mk-6 version; from Canadian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Iran": "achat officiel d’avions transférés aussitôt au Pakistan",
+  "Bangladesh": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

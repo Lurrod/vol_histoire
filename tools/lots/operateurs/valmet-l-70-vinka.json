@@ -1,0 +1,17 @@
+{
+ "avion": "Valmet L-70 Vinka",
+ "article": "https://en.wikipedia.org/wiki/Valmet_L-70_Vinka",
+ "pays": {
+  "FIN": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2022,
+   "note": null,
+   "preuve": "2018 |access-date=3 June 2018 |url-status=dead |archive-url=https://web.archive.org/web/20220129012250/https://ilmavoimat.fi/documents/1951206/2016308/Finnish+Air+Force+Fact+Sheet+-+Valmet+L-70+Vinka+",
+   "source": "https://en.wikipedia.org/wiki/Valmet_L-70_Vinka",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

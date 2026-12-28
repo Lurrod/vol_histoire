@@ -1,0 +1,118 @@
+{
+ "avion": "Nanchang CJ-6",
+ "article": "https://en.wikipedia.org/wiki/Nanchang_CJ-6",
+ "pays": {
+  "ALB": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Albania,China,1962,?,10,?,CJ-6,trainer aircraft,10,?,1963; 1964,New,BT-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bangladesh Air Force]]: ≤ 24 PT-6 in service.<ref name=\"World Air Forces 2020\">{{cite web |url= https://www.flightglobal.com/reports/world-air-forces-2020/135665.article|title = World Air Forces",
+   "source": "https://en.wikipedia.org/wiki/Nanchang_CJ-6",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The PLA Air Force previously used basic trainer aircraft CJ-6, intermediate trainer jet K-8 to train pilot cadets",
+   "source": "https://globaltimes.cn/page/202007/1195499.shtml",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Ecuadorian Army]] Aviation <ref>{{Cite web |url=http://www.aeroflight.co.uk/waf/americas/ecuador/Army/Ecuador-arav-current_inventory.htm |title=Ecuador Army Aviation Aircraft Types",
+   "source": "https://en.wikipedia.org/wiki/Nanchang_CJ-6",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,China,1965,?,3,?,CJ-6,trainer aircraft,3,?,1965,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,China,2000,,10,,CJ-6,trainer aircraft,10,?,2000; 2001,New,BT-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,China,2005,?,50,?,CJ-6,trainer aircraft,50,?,2007; 2008; 2009,New,PT-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,China,1977,?,50,?,CJ-6,trainer aircraft,50,?,1977; 1978,New,BT-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,China,2003,?,12,?,CJ-6,trainer aircraft,12,?,2005,New,BT-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,China,1985,?,5,?,CJ-6,trainer aircraft,5,?,1986,New,BT-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": null,
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,China,1970,?,17,?,CJ-6,trainer aircraft,17,?,1971; 1972,New,Aid; BT-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,China,1977,,12,?,CJ-6,trainer aircraft,12,?,1977; 1978,New,Aid; BT-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Laos": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

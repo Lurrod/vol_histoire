@@ -1,0 +1,58 @@
+{
+ "avion": "Grob G 115",
+ "article": "https://en.wikipedia.org/wiki/Grob_G_115",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,Germany,1995,,12,,G-115,trainer aircraft,12,?,1997,New,$5.5 m deal; G-115TA version; option on 12 more not used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bangladesh Air Force]] - 3 aircraft.<ref>{{cite web |url= https://www.shephardmedia.com/news/training-simulation/bangladesh-takes-delivery-of-first-grob-trainers/|title = Germany is supplying a",
+   "source": "https://en.wikipedia.org/wiki/Grob_G_115",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Germany,2000,,74,,G-115,trainer aircraft,74,?,2000; 2001; 2002,New,G-115EG version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Finland,United Kingdom,2016,,28,,G-115,trainer aircraft,28,?,2016; 2017; 2018,Second hand,Second-hand; EUR6.6 m deal; G-115EA (Tutor T-1) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": {
+    "fr": "Avions détenus et gérés par une société civile",
+    "en": "Owned and run by a civilian firm"
+   },
+   "preuve": "the [[Royal Navy]] and [[Army Air Corps (United Kingdom)|Army Air Corps]] for Flying Grading (a pre-EFT flying course) and in the [[Royal Air Force]] as part of [[No. 6 Flying Training School RAF|No.",
+   "source": "https://en.wikipedia.org/wiki/Grob_G_115",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Kenya": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,169 @@
+{
+ "avion": "A-26 Invader",
+ "article": "https://en.wikipedia.org/wiki/Douglas_A-26_Invader",
+ "pays": {
+  "BRA": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1975,
+   "note": null,
+   "preuve": "Brazil,United States,1956,,28,,B-26 Invader,bomber aircraft,28,,1957; 1958,Second hand,Second-hand but modernized before delivery; 'MDAP' aid; B-26B and B-26C versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United States,1954,?,10,,B-26 Invader,bomber aircraft,10,,1954,Second hand,Second-hand; 'MDAP' aid; B-26B and B-26C versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1980,
+   "note": null,
+   "preuve": "Colombia,United States,1954,?,19,,B-26 Invader,bomber aircraft,19,,1954; 1956; 1957,Second hand,Second-hand; 'MDAP' aid; B-26C version (incl 1 TB-26B training/combat version)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,United States,1956,?,18,,B-26 Invader,bomber aircraft,18,,1956; 1957,Second hand,Second-hand; 'MDAP' aid; B-26B and B-26C versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DOM": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Dominican Republic,United States,1959,?,7,,B-26 Invader,bomber aircraft,7,,1959; 1961,Second hand,Second-hand; B-26C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1950,,29,,B-26 Invader,bomber aircraft,29,,1951,Second hand,Second-hand but modernized in Japan before delivery; B-26B and B-26C versions; incl 4 RB-26 reconnaissance version; 'MD",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GTM": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Guatemala,United States,1959,?,8,,B-26 Invader,bomber aircraft,8,,1960,Second hand,Second-hand; 'MAP' aid; B-26C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,Costa Rica,1969,,1,,B-26 Invader,bomber aircraft,1,,1969,Second hand,Second-hand; B-26C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1977,
+   "note": null,
+   "preuve": "Indonesia,United States,1959,,6,,B-26 Invader,bomber aircraft,6,,1960,Second hand,Second-hand ; 'MAP' aid; B-26B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,United States,1952,?,3,,B-26 Invader,bomber aircraft,3,,1953,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NIC": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,United States,1961,,4,,B-26 Invader,bomber aircraft,4,,1961,Second hand,Second-hand; B-26B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1954,?,8,,B-26 Invader,bomber aircraft,8,,1954,Second hand,Second-hand; 'MDAP' aid; B-26C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,United States,1964,?,7,,B-26 Invader,bomber aircraft,7,,1965,Second hand,Second-hand; delivered despite US embrago on arms to Portugal for use in African colonies; 13 more ordered but cancell",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United States,1953,,9,,B-26 Invader,bomber aircraft,9,,1955,Second hand,Second-hand; B-26B version (incl 1 TB-26B trainer/combat version)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "El Salvador,United States,1968,?,4,,B-26 Invader,bomber aircraft,2,,1969,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1958,
+   "note": null,
+   "preuve": "Deliveries took place in March of 1948. ... by 1958 they were finally withdrawn from use.",
+   "source": "https://www.aircraftinformation.info/JB_AIF/usattack/a26_25.html",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1943,
+   "fin": null,
+   "note": null,
+   "preuve": "production model A-26B aircraft to the [[United States Army Air Forces]] (USAAF) on 10 September 1943.<ref>Thompson 2002, p. 34.</ref> These were sent for field evaluation in actual combat",
+   "source": "https://en.wikipedia.org/wiki/Douglas_A-26_Invader",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Biafra": "entité non reconnue, deux à trois appareils pendant la guerre civile du Nigeria",
+  "Sud-Vietnam": "avions sous cocardes vietnamiennes mis en œuvre par des équipages américains",
+  "Royaume-Uni": "trois appareils évalués en 1944-1945, commande abandonnée",
+  "Indonésie (rebelles)": "appareils fournis et pilotés par la CIA",
+  "Norvège": "exploitant civil",
+  "Angola": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "République démocratique du Congo": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

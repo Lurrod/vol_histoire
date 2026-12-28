@@ -1,0 +1,82 @@
+{
+ "avion": "C-17 Globemaster III",
+ "article": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United Arab Emirates Air Force]] – 8 C-17As in operation as of January 2018<ref name=WAF_2018 /><ref name=\"World Defence",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Australian Air Force]] – 8 C-17A ERs in service as of January 2018.<ref name=WAF_2018 /><ref>{{cite web |title=Eighth and final RAAF C-17 delivered |work=Australian Aviation",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Canadian Air Force]] – 5 CC-177 (C-17A ER) aircraft in use as of January 2025.<ref name=\"Military Balance 2025\">{{cite book |title=The Military Balance |date=2025 |publisher=[[International",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Air Force]] – 8 C-17A ERs in use as of May 2021<ref name=WAF_2018 /><ref>Wall, Robert. [http://www.aviationweek.com/aw/generic/story_channel.jsp?channel=defense&id=news/asd/2012/02/09/05.xml",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indian Air Force]] – 11 C-17s as of August 2019.<ref name=WAF_2018 /><ref name=\"iaf-11-c17-dod.defense.gov\"/>",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+   "appui": "ref"
+  },
+  "KWT": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Kuwait Air Force]] – 2 C-17s as of January 2018<ref name=WAF_2018 />",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Qatar Emiri Air Force]] – 8 C-17As in use as of January 2018,<ref name=WAF_2018 /><ref name=\"Purchase of Four",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Air Force]] – 219 C-17s in service {{as of|2026|1|lc=on}}<ref>{{Cite web |title=ProMedia Supplements",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Hongrie": "unité multinationale SAC basée à Pápa, pas des C-17 hongrois"
+ },
+ "remarques": ""
+}

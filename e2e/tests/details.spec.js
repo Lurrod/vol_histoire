@@ -57,6 +57,35 @@ test.describe('Page Détails', () => {
     await expect(page.locator('#missions-list .capability-item').first()).toBeVisible();
   });
 
+  test('pays utilisateurs : drapeaux chargés, sources, noms dans la langue de la page', async ({ page }) => {
+    const section = page.locator('#operators-section');
+    await expect(section).toBeVisible();
+    await section.scrollIntoViewIfNeeded();
+    const names = section.locator('.operator-name');
+    await expect(names.filter({ hasText: /^Égypte$/ })).toHaveCount(1);
+    await expect.poll(() => section.locator('img.operator-flag')
+      .evaluateAll((imgs) => imgs.length > 0 && imgs.every((img) => img.naturalWidth > 0))).toBe(true);
+    await expect(section.locator('.operator-sources a').first()).toHaveAttribute('href', /^https:/);
+
+    await page.goto('/details?id=1&lang=en');
+    await expect(names.filter({ hasText: /^Egypt$/ })).toHaveCount(1);
+  });
+
+  test('fiche sans liste de pays : la section reste masquée', async ({ page }) => {
+    // Cas des prototypes : les cinq appareils du jeu d'essai ont tous une liste, on la retire à l'un d'eux.
+    await page.route('**/api/airplanes/2/related*', async (route) => {
+      const response = await route.fetch();
+      await route.fulfill({ response, json: { ...(await response.json()), operators: [] } });
+    });
+    await page.goto('/details?id=2');
+    await page.waitForLoadState('networkidle');
+    await expect(page.locator('#operators-section')).toBeHidden();
+    // Ni son titre seul dans l'export PDF.
+    await page.emulateMedia({ media: 'print' });
+    await expect(page.locator('#operators-section')).toBeHidden();
+    await expect(page.locator('#aircraft-name')).toBeVisible();
+  });
+
   test('les descriptions sont visibles inline (plus de tooltip)', async ({ page }) => {
     await expect(page.locator('#armament-list')).toBeVisible({ timeout: 8000 });
     const descs = page.locator('#armament-list .capability-desc');

@@ -1,0 +1,80 @@
+{
+ "avion": "Rafale",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+ "pays": {
+  "EGY": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Egyptian Air Force]] – 54 ordered with 32 Rafales delivered {{as of|2019|lc=on}}.<ref name=\"defenceweb.co.za\"/>",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[French Navy]] – 46 delivered, 41 active<ref name=\"M47\">",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "The first was delivered on 21 July 2021.<ref>",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+   "appui": "ref"
+  },
+  "HRV": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "The 12th Rafale was delivered on 25 April 2025.<ref name=\"index.hr\"/>",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indonesian Air Force]] – 42 Rafale F4s ordered with 6 delivered as of May 2026.<ref name=\"indodelivery2\"/>",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indian Air Force]] – 36 Rafale F3-Rs ordered (28 Rafale EH and 8 Rafale DH), all delivered by July 2022.<ref name=\":2\">",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "As of 2023, all aircraft were delivered.<ref>The Military Balance 2023, p. 350.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Émirats arabes unis": "premier avion présenté en France le 29 janvier 2025 mais resté aux essais chez Dassault ; premières livraisons annoncées pour fin 2026, aucune constatée ; 0 actif et 80 commandés (World Air Forces 2027)",
+  "Serbie": "12 avions commandés, livraisons d'ici 2029 ; 0 actif (World Air Forces 2027)",
+  "Ukraine": "commande de 16 avions en juillet 2026, aucune livraison",
+  "Irak": "intention d'achat",
+  "Brésil": "offre commerciale",
+  "Malaisie": "acheteur potentiel",
+  "Pérou": "candidat à un appel d'offres",
+  "Arabie saoudite": "demande de devis"
+ },
+ "remarques": "Statuts confirmés par World Air Forces 2027 (novembre 2026). Année = première livraison selon l'article ; premières remises officielles en France plus tôt pour l'Inde (octobre 2019), la Croatie (octobre 2023) et l'Indonésie (novembre 2025). Émirats : cas limite, à revoir dès qu'une livraison est confirmée (Janes et l'ambassade de France parlent d'une remise en janvier 2025, Dassault d'une simple présentation)."
+}

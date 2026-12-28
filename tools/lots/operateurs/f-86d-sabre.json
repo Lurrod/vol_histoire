@@ -1,0 +1,152 @@
+{
+ "avion": "F-86D Sabre",
+ "article": "https://en.wikipedia.org/wiki/North_American_F-86D_Sabre",
+ "pays": {
+  "DEU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,United States,1956,?,88,,F-86D Sabre,fighter aircraft,88,?,1957; 1958,New,F-86K version; from Italian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Denmark,United States,1958,,59,?,F-86D Sabre,fighter aircraft,59,?,1958; 1960,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1955,?,62,,F-86D Sabre,fighter aircraft,62,?,1956; 1957,New,F-86K version; from Italian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1969,
+   "note": null,
+   "preuve": "Greece,United States,1960,?,35,?,F-86D Sabre,fighter aircraft,35,,1961,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,Venezuela,1969,?,4,?,F-86D Sabre,fighter aircraft,4,?,1969,New,Second-hand but stored after delivery to Venezuela and not used operationally by Venezuela; F-86K version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,1953,,65,?,F-86D Sabre,fighter aircraft,65,?,1955; 1956; 1957,New,F-86K version; 63 assembled/produced in Italy; incl 2 F-86K version prototypes transferred to Italy after flight t",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1958,?,106,,F-86D Sabre,fighter aircraft,106,,1958; 1960; 1961,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1964,
+   "note": null,
+   "preuve": "Netherlands,United States,1955,?,63,,F-86D Sabre,fighter aircraft,63,?,1955; 1956; 1957,New,'MDAP' aid; F-86K version; incl 6 from production line in Italy",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,United States,1954,?,64,,F-86D Sabre,fighter aircraft,64,?,1955; 1956; 1957; 1958,New,F-86K version; incl 4 from production line in Italy",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,United States,1960,?,18,?,F-86D Sabre,fighter aircraft,18,?,1960; 1961,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,1963,?,50,,F-86D Sabre,fighter aircraft,50,,1963; 1964,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1961,?,17,,F-86D Sabre,fighter aircraft,17,,1963,Second hand,Second-hand; 'MAP' aid; F-86L version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1958,?,29,?,F-86D Sabre,fighter aircraft,29,?,1958,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "The '''North American F-86D/K/L Sabre''' (initially known as the '''YF-95''' and widely known informally as the \"'''Sabre Dog'''\")<ref name=\":USAF\" /><ref name=\"Wilson\" /> is an American",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86D_Sabre",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,Germany,1966,,47,,F-86D Sabre,fighter aircraft,47,,1967,New,Second-hand (but most stored and not used operationally by FRG); F-86K version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1974,
+   "note": null,
+   "preuve": "Yugoslavia,United States,1958,?,130,,F-86D Sabre,fighter aircraft,130,?,1959; 1960; 1961,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,29 @@
+{
+ "avion": "Tupolev Tu-4",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-4",
+ "pays": {
+  "CHN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1988,
+   "note": null,
+   "preuve": "China,Soviet Union,1952,?,13,?,Tu-4,bomber aircraft,13,,1953; 1954,New,Possibly Second-hand; Chinese designation Du-4; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "The Soviet Air Force operated 847 Tupolev Tu-4 bombers between 1948 and early 1960,<ref>Nowicki 1994, p. 17.</ref> initially as long-range bombers. The first regiment to be re-equipped on the Tu-4",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-4",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

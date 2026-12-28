@@ -1,0 +1,26 @@
+{
+ "avion": "Lockheed EP-3",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_EP-3",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1987,,2,,EP-3C Orion,signals intelligence aircraft,2,,1990; 1991,New,$91 m deal; produced in Japan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2025,
+   "note": null,
+   "preuve": "assigned to special projects squadrons (VPU) and all EP-3E Aries II aircraft were retired in February 2025.{{Failed verification|date=April 2025|reason=Retirement date years after ref pub",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_EP-3",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

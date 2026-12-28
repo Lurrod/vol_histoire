@@ -1,0 +1,32 @@
+{
+ "avion": "HU-16 Albatross",
+ "article": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross",
+ "pays": {
+  "ARG": {"statut": "retire", "debut": null, "fin": null, "note": null, "preuve": "* [[Argentine Air Force]] - 3 aircraft.<ref>", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "BRA": {"statut": "retire", "debut": 1958, "fin": 1980, "note": null, "preuve": "SA-16A 49-74 (to FA Brasileira as 6530): del. 8.7.58; wfu 28.8.80", "source": "https://www.goodall.com.au/grumman-amphibians/grummanalbatross.pdf", "appui": "autre"},
+  "CAN": {"statut": "retire", "debut": 1960, "fin": 1970, "note": null, "preuve": "CSR-110 9301 (to RCAF as 9301): del. 17.9.60: SOC 17.12.70", "source": "https://www.goodall.com.au/grumman-amphibians/grummanalbatross.pdf", "appui": "autre"},
+  "CHL": {"statut": "retire", "debut": 1958, "fin": null, "note": null, "preuve": "SA-16A 49-99 (to FA Chile as 267, later 567): del. .58/79", "source": "https://www.goodall.com.au/grumman-amphibians/grummanalbatross.pdf", "appui": "autre"},
+  "DEU": {"statut": "retire", "debut": 1959, "fin": 1971, "note": null, "preuve": "Die letzte Maschine fand ihre Außerdienststellung am 30. September 1971", "source": "https://www.seeflieger.de/dokumente/Das%20Marinefliegergeschwader%205.pdf", "appui": "autre"},
+  "ESP": {"statut": "retire", "debut": null, "fin": null, "note": null, "preuve": "* [[Spanish Air Force]]<ref>{{cite web |url=https://www.flightglobal.com/pdfarchive/view/1971/1971%20-%201054.html |title=World Air Forces 1971 pg. 937", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "GRC": {"statut": "retire", "debut": 1969, "fin": 1995, "note": null, "preuve": "* [[Hellenic Air Force]]<ref>{{cite web |url=https://www.flightglobal.com/pdfarchive/view/1987/1987%20-%202509.html |title=World Air Forces 1987 pg. 59", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "IDN": {"statut": "retire", "debut": 1958, "fin": null, "note": null, "preuve": "The [[Indonesian Air Force]] operated eight UF-1s acquired in 1958 and four ex-West German Navy UF-2Ss acquired in 1977,<ref name=\"airinteroct91\">", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "ITA": {"statut": "retire", "debut": 1958, "fin": 1979, "note": null, "preuve": "SA-16A 50-177 (to Italian AF/AMI as MM50-177) \"15-4\": BOC 8.4.58/79", "source": "https://www.goodall.com.au/grumman-amphibians/grummanalbatross.pdf", "appui": "autre"},
+  "JPN": {"statut": "retire", "debut": 1961, "fin": 1976, "note": null, "preuve": "HU-16D (to JMSDF as 9054): del. 31.5.61 SOC 29.7.76", "source": "https://www.goodall.com.au/grumman-amphibians/grummanalbatross.pdf", "appui": "autre"},
+  "MEX": {"statut": "retire", "debut": 1974, "fin": null, "note": null, "preuve": "(to Mexican Navy as ....... Code MP-104) 8.3.74", "source": "https://www.goodall.com.au/grumman-amphibians/grummanalbatross.pdf", "appui": "autre"},
+  "MYS": {"statut": "retire", "debut": null, "fin": null, "note": null, "preuve": "* [[Royal Malaysian Air Force]]<ref>{{cite web |url=https://www.flightglobal.com/pdfarchive/view/1987/1987%20-%202518.html |title=World Air Forces 1987 pg. 68", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "NOR": {"statut": "retire", "debut": 1961, "fin": 1969, "note": null, "preuve": "SA-16A 51-5289 (to R Norwegan AF as 51-5289) .61/69", "source": "https://www.goodall.com.au/grumman-amphibians/grummanalbatross.pdf", "appui": "autre"},
+  "PAK": {"statut": "retire", "debut": 1958, "fin": 1968, "note": null, "preuve": "The [[Pakistan Air Force]] operated four SA-16As from 1958 to 1968, which it received under the [[Mutual Defense Assistance Act]].", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "PER": {"statut": "retire", "debut": null, "fin": null, "note": null, "preuve": "* [[Peruvian Air Force]]<ref>{{cite web |url=https://www.flightglobal.com/pdfarchive/view/1971/1971%20-%201052.html |title=World Air Forces 1971 pg. 935", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "PHL": {"statut": "retire", "debut": null, "fin": null, "note": null, "preuve": "* [[Philippine Air Force]]<ref>{{cite web |url=https://www.flightglobal.com/pdfarchive/view/1987/1987%20-%202528.html|title=World Air Forces 1987 pg. 78", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "PRT": {"statut": "retire", "debut": null, "fin": null, "note": null, "preuve": "* [[Portuguese Air Force]]<ref>{{cite web |url=https://altimagem.blogspot.com/2013/12/88-grumman-sa-16-albatross.html", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "THA": {"statut": "retire", "debut": 1962, "fin": 1981, "note": null, "preuve": "HU-16B (to R Thai Navy as 151265): BOC 6.62: retired .81", "source": "https://www.goodall.com.au/grumman-amphibians/grummanalbatross.pdf", "appui": "autre"},
+  "TWN": {"statut": "retire", "debut": null, "fin": null, "note": null, "preuve": "* [[Republic of China Air Force]]<ref>{{cite web |url= https://www.flightglobal.com/pdfarchive/view/1987/1987%20-%202542.html |title= World Air Forces 1987 pg. 92", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"},
+  "USA": {"statut": "retire", "debut": 1949, "fin": 1983, "note": null, "preuve": "* [[United States Air Force]]<ref>{{cite web |url=https://www.flightglobal.com/pdfarchive/view/1955/1955%20-%200666.html |title=World Air Forces 1955 pg. 664", "source": "https://en.wikipedia.org/wiki/Grumman_HU-16_Albatross", "appui": "ref"}
+ },
+ "ecartes": {
+  "Islande": "trois appareils américains prêtés à la garde côtière pour évaluation, de janvier 1969 à mars 1970 (Goodall)",
+  "Colombie": "citée par le seul Goodall, sans aucune cellule rattachée ; absente de l'article",
+  "Venezuela": "cité par Goodall et US Warplanes, sans aucune cellule rattachée ; absent de l'article"
+ },
+ "remarques": "États-Unis : début 1949 selon l'encadré de l'article, fin 1983 (dernier vol de la garde côtière, 10 mars 1983) selon uswarplanes.net, cité par l'article. Grèce : 1969 selon Goodall, retrait 1995 selon l'encadré de l'article. Malaisie : les sources se contredisent sur les années (1986-1993 pour US Warplanes, 1988-1998 pour Goodall), laissées vides. Statut « retire » partout : la Grèce est le dernier utilisateur militaire (1995)."
+}

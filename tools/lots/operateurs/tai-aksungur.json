@@ -1,0 +1,48 @@
+{
+ "avion": "TAI Aksungur",
+ "article": "https://en.wikipedia.org/wiki/TAI_Aksungur",
+ "pays": {
+  "KGZ": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Kyrgyzstan,Turkiye,2022,,2,?,Aksungur,armed drone,2,?,2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NER": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Niger,Turkiye,2024,,1,?,Aksungur,armed drone,1,?,2025,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,Turkiye,2023,?,1,?,Aksungur,armed drone,1,?,2024,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Naval Forces]] – 3 operational.<ref>{{Cite web |title=Aksungur UCAV used by Turkish Navy |url=https://www.dzkk.tsk.tr/Destek/icerik/aksungur-operatif }}</ref>",
+   "source": "https://en.wikipedia.org/wiki/TAI_Aksungur",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Algérie": "commandé, aucune livraison signalée",
+  "Angola": "commandé, aucune livraison signalée",
+  "Ouzbékistan": "commandé, aucune livraison signalée"
+ },
+ "remarques": ""
+}

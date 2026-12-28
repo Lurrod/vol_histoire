@@ -1,0 +1,103 @@
+{
+ "avion": "PZL M28 Skytruck",
+ "article": "https://en.wikipedia.org/wiki/PZL_M28_Skytruck",
+ "pays": {
+  "CRI": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": {
+    "fr": "Police de surveillance aérienne",
+    "en": "Air Vigilance Service"
+   },
+   "preuve": "*[[Air Vigilance Service]] received two aircraft from the US in 2018<ref>{{Cite web|title=Costa Rica offered ex-USAF",
+   "source": "https://en.wikipedia.org/wiki/PZL_M28_Skytruck",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Poland,2018,,1,,M-28 Skytruck,light transport aircraft,1,,2018,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EST": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Estonia,United States,2017,,2,,M-28 Skytruck,light transport aircraft,2,?,2019,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Poland,2013,?,1,,M-28 Skytruck,light transport aircraft,1,,2014,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Kenya,United States,2016,,3,,M-28 Skytruck,light transport aircraft,3,?,2020,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NPL": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Nepal,Poland,2002,,1,,M-28 Skytruck,light transport aircraft,1,,2002,New,$4 m deal (probably financed partly by UK anti-terrorism aid)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,Russia,1992,?,10,,M28B Bryza-1R,maritime patrol aircraft,10,?,1992; 1994; 1999; 2000; 2001,New,Produced under licence in Poland",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 2009,
+   "fin": 2022,
+   "note": null,
+   "preuve": "United States,Poland,2009,,9,,M-28 Skytruck,light transport aircraft,9,?,2009; 2010; 2011,New,US designation C-145A",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,Poland,1995,?,6,,M-28 Skytruck,light transport aircraft,6,,1996; 1997,New,For National Guard",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Poland,2003,,2,,M28B Bryza-1R,maritime patrol aircraft,2,,2005,New,For coast guard",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "deux avions loués à une société privée pour l'entraînement des parachutistes"
+ },
+ "remarques": "USA en ligne fin 2019 à l'annuaire, retrait fin 2022 (W61, W75)"
+}

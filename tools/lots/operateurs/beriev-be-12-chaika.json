@@ -1,0 +1,50 @@
+{
+ "avion": "Beriev Be-12 Chaïka",
+ "article": "https://en.wikipedia.org/wiki/Beriev_Be-12",
+ "pays": {
+  "AZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2000,
+   "note": null,
+   "preuve": "Air Forces]] – inherited three aircraft from the Soviet Union. They were decommissioned around 2000, and scrapped in 2018.<ref>{{cite web |last1=Mitzer |first1=Stijn |last2=Oliemans |first2=Joost",
+   "source": "https://en.wikipedia.org/wiki/Beriev_Be-12",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Russia : Be-12 (SAR), 6",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Ukraine : Be-12 (SAR), 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1981,?,6,?,Be-12,anti-submarine aircraft,6,?,1982; 1983,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Égypte": "Be-12 à équipages soviétiques vers 1970",
+  "Syrie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Vickers Valetta",
+ "article": "https://en.wikipedia.org/wiki/Vickers_Valetta",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1970,
+   "note": null,
+   "preuve": "During 1948, the Valetta C.1 entered service with the RAF. Its arrival in quantity led to the rapid replacement of the wartime [[C-47 Skytrain|Douglas Dakota]]s within RAF Transport Command,",
+   "source": "https://en.wikipedia.org/wiki/Vickers_Valetta",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

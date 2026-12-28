@@ -1,0 +1,62 @@
+{
+ "avion": "Zlín Z 142",
+ "article": "https://en.wikipedia.org/wiki/Zlín_Z_42",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Czechoslovakia,1985,?,4,?,Z-142/Z-242L,trainer aircraft,4,?,1986,New,Zlin-142C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": {
+    "fr": "Gardes-frontières et armée de l'air",
+    "en": "Border guard and air force"
+   },
+   "preuve": "Cuba,Czechoslovakia,1975,?,10,?,Z-142/Z-242L,trainer aircraft,10,?,1976,New,Z-142 version; for border guard",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Centre de formation de Pardubice",
+    "en": "Pardubice flight training centre"
+   },
+   "preuve": "*[[Flight Training Center Pardubice]] - Z-142<ref name=\"fiwaf04 p54\">''Flight International'' 16–22 November 2004, p. 54.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Zlín_Z_42",
+   "appui": "ref"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Czechoslovakia,1986,?,46,?,Z-142/Z-242L,trainer aircraft,28,?,1987; 1988; 1989,New,Z-142 version; Algerian designation Firnas-142; 29 assembled from kits in Algeria",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Bulgarie": "Z 42, autre version",
+  "Croatie": "Z 242L, autre version",
+  "Hongrie": "Z 242L, autre version",
+  "Macédoine du Nord": "Z 242L, autre version",
+  "Mexique": "Z 242L et Z 143, autres versions",
+  "Pérou": "Z 242, autre version",
+  "Slovénie": "Z 242L, autre version",
+  "Yémen": "Z 242L, autre version",
+  "Bolivie": "Z 242L, autre version",
+  "Pologne": "Z 242L, autre version",
+  "Australie": "cadets de l'air, version non précisée"
+ },
+ "remarques": ""
+}

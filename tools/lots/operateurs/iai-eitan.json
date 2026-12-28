@@ -1,0 +1,28 @@
+{
+ "avion": "IAI Eitan",
+ "article": "https://en.wikipedia.org/wiki/IAI_Eitan",
+ "pays": {
+  "DEU": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[German Air Force]]: 5+3 on order <ref>{{Cite web|url=https://www.hartpunkt.de/luftwaffe-beschafft-drei-weitere-drohnen-des-typs-german-heron-tp/|title=Luftwaffe beschafft drei weitere Drohnen des",
+   "source": "https://en.wikipedia.org/wiki/IAI_Eitan",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "In February 2010 the Israeli Air Force unveiled its new fleet of Eitans.<ref>{{cite news |title=Israel unveils new drone that can fly to Gulf |url=http://news.bbc.co.uk/2/hi/middle_east/8527268.stm",
+   "source": "https://en.wikipedia.org/wiki/IAI_Eitan",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Grèce": "les Heron loués en 2020 sont des Heron 1, pas des Eitan"
+ },
+ "remarques": "GRC : l'article la cite avec référence (W92) mais le SIPRI n'enregistre que des Heron 1"
+}

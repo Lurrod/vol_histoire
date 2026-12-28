@@ -1,0 +1,76 @@
+{
+ "avion": "Iliouchine Il-78 Midas",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Chinese Air Force]] – three Il-78s ordered from Ukraine in 2011, delivered between 2014 and 2016 after overhauls. These aircraft are fitted with UPAZ-1 pods.<ref name=\"midas red samovar\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+   "appui": "ref"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Algerian Air Force]] – six Il-78s bought from Ukraine in 1998, delivered between 1998 and 2003 after servicing in Russia.<ref name=\"midas red samovar\" /> Four Il-78s in service of Algerian",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indian Air Force]] – six Il-78MKIs delivered in 2003 and 2004, operated by [[No. 78 Squadron IAF|No. 78 Squadron]] at [[Agra Airport|Agra AFS]].<ref name=\"midas red samovar\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": 2015,
+   "note": null,
+   "preuve": "* [[Libyan Air Force]] – one Il-78E bought in 1989. Destroyed in a 2015 attack on [[Mitiga International Airport]].<ref name=\"midas red samovar\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Receiving IL-78 Refuelling aircraft\"/><ref name=\"midas red samovar\" /> They were delivered between 2009 and 2011 after being overhauled at the [[Mykolaiv]] aircraft repair plant. These aircraft",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Aerospace Forces]] – 19 Il-78/78Ms in service as of 2019.<ref name=\"World Air Forces 2020\">{{cite",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ukrainian Air Force]] – inherited 20 Il-78s after the collapse of the Soviet Union.{{sfn|Zaloga|2014|page=200}} At least three were converted to transport aircraft for [[List of defunct airlines",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Angola": "Il-78 transformé en Il-76TD avant livraison"
+ },
+ "remarques": "Ukraine : la liste dit que les Il-78 ne sont jamais entrés en service dans l'aviation à long rayon d'action"
+}

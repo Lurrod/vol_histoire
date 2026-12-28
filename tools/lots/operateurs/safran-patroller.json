@@ -1,0 +1,22 @@
+{
+ "avion": "Safran Patroller",
+ "article": "https://en.wikipedia.org/wiki/Safran_Patroller",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 2024,
+   "fin": null,
+   "note": {
+    "fr": "Programme abandonné en 2026",
+    "en": "Programme cancelled in 2026"
+   },
+   "preuve": "The first aircraft was only handed over to the French Army's 61st Artillery Regiment in May 2024",
+   "source": "https://aerotime.aero/articles/france-patroller-eurodrone-dropped-lpm-update",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Grèce": "commandé en 2023, aucune livraison établie"
+ },
+ "remarques": "« Annulé » : programme abandonné en avril 2026 ; un seul appareil livré (Forces Operations Blog, 15 avril 2026)"
+}

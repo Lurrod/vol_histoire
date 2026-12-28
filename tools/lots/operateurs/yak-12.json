@@ -1,0 +1,70 @@
+{
+ "avion": "Yak-12",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-12",
+ "pays": {
+  "CHN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1952,?,50,?,Yak-12,light aircraft,50,?,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1956,?,20,?,Yak-12,light aircraft,20,?,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1954,?,3,,Yak-12,light aircraft,3,?,1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1962,?,3,,Yak-12,light aircraft,3,?,1963,New,From Polish production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1951,?,12,?,Yak-12,light aircraft,12,?,1951,New,Polish designation Jak-12",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "is a light multirole STOL aircraft used by the Soviet Air Forces, Soviet civil aviation and other countries from 1947 onwards.",
+   "source": "https://aerocorner.com/aircraft/yakovlev-yak-12/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Tchécoslovaquie": "un seul Yak-12R essayé",
+  "Bulgarie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Mongolie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Yougoslavie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

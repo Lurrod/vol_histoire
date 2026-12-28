@@ -15,12 +15,14 @@
       wrap.className = 'view-toggle';
       wrap.setAttribute('role', 'group');
       wrap.setAttribute('aria-label', 'Vue');
+      wrap.setAttribute('data-i18n-aria', 'hangar.view_label');
       wrap.innerHTML =
-        '<button id="view-grid" class="view-btn" aria-pressed="true" aria-label="Vue grille"><i class="fas fa-th"></i></button>' +
-        '<button id="view-list" class="view-btn" aria-pressed="false" aria-label="Vue liste"><i class="fas fa-list"></i></button>';
+        '<button id="view-grid" class="view-btn" aria-pressed="true" aria-label="Vue grille" data-i18n-aria="hangar.view_grid"><i class="fas fa-th"></i></button>' +
+        '<button id="view-list" class="view-btn" aria-pressed="false" aria-label="Vue liste" data-i18n-aria="hangar.view_list"><i class="fas fa-list"></i></button>';
       // Le tri amélioré vit dans son enveloppe .cselect (shared/custom-select.js).
       const anchor = sortSel.closest('.cselect') || sortSel;
       anchor.parentNode.insertBefore(wrap, anchor);
+      window.i18n?.applyToDOM?.(wrap.parentNode);
     }
 
     function applyView() {

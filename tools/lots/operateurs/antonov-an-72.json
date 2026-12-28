@@ -1,0 +1,124 @@
+{
+ "avion": "Antonov An-72",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-72",
+ "pays": {
+  "AGO": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Angolan Air Force]]<ref name=\"IISS26\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Air Force of the Democratic Republic of the Congo]]<ref>{{cite web |url=https://aviationweek.com/defense/congolese-air-force-cargo-plane-crashes |title=Congolese Air Force cargo plane crashes",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "COG": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Republic of the Congo : An-72, 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "GEO": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Georgian Air Force]]<ref name=\"IISS93\">{{cite book |last=International Institute for Strategic Studies|date=1993|title=The Military Balance|isbn=1857530276}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "GNQ": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Armed Forces of Equatorial Guinea|Equatorial Guinea Air Corps]]<ref name=\"IISS26\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Kazakhstan Air Force]]<ref name=\"IISS26\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Libyan Air Force]]<ref>{{cite web |url=https://www.key.aero/article/libyas-vip-74tk-300-overhauled |title=Libya’s VIP An-74TK-300 overhauled |date=20 June 2019 |accessdate=20 September 2026",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "MDA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Moldovan Air Force]]<ref name=\"IISS95\">{{cite book |last=International Institute for Strategic Studies|date=1995|title=The Military Balance|isbn=0198280556}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Ukraine,1993,?,4,?,An-72A,transport aircraft,4,?,1994,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "** [[Russian Aerospace Forces]]<ref name=\"IISS26\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Sudanese Air Force]]<ref name=\"IISS26\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[State Border Guard Service of Ukraine]]<ref name=\"IISS26\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-72",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Iran": "An-74, désignation distincte",
+  "Égypte": "An-74, désignation distincte",
+  "Turkménistan": "An-74, désignation distincte",
+  "Laos": "An-74, désignation distincte"
+ },
+ "remarques": ""
+}

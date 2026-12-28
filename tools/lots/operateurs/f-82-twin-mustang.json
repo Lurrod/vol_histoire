@@ -1,0 +1,17 @@
+{
+ "avion": "F-82 Twin Mustang",
+ "article": "https://en.wikipedia.org/wiki/North_American_F-82_Twin_Mustang",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1953,
+   "note": null,
+   "preuve": ";{{Flag|United States|1912}}{{sfn|Thompson|2001|pp=22–37}}{{sfn|Maurer|1969|ps=.{{Page needed|date=August 2011}}}}",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-82_Twin_Mustang",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

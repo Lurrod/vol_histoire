@@ -1,0 +1,19 @@
+{
+ "avion": "KAI KF-21 Boramae",
+ "article": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae",
+ "pays": {
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "The '''KAI KF-21 Boramae''' ({{Korean|hangul=KF-21 보라매|lit=KF-21 Hunting Hawk}}; formerly '''KF-X'''; commonly '''KF-21''') is a South Korean twin-engine [[fighter aircraft]]. The initial goal of the",
+   "source": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "partenaire du programme, aucun avion livré"
+ },
+ "remarques": ""
+}

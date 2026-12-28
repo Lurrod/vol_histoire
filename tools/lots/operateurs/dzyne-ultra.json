@@ -1,0 +1,17 @@
+{
+ "avion": "Dzyne ULTRA",
+ "article": "https://en.wikipedia.org/wiki/Dzyne_ULTRA",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "And it's already flying missions in the Middle East.",
+   "source": "https://www.defenseone.com/technology/2024/07/meet-air-forces-secretive-long-range-drone-flies-days/397816/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

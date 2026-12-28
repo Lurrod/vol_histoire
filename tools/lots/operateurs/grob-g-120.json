@@ -1,0 +1,167 @@
+{
+ "avion": "Grob G 120",
+ "article": "https://en.wikipedia.org/wiki/Grob_G_120",
+ "pays": {
+  "ARG": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,Germany,2012,,10,,G-120TP,trainer aircraft,10,,2013; 2014,New,$26 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,Germany,2021,,24,,G-120TP,trainer aircraft,24,,2021; 2022,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": {
+    "fr": "Avions détenus par une société civile",
+    "en": "Owned by a civilian firm"
+   },
+   "preuve": "Canada,Germany,2005,,9,,G-120,trainer aircraft,9,,2006,New,Owned and operated by civilian company for Canadian armed forces; G-120A-C version; designated CT-102A Astra in Canada",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[German Air Force]]: 6<ref name=\"grob op\"/>",
+   "source": "https://en.wikipedia.org/wiki/Grob_G_120",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Germany,2019,,8,,G-120TP,trainer aircraft,8,,2020; 2021; 2022,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Germany,2019,,6,,G-120TP,trainer aircraft,6,,2019,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": {
+    "fr": "Avions détenus par une société civile",
+    "en": "Owned by a civilian firm"
+   },
+   "preuve": "France,Germany,2006,,18,,G-120,trainer aircraft,18,,2007,New,Owned and operated by civilian company for French air force; G-120A-F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": {
+    "fr": "Avions détenus par une société civile",
+    "en": "Owned by a civilian firm"
+   },
+   "preuve": "United Kingdom,Germany,2016,,23,,G-120TP,trainer aircraft,23,?,2016; 2017; 2018,New,For UK company for training of UK armed forces in 'MFTS' programme; UK designation Prefect T-1",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Germany,2011,,18,,G-120TP,trainer aircraft,18,,2013; 2014,New,$72 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": {
+    "fr": "Avions détenus par une société civile",
+    "en": "Owned by a civilian firm"
+   },
+   "preuve": "Israel,Germany,2002,,17,,G-120,trainer aircraft,17,?,2002; 2003,New,Owned and operated by civilian company for Israeli armed forces; G-120A-I version; Israeli designation Snunit",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Germany,2016,,14,,G-120TP,trainer aircraft,14,?,2016; 2017,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Kenya,Germany,2013,,6,,G-120,trainer aircraft,6,,2013,New,G-120A-K version; option on 6 more",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Germany,2014,,25,,G-120TP,trainer aircraft,25,,2015,New,$110 m deal; option on 15 more",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,Germany,2014,?,20,,G-120TP,trainer aircraft,20,,2015; 2016,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Sweden,Germany,2021,,7,,G-120TP,trainer aircraft,7,,2023,New,Swedish designation Sk-40",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": {
+    "fr": "Formation militaire assurée par une société civile",
+    "en": "Contractor-run training"
+   },
+   "preuve": "United States,Germany,2015,,6,,G-120TP,trainer aircraft,6,?,2016,New,For civilian company for training of US military",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "USA : société civile (CAE) formant des militaires, à écarter si l'on juge qu'elle ne compte pas"
+}

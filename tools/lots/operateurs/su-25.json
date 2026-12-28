@@ -1,0 +1,266 @@
+{
+ "avion": "Su-25",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-25",
+ "pays": {
+  "AGO": {
+   "statut": null,
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[National Air Force of Angola]]. An agreement was reached at the beginning of 1988 between the Soviet Union and Angola that arranged for the delivery of a squadron of Su-25s. The Angolan export",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "ARM": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Following the break-up of the Soviet Union, [[Armenia]] had no Su-25s in its inventory. In 1992-1993, six Su-25Ks and two Su-25UBKs were delivered clandestinely from Russia as military",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "not inherit any Su-25s after the collapse of the USSR, but a single aircraft was obtained in April 1992 when a pilot defected from the Russian Air Force base at Sital-Chai. Following the incident,",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Pact]] country to obtain the Su-25, acquiring its first examples of both Su-25Ks and Su-25UBKs in 1985. The aircraft were intended to replace the obsolete [[Mikoyan-Gurevich MiG-17]]F which had been",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "BLR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Belarus Air Force]]. After the break-up of the Soviet Union, Belarus was the second member state of the [[Commonwealth of Independent States|CIS]], after Russia, to have a significant number of",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "CIV": {
+   "statut": "retire",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Force of Ivory Coast]]. Four aircraft, including two trainers, were purchased from [[Belarus]] in 2004.<ref name=\"Mladenov 2015 page=84\"/> In November, nine French soldiers were killed and 23 wounded",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "COD": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Air Force of the Democratic Republic of the Congo]]. In 1999-2000, four factory-fresh Su-25s were delivered by [[Tbilisi Aircraft Manufacturing]] to the DR Congo. These aircraft were used in",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Czechoslovak Air Force]]. Passed aircraft on to successor states, in the ratio of 2:1 in favour of the [[Czech Republic]].<ref name=\"Operators22\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "CZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2000,
+   "note": null,
+   "preuve": "[[Czechoslovakia]], the Czech Republic inherited twenty-four Su-25Ks and one Su-25UBK. In December 2000, the Czech Su-25s were retired from service.<ref>[http://www.scramble.nl/cz.htm \"Czech",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "and two Su-25UB combat trainers were ordered by [[Ethiopia]] in 1999, and delivered in January 2000. All four were former Russian Air Force aircraft. They were overhauled before delivery, and",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "GEO": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ":*[[Georgian Air Force]]. Georgia, home to [[Tbilisi Aircraft Manufacturing]] which produced scores of single-seat Su-25s during the Soviet era, was left with virtually no aircraft following the",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "GMB": {
+   "statut": "retire",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Military of The Gambia#Aircraft inventory|Gambian Army]] – operated one Su-25 as of 2008.<ref name=\"awst_200701152\">\"World Military Aircraft Inventory\", ''2007 Aerospace Source Book''.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "GNQ": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": ":* In 2005, four Su-25s including two Su-25UB combat trainers were delivered to the Equatorial Guinea Air Corps. They were still operational as of 2021.<ref>{{harvnb|Hoyle ''Flight International''",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": null,
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "unknown|accessdate=2013-02-10|df=dmy-all}}. ''Jane's Defence Weekly'', 13 September 2006.</ref> Reports indicate that all of the [[Islamic Revolutionary Guards Corps Air Force|IRGCAF]] aircraft have",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Iraqi Air Force]]. During the course of the early phase of the [[Iran–Iraq War]], Iraq approached the Soviet Union with a request to purchase a wide variety of military equipment. As a result,",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Air Defense Forces]] – received 12 single-seat Su-25s and two Su-25UB trainers in December 1995 as compensatory payment for the return of the [[Tupolev Tu-95|Tu-95MS]] strategic bombers which had",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "MKD": {
+   "statut": "retire",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "The Republic of Macedonia purchased three single-seat Su-25s and one Su-25UB following [[2001 Macedonia conflict|incursions and attacks]] by [[Albanians|Albanian]] insurgents. The aircraft were",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Malian Air Force]] – at least one Su-25 delivered by Russia in August 2022.<ref>{{cite web |last1=Lagneau |first1=Laurent |title=Des Su-25 \" Frogfoot \" font aussi partie des avions livrés par la",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "NER": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Niger Air Force]] – two Su-25s delivered from Ukraine in 2013,<ref>{{cite web |last1=Delalande |first1=Arnaud |title=Niger's desert warriors",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Belarus,1996,?,18,,Su-25,ground-attack aircraft,18,,1997,Second hand,Second-hand; part of $402 m deal; incl 8 Su-25UB; ordered in reaction to 1995 war with Ecuador; incl for anti-narcotics operat",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Korean People's Army Air Force|North Korean Air Force]] – In the 1950s, the [[North Korean Air Force]] had accumulated experience operating the Su-25's piston-engined predecessor, the [[Ilyushin",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "The first Soviet Air Force Su-25 unit was the 80th Assault Aviation Regiment, formed in February 1981 based at [[Sitalcay]] air base in the [[Azerbaijan Soviet Socialist Republic]].<ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-25",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Sudanese Air Force]] – 14 former [[Belarusian Air Force]] Su-25s delivered in 2008-2009, with 10 more acquired in 2013 from the same source.<ref>{{harvnb|Mladenov|2015|page=86}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "SVK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ":* The [[Slovak Air Force]] received 12 Su-25Ks and one Su-25UBK following the dissolution of Czechoslovakia. The aircraft were based at the Slovak 33rd Air Base in Malacky-Kuchyna.<ref",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Air Force]] took delivery of six aircraft (four Su-25s and two Su-25UBs) from Ukraine between 2008 and 2010. Four additional aircraft were delivered from Ukraine in 2013.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "TKM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Turkmen Air Force]] – Following the downfall of the Soviet Union, the newly independent Turkmenistan was given 46 Su-25s which had been disassembled for storage in Turkmenistan at that time. In",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ":* [[Ukrainian Air Force]]. Ukraine obtained 92 Su-25s of different variants following the country's independence in the wake of the break-up of the USSR. As of 2004, the Ukrainian Air Force operated",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "with around 20 Su-25, Su-25UB, and Su-25BM variants was located at [[Chirchik]] air base in Uzbekistan. In 1991, a small number of Su-25s were also located at [[Dzhizak]] air base, but after 1991,",
+   "source": "https://en.wikipedia.org/wiki/List_of_Sukhoi_Su-25_operators",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Abkhazie": "entité non reconnue, pas de ligne",
+  "Chine": "un Su-25UTG acheté pour évaluation"
+ },
+ "remarques": "F520 « COG : Su-25 » de l'annuaire désigne sans doute la RD Congo : pas de ligne Congo"
+}

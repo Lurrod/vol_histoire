@@ -63,7 +63,7 @@
       ? VH.html`<img class="country-flag" src="/assets/flags/${alpha[aircraft.country_code]}.png" alt="${aircraft.country_name}" width="24" height="18" loading="lazy">`
       : '';
     const genBadge = aircraft.generation
-      ? VH.html`<span class="aircraft-badge generation">${aircraft.generation}e Gén</span>` : '';
+      ? VH.html`<span class="aircraft-badge generation">${VH.generation.badge(aircraft.generation)}</span>` : '';
     const typeBadge = aircraft.type_name
       ? VH.html`<span class="aircraft-badge type">${aircraft.type_name}</span>` : '';
     const compare = options.compare ? compareCheckHtml(aircraft) : '';

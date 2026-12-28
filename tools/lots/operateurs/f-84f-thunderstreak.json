@@ -1,0 +1,118 @@
+{
+ "avion": "F-84F Thunderstreak",
+ "article": "https://en.wikipedia.org/wiki/Republic_F-84F_Thunderstreak",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Belgian Air Force]] - 197 x F-84F, 34 x RF-84F operated from 1955.<ref name=\"wptp323\">Stafrace 2014, pp. 32–33.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84F_Thunderstreak",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1966,
+   "note": null,
+   "preuve": "* [[West German Air Force]] - 450 F-84Fs and 108 RF-84Fs received.<ref name=\"wptp42\">Stafrace 2014, p. 42.</ref> In service from 1956 to 1966.<ref name=\"wptp47\">Stafrace 2014, p. 47.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84F_Thunderstreak",
+   "appui": "ref"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1971,
+   "note": {
+    "fr": "RF-84F de reconnaissance seulement",
+    "en": "RF-84F reconnaissance version only"
+   },
+   "preuve": "* [[Royal Danish Air Force]] - 23× RF-84F received, in service from 1957 to 1971.<ref name=\"Schrøder\">Schrøder 1991, p. 62.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84F_Thunderstreak",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[French Air Force]] - 328 F-84Fs and 88 RF-84Fs received from 1955.<ref name=\"wptp37\">Stafrace 2014, p. 37.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84F_Thunderstreak",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1991,
+   "note": null,
+   "preuve": "Greece,United States,1956,?,115,,F-84F Thunderstreak,fighter/ground-attack aircraft,115,?,1957; 1958,New,MDAP' aid; probably incl second-hand (but maximum only used few years)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1974,
+   "note": null,
+   "preuve": "Italy,United States,1955,?,196,,F-84F Thunderstreak,fighter/ground-attack aircraft,196,,1955; 1956; 1957; 1958,New,MDAP' aid; possibly incl Second-hand (but maximum only used few years)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1970,
+   "note": null,
+   "preuve": "Netherlands,United States,1955,?,180,,F-84F Thunderstreak,fighter/ground-attack aircraft,180,?,1955; 1956; 1957; 1958,New,MDAP' aid; possibly incl Second-hand (but maximum only used few years)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": {
+    "fr": "RF-84F de reconnaissance seulement",
+    "en": "RF-84F reconnaissance version only"
+   },
+   "preuve": "I april 1956 ankom de første av i alt 31 Republic RF-84F Thunderflash Norge via Frankrike.",
+   "source": "https://www.jaermuseet.no/flyhistorisk/wp-json/wp/v2/posts/33",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,United States,1955,?,108,?,F-84F Thunderstreak,fighter/ground-attack aircraft,108,?,1957; 1958; 1959,New,'MDAP' aid; second-hand (but maximum only used few years)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": {
+    "fr": "RF-84F de reconnaissance seulement",
+    "en": "RF-84F reconnaissance version only"
+   },
+   "preuve": "* [[Republic of China Air Force]] - About 25 RF-84Fs operated from 1954.<ref name=\"wptp67\">Stafrace 2014, p. 67.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84F_Thunderstreak",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1972,
+   "note": null,
+   "preuve": "The F-84F was retired from active service with the USAF in 1964; it was replaced by the newer [[North American F-100 Super Sabre]].<ref name=\"knaack p114-115\">Knaack 1978, pp. 114–115.</ref> The",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84F_Thunderstreak",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Israël": "F-84F français prêtés avec leurs pilotes pendant la crise de Suez"
+ },
+ "remarques": ""
+}

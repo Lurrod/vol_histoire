@@ -1,0 +1,209 @@
+{
+ "avion": "Dornier Do 27",
+ "article": "https://en.wikipedia.org/wiki/Dornier_Do_27",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Portugal,1974,?,2,?,Do-27,light transport aircraft,2,?,1975,Second hand,Second-hand; left behind after Portugese withdrawal at independence",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BDI": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Burundi,Germany,1966,?,1,,Do-27,light transport aircraft,1,,1966,Second hand,Supplier uncertain; second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,Germany,1959,?,12,,Do-27,light transport aircraft,12,?,1960; 1961; 1962,New,Do-27J-1 (Do-27A-4) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Switzerland,Germany,1958,?,7,,Do-27,light transport aircraft,7,,1958; 1959,New,Do-27H-2 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,Germany,1962,?,1,,Do-27,light transport aircraft,1,,1962,Second hand,Probably second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CYP": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Cyprus,unknown supplier(s),1965,?,1,?,Do-27,light transport aircraft,1,,1965,Second hand,Second-hand; Do-27Q-5 version; supplier possibly Greece",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "A significant portion of the Do 27's production run were acquired by the German military. By the mid-1950s, [[West Germany]] had been permitted, and even encouraged, to reequip itself as tensions",
+   "source": "https://en.wikipedia.org/wiki/Dornier_Do_27",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,Germany,1958,,50,,Do-27,light transport aircraft,50,?,1960; 1961; 1962,New,Spanish designation U-9 or C-127",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GNB": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea-Bissau,Portugal,1974,,2,,Do-27,light transport aircraft,2,,1974,Second hand,Second-hand; handed over on independence",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,Germany,1962,?,20,?,Do-27,light transport aircraft,20,?,1963; 1964,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LSO": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Lesotho,Germany,1980,,1,,Do-27,light transport aircraft,1,,1980,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,Portugal,1975,,4,,Do-27,light transport aircraft,4,,1975,Second hand,Second-hand; handed over at independence",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MWI": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Malawi,Germany,1978,?,6,,Do-27,light transport aircraft,6,,1979; 1980,Second hand but modernized,Second-hand aircraft sold back to producer; modernized and sold to Malawi",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Germany,1963,,20,,Do-27,light transport aircraft,20,,1963,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,Germany,1960,,40,,Do-27,light transport aircraft,40,?,1961; 1962,New,Do-27A-4 (Do-27K) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RWA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Rwanda,Germany,1963,?,1,,Do-27,light transport aircraft,1,,1964,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,Germany,1962,?,3,,Do-27,light transport aircraft,3,,1964,Second hand,Probably Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1991,
+   "note": null,
+   "preuve": "Sweden,Germany,1961,?,5,,Do-27,light transport aircraft,5,,1962,New,Swedish designation Fpl-53",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TGO": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Togo,Germany,1970,,2,,Do-27,light transport aircraft,2,,1970,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,Germany,1965,,15,,Do-27,light transport aircraft,15,,1966,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Tanzania Air Force Command]]<ref>{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|page=159}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Dornier_Do_27",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1967,
+   "note": null,
+   "preuve": "South Africa,Germany,1957,?,2,,Do-27,light transport aircraft,2,,1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Belize": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Congo": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

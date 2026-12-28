@@ -1,0 +1,55 @@
+{
+ "avion": "F-100 Super Sabre",
+ "article": "https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre",
+ "pays": {
+  "DNK": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1982,
+   "note": null,
+   "preuve": "Denmark,United States,1958,,58,,F-100D Super Sabre,fighter/ground-attack aircraft,58,,1959; 1961,New,'MAP' aid; incl 10 F-100F",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1956,?,100,,F-100D Super Sabre,fighter/ground-attack aircraft,100,?,1958; 1959,New,'MAP' aid; incl 12 F-100F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1982,
+   "note": null,
+   "preuve": "Turkiye,United States,1957,?,101,?,F-100D Super Sabre,fighter/ground-attack aircraft,101,?,1959; 1960; 1961,New,'MAP' and 'MDAP' aid; incl 36 F-100C version and 15 F-100F trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1988,
+   "note": null,
+   "preuve": ":The only non-US air force to operate the F-100A model. The first F-100 was delivered in October 1958. It was followed by 15 F-100As in 1959, and by 65 more F-100As in 1960. In 1961, four unarmed",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1979,
+   "note": null,
+   "preuve": "A-7D Corsair II]], and [[Fairchild Republic A-10 Thunderbolt II]], with the last F-100 retiring in 1979 as the [[General Dynamics F-16 Fighting Falcon]] was phased in. In foreign service, the [[Royal",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "remorquage de cibles par une société civile"
+ },
+ "remarques": ""
+}

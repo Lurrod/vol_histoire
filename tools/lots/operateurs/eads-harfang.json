@@ -1,0 +1,26 @@
+{
+ "avion": "EADS Harfang",
+ "article": "https://en.wikipedia.org/wiki/EADS_Harfang",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 2008,
+   "fin": 2018,
+   "note": null,
+   "preuve": "In early 2018, the French Air Force retired all of its Harfangs.<ref>{{cite press release|url=http://www.defense.gouv.fr/air/actus-air/le-drone-harfang-fait-ses-adieux-aux-forces-armees|title=Le",
+   "source": "https://en.wikipedia.org/wiki/EADS_Harfang",
+   "appui": "ref"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "January 2018|access-date=12 January 2018}}{{Dead link|date=April 2022}}</ref> In 2020, the three UAVs were delivered to Morocco, which had bought them in 2014 for $48 million.<ref",
+   "source": "https://en.wikipedia.org/wiki/EADS_Harfang",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

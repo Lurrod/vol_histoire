@@ -1,0 +1,26 @@
+{
+ "avion": "B-45 Tornado",
+ "article": "https://en.wikipedia.org/wiki/North_American_B-45_Tornado",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "United Kingdom,United States,1951,,4,,RB-45C Tornado,reconnaissance aircraft,4,,1951,New,For reconnaissance flights over Soviet Union",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1959,
+   "note": null,
+   "preuve": ";{{Flag|USA|1912}}<ref>{{cite book|editor=Maurer, Maurer|title=Combat Squadrons of the Air Force, World War II|orig-year=1969|url=",
+   "source": "https://en.wikipedia.org/wiki/North_American_B-45_Tornado",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

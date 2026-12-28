@@ -1,0 +1,206 @@
+{
+ "avion": "Hawker Hunter",
+ "article": "https://en.wikipedia.org/wiki/List_of_Hawker_Hunter_operators",
+ "pays": {
+  "ARE": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Abu Dhabi had the FGA.76, FR.76A and T.77 from 1970, being replaced by Mirage 5s.",
+   "source": "https://www.thunder-and-lightnings.co.uk/hunter/history.php",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1963,
+   "note": null,
+   "preuve": "Belgium also operated F.4s and F.6s from 1956 onward, but had no trainers - instead they used Dutch ones in a cooperative effort. Belgium retired the Hunter in 1963, though many were retired in 1957.",
+   "source": "https://www.thunder-and-lightnings.co.uk/hunter/history.php",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1994,
+   "note": null,
+   "preuve": "Im Einsatz: 1958 – 1994",
+   "source": "https://www.vtg.admin.ch/dam/de/sd-web/5R5TuTlao8Qv/Geschichte_LW_ausgemusterte_Mittel_DE.pdf",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1996,
+   "note": null,
+   "preuve": "Chile (FGA.71, FR.71A and T.72) from 1966 to 1996",
+   "source": "https://www.thunder-and-lightnings.co.uk/hunter/history.php",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1974,
+   "note": null,
+   "preuve": "The Mark 51 remained in front line service until early in 1974, long after most European Hunter fighters had been retired.",
+   "source": "https://www.historyofwar.org/articles/weapons_hawker_hunter_51.html",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "The Hunter F.1 entered service with the Air Fighting Development Unit at West Raynham in July 1954, and in the same month joined No.43 Squadron.",
+   "source": "https://www.historyofwar.org/articles/weapons_hawker_hunter_development_service.html",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 2001,
+   "note": null,
+   "preuve": "The Hunter aircraft was on its last flight in India on 08 October 2001, bidding adieu to the Indian Air Force after its distinguished service for over four decades.",
+   "source": "https://www.globalsecurity.org/military/world/europe/hunter.htm",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq received its first 16 Hunter F.6s in 1957. They were assigned to No. 6 Squadron.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Hunter_operators",
+   "appui": "ref"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1974,
+   "note": null,
+   "preuve": "Jordan operated F.6s, FGA.9s, FR.73Bs and T.66Bs from 1958 until 1974",
+   "source": "https://www.thunder-and-lightnings.co.uk/hunter/history.php",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 1979,
+   "note": null,
+   "preuve": "In Africa the Hunter was operated by Kenya (FGA.9 and T.81) from 1974 to 1979",
+   "source": "https://www.thunder-and-lightnings.co.uk/hunter/history.php",
+   "appui": "autre"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Kuwait had the FGA.57 and T.67 from 1965",
+   "source": "https://www.thunder-and-lightnings.co.uk/hunter/history.php",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 2014,
+   "note": null,
+   "preuve": "When the United States Government presented the Lebanon with six British Hawker Hunter aircraft in November under the off-shore procurement programme",
+   "source": "https://api.parliament.uk/historic-hansard/written-answers/1958/dec/18/the-lebanon-royal-air-force-mission",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1968,
+   "note": null,
+   "preuve": "The Dutch operated F.4s, F.6s and T.7s, beginning in 1956 and retiring them in 1968.",
+   "source": "https://www.thunder-and-lightnings.co.uk/hunter/history.php",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 1993,
+   "note": null,
+   "preuve": "Delivered from May 1975, these included F.Mk.6, FGA Mk.9, and FGA Mk.73 variants",
+   "source": "https://www.rafmuseum.org.uk/documents/collections/X005-2763-HAWKER-HUNTER-(OMAN).pdf",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1980,
+   "note": null,
+   "preuve": "The last Peruvian Hunters were withdrawn from service in 1980.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Hunter_operators",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "These aircraft were provided by upgrading three F.6s to F.G.A.9 standard, and were delivered in December 1971.",
+   "source": "https://www.historyofwar.org/articles/weapons_hawker_hunter_78.html",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1968,
+   "note": null,
+   "preuve": "All six Hunters arrived in [[Riyadh]] in May 1966.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Hunter_operators",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 1992,
+   "note": null,
+   "preuve": "excluding one T.75A which was lost in accident before delivery) from 1971 to 1992.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Hunter_operators",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "The force probably received from 6 to 9 Hawker Hunters in 1983.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Hawker_Hunter_operators",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1969,
+   "note": null,
+   "preuve": "The deliveries started in August of 1955 and the last Hunter was in Swedish service about two years later.",
+   "source": "https://www.avrosys.nu/aircraft/Jakt/121j34/121J34.htm",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": null,
+   "debut": 1963,
+   "fin": null,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "Rhodesia/Zimbabwe (FGA.9 and T.80) from 1963, being replaced by F-5s in Kenya and partially replaced by Hawks in Zimbabwe.",
+   "source": "https://www.thunder-and-lightnings.co.uk/hunter/history.php",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "société privée (ATAC)",
+  "Canada": "sociétés privées (Lortie Aviation, ITPS)",
+  "Afrique du Sud": "société privée (Thunder City)",
+  "France": "société privée (Apache Aviation)",
+  "Brésil": "avion d'accompagnement du constructeur Embraer, civil"
+ },
+ "remarques": "Zimbabwe : statut laissé à null, l'article dit l'escadron 1 dissous en 2002, une source de décembre 2022 dit l'avion encore en vol, rien de 2024 ou après. Royaume-Uni : fin contradictoire (1994 pour la RAF, 1999 à 2001 pour l'école des pilotes d'essai). Émirats : 1975 selon historyofwar.org, mais des Hunter cédés à la Somalie en 1983. Inde : 1996 (article), 2000 ou 2001 selon les sources, dernier vol daté du 8 octobre 2001. Liban : 1958 (Hansard) contre janvier 1959 (globalsecurity) ; la fin 2014 vient de l'article. Suède : 1969 (titre de la page avrosys) contre 1966. Suisse : 1994 (armée suisse) contre 1995. Koweït : monoplaces retirés vers 1976-1977, biplaces gardés ensuite."
+}

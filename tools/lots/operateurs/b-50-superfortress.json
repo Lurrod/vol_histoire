@@ -1,0 +1,17 @@
+{
+ "avion": "B-50 Superfortress",
+ "article": "https://en.wikipedia.org/wiki/Boeing_B-50_Superfortress",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1965,
+   "note": null,
+   "preuve": "for the [[Air Weather Service]]. These tanker and hurricane-hunter variants were retired in March 1965 after [[Fatigue (material)|metal fatigue]] and corrosion were found in the wreckage of a KB-50J,",
+   "source": "https://en.wikipedia.org/wiki/Boeing_B-50_Superfortress",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

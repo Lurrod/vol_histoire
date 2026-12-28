@@ -1,0 +1,17 @@
+{
+ "avion": "F3H Demon",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_F3H_Demon",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1964,
+   "note": null,
+   "preuve": "On 7 March 1956, the Demon was introduced to operational service. Though the aircraft had insufficient power for supersonic performance and insufficient endurance for its intended general-purpose",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_F3H_Demon",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

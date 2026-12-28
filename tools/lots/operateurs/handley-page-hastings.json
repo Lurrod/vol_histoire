@@ -1,0 +1,26 @@
+{
+ "avion": "Handley Page Hastings",
+ "article": "https://en.wikipedia.org/wiki/Handley_Page_Hastings",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1977,
+   "note": null,
+   "preuve": "The Hastings had been rushed into service with the RAF during September 1948 due to the pressing need for additional transport aircraft to meet the demands of the [[Berlin Airlift]]. Between",
+   "source": "https://en.wikipedia.org/wiki/Handley_Page_Hastings",
+   "appui": "ref"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "New Zealand,United Kingdom,1949,?,4,,Hastings,transport aircraft,4,,1951,New,Hasting C-3 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

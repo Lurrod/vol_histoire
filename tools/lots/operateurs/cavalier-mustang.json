@@ -1,0 +1,50 @@
+{
+ "avion": "Cavalier Mustang",
+ "article": "https://en.wikipedia.org/wiki/Cavalier_Mustang",
+ "pays": {
+  "BOL": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,United States,1966,?,10,?,P-51D Mustang,fighter aircraft,10,?,1967; 1968,Second hand but modernized,Second-hand but modernized before delivery; incl 1 TF-51 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,United States,1971,?,14,,P-51D Mustang,fighter aircraft,14,,1971,Second hand but modernized,Second-hand but modernized before delivery; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "El Salvador,United States,1967,,7,?,P-51D Mustang,fighter aircraft,7,,1968,Second hand but modernized,Second-hand but modernized before delivery; 'MSP' aid; incl 1 TF-51D trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Deux avions d'accompagnement de l'US Army",
+    "en": "Two US Army chase planes"
+   },
+   "preuve": "decade after creating their first civilian P-51 conversion, Trans Florida was contracted by the [[United States Department of Defense]] to create military specification F-51Ds for export. These",
+   "source": "https://en.wikipedia.org/wiki/Cavalier_Mustang",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "République dominicaine": "simple révision de ses F-51D, pas des Cavalier",
+  "Guatemala": "P-51D modernisés au registre, aucune mention d'une version Cavalier"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Lockheed LC-130",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_LC-130",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The '''Lockheed LC-130''' is a [[ski]]-equipped [[United States Air Force]] variant of the [[C-130 Hercules]] used in the [[Arctic]] and [[Antarctic]]. Ten are currently in service with the [[109th",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_LC-130",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

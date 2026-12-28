@@ -1,0 +1,26 @@
+{
+ "avion": "Hispano HA-200 Saeta",
+ "article": "https://en.wikipedia.org/wiki/Hispano_Aviación_HA-200",
+ "pays": {
+  "EGY": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Spain,1959,?,100,,Ha-200 Saeta,(armed) trainer aircraft,100,?,1960; 1961; 1962; 1963; 1964; 1965; 1966; 1967; 1968; 1969,New,Incl 90 assembled/produced under licence in Egypt; HA-200B version; E",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "aircraft, which was designated by the manufacturer as ''HA-200A'', first flew during October [[1962 in aviation|1962]]. Shortly thereafter, the initial version of the aircraft were delivered to the",
+   "source": "https://en.wikipedia.org/wiki/Hispano_Aviación_HA-200",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

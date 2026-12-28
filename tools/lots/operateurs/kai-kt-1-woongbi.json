@@ -1,0 +1,53 @@
+{
+ "avion": "KAI KT-1 Woongbi",
+ "article": "https://en.wikipedia.org/wiki/KAI_KT-1_Woongbi",
+ "pays": {
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,South Korea,2001,,7,,KT-1 Woongbi,trainer aircraft,7,,2003; 2005,New,$60 m deal (offsets for South Korean order for CN-235 transport aircraft); KT-1B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,South Korea,2012,,20,,KT-1 Woongbi,trainer aircraft,20,?,2014; 2015; 2016; 2017,New,$200-208 m deal (incl production of components and assembly 16 assembled in Peru); incl 10 KT-1C and 10 KA-1 (K",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "The [[Republic of Korea Air Force]] (ROKAF) is the primary customer for the type. During 2000, the first KT-1 Woongbi was handed over to the ROKAF; deliveries had originally been scheduled to",
+   "source": "https://en.wikipedia.org/wiki/KAI_KT-1_Woongbi",
+   "appui": "ref"
+  },
+  "SEN": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Senegal,South Korea,2016,,4,,KT-1 Woongbi,trainer aircraft,4,?,2020,New,KA-1S armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,South Korea,2007,,40,,KT-1 Woongbi,trainer aircraft,40,?,2010; 2011; 2012,New,$400-500 m deal; KT-1T version; incl assembly in Turkiye",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

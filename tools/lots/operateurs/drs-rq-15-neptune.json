@@ -1,0 +1,17 @@
+{
+ "avion": "DRS RQ-15 Neptune",
+ "article": "https://en.wikipedia.org/wiki/DRS_RQ-15_Neptune",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Neptune UAV is used by U.S. Navy Special Forces in systems consisting of three air vehicles each.",
+   "source": "https://www.designation-systems.net/dusrm/app2/q-15.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

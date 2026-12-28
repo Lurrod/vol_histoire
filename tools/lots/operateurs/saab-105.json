@@ -1,0 +1,26 @@
+{
+ "avion": "Saab 105",
+ "article": "https://en.wikipedia.org/wiki/Saab_105",
+ "pays": {
+  "AUT": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": 2020,
+   "note": null,
+   "preuve": "* [[Austrian Air Force]]: 40. All retired in December 2020 after 50 years of service<ref>{{cite web|title=Österreichisches Bundesheer verabschiedet Saab-105OE",
+   "source": "https://en.wikipedia.org/wiki/Saab_105",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 2024,
+   "note": null,
+   "preuve": "* [[Swedish Air Force]]: 150. All retired on 18 June 2024 after 57 years of service<ref name=\":0\" />",
+   "source": "https://en.wikipedia.org/wiki/Saab_105",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

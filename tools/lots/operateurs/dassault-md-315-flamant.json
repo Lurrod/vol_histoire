@@ -1,0 +1,71 @@
+{
+ "avion": "Dassault MD 315 Flamant",
+ "article": "https://en.wikipedia.org/wiki/Dassault_MD_315_Flamant",
+ "pays": {
+  "CMR": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Cameroon,France,1964,?,3,,Flamant,light transport aircraft,3,,1965,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1982,
+   "note": null,
+   "preuve": "This aircraft served actively in the French Air Force until 1982.",
+   "source": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/md-311-312-315-flamant/",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,France,1964,?,2,,Flamant,light transport aircraft,2,,1965,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MDG": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Madagascar,France,1961,?,1,,Flamant,light transport aircraft,1,,1963,Second hand,Second-hand; aid; MD-312 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NER": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Niger,France,1964,?,1,,Flamant,light transport aircraft,1,,1965,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUN": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Tunisia,France,1962,?,3,,Flamant,light transport aircraft,3,,1963,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "South Vietnam,France,1953,?,10,?,Flamant,light transport aircraft,10,?,1954,Second hand,Used since 1953 by Vietnam Armed Forces and transferred temporarily upon independence in 1954 (returned to Franc",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

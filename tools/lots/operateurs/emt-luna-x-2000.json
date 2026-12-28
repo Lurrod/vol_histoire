@@ -1,0 +1,35 @@
+{
+ "avion": "EMT Luna X-2000",
+ "article": "https://en.wikipedia.org/wiki/EMT_Luna_X-2000",
+ "pays": {
+  "DEU": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "The LUNA medium-range reconnaissance and surveillance UAV system has been in service with the German Army since March 2000.",
+   "source": "https://www.army-technology.com/projects/luna/",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "the Pakistani Army purchased the EMT Luna X-2000 to serve as its primary tactical UAV",
+   "source": "https://www.oryxspioenkop.com/2022/01/thunder-from-east-pakistans-operational.html",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "[[Houthi]] fighters reportedly shot down a Luna drone operated by [[Saudi Arabia]], where they are produced under license, in [[Yemen]] around February 12, 2019.<ref>{{cite news |first=Jeremy",
+   "source": "https://en.wikipedia.org/wiki/EMT_Luna_X-2000",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Ukraine : livraison d'une Luna annoncée en 2023 (probablement Luna NG), non retenue"
+}

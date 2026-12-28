@@ -1,0 +1,17 @@
+{
+ "avion": "Fokker S.14 Machtrainer",
+ "article": "https://en.wikipedia.org/wiki/Fokker_S.14_Machtrainer",
+ "pays": {
+  "NLD": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1967,
+   "note": null,
+   "preuve": "During October 1955, the Machtrainer entered service with the Royal Netherlands Air Force; deliveries of the type continued until November 1956. Only 19 of the 20 aircraft ordered by the RNLAF",
+   "source": "https://en.wikipedia.org/wiki/Fokker_S.14_Machtrainer",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

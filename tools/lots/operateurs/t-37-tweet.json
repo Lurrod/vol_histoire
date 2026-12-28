@@ -1,0 +1,182 @@
+{
+ "avion": "T-37 Tweet",
+ "article": "https://en.wikipedia.org/wiki/Cessna_T-37_Tweet",
+ "pays": {
+  "BGD": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,United States,1995,,12,,T-37B,(armed) trainer aircraft,12,,1995,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United States,1967,,40,,T-37B,(armed) trainer aircraft,40,?,1967; 1968,New,T-37C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1998,
+   "note": null,
+   "preuve": "Chile,United States,1961,?,12,?,T-37B,(armed) trainer aircraft,12,,1962; 1963; 1964,New,'MAP' aid; incl some T-37C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 2021,
+   "note": null,
+   "preuve": "– 14 aircraft, including 4 T-37Bs and 10 T-37Cs. The last two aircraft were retired on July 10, 2021.<ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-37_Tweet",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,United States,1965,?,47,,T-37B,(armed) trainer aircraft,47,,1966,New,For use in USA for pilot training",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Con los manuales recreados del T-37, la DIAF busca reconstruir los aviones de este modelo",
+   "source": "https://www.eluniverso.com/2008/09/21/0001/12/5597F40DBCEC4525938D7E7370B56A25.html",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,United States,1963,?,24,,T-37B,(armed) trainer aircraft,24,?,1964,New,T-37C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,United States,1976,?,3,,T-37B,(armed) trainer aircraft,3,,1976,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": ";{{flag|Khmer Republic}}: [[Khmer Air Force]] – 24 T-37Bs.<ref>{{cite web|url=http://www.aeroflight.co.uk/waf/aa-eastasia/cambodia/cam-af-history2.htm|title=Khmer Air Force",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-37_Tweet",
+   "appui": "ref"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,United States,1995,?,14,,T-37B,(armed) trainer aircraft,14,,1996,Second hand,Second-hand; T-37C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,United States,1970,?,12,,T-37B,(armed) trainer aircraft,12,?,1971,New,'MAP' aid; T-37C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": ";{{PAK}}: [[Pakistan Air Force]] – First bought in 1962. 62 aircraft. 24 T-37Bs and 39 T-37Cs were confirmed to be part of the inventory. In 2008 20 T-37s were delivered that were ordered from the",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-37_Tweet",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1960,?,15,,T-37B,(armed) trainer aircraft,15,,1961,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 1992,
+   "note": null,
+   "preuve": "Portugal,United States,1962,,30,,T-37B,(armed) trainer aircraft,30,?,1963; 1964,New,Incl 18 'MAP' aid; T-37C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,1971,?,25,,T-37B,(armed) trainer aircraft,25,?,1971; 1972,New,T-37C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1961,?,8,,T-37B,(armed) trainer aircraft,8,,1962; 1963,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,United States,1960,?,50,,T-37B,(armed) trainer aircraft,50,?,1963; 1964,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 2009,
+   "note": null,
+   "preuve": "The T-37 was ultimately phased out in favor of the [[Beechcraft T-6 Texan II]] between 2001 and 2009. The T-6 is a [[turboprop]] aircraft that possesses more power, better [[fuel efficiency]], and",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-37_Tweet",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "South Vietnam,United States,1965,?,24,,T-37B,(armed) trainer aircraft,24,?,1966; 1967,New,Possibly second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Paraguay": "appareils brésiliens jamais livrés (veto américain)",
+  "Vietnam": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

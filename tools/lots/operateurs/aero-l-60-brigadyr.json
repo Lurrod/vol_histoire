@@ -1,0 +1,26 @@
+{
+ "avion": "Aero L-60 Brigadýr",
+ "article": "https://en.wikipedia.org/wiki/Aero_L-60_Brigadýr",
+ "pays": {
+  "CSK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Only the former Czechoslovakia and East Germany used it for military purposes",
+   "source": "https://pickledwings.com/orlican-l-60-brigadyr-succeeding-the-storch/",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Air Forces of the National People's Army|East German Air Force]]<ref name=\"L+K766p230\">Marjánek ''Letectví a Kosmonautika'' 1976 No. 6, p. 230</ref>",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-60_Brigadýr",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

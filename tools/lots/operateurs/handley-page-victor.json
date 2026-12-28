@@ -1,0 +1,17 @@
+{
+ "avion": "Handley Page Victor",
+ "article": "https://en.wikipedia.org/wiki/Handley_Page_Victor",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1993,
+   "note": null,
+   "preuve": "** [[No. 10 Squadron RAF]] operated B.1 from April 1958 to March 1964 at RAF Cottesmore.<ref name=\"Mason Bomber p389\"/>",
+   "source": "https://en.wikipedia.org/wiki/Handley_Page_Victor",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

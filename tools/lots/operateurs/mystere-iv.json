@@ -1,0 +1,37 @@
+{
+ "avion": "Mystère IV",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Myst%C3%A8re_IV",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "name=\"Ismay\">{{Cite web |title = NATO announces $550,000,000 aircraft programme |date=23 April 1953 |author=Lord Ismay |publisher = NATO |url=https://www.nato.int/docu/speech/1953/s19530423.htm",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Myst%C3%A8re_IV",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1974,
+   "note": null,
+   "preuve": "India,France,1956,?,110,,Mystere-4A,fighter aircraft,110,?,1957; 1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1971,
+   "note": null,
+   "preuve": "Israel,France,1956,,37,,Mystere-4A,fighter aircraft,37,,1956,New,Part of $80 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Honduras": "Super Mystère, pas le Mystère IV"
+ },
+ "remarques": ""
+}

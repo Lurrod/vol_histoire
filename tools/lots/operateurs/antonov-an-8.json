@@ -1,0 +1,38 @@
+{
+ "avion": "Antonov An-8",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-8",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "| primary_user = [[Soviet Air Force]]<ref name=\"Gordon An-12\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-8",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Garde maritime",
+    "en": "Sea Guard"
+   },
+   "preuve": "*[[Ukrainian Sea Guard]]{{sfn|IISS|2023|page=204}}",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-8",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "République centrafricaine": "Centrafrican Airlines, compagnie civile",
+  "Sri Lanka": "Sky Cabs, compagnie civile",
+  "Indonésie": "Air Mark, société civile",
+  "Émirats arabes unis": "compagnies privées",
+  "Rwanda": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

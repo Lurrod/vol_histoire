@@ -1,0 +1,22 @@
+{
+ "avion": "Tu-14",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-14",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1959,
+   "note": {
+    "fr": "Union soviétique",
+    "en": "Soviet Union"
+   },
+   "preuve": "Il-28 'Beagle']]. It was used as a [[torpedo bomber]] by the mine-torpedo regiments of [[Soviet Naval Aviation]] between 1952–1959 and allegedly exported to the [[People's Republic of",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-14",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Chine": "livraison alléguée, non confirmée"
+ },
+ "remarques": ""
+}

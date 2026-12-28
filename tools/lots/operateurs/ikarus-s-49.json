@@ -1,0 +1,17 @@
+{
+ "avion": "Ikarus S-49",
+ "article": "https://en.wikipedia.org/wiki/Ikarus_S-49",
+ "pays": {
+  "YUG": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1961,
+   "note": null,
+   "preuve": "introduced into the units of the [[SFR Yugoslav Air Force|Yugoslav Air Force]]. About 130 S-49C were produced during the 1950s and they remained in service until 1961.<ref name=\"complete",
+   "source": "https://en.wikipedia.org/wiki/Ikarus_S-49",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

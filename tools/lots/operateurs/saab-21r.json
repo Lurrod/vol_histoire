@@ -1,0 +1,17 @@
+{
+ "avion": "Saab 21R",
+ "article": "https://en.wikipedia.org/wiki/Saab_21R",
+ "pays": {
+  "SWE": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1956,
+   "note": null,
+   "preuve": "The '''Saab 21R''' was a Swedish [[fighter aircraft|fighter]]/[[Ground attack aircraft|attack aircraft]] developed and produced by [[Svenska Aeroplan AB]] (SAAB). It was a [[Jet engine|jet]]-powered",
+   "source": "https://en.wikipedia.org/wiki/Saab_21R",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

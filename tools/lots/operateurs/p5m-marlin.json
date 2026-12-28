@@ -1,0 +1,26 @@
+{
+ "avion": "P5M Marlin",
+ "article": "https://en.wikipedia.org/wiki/Martin_P5M_Marlin",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1957,?,10,,P-5M Marlin,anti-submarine aircraft,10,?,1958; 1959,New,'MDAP' aid; P5M-2 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1967,
+   "note": null,
+   "preuve": "|introduction = 1952<ref name=\"Roberts p663\">Roberts 2000, p. 663.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Martin_P5M_Marlin",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

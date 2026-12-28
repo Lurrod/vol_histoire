@@ -1,0 +1,37 @@
+{
+ "avion": "Short C-23 Sherpa",
+ "article": "https://en.wikipedia.org/wiki/Short_C-23_Sherpa",
+ "pays": {
+  "DJI": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "the military received substantial amounts of new hardware, including two secondhand C-23B transport aircraft from the United States.",
+   "source": "https://www.globalsecurity.org/military/world/djibouti/air-force.htm",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Philippine Army]]<ref>{{Cite web |last=Orpiano |first=Pitz |date=June 26, 2022 |title=The Donated SD3-30 (C-23) Sherpa Aircraft of the Philippine Army",
+   "source": "https://en.wikipedia.org/wiki/Short_C-23_Sherpa",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": 2014,
+   "note": null,
+   "preuve": "The ''C-23A Sherpa'' entered service with the United States Air Force in Europe in 1985<ref name=\"olive-drab\"/> based at [[Zweibrücken Air Base]]. It continued in use in the EDSA role until November",
+   "source": "https://en.wikipedia.org/wiki/Short_C-23_Sherpa",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Estonie": "a renoncé aux appareils offerts"
+ },
+ "remarques": ""
+}

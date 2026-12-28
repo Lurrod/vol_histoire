@@ -1,0 +1,88 @@
+{
+ "avion": "Zlín Z 26 Trenér",
+ "article": "https://en.wikipedia.org/wiki/Zlín_Z-26",
+ "pays": {
+  "AUT": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,Czechoslovakia,1955,,4,,Z-26 Trener,trainer aircraft,4,,1956,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Czechoslovak Air Force]]{{sfn|Wragg|2011|page=108}}",
+   "source": "https://en.wikipedia.org/wiki/Zlín_Z-26",
+   "appui": "ref"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Czechoslovakia,1960,?,30,?,Z-326 Trener-Master,trainer aircraft,30,?,1961; 1962; 1963,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Air Forces of the National People's Army]] − 20, passed on to the [[German Air Force]] following the [[German reunification]]{{sfn|Correll|1991|page=75}}",
+   "source": "https://en.wikipedia.org/wiki/Zlín_Z-26",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Quatre Z-126 cédés ensuite au Yémen",
+    "en": "Four Z-126s later passed to Yemen"
+   },
+   "preuve": "* [[Egyptian Air Force]] − 4 Z-126, transferred to [[Kingdom of Yemen]]{{sfn|Smisek|2023|page=115}}",
+   "source": "https://en.wikipedia.org/wiki/Zlín_Z-26",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Iraqi Air Force]]<ref name=\"Zlin p64\">Mourik 2001, p.64.</ref> − 15 Z-526A and 25 Z-526F{{sfn|Smisek|2023|page=37}}",
+   "source": "https://en.wikipedia.org/wiki/Zlín_Z-26",
+   "appui": "ref"
+  },
+  "MOZ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Mozambique Air Force]] − 7 Z-326s, remained in service as late {{as of|2010|lc=yes}}{{sfn|Wragg|2011|pages=208−209}}",
+   "source": "https://en.wikipedia.org/wiki/Zlín_Z-26",
+   "appui": "ref"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "North Yemen,Czechoslovakia,1957,,10,,Z-26 Trener,trainer aircraft,10,?,1957,New,Z-126 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "reprise après la réunification sans emploi attesté"
+ },
+ "remarques": ""
+}

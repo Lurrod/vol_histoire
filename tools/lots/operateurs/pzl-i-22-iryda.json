@@ -1,0 +1,17 @@
+{
+ "avion": "PZL I-22 Iryda",
+ "article": "https://en.wikipedia.org/wiki/PZL_I-22_Iryda",
+ "pays": {
+  "POL": {
+   "statut": "retire",
+   "debut": 1992,
+   "fin": 1996,
+   "note": null,
+   "preuve": "During May 1995, the first pair of M-93K Irydas were delivered to the Polish Air Force; these were intended to be the production-standard version of the type.<ref name = \"flight 95\">{{cite web |url =",
+   "source": "https://en.wikipedia.org/wiki/PZL_I-22_Iryda",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,26 @@
+{
+ "avion": "HAL HJT-16 Kiran",
+ "article": "https://en.wikipedia.org/wiki/HAL_HJT-16_Kiran",
+ "pays": {
+  "IND": {
+   "statut": "en_service",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indian Air Force]]: 87<ref name=\"hindec13\">{{cite news |title=Pilatus PC-7 gives boost to IAF Academy",
+   "source": "https://en.wikipedia.org/wiki/HAL_HJT-16_Kiran",
+   "appui": "ref"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Myanmar Air Force]]: 6<ref name=\"TNN\"/>",
+   "source": "https://en.wikipedia.org/wiki/HAL_HJT-16_Kiran",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

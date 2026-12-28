@@ -1,0 +1,51 @@
+{
+ "avion": "Beechcraft MQM-107 Streaker",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_MQM-107_Streaker",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Version Kalkara",
+    "en": "Kalkara version"
+   },
+   "preuve": "Australia has purchased a version of the MQM-107E known as Kalkara to replace its aging Jindivik targets.",
+   "source": "https://designation-systems.net/dusrm/m-107.html",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Acquis d'occasion, signalé en 2012",
+    "en": "Bought second-hand, reported in 2012"
+   },
+   "preuve": "web|url=https://www.foxnews.com/world/report-north-korea-using-old-us-made-drones/|title=Report: North Korea using old, US-made drones|date=February 5, 2012|publisher=Fox",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_MQM-107_Streaker",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "is a reusable, [[turbojet]] powered, [[target drone|target towing drone]] primarily used by the [[United States Army]] and the [[United States Air Force]] for testing and training. The US Army uses",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_MQM-107_Streaker",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Égypte": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Iran": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Jordanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Corée du Sud": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Singapour": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Suède": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Taïwan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Turquie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Émirats arabes unis": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

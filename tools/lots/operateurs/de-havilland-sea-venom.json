@@ -1,0 +1,38 @@
+{
+ "avion": "de Havilland Sea Venom",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Sea_Venom",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,United Kingdom,1951,,39,?,Venom NF-2,fighter aircraft,39,?,1955; 1956,New,Sea Venom FAW-53 version; incl for use on aircraft-carrier",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1966,
+   "note": {
+    "fr": "Version Aquilon construite en France",
+    "en": "French-built Aquilon version"
+   },
+   "preuve": "France,United Kingdom,1951,,94,,Venom NF-2,fighter aircraft,94,?,1952; 1953; 1954; 1955; 1956,New,Sea Venom FAW-20 version; 4 assembled and rest produced under licence in France as Aquilon; incl 65 im",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1970,
+   "note": null,
+   "preuve": "**[[809 Naval Air Squadron]] FAW.20 & FAW.21 (1954-59){{sfn|Sturtivant|Ballance|1994|p=158}}",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Sea_Venom",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

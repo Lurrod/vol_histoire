@@ -1,0 +1,80 @@
+{
+ "avion": "E-2 Hawkeye",
+ "article": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye",
+ "pays": {
+  "EGY": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,United States,1983,,4,,E-2C Hawkeye,airborne early-warning aircraft,4,,1986; 1987,New,$465 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1995,,2,,E-2C Hawkeye,airborne early-warning aircraft,2,,1998; 1999,New,$894 m deal incl 1 more ordered in 1999 ($440 m offsets incl French production of components)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 1994,
+   "note": null,
+   "preuve": "Israel,United States,1976,,4,,E-2C Hawkeye,airborne early-warning aircraft,4,,1978,New,Israeli designation Daya",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1979,,4,,E-2C Hawkeye,airborne early-warning aircraft,4,,1982; 1983,New,$180 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Israel,2002,,3,,E-2C Hawkeye,airborne early-warning aircraft,3,,2004,Second hand,Second-hand; $18 m deal; incl for anti-narcotics operations",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1987,
+   "fin": 2012,
+   "note": null,
+   "preuve": "Singapore,United States,1983,,4,,E-2C Hawkeye,airborne early-warning aircraft,4,,1987; 1988,New,$437 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1993,,4,,E-2C Hawkeye,airborne early-warning aircraft,4,?,1994; 1995,New,$700 m deal (offsets 10% or 40%); E-2T version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Navy]]<ref name=\"World Air Forces 2014\"/>",
+   "source": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

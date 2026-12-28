@@ -1,0 +1,209 @@
+{
+ "avion": "Dornier 228",
+ "article": "https://en.wikipedia.org/wiki/List_of_Dornier_228_operators",
+ "pays": {
+  "BGD": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "two in service Dornier 228's were ordered in 2011 and delivered in 2013",
+   "source": "https://www.flightglobal.com/bangladeshi-navy-orders-two-do-228s-for-mpa-mission/125731.article",
+   "appui": "autre"
+  },
+  "BTN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Bhutan Army]] (Bhutan Army Air Wing)<ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Dornier_228_operators",
+   "appui": "ref"
+  },
+  "CPV": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Cape Verde|Coast Guard of Cape Verde]]<ref>{{cite magazine|title=Airscene: Military Affairs: Cape Verde Islands",
+   "source": "https://en.wikipedia.org/wiki/List_of_Dornier_228_operators",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Stückzahl DO 228 LM: 2",
+   "source": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/oelaufklaerer-dornier-do228-lm",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": {
+    "fr": "Gardes-frontières seulement",
+    "en": "Border Guard only"
+   },
+   "preuve": "These aircraft will replace the Dornier 228 surveillance planes introduced in 1995.",
+   "source": "https://valtioneuvosto.fi/en/-/44957406/mvx-design-phase-completed",
+   "appui": "autre"
+  },
+  "GUY": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Delivered on 1st April 2024.<ref>{{Cite news |title= HAL delivers two Dornier 228 planes to Guyana Defence Force: President Ali",
+   "source": "https://en.wikipedia.org/wiki/List_of_Dornier_228_operators",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indian Air Force]] – operates 61 Dornier 228-201,<ref name=\"WAF\">{{cite web |title=World Air Forces 2025",
+   "source": "https://en.wikipedia.org/wiki/List_of_Dornier_228_operators",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "-2 Dornier DO-228",
+   "source": "https://www.armyrecognition.com/archives/archives-naval-defense/2012/iran-to-unveil-home-made-maritime-patrol-aircraft-mpa-next-month-",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Italian Army operate a trio of Dornier 228s for paratrooper training, passenger transport and pilot training.",
+   "source": "https://airtattoo.com/riat-2023/aircraft/dornier-do-228-italy",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 2022,
+   "fin": 2025,
+   "note": {
+    "fr": "Prêté par l'Inde",
+    "en": "On loan from India"
+   },
+   "preuve": "the SLAF decommissioned the Dornier 228 Maritime Reconnaissance Aircraft",
+   "source": "https://www.dailymirror.lk/top-story/Sri-Lankas-air-power-stalls-as-aircraft-deals-remain-in-limbo/155-316435",
+   "appui": "autre"
+  },
+  "MDV": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": {
+    "fr": "Avion et équipages fournis par l'Inde",
+    "en": "Aircraft and crews provided by India"
+   },
+   "preuve": "A Dornier aircraft was also brought to Hanimaadhoo island in Haa Dhaal atoll during 2020 as well,",
+   "source": "https://raajje.mv/109288",
+   "appui": "autre"
+  },
+  "MUS": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": {
+    "fr": "Garde côtière seulement",
+    "en": "Coast Guard only"
+   },
+   "preuve": "Two other 228s (CG-1 and CG-3) were taken into service in 1990 and 2004.",
+   "source": "https://military.africa/2018/10/mauritius-coast-guard-maritime-air-squadron-mas-arms-its-hal-do-228-maritime-patrol-aircraft-mpa-with-7-62-mm-machine-gun-pods",
+   "appui": "autre"
+  },
+  "MWI": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Malawi]] – 3<ref name=WorldAF2017/>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Dornier_228_operators",
+   "appui": "ref"
+  },
+  "NER": {
+   "statut": null,
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Niger Armed Forces|Niger Air Force]] – one delivered in 1986<ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Dornier_228_operators",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "before the reactivation in September 2024, the Dornier DO-228 aircraft, was grounded for 23 years",
+   "source": "https://www.arise.tv/nac-reactivates-dornier-do-228-aircraft-after-23-years-bolstering-operational-readiness",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2022,
+   "note": {
+    "fr": "Garde côtière seulement",
+    "en": "Coastguard only"
+   },
+   "preuve": "Two De Havilland Dash-8s will take over from the two Dornier 228s currently in operation.",
+   "source": "https://aviationweek.com/defense/multi-mission-aircraft/netherlands-coastguard-introduces-new-aircraft-fleet",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Police royale seulement",
+    "en": "Royal Oman Police only"
+   },
+   "preuve": "a next generation version of the iconic aircraft that was successfully operated by DG Police Aviation for over two decades",
+   "source": "https://www.zawya.com/en/press-release/dornier-228-demonstrator-aircraft-tours-oman-rjd3irq6",
+   "appui": "autre"
+  },
+  "SYC": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "This is the second time India has provided a HAL built Do-228 to the Seychelles. It furnished another example in 2013.",
+   "source": "https://flightglobal.com/fixed-wing/india-gives-do-288-to-seychelles-air-force/128628.article",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "General Atomics AeroTec Systems (GA-ATS) has delivered the third modernized aircraft to the RTN in U-Tapao, Thailand.",
+   "source": "https://www.asianmilitaryreview.com/2025/07/modernization-of-the-royal-thai-navys-do228-fleet-third-aircraft-successfully-delivered/",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": null,
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "RUAG has delivered the first Dornier 228-212 to the Venezuelan government at the end of January.",
+   "source": "https://aviationweek.com/business-aviation/ruag-delivers-first-dornier-228-venezuela",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Royaume-Uni": "agence civile des pêches ; pour la Défense, avion loué avec l'équipage de Summit Air",
+  "Angola": "à confirmer : ligne sans référence, aucune autre source trouvée"
+ },
+ "remarques": "Angola : aucune confirmation, et AIN (2022) ne cite que des Do 28 pour la surveillance ; confusion probable, plutôt à écarter. Statut vide (rien de sûr après 2024) : Angola, Iran (source de 2012), Malawi (un des trois appareils perdu le 10 juin 2024, sort des autres inconnu), Niger, Oman (police, déjà au passé en 2015), Venezuela. Italie : aucune source de 2024 ou plus récente ouverte, mais trois appareils modernisés en 2019-2020 et en service en 2023. Seychelles : second avion livré en 2018. Bangladesh : en service selon The Defense Post, 5 mai 2026. Maldives : reprise des vols en juillet 2024 avec des équipages civils indiens (newsonair.gov.in), deux pilotes maldiviens brevetés en 2021 ; critère « propres équipages » discutable. Sri Lanka : début 2022 selon Shephard, retrait le 7 août 2025. Pays-Bas : avions de la garde côtière volant sous le 334e escadron ; dernière mission le 31 octobre 2022."
+}

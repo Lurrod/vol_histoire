@@ -1,0 +1,17 @@
+{
+ "avion": "Beechcraft MC-12W Liberty",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_C-12_Huron",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "29 King Air 350ERs and ending with 42 350ERs (including one combat loss). In service since June 2009 in Iraq and Afghanistan and globally for USSOCOM.<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_C-12_Huron",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "USA en ligne fin 2019 (annuaire) alors que la fiche dit « Retiré » : transfert à l'US Army et au SOCOM en 2015"
+}

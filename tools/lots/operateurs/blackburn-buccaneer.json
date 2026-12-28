@@ -1,0 +1,26 @@
+{
+ "avion": "Blackburn Buccaneer",
+ "article": "https://en.wikipedia.org/wiki/Blackburn_Buccaneer",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1994,
+   "note": null,
+   "preuve": "The Buccaneer entered service with the Fleet Air Arm (FAA) on 17 July 1962, when [[801 NAS]] was commissioned at [[RNAS Lossiemouth]] in Scotland.<ref>\"Buccaneer Enters Service Today.\" ''Times''",
+   "source": "https://en.wikipedia.org/wiki/Blackburn_Buccaneer",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 1991,
+   "note": null,
+   "preuve": "South Africa,United Kingdom,1963,,16,,Buccaneer,bomber aircraft,16,,1965; 1966,New,Buccaneer S-50 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

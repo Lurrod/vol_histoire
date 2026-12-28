@@ -320,7 +320,7 @@ describeIt('Intégration SQL — catalogue', () => {
       expect(read.body.date_first_fly).toBe('1990-05-17');
       expect(read.body.date_operationel).toBe('1995-06-20');
 
-      // search_vector est GENERATED : la fiche est trouvable dès l'INSERT.
+      // search_index est GENERATED : la fiche est trouvable dès l'INSERT.
       const found = await api().get('/api/airplanes').query({ search: 'intégration' });
       expect(found.body.data.map((a) => a.id)).toContain(id);
 

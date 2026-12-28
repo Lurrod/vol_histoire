@@ -1,0 +1,339 @@
+{
+ "avion": "F-86 Sabre",
+ "article": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1986,
+   "note": null,
+   "preuve": "Argentina,United States,1958,?,28,,F-86 Sabre,fighter aircraft,28,,1960,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1971,
+   "note": null,
+   "preuve": "as the CA-26 (one prototype) and CA-27 (production variant). The RAAF operated the CA-27 from 1956 to 1971.<ref",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Appareils pakistanais capturés",
+    "en": "Captured Pakistani aircraft"
+   },
+   "preuve": "web |url=https://baf.mil.bd/website/phased_out.php |title=Phased Out Aircraft |publisher=Bangladesh Air Force |access-date=25 September 2020 |archive-date=1 October 2020",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "BOL": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1994,
+   "note": null,
+   "preuve": "* [[Bolivian Air Force]]<ref>{{cite web|url=https://fab.bo/#historia|title=The history of the Bolivian Air Force begins with its creation as such on September 26, 1957, the year in which it became an",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada,United States,1949,,367,?,F-86 Sabre,fighter aircraft,367,?,1952; 1953,New,F-86E and F-86F versions; Canadian designations CL-13 Sabre Mk-2 and Sabre Mk-4; produced in Canada",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Canada,1954,?,6,,F-86 Sabre,fighter aircraft,6,,1956,New,CL-13 Sabre-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,United States,1955,?,225,,F-86 Sabre,fighter aircraft,225,?,1956; 1957; 1958,New,CL-13 Sabre Mk-6 version from Canadian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1966,
+   "note": null,
+   "preuve": ": 59 F-86D-31NA(38) F-86D-36NA(21)s in service from 1958 to 1966 ESK 723, ESK 726, ESK 728<ref name=\"Schrøder\">{{harvnb|Schrøder|1991|p=62}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1972,
+   "note": null,
+   "preuve": "Spain,United States,1954,?,270,,F-86 Sabre,fighter aircraft,270,?,1955; 1956; 1957; 1958; 1959,Second hand,Second-hand; 'MAP' aid; Spanish designation C-5",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": ": Acquired 14 F-86Fs in 1960.<ref name=\"Baugher86F\">Baugher, Joe. [http://www.joebaugher.com/usaf_fighters/p86_12.html \"F-86 Foreign Service.\"] ''USAAC/USAAF/USAF Fighter and Pursuit Aircraft: North",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1955,?,62,,F-86D Sabre,fighter aircraft,62,?,1956; 1957,New,F-86K version; from Italian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "United Kingdom,United States,1952,,430,,F-86 Sabre,fighter aircraft,430,?,1952; 1953; 1954,New,Financed by USA 'MDAP' aid and Canada; CL-13 Sabre Mk-2 and Mk-4 (F-86E) version; from Canadian productio",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,United Kingdom,1953,?,104,?,F-86 Sabre,fighter aircraft,104,?,1954; 1955,Second hand,Second-hand; aid; CL-13 Sabre Mk-2 and Sabre Mk-4 versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,Venezuela,1969,?,4,?,F-86D Sabre,fighter aircraft,4,?,1969,New,Second-hand but stored after delivery to Venezuela and not used operationally by Venezuela; F-86K version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Australia,1972,,16,?,F-86 Sabre,fighter aircraft,16,?,1973,Second hand,Second-hand; $12 m aid; CAC-27/Sabre Mk-32 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": ": Acquired an unknown number of F-86Fs.<ref name=\"Baugher86F\" />",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,1953,,65,?,F-86D Sabre,fighter aircraft,65,?,1955; 1956; 1957,New,F-86K version; 63 assembled/produced in Italy; incl 2 F-86K version prototypes transferred to Italy after flight t",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Pakistan,1966,?,4,,F-86 Sabre,fighter aircraft,4,,1967,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1955,,508,,F-86 Sabre,fighter aircraft,508,?,1955; 1956; 1957; 1958; 1959; 1960; 1961,New,Incl 300 assembed/produced in Japan (up till 77% of components produced in Japan) and 28 s",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,Australia,1969,,10,,F-86 Sabre,fighter aircraft,10,,1969,Second hand but modernized,Second-hand but modernized before delivery; aid; CAC-27/Sabre Mk-32 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Netherlands,United States,1955,?,63,,F-86D Sabre,fighter aircraft,63,?,1955; 1956; 1957,New,'MDAP' aid; F-86K version; incl 6 from production line in Italy",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,United States,1954,?,64,,F-86D Sabre,fighter aircraft,64,?,1955; 1956; 1957; 1958,New,F-86K version; incl 4 from production line in Italy",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1980,
+   "note": null,
+   "preuve": "In 1954, [[Dominion of Pakistan|Pakistan]] started receiving the first of a total of 102 F-86F Sabres under the [[Mutual Defense Assistance Act|Mutual Defense Assistance Program]]. Many of these",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1979,
+   "note": null,
+   "preuve": "Peru,United States,1955,?,14,?,F-86 Sabre,fighter aircraft,14,?,1955,Second hand,Second-hand; sold under US 'RMA' ('RAP') programme",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,United States,1956,?,36,?,F-86 Sabre,fighter aircraft,36,?,1957; 1958; 1959,Second hand,Second-hand; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,United States,1958,,50,,F-86 Sabre,fighter aircraft,50,,1958,Second hand,Second-hand; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1990,
+   "note": null,
+   "preuve": "South Korea,United States,1954,?,122,,F-86 Sabre,fighter aircraft,122,?,1955; 1956; 1957; 1958,Second hand,Second-hand; possibly incl some new; 'MAP' aid; incl 10 RF-86 reconnaissance version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United States,1956,?,12,,F-86 Sabre,fighter aircraft,12,,1957,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1960,?,40,?,F-86 Sabre,fighter aircraft,40,?,1961; 1962,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUN": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Tunisia,United States,1968,?,12,,F-86 Sabre,fighter aircraft,12,,1969,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1968,
+   "note": null,
+   "preuve": ": Acquired 107 ex-RCAF Canadair CL-13 Sabre Mk.2 “F-86E(M)„ in 1954, retired 1968.<ref>{{cite web|title=www.tayyareci.com F-86 tayyaresi, F-86, F-86E, Sabre .. 1951–2006 Period TUAF",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "The [[Republic of China Air Force]] was an early recipient of surplus USAF Sabres. From December 1954 to June 1956, the ROC Air Force received 160 ex-USAF F-86F-1-NA through F-86F-30-NA fighters. By",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": null,
+   "preuve": "The '''North American F-86 Sabre''', sometimes called the '''Sabrejet''', is a [[transonic]], jet-powered [[fighter aircraft]]. Produced by [[North American Aviation]], the Sabre is best known as the",
+   "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United States,1954,?,22,,F-86 Sabre,fighter aircraft,22,?,1955; 1956,Second hand,Second-hand; $8 m deal; sold under US 'RMA' ('RAP') programme",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1971,
+   "note": null,
+   "preuve": "Yugoslavia,United States,1956,?,46,?,F-86 Sabre,fighter aircraft,46,?,1956; 1957,Second hand,Second-hand CL-13 Sabre Mk-4 (F-86E(M)) returned by UK to USA and transferred to Yugoslavia (maximum 4 year",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,United States,1952,?,25,,F-86 Sabre,fighter aircraft,25,,1952,New,Loan for use by South African UN forces in Korean War",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Belgique": "cinq F-86F livrés, affectés à aucune unité (W342)",
+  "Irak": "exemplaires achetés jamais mis en service, puis rendus",
+  "Inde": "pilotes formés aux États-Unis, avion jamais mis en service"
+ },
+ "remarques": ""
+}

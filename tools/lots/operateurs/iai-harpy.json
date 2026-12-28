@@ -1,0 +1,55 @@
+{
+ "avion": "IAI Harpy",
+ "article": "https://en.wikipedia.org/wiki/IAI_Harpy",
+ "pays": {
+  "AZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Missiles, rockets and drones define Azerbaijan-Armenia conflict], Seth J. Frantzman, ''The Jerusalem Post'', October 4,",
+   "source": "https://en.wikipedia.org/wiki/IAI_Harpy",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "by the United States to restrict arms transfers and the sales of advanced military technology to China. Sold to China in 1994 for around US$55 million, the loitering munitions were returned to Israel",
+   "source": "https://en.wikipedia.org/wiki/IAI_Harpy",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "India Active 68",
+   "source": "https://www.deagel.com/Weapons/Harpy/a001041",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "It has been successfully deployed in the Israel Armed Forces and other Armed Forces worldwide.",
+   "source": "https://www.deagel.com/Weapons/Harpy/a001041",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea Active",
+   "source": "https://www.deagel.com/Weapons/Harpy/a001041",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Maroc": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

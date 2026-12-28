@@ -1,0 +1,17 @@
+{
+ "avion": "FT-100 Horus",
+ "article": "https://en.wikipedia.org/wiki/FT_Sistemas_FT-100_Horus",
+ "pays": {
+  "BRA": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "military customer. The Brazilian Army operated FT-100 units starting in the first quarter of 2015.<ref name=\":1\">{{cite web",
+   "source": "https://en.wikipedia.org/wiki/FT_Sistemas_FT-100_Horus",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Client militaire africain non nommé (W58) : aucune ligne possible"
+}

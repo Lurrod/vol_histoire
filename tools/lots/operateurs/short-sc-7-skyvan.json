@@ -1,0 +1,215 @@
+{
+ "avion": "Short SC.7 Skyvan",
+ "article": "https://en.wikipedia.org/wiki/Short_SC.7_Skyvan",
+ "pays": {
+  "ARE": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": {
+    "fr": "Acquis d'abord par l'émirat de Charjah",
+    "en": "First acquired by Sharjah"
+   },
+   "preuve": "United Arab Emirates,United Kingdom,1985,?,1,,Skyvan,light transport aircraft,1,,1986,New,For Sharjah",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 1995,
+   "note": {
+    "fr": "Garde côtière (Prefectura)",
+    "en": "Coast Guard (Prefectura)"
+   },
+   "preuve": "*[[Argentine Coast Guard]]: Bought five in 1971; two written off during [[Argentine air forces in the Falklands War|Falklands War]], remaining three sold in 1995 following replacement by five [[CASA",
+   "source": "https://en.wikipedia.org/wiki/Short_SC.7_Skyvan",
+   "appui": "ref"
+  },
+  "AUT": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Austrian Air Force]] 5S-TA & 5S-TB. 'TA now preserved at [[Zeltweg Air Base|Militärluftfahrtmuseum, Zeltweg AB]]<ref>{{cite web |url=http://www.gotech.at/skyvan.htm/ |title=Short SC.7 SRS 3M",
+   "source": "https://en.wikipedia.org/wiki/Short_SC.7_Skyvan",
+   "appui": "ref"
+  },
+  "BWA": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Botswana,United Kingdom,1978,,2,,Skyvan,light transport aircraft,2,,1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,United Kingdom,1970,,1,,Skyvan,light transport aircraft,1,,1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Ghana Air Force]]<ref>{{cite web |url=http://www.ghanaairforce.com/ |title=Ghana Air Force |access-date=17 December 2012 |url-status=dead",
+   "source": "https://en.wikipedia.org/wiki/Short_SC.7_Skyvan",
+   "appui": "ref"
+  },
+  "GMB": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Gambia,United Kingdom,1980,?,1,,Skyvan,light transport aircraft,1,,1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GUY": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Guyana Defence Force]] - Five acquired 1979-81, believed non-operational (2019). Two additional second-hand examples acquired in June 2019.<ref>{{cite web |title=Guyana gets Skyvans (2019)",
+   "source": "https://en.wikipedia.org/wiki/Short_SC.7_Skyvan",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,United Kingdom,1968,?,3,,Skyvan,light transport aircraft,3,,1970,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Garde côtière",
+    "en": "Coast Guard"
+   },
+   "preuve": "Sporting the Maritime Safety Agency’s colour scheme, Short Skyvan JA8800 is",
+   "source": "https://www.j-hangarspace.jp/page/japan-coast-guard-where-are-they-now",
+   "appui": "autre"
+  },
+  "LSO": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Lesotho,United Kingdom,1978,,2,,Skyvan,light transport aircraft,2,,1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,United Kingdom,1975,?,6,,Skyvan,light transport aircraft,6,?,1976; 1977,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Mauritania Islamic Air Force]]: bought two Skyvan 3Ms in 1975<ref>{{cite book |last1=Cooper |first1=Tom |last2=Grandolini |first2=Albert |title=Showdown in Western Sahara, Volume 1: Air Warfare",
+   "source": "https://en.wikipedia.org/wiki/Short_SC.7_Skyvan",
+   "appui": "ref"
+  },
+  "MWI": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": {
+    "fr": "Police",
+    "en": "Police"
+   },
+   "preuve": "Malawi,United Kingdom,1979,?,4,?,Skyvan,light transport aircraft,4,?,1980,New,For police",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NPL": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Nepal,United Kingdom,1969,?,1,,Skyvan,light transport aircraft,1,,1970,New,Incl for government VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Air Force of Oman]]: Oman continues to operate five of its original 16 Skyvans as of December 2013.<ref name=\"FIWAF13 p43\">{{Harvnb|Hoyle|2013|p=43}}</ref><ref name=\"JAWA82",
+   "source": "https://en.wikipedia.org/wiki/Short_SC.7_Skyvan",
+   "appui": "ref"
+  },
+  "PAN": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Panama,United Kingdom,1978,,1,,Skyvan,light transport aircraft,1,,1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1993,
+   "note": null,
+   "preuve": "Singapore,United Kingdom,1972,,6,,Skyvan,light transport aircraft,6,?,1973; 1974,New,Incl for 3 SAR and MP",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": {
+    "fr": "Police des frontières",
+    "en": "Border police"
+   },
+   "preuve": "Thailand,United Kingdom,1974,?,3,,Skyvan,light transport aircraft,3,?,1975,New,For border police",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UGA": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Uganda,Austria,2022,?,1,,Skyvan,light transport aircraft,1,,2022,Second hand,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "*:The [[Yemen Arab Republic| Yemen Arab Republic (North Yemen)]] Air Force operated two Skyvans as of 1984. These aircraft were subsequently absorbed into the [[Yemen Air Force]] in 1990 as a result",
+   "source": "https://en.wikipedia.org/wiki/Short_SC.7_Skyvan",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Ciskei (bantoustan non reconnu) cité par l'article : pas de ligne"
+}

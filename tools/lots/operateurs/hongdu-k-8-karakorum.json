@@ -1,0 +1,149 @@
+{
+ "avion": "Hongdu K-8 Karakorum",
+ "article": "https://en.wikipedia.org/wiki/Hongdu_JL-8",
+ "pays": {
+  "AGO": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,China,2018,,12,,K-8,trainer/combat aircraft,12,?,2020,New,K-8W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,China,2013,,9,,K-8,trainer/combat aircraft,9,,2014; 2015,New,K-8W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BOL": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,China,2009,?,6,,K-8,trainer/combat aircraft,6,,2011,New,$58 m deal; K-8WB version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": {
+    "fr": "Désigné JL-8",
+    "en": "Designated JL-8"
+   },
+   "preuve": "*[[People's Liberation Army Air Force]]<ref name=\"World Air Forces 2022\"/> - 350<ref>{{cite book |title=The Military Balance 2021 |publisher=International Institute for Strategic Studies",
+   "source": "https://en.wikipedia.org/wiki/Hongdu_JL-8",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,China,1999,,80,,K-8,trainer/combat aircraft,80,?,2001; 2002; 2003; 2004; 2005,New,$345 m deal; K-8E version; 70 assembled from kits in Egypt",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,China,2006,,4,,K-8,trainer/combat aircraft,4,?,2007,New,Partly paid with 1 second-hand Gulfstream-3 transport aircraft",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,China,2000,?,6,,K-8,trainer/combat aircraft,6,,2001,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,China,1997,?,12,,K-8,trainer/combat aircraft,12,?,1999,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NAM": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "Namibia,China,2000,,4,?,K-8,trainer/combat aircraft,4,,2001,New,No. could be up to 12",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,China,1987,,6,,K-8,trainer/combat aircraft,6,,1994,New,Incl some components produced in Pakistan and some assembled in Pakistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,China,2004,?,13,?,K-8,trainer/combat aircraft,11,?,2006,New,K-8S version; incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,China,2010,?,6,?,K-8,trainer/combat aircraft,6,?,2011; 2012,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,China,2008,,18,,K-8,trainer/combat aircraft,18,,2010,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,China,1998,?,8,,K-8,trainer/combat aircraft,8,,2000,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Zimbabwe,China,2005,,6,,K-8,trainer/combat aircraft,6,,2005,New,Bought after UK refused to sell spare parts for Hawk trainer/combat aircraft in service in Zimbabwe",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Kazakhstan": "pourparlers d'achat en 2026, rien de livré",
+  "Laos": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

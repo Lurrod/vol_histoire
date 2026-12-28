@@ -1,0 +1,17 @@
+{
+ "avion": "Lockheed WC-130",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_WC-130",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "The USAF's [[Air Weather Service]] (AWS) received its first C-130 Hercules in 1962 to conduct air sampling missions in the wake of a resumption of atmospheric weapons testing by the [[Soviet Union]]",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_WC-130",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

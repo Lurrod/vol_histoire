@@ -1,0 +1,158 @@
+{
+ "avion": "CASC CH-4 Rainbow",
+ "article": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* United Arab Emirates Armed Forces: CH-4 <ref name=\"CH-4_user\" />",
+   "source": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+   "appui": "ref"
+  },
+  "ARM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Armenian Air Force]]: CH-4B.<ref>{{cite web |title=Armenian military parade footage showing CH-4 UAV |url=https://t.me/armmilitary/24023?single |website=Telegram |publisher=ArmMilitary",
+   "source": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "web|url=https://asiatimes.com/2023/09/chinas-new-kvd002-drone-built-for-a-taiwan-war/ |title=China's new KVD002 drone built for a Taiwan war |website=Asia Times |date=25 September 2023 |first=Gabriel",
+   "source": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+   "appui": "ref"
+  },
+  "COD": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,China,2023,?,9,?,CH-4B,armed drone,9,?,2023; 2024,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,China,2017,?,3,?,CH-4B,armed drone,3,?,2018,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ethiopian National Defense Force]]: CH-4<ref name=\"CH-4_user\">{{cite magazine |url=https://foreignpolicy.com/2018/05/10/china-trump-middle-east-drone-wars/ |title=China Has Already Won the Drone",
+   "source": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,China,2017,?,6,?,CH-4B,armed drone,6,?,2019; 2020,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,China,2014,?,20,?,CH-4B,armed drone,20,?,2015; 2016,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,China,2015,?,6,?,CH-4B,armed drone,6,,2016,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LAO": {
+   "statut": null,
+   "debut": 2019,
+   "fin": null,
+   "note": {
+    "fr": "Désignation incertaine",
+    "en": "Designation uncertain"
+   },
+   "preuve": "Laos,China,2018,?,2,?,CH-4B,armed drone,2,,2019,New,Designation uncertain (reported as 'unmanned combat aerial vehicles')",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Myanmar Air Force]]:CH-3 and CH-4B produce locally by license<ref name=\"csis_myanmar_20210506\">{{cite web |last1=Funaiole |first1=Matthew P. |last2=Bermudez |first2=Joseph S. Jr. |last3=Kurata",
+   "source": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,China,2020,?,4,?,CH-4B,armed drone,4,?,2021,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,China,2019,,10,?,CH-4A,reconnaissance drone,10,?,2021; 2022,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,China,2014,?,20,?,CH-4B,armed drone,20,?,2015; 2016; 2017; 2018,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,China,2015,?,5,?,CH-4A,reconnaissance drone,5,?,2016; 2017,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Zambian Defence Force]]: CH-4<ref name=\"CH-4_user\"/>",
+   "source": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Turkménistan": "exploite des CH-3A, pas des CH-4",
+  "Serbie": "CH-92A et CH-95, pas des CH-4"
+ },
+ "remarques": ""
+}

@@ -33,6 +33,13 @@ function strings(lang) {
   return dictionaries[lang];
 }
 
+/** « 4e génération », « 1re génération », « 4th generation » : même règle que VH.generation.text. */
+function generationText(g, isEn) {
+  if (!g) return null;
+  if (isEn) return `${g}${['st', 'nd', 'rd'][g - 1] || 'th'} generation`;
+  return `${g}${g === 1 ? 're' : 'e'} génération`;
+}
+
 /** Valeurs affichées par le client (render.js), dans la langue demandée. */
 function heroFacts(aircraft, lang) {
   const isEn = lang === 'en';
@@ -47,10 +54,7 @@ function heroFacts(aircraft, lang) {
   if (service) year = String(service);
   else if (firstFlight) year = (s.hero_first_flight || (isEn ? 'First flight {year}' : '1er vol en {year}')).replace('{year}', firstFlight);
 
-  const g = Number(a.generation);
-  const generation = g
-    ? (isEn ? `${g}${['st', 'nd', 'rd'][g - 1] || 'th'} generation` : `${g}e génération`)
-    : null;
+  const generation = generationText(Number(a.generation), isEn);
 
   return {
     name: a.name || 'N/A',

@@ -1,0 +1,57 @@
+{
+ "avion": "HESA Ababil",
+ "article": "https://en.wikipedia.org/wiki/HESA_Ababil",
+ "pays": {
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "The '''HESA Ababil''' ({{langx|fa|ابابیل}}) is an Iranian family of single-engine multirole tactical [[unmanned aerial vehicle]]s manufactured by [[Iran Aircraft Manufacturing Industrial Company]]",
+   "source": "https://en.wikipedia.org/wiki/HESA_Ababil",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "|issue=4 |pages=12 |publisher=Foreign Military Studies Office}}</ref> Their use began in summer 2014, shortly after the [[Fall of Mosul]], from [[Rasheed Air Base]].<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/HESA_Ababil",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,Iran,2007,?,5,,Ababil-3,(armed) reconnaissance drone,5,?,2008,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Syrian Ground Force|Syrian Arab Army]]: Ababil-3<ref name=\"isr1\">{{Cite web|url=https://www.inss.org.il/publication/syrian-army-2023/|title=Rebuilding the Syrian Military: The Threat to",
+   "source": "https://en.wikipedia.org/wiki/HESA_Ababil",
+   "appui": "ref"
+  },
+  "TJK": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Tajikistan,Iran,2021,?,,,Ababil-T,armed drone,6,?,2023; 2024; 2025,New,Produced under licence in Tajikistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Yémen": "livré aux Houthis, groupe armé",
+  "Libye": "armée nationale libyenne, groupe armé",
+  "Liban": "Hezbollah, groupe armé"
+ },
+ "remarques": ""
+}

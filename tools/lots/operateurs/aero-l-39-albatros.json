@@ -1,0 +1,438 @@
+{
+ "avion": "Aero L-39 Albatros",
+ "article": "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
+ "pays": {
+  "AFG": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Czechoslovakia,1977,?,26,,L-39C Albatros,(armed) trainer aircraft,26,?,1977; 1983; 1984,New,Financed with Soviet aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Ukraine,2005,?,4,?,L-39C Albatros,(armed) trainer aircraft,2,?,2006,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARM": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Armenia,Ukraine,2003,?,2,,L-39C Albatros,(armed) trainer aircraft,2,,2004,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* 15 aircraft as of December 2026.<ref name=\"World Air Forces 2027\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Aero_L-39_Albatros_operators",
+   "appui": "ref"
+  },
+  "BDI": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* 2 aircraft as of December 2026.<ref name=\"World Air Forces 2027\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Aero_L-39_Albatros_operators",
+   "appui": "ref"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,Czechia,1995,?,8,,L-39Z Albatros,trainer/combat aircraft,8,,1995,New,Deal incl barter trade (jute); L-39ZA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria,Czechoslovakia,1985,?,18,,L-39Z Albatros,trainer/combat aircraft,18,?,1986; 1987,New,L-39ZO version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BLR": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Belarus,Ukraine,2005,,10,,L-39C Albatros,(armed) trainer aircraft,10,,2005; 2006,Second hand but modernized,Second-hand but probably modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAF": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Central African Republic,Russia,2022,?,6,?,L-39C Albatros,(armed) trainer aircraft,6,?,2022; 2023,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* 2 aircraft as of December 2026.<ref name=\"World Air Forces 2027\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Aero_L-39_Albatros_operators",
+   "appui": "ref"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,Czechoslovakia,1982,?,4,?,L-39C Albatros,(armed) trainer aircraft,4,?,1983,Second hand,Second-hand; supplier uncertain",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "| introduction=28 March 1972 with the [[Czechoslovak Air Force]]<ref>{{cite web|author=John Pike|url=http://www.globalsecurity.org/military/world/europe/l-39.htm|title=Aero L-39",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
+   "appui": "ref"
+  },
+  "CUB": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Czechoslovakia,1981,?,30,,L-39C Albatros,(armed) trainer aircraft,30,?,1982,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* 6 L-39NG aircraft owned and operated by [[:cs:LOM Praha]] as of December 2026.<ref name=\"World Air Forces 2027\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Aero_L-39_Albatros_operators",
+   "appui": "ref"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 1990,
+   "note": null,
+   "preuve": "East Germany (GDR),Czechoslovakia,1972,,52,,L-39Z Albatros,trainer/combat aircraft,52,,1977; 1978; 1982,New,L-39ZO version; incl 2 L-39V target-towing version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Czechoslovakia,1987,,32,,L-39Z Albatros,trainer/combat aircraft,20,?,1987; 1988,New,L-39ZA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Libya,1990,,10,?,L-39Z Albatros,trainer/combat aircraft,10,?,1990,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EST": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": {
+    "fr": "Loués via une société lettone",
+    "en": "Leased through a Latvian company"
+   },
+   "preuve": "Estonia,Ukraine,2012,,2,,L-39C Albatros,(armed) trainer aircraft,2,,2013,Second hand,Second-hand; leased via Latvian company",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Czechoslovakia,1982,?,24,,L-39C Albatros,(armed) trainer aircraft,24,,1983; 1988,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GEO": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Georgia,Ukraine,2006,,8,?,L-39C Albatros,(armed) trainer aircraft,8,?,2007,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": null,
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,Czechia,1998,?,2,,L-39Z Albatros,trainer/combat aircraft,2,,1999,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GNQ": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Equatorial Guinea,Ukraine,2006,?,2,?,L-39C Albatros,(armed) trainer aircraft,2,,2007,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Germany,1993,,20,,L-39Z Albatros,trainer/combat aircraft,20,,1993,Second hand,Second-hand (former East Germany equipment inherited by Germany); $6m aid deal (incl 4 more for spare parts only);",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": null,
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Czechoslovakia,1973,?,22,,L-39C Albatros,(armed) trainer aircraft,22,,1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "Kazakhstan,Russia,1995,?,13,?,L-39C Albatros,(armed) trainer aircraft,13,?,1996; 2000,Second hand,Second-hand; payment for Russian debt to Kazakhstan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KGZ": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{KGZ}}<ref name=\"JanesList\"/>",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,Bulgaria,1996,?,4,?,L-39Z Albatros,trainer/combat aircraft,4,,1996; 1997,Second hand,Second-hand (but modernized in Israel before delivery); possibly sold via original Czech producer",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,Czechoslovakia,1978,,181,,L-39Z Albatros,trainer/combat aircraft,181,,1978; 1979; 1981; 1982; 1983,New,L-39ZO version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LTU": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 2024,
+   "note": null,
+   "preuve": "Lithuania,Russia,1993,,4,,L-39C Albatros,(armed) trainer aircraft,4,,1993,Second hand,Second-hand; $80000 deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Russia,2020,?,6,,L-39C Albatros,(armed) trainer aircraft,6,,2022,Second hand,Second-hand; for ground attack",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,Slovakia,2013,?,1,,L-39Z Albatros,trainer/combat aircraft,1,,2014,Second hand,Second-hand; probably modernized in Romania before delivery; L-39ZO version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Czechoslovakia,1984,?,24,,L-39Z Albatros,trainer/combat aircraft,24,,1986; 1987,New,L-39ZA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Czechoslovakia,1980,?,32,,L-39Z Albatros,trainer/combat aircraft,32,,1981; 1982; 1983; 1984; 1985,New,L-39ZA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Soviet Union,Czechoslovakia,1972,,2080,,L-39C Albatros,(armed) trainer aircraft,1949,?,1974; 1975; 1976; 1977; 1978; 1979; 1980; 1981; 1982; 1983; 1984; 1985; 1986; 1987; 1988; 1989,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SSD": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "South Sudan,Uganda,2015,?,2,?,L-39Z Albatros,trainer/combat aircraft,2,,2016,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SVK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* 9 aircraft as of December 2026.<ref name=\"World Air Forces 2027\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Aero_L-39_Albatros_operators",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Czechoslovakia,1979,?,99,,L-39Z Albatros,trainer/combat aircraft,99,,1980; 1981; 1982; 1983; 1984; 1985; 1986,New,Incl 55 L-39ZO and 44 L-39ZA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 2021,
+   "note": null,
+   "preuve": "Thailand,Czechia,1992,,36,,L-39Z Albatros,trainer/combat aircraft,36,,1993; 1994,New,$200 m deal; L-39ZE version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TJK": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Tajikistan,Russia,2007,?,4,,L-39C Albatros,(armed) trainer aircraft,4,,2007,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TKM": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{TKM}}<ref name=\"JanesList\"/>",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
+   "appui": "ref"
+  },
+  "TUN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* 9 aircraft as of December 2020.<ref name=\"World Air Forces 2021\" /> All retired by late 2026.<ref name=\"World Air Forces 2027\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Aero_L-39_Albatros_operators",
+   "appui": "ref"
+  },
+  "UGA": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Uganda,Libya,1986,?,3,,L-39Z Albatros,trainer/combat aircraft,3,,1987,Second hand,Second-hand; L-39ZA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* 41 aircraft as of December 2026.<ref name=\"World Air Forces 2027\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Aero_L-39_Albatros_operators",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* 6 aircraft as of December 2026.<ref name=\"World Air Forces 2027\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Aero_L-39_Albatros_operators",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Czechoslovakia,1980,?,24,?,L-39C Albatros,(armed) trainer aircraft,24,,1980; 1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Yemen,Czechia,1999,,12,,L-39C Albatros,(armed) trainer aircraft,12,?,1999,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Sénégal": "commande de L-39NG, livraison non attestée",
+  "Nicaragua": "cité sans aucun détail, livraison non attestée",
+  "Abkhazie": "entité non reconnue",
+  "France": "patrouille et sociétés civiles",
+  "États-Unis": "patrouilles et sociétés privées",
+  "Canada": "exemplaires d'une société civile",
+  "Pays-Bas": "exemplaires d'une société civile",
+  "Tchad": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Corée du Nord": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,125 @@
+{
+ "avion": "CAIG Wing Loong",
+ "article": "https://en.wikipedia.org/wiki/CAIG_Wing_Loong",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,China,2011,?,25,?,Wing Loong-1,armed drone,25,?,2013; 2014; 2015; 2016; 2017,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Policy|access-date=7 November 2016|date=20 March 2015|quote=Since 2011, China has also sold the Wing Loong, an armed drone, to several countries in Africa and the Middle East, including Nigeria,",
+   "source": "https://en.wikipedia.org/wiki/CAIG_Wing_Loong",
+   "appui": "ref"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,China,2021,?,24,?,Wing Loong-2,armed drone,2,?,2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,China,2016,?,10,?,Wing Loong-1,armed drone,10,?,2016; 2017; 2018,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,China,2021,,2,?,Wing Loong-1,armed drone,2,?,2021,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{flag|Indonesia}}<ref name=\"Deliveries2021\">{{cite web|title=Wing Loong Unmanned Aerial Vehicle (UAV)|url=https://www.airforce-technology.com/projects/wing-loong-unmanned-aerial-vehicle-uav/|access-",
+   "source": "https://en.wikipedia.org/wiki/CAIG_Wing_Loong",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Kazakhstan,China,2015,?,3,?,Wing Loong-1,armed drone,3,,2016,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,United Arab Emirates,2020,?,3,?,Wing Loong-1,armed drone,3,?,2020,Second hand,Probbaly second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,China,2020,,5,?,Wing Loong-2,armed drone,5,?,2020; 2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,China,2015,?,5,?,Wing Loong-1,armed drone,5,?,2015,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,China,2014,?,15,?,Wing Loong-1,armed drone,15,?,2015; 2016; 2017,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{flag|Serbia}} — Purchased 9<ref name=\"Deliveries2021\"/>",
+   "source": "https://en.wikipedia.org/wiki/CAIG_Wing_Loong",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Uzbekistan,China,2013,,5,?,Wing Loong-1,armed drone,5,?,2014,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

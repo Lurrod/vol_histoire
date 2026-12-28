@@ -5,7 +5,7 @@
   "date_start": "1975-10-29T23:00:00.000Z",
   "date_end": "1991-09-05T22:00:00.000Z",
   "description": "Guerre opposant le Front Polisario au Maroc (et à la Mauritanie jusqu'en 1979) pour le contrôle de l'ancien Sahara espagnol. Les missiles sol-air du Polisario infligent des pertes à l'aviation marocaine.",
-  "count": 2,
+  "count": 3,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -44,6 +44,10 @@
       "role": null,
       "type_name_fr": "Multirôle",
       "role_sources": []
+    },
+    {
+      "id": null,
+      "name": "Alpha Jet"
     }
   ]
 }

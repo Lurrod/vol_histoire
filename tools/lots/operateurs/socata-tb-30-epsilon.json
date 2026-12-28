@@ -1,0 +1,44 @@
+{
+ "avion": "SOCATA TB-30 Epsilon",
+ "article": "https://en.wikipedia.org/wiki/SOCATA_TB_30_Epsilon",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[French Air Force]]<ref name=\"Flight dir2012 p50\">Hoyle ''Flight International'' 2012, p. 50.</ref>",
+   "source": "https://en.wikipedia.org/wiki/SOCATA_TB_30_Epsilon",
+   "appui": "ref"
+  },
+  "PRT": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Portuguese Air Force]]<ref name=\"World Air Forces 2023\">{{cite news |last = |first = |url= https://www.flightglobal.com/download?ac=90688|title = World Air Forces 2023|newspaper = Flight",
+   "source": "https://en.wikipedia.org/wiki/SOCATA_TB_30_Epsilon",
+   "appui": "ref"
+  },
+  "SEN": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Senegal|Senegalese Air Force]]<ref name=\"World Air Forces 2023\"/>",
+   "source": "https://en.wikipedia.org/wiki/SOCATA_TB_30_Epsilon",
+   "appui": "ref"
+  },
+  "TGO": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Togo|Togolese Air Force]]<ref name=\"World Air Forces 2023\"/>",
+   "source": "https://en.wikipedia.org/wiki/SOCATA_TB_30_Epsilon",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

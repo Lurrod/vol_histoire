@@ -1,0 +1,37 @@
+{
+ "avion": "F/A-18E Super Hornet",
+ "article": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+ "pays": {
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Australian Air Force]] – 24 F/A-18Fs in service<ref name=\"World Air Forces 2025\">{{cite web |last=Hoyle |first=Craig |year=2024 |title=World Air Forces 2025",
+   "source": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+   "appui": "ref"
+  },
+  "KWT": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "for Kuwait |url=https://www.janes.com/osint-insights/defence-news/boeing-completes-super-hornet-deliveries-for-kuwait |access-date=3 December 2025 |website= Janes.com |date= 6 September",
+   "source": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[United States Navy]] – 416 F/A-18E/Fs in service plus 93 on order as of 2025<ref name=\"World Air Forces 2025\"/>",
+   "source": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Malaisie": "offre de Boeing sans suite"
+ },
+ "remarques": ""
+}

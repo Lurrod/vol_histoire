@@ -1,0 +1,39 @@
+{
+ "avion": "IAI Harop",
+ "article": "https://en.wikipedia.org/wiki/IAI_Harop",
+ "pays": {
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "|title=Անօդաչու սարքի անկումը Մարտակերտում|date=4 April 2016|access-date=6 April 2016|via=YouTube|archive-url=https://web.archive.org/web/20160406191927/https://www.youtube.com/watch?v=oCtjjpqF73g|arc",
+   "source": "https://en.wikipedia.org/wiki/IAI_Harop",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "|title=Indian air force orders Harop loitering munitions |work=Flightglobal.com|access-date=6 April 2016|archive-url=https://web.archive.org/web/20160509020446/https://www.flightglobal.com/news/articl",
+   "source": "https://en.wikipedia.org/wiki/IAI_Harop",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{ISR}}<ref name=\"iaia\">{{cite book |title=Jane's All the World's Aircraft: Unmanned 2014-2015 |publisher=IHS Jane's |year=2014 |isbn=978-0710630964 |editor=Martin Streetly |location=London",
+   "source": "https://en.wikipedia.org/wiki/IAI_Harop",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Pays-Bas": "acquisition annoncée, livraison non établie",
+  "Corée du Nord": "copie sans licence",
+  "Maroc": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

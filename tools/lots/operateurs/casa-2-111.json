@@ -1,0 +1,17 @@
+{
+ "avion": "CASA 2.111",
+ "article": "https://en.wikipedia.org/wiki/CASA_2.111",
+ "pays": {
+  "ESP": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1973,
+   "note": null,
+   "preuve": "In 1937, during the [[Spanish Civil War]], the [[Spanish Nationalist Air Force]] received a number of He 111Bs from Germany, which had begun to receive the improved He 111D model, receiving He 111Es",
+   "source": "https://en.wikipedia.org/wiki/CASA_2.111",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Seule preuve référencée : production pour l'Espagne, l'armée de l'air n'est nommée que dans l'encadré"
+}

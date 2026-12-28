@@ -1,0 +1,17 @@
+{
+ "avion": "Denel Dynamics Skua",
+ "article": "https://en.wikipedia.org/wiki/Denel_Dynamics_Skua",
+ "pays": {
+  "ZAF": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "the South African Air Force used Skua in the run up to the 2010 Soccer World Cup",
+   "source": "https://suasnews.com/2012/03/denel-dynamics-touts-south-african-uav-expertise",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

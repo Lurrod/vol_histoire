@@ -18,13 +18,14 @@ const express = require('express');
 const { renderTemplate } = require('../middleware/serveHtml');
 // Source unique des slugs : une copie locale a divergé en silence pendant
 // des mois, et c'est elle qui fabrique les URL canoniques des 434 fiches.
-const { slugify, idFromSlug } = require('../utils/url');
+const { slugify, idFromSlug, buildDetailsPath } = require('../utils/url');
+const { mergedSheetTarget } = require('../utils/merged-sheets');
 const {
   SITE_URL, DEFAULT_OG_IMAGE, PUBLISHER_LOGO,
   escapeHtml, toAbsoluteUrl, jsonLdScript, breadcrumbLd, langUrl, buildDescription,
   applyHeadMeta, replaceJsonLd, sendSsrHtml,
 } = require('../utils/ssr-head');
-const { findAircraftForSsr } = require('../repositories/ssr-details');
+const { findAircraftForSsr, findAircraftByName } = require('../repositories/ssr-details');
 const { yearOf, isoDay } = require('../utils/calendar-date');
 const { applyHeroFacts } = require('../utils/details-hero-ssr');
 const { applyDescription, applyRelated, applyNextSheet } = require('../utils/details-body-ssr');
@@ -332,7 +333,13 @@ function createDetailsSsrRouter(getPool) {
       // Pas d'identifiant exploitable, ou fiche inconnue : 404 réel.
       if (!id) return sendNotFound(req, res);
       const aircraft = await findAircraftForSsr(getPool(), id);
-      if (!aircraft) return sendNotFound(req, res);
+      if (!aircraft) {
+        // Ancienne fiche nationale : 301 vers la fiche générale.
+        const target = mergedSheetTarget(slugParam);
+        const general = target && await findAircraftByName(getPool(), target);
+        if (!general) return sendNotFound(req, res);
+        return res.redirect(301, `${buildDetailsPath(general.id, general.name)}${buildExtraQuery(req.query)}`);
+      }
 
       // Slug canonique basé sur le nom réel en base + id.
       const canonicalSlug = `${slugify(aircraft.name)}-${aircraft.id}`;

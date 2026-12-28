@@ -1,0 +1,35 @@
+{
+ "avion": "IAI Nesher",
+ "article": "https://en.wikipedia.org/wiki/IAI_Nesher",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 2015,
+   "note": null,
+   "preuve": "* [[Argentine Air Force]]: 39 Daggers received, retired.<ref name=AR>{{cite web|url=http://www.acig.org/artman/publish/article_274.shtml |title=Dassault Mirage III & Mirage 5/Nesher in Israeli",
+   "source": "https://en.wikipedia.org/wiki/IAI_Nesher",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": 1977,
+   "note": null,
+   "preuve": "* [[Israeli Air Force]]: 61<ref name=AR/> Retired.",
+   "source": "https://en.wikipedia.org/wiki/IAI_Nesher",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[South African Air Force]]: 5<ref name=AR/>",
+   "source": "https://en.wikipedia.org/wiki/IAI_Nesher",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "ZAF : cinq Nesher selon une ligne référencée, absents du SIPRI, à vérifier"
+}

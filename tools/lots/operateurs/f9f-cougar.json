@@ -1,0 +1,26 @@
+{
+ "avion": "F9F Cougar",
+ "article": "https://en.wikipedia.org/wiki/Grumman_F9F_Cougar",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1971,
+   "note": null,
+   "preuve": "Argentina,United States,1961,?,2,?,F-9F Cougar,fighter aircraft,2,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1974,
+   "note": null,
+   "preuve": "was phased out when Training Squadron 4 ([[VT-4 (United States)|VT-4]]) re-equipped in February 1974. A F9F-8T, BuNo 14276, is displayed at the [[National Naval Aviation Museum]] at [[NAS",
+   "source": "https://en.wikipedia.org/wiki/Grumman_F9F_Cougar",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

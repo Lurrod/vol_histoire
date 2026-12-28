@@ -1,0 +1,456 @@
+{
+ "avion": "Antonov An-26",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-26",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 2011,
+   "note": null,
+   "preuve": "* [[Afghan Air Force]] – Used until 1977,<ref name=\":1\" /> all remaining aircraft retired June 2011.<ref>{{Cite web |date=2010-12-26 |title=AAF retires An-26 aircraft after 30 years of use",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Soviet Union,1976,?,7,?,An-26,transport aircraft,7,?,1977; 1978,New,Incl for use as bomber aircraft",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BEN": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Benin,Soviet Union,1978,?,2,,An-26,transport aircraft,2,,1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,Soviet Union,1981,?,3,,An-26,transport aircraft,3,,1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": 2011,
+   "note": null,
+   "preuve": "* [[Bulgarian Air Force]] – five used from 1984 until 2011<ref name=sp/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "BLR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Belarusian Air Force]] – three operated December 2016.<ref name=\"fi16 p30\">{{harvnb|Hoyle|2016|p=30}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "CIV": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Cote d'Ivoire,Bulgaria,2017,,2,,An-26,transport aircraft,2,,2018,Second hand,Second-hand; An-26B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Democratic Republic of the Congo Air Force]] – three in service as of 2021.<ref name=\"World Air Forces 2021\">{{cite web |url=https://www.flightglobal.com/download?ac=75345 |title=World Air Forces",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "COG": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,Soviet Union,1980,?,1,?,An-26,transport aircraft,1,?,1980,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CPV": {
+   "statut": null,
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Cabo Verde,Soviet Union,1982,,3,?,An-26,transport aircraft,3,?,1982,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1984,?,6,?,An-26,transport aircraft,6,?,1985,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1975,?,25,?,An-26,transport aircraft,25,?,1976; 1978; 1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1979,?,12,,An-26,transport aircraft,12,,1980; 1981; 1985,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Soviet Union,1977,?,4,?,An-26,transport aircraft,4,?,1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2020,
+   "note": null,
+   "preuve": "* [[Hungarian Air Force]] – 11 delivered from 1974, last one retired June 2020.<ref name=sp>{{cite magazine |last=Przeworski |first=Marcin |date=July 2017 |title=Transportowa Europa cz.II",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1976,,2,,An-26,transport aircraft,2,,1977,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Kazakhstan|Kazakh Air Force]] – five An-24 or An-26 in service December 2015.;<ref name=\"fi16 p39\">{{harvnb|Hoyle|2016|p=39}}</ref> Received one refurbished An-26 from Ukraine on 3",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "KGZ": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Kyrgyzstan,Russia,2017,?,2,,An-26,transport aircraft,2,,2017,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LAO": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Laos,Soviet Union,1978,,3,,An-26,transport aircraft,3,,1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,Soviet Union,1982,?,12,?,An-26,transport aircraft,12,?,1983; 1984; 1985,New,No. could be 13",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MDA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Moldovan Air Force]] – one as of December 2016.<ref name=\"fi16 p41\">{{harvnb|Hoyle|2016|p=41}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "MDG": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Malagasy Air Force]] – two delivered in 1980<ref>{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|page=34}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1976,?,1,,An-26,transport aircraft,1,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Mongolia,Soviet Union,1981,?,4,?,An-26,transport aircraft,4,?,1982,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,Soviet Union,1977,,2,,An-26,transport aircraft,2,,1978,New,Possibly incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NAM": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Namibia,Ukraine,2010,?,1,,An-26,transport aircraft,1,,2010,Second hand,Second-hand; An-26B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NER": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Niger|Niger Air Force]] – one, bought from Libya in 1997<ref>{{cite web |last1=Delalande |first1=Arnaud |title=Niger's desert warriors |date=15 March 2018",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "NIC": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,Soviet Union,1987,?,7,?,An-26,transport aircraft,3,?,1988,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 1993,
+   "note": null,
+   "preuve": "Peru,Soviet Union,1976,,16,,An-26,transport aircraft,16,,1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 2009,
+   "note": null,
+   "preuve": "* [[Polish Air Force]] – 12 operated from 1972 to January 2009; retired<ref>{{in lang|pl}} D. Sałata, K. Sałata, A. Wrona, ''Pożegnanie Ana-26'' (Goodbye to An-26), \"Skrzydlata Polska\" Nr. 2/2009,",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Romanian Air Force]] – one as of 2023<ref>{{cite news |url=https://www.flightglobal.com/download?ac=90688 |title=World Air Forces 2023 |newspaper=Flight Global |publisher=Flightglobal Insight",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1972,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Aerospace Forces]] – 104 as of December 2016.<ref name=\"fi16 p45\">{{harvnb|Hoyle|2016|p=45}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan : An-26, 4",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,Soviet Union,1971,?,2,,An-26,transport aircraft,2,?,1973,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SSD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "South Sudan : An-26, 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "SVK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2016,
+   "note": null,
+   "preuve": "* [[Slovak Air Force]] – Two, retired in 2016, to be replaced by [[Alenia C-27J Spartan]] aircraft beginning in 2017.<ref>{{cite web |title=World Air Forces 2017",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Syrian Air Force]] – Six as of 2023.<ref>{{Cite book |title=The military balance 2023 |date=2023 |first=James |last=Hackett |publisher=International Institute for Strategic Studies",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,Libya,1994,?,1,,An-26,transport aircraft,1,,1994,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TJK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Tajikistan : An-26, 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "TKM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Turkmenistan]] – one<ref name=\"World Air Forces 2026\">{{cite report |last=Hoyle |first=Craig |year=2025 |title=World Air Forces 2026",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ukrainian Naval Aviation]] – two as of December 2016 in the service of [[10th Naval Aviation Brigade (Ukraine)|10th Naval Aviation Brigade]]<ref name=\"fi16 p49\">{{harvnb|Hoyle|2016|p=49}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 2003,
+   "fin": 2007,
+   "note": null,
+   "preuve": "* [[United States Air Force]] – Operated 2003–2007 by the [[6th Special Operations Squadron]]<ref>{{cite web |title=6th Special Operations Squadron Fact Sheet",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Military of Uzbekistan|Uzbek Air Force]] – four as of December 2016<ref name=\"fi16 p53\">{{harvnb|Hoyle|2016|p=53}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-26",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1979,,50,?,An-26,transport aircraft,50,?,1981; 1982; 1983; 1984,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "North Yemen,Soviet Union,1979,?,2,?,An-26,transport aircraft,2,?,1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "South Yemen,Soviet Union,1983,?,7,,An-26,transport aircraft,7,?,1984; 1985,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Yugoslavia,Soviet Union,1975,?,14,,An-26,transport aircraft,14,?,1976; 1977,New,Yugoslav designation T-70",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Soviet Union,1981,?,4,?,An-26,transport aircraft,4,?,1982,New,Part of deal worth $72-100 m",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Chine": "Xian Y-7, copie de désignation distincte",
+  "Transnistrie": "entité non reconnue",
+  "Serbie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Cambodge": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Allemagne": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Guinée-Bissau": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Lituanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Pakistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Tanzanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Police maritime du Puntland (entité non reconnue) non retenue"
+}

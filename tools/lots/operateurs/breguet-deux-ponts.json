@@ -1,0 +1,19 @@
+{
+ "avion": "Breguet Deux-Ponts",
+ "article": "https://en.wikipedia.org/wiki/Breguet_763_Deux-Ponts",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "In October 1955 an order for 30 Breguet Br.765 ''Sahara'' aircraft for the [[Armée de l'Air]] was announced. This order was cancelled by the end of the year, but construction on four aircraft was so",
+   "source": "https://en.wikipedia.org/wiki/Breguet_763_Deux-Ponts",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Royaume-Uni": "location à la compagnie Silver City, usage civil"
+ },
+ "remarques": ""
+}

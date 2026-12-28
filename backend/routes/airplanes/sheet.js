@@ -44,6 +44,17 @@ async function getArmament(ctx, req, res) {
   res.json(weaponRows(rows, req.lang));
 }
 
+/** Pays utilisateurs traduits, dans l'ordre alphabétique de la langue. */
+function operatorRows(rows, lang) {
+  return pickLangMany(rows, lang, ['name', 'note'], ['name'])
+    .sort((a, b) => a.name.localeCompare(b.name, lang));
+}
+
+async function getOperators(ctx, req, res) {
+  const rows = await airplanesRepo.findOperators(ctx.getPool(), req.params.id);
+  res.json(operatorRows(rows, req.lang));
+}
+
 async function getTech(ctx, req, res) {
   const rows = await airplanesRepo.findTech(ctx.getPool(), req.params.id);
   res.json(pickLangMany(rows, req.lang, ['name', 'description'], ['name']));
@@ -73,6 +84,7 @@ async function getRelated(ctx, req, res) {
     tech: pickLangMany(related.tech, req.lang, ['name', 'description'], ['name']),
     missions: withKeys(related.missions, pickLangMany(related.missions, req.lang, ['name', 'description']), false),
     wars: withKeys(related.wars, pickLangMany(related.wars, req.lang, WAR_FIELDS), true),
+    operators: operatorRows(related.operators, req.lang),
   });
 }
 
@@ -95,5 +107,5 @@ async function getFavorite(ctx, req, res) {
 }
 
 module.exports = {
-  getAirplane, getArmament, getTech, getMissions, getWars, getRelated, getLineage, getFavorite,
+  getAirplane, getArmament, getTech, getMissions, getWars, getOperators, getRelated, getLineage, getFavorite,
 };

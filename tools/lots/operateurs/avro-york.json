@@ -1,0 +1,47 @@
+{
+ "avion": "Avro York",
+ "article": "https://en.wikipedia.org/wiki/Avro_York",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1945,
+   "fin": 1947,
+   "note": null,
+   "preuve": "''MW140'', ''Endeavour'', flew to [[Australia]] in 1945 to become the personal aircraft of [[Prince Henry, Duke of Gloucester|the Duke of Gloucester]], Australia's Governor-General.<ref",
+   "source": "https://en.wikipedia.org/wiki/Avro_York",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1954, the French [[Aéronavale]] procured five Yorks from the British Air Ministry and operated the type at [[Paris–Le Bourget Airport|Le Bourget]] for around a year.<ref name=\"auto\">Hannah 1967,",
+   "source": "https://en.wikipedia.org/wiki/Avro_York",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1943,
+   "fin": null,
+   "note": null,
+   "preuve": "On 25 March 1943, [[RAF Transport Command]] had been formed, which soon established a clear requirement for the strengthening of Britain's air transport forces; the York became the first British",
+   "source": "https://en.wikipedia.org/wiki/Avro_York",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1944,
+   "fin": null,
+   "note": {
+    "fr": "Un avion prêté, transport du Premier ministre",
+    "en": "One loaned aircraft, PM transport"
+   },
+   "preuve": "It was seconded to the South African Air Force as 4999 in May 1944",
+   "source": "https://edcoatesaircraftphotos.com/ac5/ROW%20Africa/ZS-DGN.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

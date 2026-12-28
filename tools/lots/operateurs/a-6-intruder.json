@@ -1,0 +1,19 @@
+{
+ "avion": "A-6 Intruder",
+ "article": "https://en.wikipedia.org/wiki/Grumman_A-6_Intruder",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 1997,
+   "note": null,
+   "preuve": "prototype made its [[maiden flight]]; the type was introduced to squadron service during February 1963. The A-6 was operated by both the U.S. Navy and U.S. Marine Corps as their principal",
+   "source": "https://en.wikipedia.org/wiki/Grumman_A-6_Intruder",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Israël": "demande d'achat de 1966, jamais livrée"
+ },
+ "remarques": ""
+}

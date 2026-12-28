@@ -1,0 +1,17 @@
+{
+ "avion": "KB-29 Superfortress",
+ "article": "https://en.wikipedia.org/wiki/Boeing_KB-29_Superfortress",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The plane was refuelled four times during daylight hours in the air by KB-29M tanker planes of the 43rd Air Refuelling Squadron.",
+   "source": "https://airplanes-online.com/military-aerial-tankers.htm",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

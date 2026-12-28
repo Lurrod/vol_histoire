@@ -1,0 +1,17 @@
+{
+ "avion": "SAI KZ X",
+ "article": "https://en.wikipedia.org/wiki/SAI_KZ_X",
+ "pays": {
+  "DNK": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "deliveries to the Danish Army commenced in 1952",
+   "source": "https://all-aero.com/2025/01/30/kramme-zeuthen-kz-x-sai-kz-x",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

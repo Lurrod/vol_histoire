@@ -1,0 +1,21 @@
+{
+ "avion": "Paramount Mwari",
+ "article": "https://en.wikipedia.org/wiki/Paramount_Mwari",
+ "pays": {
+  "MOZ": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,South Africa,2021,?,3,?,Mwari,ground-attack aircraft,1,,2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Albanie": "livraison affirmée par l'article sans référence propre, introuvable ailleurs",
+  "République démocratique du Congo": "commandé, livraison non établie",
+  "Afrique du Sud": "essais opérationnels du prototype seulement"
+ },
+ "remarques": ""
+}

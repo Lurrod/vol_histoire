@@ -1,0 +1,17 @@
+{
+ "avion": "Boeing EC-135",
+ "article": "https://en.wikipedia.org/wiki/Boeing_EC-135",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 2000,
+   "note": null,
+   "preuve": "were based at various locations throughout the United States and worldwide. Operations began in 1961 with the [[34th Air Refueling Squadron]] at [[Offutt Air Force Base]] (Nebraska), initially using",
+   "source": "https://en.wikipedia.org/wiki/Boeing_EC-135",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

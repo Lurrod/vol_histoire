@@ -1,0 +1,17 @@
+{
+ "avion": "Boeing E-4",
+ "article": "https://en.wikipedia.org/wiki/Boeing_E-4",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "The E-4 fleet was originally deployed in 1974,<ref name=USAF_fact_sheet /> when it was termed National Emergency Airborne Command Post (NEACP), often pronounced \"kneecap\". The aircraft was to provide",
+   "source": "https://en.wikipedia.org/wiki/Boeing_E-4",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

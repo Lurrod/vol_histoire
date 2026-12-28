@@ -1,0 +1,20 @@
+{
+ "avion": "Yakovlev Yak-27",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-27",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "*[[Soviet Air Force]]<ref>[http://www.ww2.dk/new/air%20force/regiment/orap/orap.htm Independent Reconnaissance Aviation Regiments of the VVS (1945-91)]</ref>",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-27",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

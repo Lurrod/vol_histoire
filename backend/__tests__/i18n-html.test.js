@@ -56,4 +56,12 @@ describe('localizeBody', () => {
     expect(localizeBody('<button data-i18n-aria="search.label">', DICT))
       .toBe('<button data-i18n-aria="search.label" aria-label="Search">');
   });
+
+  test('info-bulle (title) et texte d\'image (alt) : remplacés ; aria-label et title sur le même bouton', () => {
+    expect(localizeBody('<button aria-label="Chercher" title="Chercher" data-i18n-aria="search.label" data-i18n-title="search.label">', DICT))
+      .toBe('<button aria-label="Search" title="Search" data-i18n-aria="search.label" data-i18n-title="search.label">');
+    expect(localizeBody('<img alt="Photo" data-i18n-alt="nav.home" width="8">', DICT)).toBe('<img alt="Home" data-i18n-alt="nav.home" width="8">');
+    const missing = '<button title="Chercher" data-i18n-title="nope.key">';
+    expect(localizeBody(missing, DICT)).toBe(missing);
+  });
 });

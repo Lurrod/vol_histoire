@@ -1,0 +1,69 @@
+{
+ "avion": "Embraer KC-390 Millennium",
+ "article": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium",
+ "pays": {
+  "BRA": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "name=\"flight4sep2019\" /> with eight delivered as of October 2025.<ref>{{Cite web |date=3 October 2025 |title=Embraer da un nuevo paso para completar la entrega de los 19 aviones KC-390 ordenados por",
+   "source": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium",
+   "appui": "ref"
+  },
+  "CZE": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "The Czech Air Force received on Jul. 6, 2026 its first C-390 Millennium transport aircraft",
+   "source": "https://theaviationist.com/2026/07/08/czech-air-force-first-c-390-millennium/",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Brazil,2020,,2,,C-390 Millennium,transport aircraft,2,,2024; 2025,New,KC-390 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,Brazil,2019,,5,,C-390 Millennium,transport aircraft,3,,2023; 2024; 2025,New,$920 m deal (incl 12 years support and production of components in Portugal); delivery planned 2023-2027",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Embraer has concluded the on-time delivery of the first C-390 Millennium multi-mission aircraft",
+   "source": "https://asiapacificdefencereporter.com/posts/embraer-delivers-c-390-millennium-on-schedule-to-south-korea",
+   "appui": "autre"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "Forces|Uzbekistan Air Force]]{{dash}}undisclosed customer for the C-390 unveiled in February 2026.<ref>{{Cite web |last=Roukoz |first=Jules |date=2026-02-03 |title=Republic of Uzbekistan revealed as",
+   "source": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Autriche": "premier vol en décembre 2026, livraisons prévues à partir de 2028",
+  "Pays-Bas": "commandé, non livré",
+  "Suède": "commandé, non livré",
+  "Grèce": "commandé, non livré",
+  "Émirats arabes unis": "commandé, non livré",
+  "Colombie": "commande annoncée, non livré"
+ },
+ "remarques": "Corée du Sud : premier avion livré en décembre 2026, année non écrite faute d’extrait daté"
+}

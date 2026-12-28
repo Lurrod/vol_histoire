@@ -15,6 +15,9 @@ pas besoin : `db_backup/db.sql` puis les fiches contiennent déjà le résultat.
 | `006_pages_constructeurs.sql` | Colonnes de l'histoire des constructeurs sur `manufacturer` ; contenu dans `db_backup/zz_constructeurs.sql`, à jouer ensuite | oui (additive) : à jouer **avant** la fusion du code qui les lit |
 | `007_pages_armement.sql` | Colonnes des pages armement sur `armement` (catégorie, pays, chiffres, texte) ; contenu et liaisons dans `db_backup/zz_armement.sql`, à jouer ensuite | oui (additive) : à jouer **avant** le déploiement |
 | `008_photos_armes.sql` | Photo de chaque arme sur `armement` (adresse, auteur, licence, page d'origine) ; contenu dans `db_backup/zz_armement.sql`, à jouer ensuite | oui (additive) : à jouer **avant** le déploiement |
+| `009_recherche.sql` | Fonction `search_fold()` et colonne `search_index` : la recherche ignore accents, tirets et ponctuation. L'ancienne colonne `search_vector` reste pour le code précédent ; à retirer par une migration ultérieure | oui (additive) : à jouer **avant** le déploiement |
+| `010_pays_utilisateurs.sql` | Table `airplane_operators` (pays, statut, années, source) ; contenu dans `db_backup/zz_operateurs.sql`, à jouer ensuite, après `001` qui déclare les pays | oui (additive) : à jouer **avant** le déploiement |
+| `011_fiches_nationales.sql` | Quinze fiches nationales du même avion réunies à la fiche générale : quatre renommées et généralisées, onze supprimées (favoris et dates clés suivent) | oui, mais les onze anciennes adresses répondent 404 et le Typhoon manque au comparateur de l'accueil tant que le nouveau code n'est pas en ligne : à jouer juste **avant** le déploiement |
 
 **Suivi.** Chaque migration s'inscrit dans `schema_migrations` (`INSERT … ON CONFLICT DO NOTHING` à la fin du script) et s'ajoute à `REQUIRED_MIGRATIONS` (`backend/utils/schema-migrations.js` ; un test compare la liste aux fichiers de ce dossier). Au démarrage en production, une migration absente de la table empêche le serveur de démarrer : les tests de fumée du déploiement échouent et le retour arrière se déclenche, au lieu d'un code qui lit une colonne absente. `db_backup/db.sql` inscrit d'emblée toutes les migrations.
 
@@ -42,6 +45,10 @@ psql -U vol_user -d vol_histoire -f backend/migrations/001_mise_a_niveau.sql
 psql -U vol_user -d vol_histoire -f backend/migrations/002_securite_sessions.sql
 psql -U vol_user -d vol_histoire -f backend/migrations/003_jetons_haches.sql
 
+# 1 ter. Migrations 004 à 011, dans l'ordre (celles qui ne sont pas encore
+#    dans schema_migrations). La 011 passe AVANT charger-fiches.js, qui
+#    créerait sinon « Alpha Jet » à côté de « Alpha Jet Allemand ».
+
 # 2. Fiches absentes de la base (276 au passage v4.7.0, 51 aux lots 25-28)
 #    --dry-run liste sans rien écrire
 node backend/migrations/charger-fiches.js --dry-run
@@ -56,6 +63,7 @@ psql -U vol_user -d vol_histoire -f backend/db_backup/zz_conflits.sql
 psql -U vol_user -d vol_histoire -f backend/db_backup/zz_specs_strate7.sql
 psql -U vol_user -d vol_histoire -f backend/db_backup/zz_constructeurs.sql
 psql -U vol_user -d vol_histoire -f backend/db_backup/zz_armement.sql
+psql -U vol_user -d vol_histoire -f backend/db_backup/zz_operateurs.sql
 ```
 
 L'étape 1 seule laisse la base au nombre de fiches qu'elle avait : elle porte le
@@ -88,7 +96,11 @@ second passage.
 `zz_constructeurs.sql` complète les lignes de `manufacturer` (histoire, dates, sources des pages
 constructeurs). Il est généré (`tools/lots/constructeurs_build.py`, contrôlé en CI) et ne dépend pas des fiches.
 
-`zz_armement.sql` en dernier : il est la **source unique** des armes et des liaisons appareil-arme, que
+`zz_armement.sql` puis `zz_operateurs.sql` en dernier, après tout chargement de fiches. `zz_operateurs.sql` est la
+**source unique** des pays utilisateurs (`tools/lots/operateurs_build.py`) : il supprime les lignes absentes de sa liste, et une
+fiche sans liste garde son seul nombre d'opérateurs.
+
+`zz_armement.sql` est la **source unique** des armes et des liaisons appareil-arme, que
 les fiches ne portent plus. Il supprime les liaisons absentes de sa liste ; il doit donc passer après tout
 chargement de fiches. Généré par `tools/lots/armement_build.py`, contrôlé en CI, sans écriture au second passage.
 
@@ -102,5 +114,3 @@ Les `UPDATE` de `001` qui ne trouvent pas leur cible sont sans effet : il peut
   accentués (`Étendard IV`, `Super Mystère B2`) sont importés corrompus.
 - `001` s'interrompt sans rien modifier si la base contient des valeurs hors
   plage au moment de poser les contraintes `CHECK`.
-- Le fichier `001_airplanes_search_vector.sql` référencé par un commentaire de
-  `db.sql` n'a jamais été versionné ; il n'est pas reconstitué ici.

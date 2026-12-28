@@ -1,0 +1,24 @@
+{
+ "avion": "Radioplane MQM-57 Falconer",
+ "article": "https://en.wikipedia.org/wiki/Radioplane_BTT",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Series production of the SD-1 for the U.S. Army started in 1959.",
+   "source": "https://www.designation-systems.net/dusrm/m-57.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Australie": "famille BTT (drones-cibles), pas la version de reconnaissance",
+  "Belgique": "famille BTT, emploi du Falconer non établi",
+  "Canada": "famille BTT, emploi du Falconer non établi",
+  "Mexique": "famille BTT, emploi du Falconer non établi",
+  "Suède": "famille BTT, emploi du Falconer non établi",
+  "Royaume-Uni": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

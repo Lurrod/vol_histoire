@@ -1,0 +1,20 @@
+{
+ "avion": "Bayraktar Kızılelma",
+ "article": "https://en.wikipedia.org/wiki/Bayraktar_K%C4%B1z%C4%B1lelma",
+ "pays": {
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "| in_service = 19 November 2026-present<ref>{{cite web |title=“KIZILELMA” enters inventory |url=https://defensehere.com/en/kizilelma-enters-inventory/ |website=Defensehere |date=19 November 2026",
+   "source": "https://en.wikipedia.org/wiki/Bayraktar_K%C4%B1z%C4%B1lelma",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "accord d'exportation, pas de livraison",
+  "Pakistan": "simple intérêt"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,74 @@
+{
+ "avion": "A-1 Skyraider",
+ "article": "https://en.wikipedia.org/wiki/List_of_Douglas_A-1_Skyraider_operators",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Skyraider remained in limited use by the French Air Force until the 1970s when they were phased out of service",
+   "source": "https://www.warbirdsresourcegroup.org/article_gabon_skyraiders.html",
+   "appui": "autre"
+  },
+  "GAB": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 1985,
+   "note": null,
+   "preuve": "In 1977 the French government gave 8 AD-4N to Gabon.",
+   "source": "https://skyraider.org/otherpics/borne/borne.htm",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1962,
+   "note": null,
+   "preuve": "These were used from 1951 until 1962.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_A-1_Skyraider_operators",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Row of AVRK A-1D Skyraiders, 15 of which were supplied from France despite strong US protests.",
+   "source": "https://acig.org/artman/publish/printer_410.shtml",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1976 the air force began to acquire a modest combat capability in the form of seven propeller-driven Douglas AD-4 Skyraiders obtained from France.",
+   "source": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ch/chadcountrystudy00coll/chadcountrystudy00coll.pdf",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1973,
+   "note": null,
+   "preuve": "* [[VFA-25|VA-25]] (A-1H) <ref name=BaugherN>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_A-1_Skyraider_operators",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1975,
+   "note": null,
+   "preuve": "In 1973 the Air Force handed its remaining Spads over to the South Vietnamese.",
+   "source": "https://historynet.com/more-than-just-a-prop/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Suède": "Svensk Flygtjänst AB, société privée : 14 avions désarmés, remorqueurs de cibles sous contrat",
+  "Vietnam": "plus de 40 avions capturés en 1975, aucun emploi en service trouvé"
+ },
+ "remarques": "Années des États-Unis (1946, 1973) et du Gabon (retrait 1985) : encadré de l'article Douglas A-1 Skyraider. France : première livraison datée de 1958, 1959 ou 1960 selon les sources, année laissée à null ; service résiduel jusque dans les années 1970. Tchad : avions hors d'état en 1987, date d'arrêt inconnue. Cambodge : livraisons françaises de 1964 à 1966, plus quelques avions sud-vietnamiens passés au Cambodge dès 1962 ; fin de service non datée."
+}

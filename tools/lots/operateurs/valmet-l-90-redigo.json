@@ -1,0 +1,37 @@
+{
+ "avion": "Valmet L-90 Redigo",
+ "article": "https://en.wikipedia.org/wiki/Valmet_L-90_Redigo",
+ "pays": {
+  "ERI": {
+   "statut": "retire",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Eritrea,Finland,1992,,8,,L-90TP Redigo,(armed) trainer aircraft,8,,1994; 1995,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "trainers, it can also carry light armament for weapons training, or potentially, for use in a close-support role. The Finnish Air Force only used the L-90 as a liaison aircraft.<ref name=\":0\"",
+   "source": "https://en.wikipedia.org/wiki/Valmet_L-90_Redigo",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Finland,1992,?,10,,L-90TP Redigo,(armed) trainer aircraft,10,?,1992; 1993; 1994; 1995,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Top Aces": "société privée"
+ },
+ "remarques": ""
+}

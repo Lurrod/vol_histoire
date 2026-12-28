@@ -1,0 +1,20 @@
+{
+ "avion": "Tupolev Tu-214R",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-204",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Russia : Tu-214 (EW), 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Corée du Nord": "Air Koryo, Tu-204 civils",
+  "Cuba": "Cubana, Tu-204 civils"
+ },
+ "remarques": ""
+}

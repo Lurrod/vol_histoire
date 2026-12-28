@@ -1,0 +1,140 @@
+{
+ "avion": "T-6 Texan II",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_T-6_Texan_II",
+ "pays": {
+  "ARG": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,United States,2017,,12,,T-6 Texan-2,(armed) trainer aircraft,12,,2017; 2018; 2019,New,T-6C+ armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": {
+    "fr": "Désignation CT-156 Harvard II",
+    "en": "Designated CT-156 Harvard II"
+   },
+   "preuve": "Canada : T-6A (NFTC), 22",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,United States,2020,,10,,T-6 Texan-2,(armed) trainer aircraft,10,,2021; 2022; 2023; 2024; 2025,New,T-6C+ armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "United Kingdom,United States,2016,,10,,T-6 Texan-2,(armed) trainer aircraft,10,,2018,New,Part of 'MFTS' programme; for UK company for training UK armed forces in 'MFTS' programme; T-6C version; UK des",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,United States,1999,,45,,T-6 Texan-2,(armed) trainer aircraft,45,?,2000; 2001; 2002; 2003,New,$223-240 m deal (offsets 120% incl production of parts for 300 T-6A); incl 25 T-6A version and 20 T-",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,United States,2009,,15,,T-6 Texan-2,(armed) trainer aircraft,15,,2009; 2010,New,Part of $257 m deal; T-6A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,United States,2008,,20,?,T-6 Texan-2,(armed) trainer aircraft,20,?,2009; 2010,New,$124 m deal (funded by US 'FMF' aid); T-6A version; Israeli designation Efroni",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,United States,2009,,24,,T-6 Texan-2,(armed) trainer aircraft,24,,2011; 2012,New,$185 m deal; T-6C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,United States,2011,?,6,,T-6 Texan-2,(armed) trainer aircraft,6,,2012,New,T-6C+ armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "New Zealand,United States,2014,,11,,T-6 Texan-2,(armed) trainer aircraft,11,,2014; 2015,New,NZD154 m ($129 m) deal; T-6C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,2020,,12,,T-6 Texan-2,(armed) trainer aircraft,12,,2022; 2023,New,$162 m deal (incl technology transfers and 40% of parts produced in Thailand); T-6TH (T-6C) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUN": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "** No. 13 Squadron<ref>{{Cite web|url=https://militaryleak.com/2022/11/10/tunisian-air-force-receives-first-beechcraft-t-6c-texan-ii-trainer-aircraft/|title=Tunisian Air Force Receives First",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_T-6_Texan_II",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Switzerland,1996,,748,,T-6 Texan-2,(armed) trainer aircraft,324,?,1999; 2000; 2001; 2002; 2003; 2004; 2005; 2006,New,$7 b 'JPATS' programme (incl $4.7 b for aircraft only); incl T-6A and",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,United States,2021,?,12,,T-6 Texan-2,(armed) trainer aircraft,12,,2024; 2025,New,T-6C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Japon": "T-6 commandé, pas encore livré",
+  "Biafra": "T-6 Texan de la Seconde Guerre mondiale, autre avion"
+ },
+ "remarques": ""
+}

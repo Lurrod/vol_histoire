@@ -1,0 +1,335 @@
+{
+ "avion": "DHC-2 Beaver",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ";{{ARG}}<ref>{{cite web|url=http://www.amilarg.com.ar/dhc-2.html|title=DHC-2 en Argentina",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1964,
+   "note": null,
+   "preuve": "During this time, RAAF Antarctic Flight operated De Havilland DHC-2 Beavers across a range of locations between the Wilkes and Mawson coasts.",
+   "source": "https://www.antarctica.gov.au/about-antarctica/history/transportation/aviation/1955-69/",
+   "appui": "autre"
+  },
+  "AUT": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "3B-GA Austrian Air Force / Österreichische Heeresfliegerkräfte from 28-Jul-1960.",
+   "source": "https://dhc-2.com/cn1405.html",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": {
+    "fr": "Gendarmerie royale (police fédérale) seulement",
+    "en": "Royal Canadian Mounted Police only"
+   },
+   "preuve": "A second Norseman replaced the original in 1948 and was joined by the RCMP's first de Havilland Beaver in 1949.",
+   "source": "https://cahf.ca/royal-canadian-mounted-police-air-division/",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Chilean Air Force, Grupo de Aviacion 5. Delivered 11-Nov-1952. Withdrawn from use, 1961.",
+   "source": "https://dhc-2.com/cn353.html",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia Air Force. Used by SATENA and Escuadron de Enlace. Delivered 22-Jan-1951. Withdrawn from use Nov-1992.",
+   "source": "https://dhc-2.com/cn102.html",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Cuban Air Force]] (post Cuban Revolution)<ref name=\"hagp27\">Hagedorn 1993, p. 27</ref>",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "DOM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Dominican Air Force]]<ref name=\"hagp104\">Hagedorn 1993, p. 104</ref>",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1988,
+   "note": null,
+   "preuve": "Rajavartiolaitos käytti kolmea Beaveria vuosina 1951-1988",
+   "source": "https://www.ilmailumuseot.fi/tuotteet.html?id=20738%2F252932",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "The French Military operated the L-20A in South East Asia, many stayed there.",
+   "source": "https://www.dhc-2.com/Military%20Days.pdf",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1989,
+   "note": null,
+   "preuve": "In October 1961, the HAAF Beaver XP820 was delivered to 11 Flight, 656 Squadron Army Air Corps stationed in the Far East.",
+   "source": "https://haaf.uk/beaver-info/",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "G-210 Government of the Republic of Ghana - Ghana Air Force - Delivered 20-Sep-1961.",
+   "source": "https://www.dhc-2.com/cn1485.html",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "From 23 Sept 1968 (At Megara Air Base) to 19 Sept 1972 (At Megara Air Base), first and last flights.",
+   "source": "https://dhc-2.com/cn895.html",
+   "appui": "autre"
+  },
+  "HTI": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Haitian Air Corps|Haiti Air Corps]]<ref name=\"hagp134\">Hagedorn 1993, p. 134</ref>",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Indonesian Air Force]]<ref name=\"DHC-2 c/n95\">",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "6-9705 Islamic Republic of Iran Air Arm. Delivered 13-Nov-1953.",
+   "source": "https://dhc-2.com/cn566.html",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1983,
+   "note": null,
+   "preuve": "The pilots used Canadian Chipmunk, Canadian Beaver and Caribous aircraft",
+   "source": "https://mwananchi.co.tz/kenya/weekly-review/defying-the-limits-the-incredible-60-year-story-of-the-kenya-air-force--4651586",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Cambodian Air Force]] – received three L-20s from the United States in the late 1950s.<ref name=\"ae37 p40\">",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Royal Lao Air Force. Circa 1960. wfu 1963.",
+   "source": "https://dhc-2.com/cn229.html",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1974,
+   "note": null,
+   "preuve": "The aircraft were received in 1956 under MDAP conditions and were assigned to 334 Squadron as a light transport aircraft.",
+   "source": "https://kw.jonkerweb.net/index.php/en/aircraft-factory-lists/aircrafts-d/dehavilland-canada-dhc-2-beaver-uk?showall=1",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1960,
+   "note": null,
+   "preuve": "NZ6001 RNZAF Trans Antarctic Expedition. Delivered 17-May-1956.",
+   "source": "https://dhc-2.com/cn911.html",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "وفي عام 1961م دخلت السلاح أربع طائرات (بيفر)",
+   "source": "https://mod.gov.om/Home/RAFO",
+   "appui": "autre"
+  },
+  "PAN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Panamanian Public Forces]]<ref name=\"hagp120\">Hagedorn 1993, p. 120</ref>",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": null,
+   "preuve": "FAP 520 Peruvian Air Force / Fuerza Aérea del Perú. 54 Transport Squadron. Delivered 19-Aug-1949.",
+   "source": "https://www.dhc-2.com/cn56.html",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Philippine Air Force]]<ref>{{cite web |url=https://www.flightglobal.com/pdfarchive/view/1979/1979%20-%202887.html |title=Flight International World Air Forces 1979",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "51-16772 (209) currently unmarked in a Museum after ROKAF service.",
+   "source": "https://dhc-2.com/Museum_Beavers.pdf",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "On display at Thai Army Aircraft Maintenance Centre, Lop Buri, Thailand",
+   "source": "https://dhc-2.com/Museum_Beavers.pdf",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "10009 Türk Kara Ordusu Havaciligi / Turkish Army Aviation. Operated from 1965?",
+   "source": "https://dhc-2.com/id505_m.htm",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Aircraft defected from Formosa / Taiwan, piloted by Maj Li Dawei.",
+   "source": "https://dhc-2.com/Museum_Beavers.pdf",
+   "appui": "autre"
+  },
+  "UGA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Police seulement",
+    "en": "Police only"
+   },
+   "preuve": "5X-UVU Uganda Police Air Wing. Entebbe. Photographed at Luqa, Malta in 30-Apr-1970 presumably on delivery.",
+   "source": "https://dhc-2.com/id1002_m.htm",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Navy]]<ref name=\"swan navy p482\">Swanborough and Bowers 1976, p. 482.</ref>- 2 Units in 2024.<ref name=\"World Air Forces 2025\">",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "when it was passed to the South Vietnamese AF under a Military Aid Programme contract.",
+   "source": "https://dhc-2.com/cn502.html",
+   "appui": "autre"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": {
+    "fr": "Livrés à la Fédération d'Arabie du Sud",
+    "en": "Delivered to the Federation of South Arabia"
+   },
+   "preuve": "303 South Arabian Government (Aden / Yemen.). Delivered 21-Jul-1967.",
+   "source": "https://dhc-2.com/cn1643.html",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1974,
+   "note": null,
+   "preuve": "After more than two decades of successful service, in 1974 the decision was made to decommission both remaining Beavers.",
+   "source": "https://muzejvazduhoplovstva.mod.gov.rs/eng/284/de-heviland-dhc-2-beaver-284",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "AF 403 Zambian Air Force. Delivered 13-Jul-1965.",
+   "source": "https://dhc-2.com/cn1601_NEW_a.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Birmanie": "à confirmer : ligne sans référence, aucune autre source trouvée",
+  "Paraguay": "à confirmer : cellules citées par airport-data.com, page impossible à ouvrir"
+ },
+ "remarques": "Birmanie : aucune confirmation trouvée ; dhc-2.com range sous « Burma (Military) » la seule cellule n° 95 (U-3033), qui est indonésienne ; les sources birmanes ne citent que des DHC-3 Otter. À trancher, plutôt à écarter. Paraguay : cellules citées par airport-data.com (S-5, 1975-1979), page impossible à ouvrir. Canada : Gendarmerie royale, citée dans la partie civile de l'article. Ouganda : l'article ne nomme aucune arme, dhc-2.com donne la police. Ghana : l'article dit 1960-1984 mais sa référence est marquée « failed verification », années laissées vides. Finlande : gardes-frontières 1951-1988, armée de l'air 1958-1973. Australie (1955-1964) et Kenya (1964-1983) : années de l'article. Royaume-Uni : fin 1989 selon la même page haaf.uk. États-Unis : deux appareils à l'école des pilotes d'essai de la marine. Hors États-Unis, aucune source récente ne donne le Beaver en service : statut « retire »."
+}

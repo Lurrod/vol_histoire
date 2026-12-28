@@ -1,0 +1,17 @@
+{
+ "avion": "Fuji LM-1 Nikko",
+ "article": "https://en.wikipedia.org/wiki/Fuji_LM-1_Nikko",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "The LM-1s were delivered to the [[Japanese Air Self-Defense Force]] (JASDF) and were used for communications and general duties.<ref name=\"g86\"/> After withdrawal from operation, several LM-1s were",
+   "source": "https://en.wikipedia.org/wiki/Fuji_LM-1_Nikko",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -30,7 +30,7 @@ Un fichier JSON (UTF-8) `lotN.out.json` dans le même dossier : une liste, **une
 - Anglais : `## Genesis` / `## Design` / `## Testing` (facultatif) / `## Operational career` / `## Place in history`.
 - Appareil jamais entré en service (en développement, prototype) : pas de `Carrière opérationnelle` ; termine par `Essais` et `Place dans l'histoire`.
 - Longueur : **1 600 à 2 600 caractères** en français (titres compris), l'anglais à l'avenant. Paragraphes séparés par une ligne vide, aucune liste à puces.
-- Fiche nationale (« MiG-29 Allemand », « Eurofighter Typhoon Anglais », « AMX A-1 Brésilien », « F-8E (FN) Crusader »…) : elle raconte **l'appareil dans ce pays** (acquisition, unités, emploi, retrait), pas l'histoire générale du type, qui a sa propre fiche.
+- Fiche nationale : seulement pour un avion réellement différent (« F-8E (FN) Crusader », « F-16I Sufa », « Mitsubishi F-104J »…) ; elle raconte **cette version**. Un avion identique servi par un autre pays n'a pas de fiche à lui : son histoire dans ce pays tient dans la fiche générale, et le pays figure dans « Pays utilisateurs ».
 
 ## Faits et sources (règles du propriétaire)
 

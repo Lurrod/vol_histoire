@@ -1,0 +1,53 @@
+{
+ "avion": "La-9",
+ "article": "https://en.wikipedia.org/wiki/Lavochkin_La-9",
+ "pays": {
+  "CHN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1959,
+   "note": null,
+   "preuve": "China,Soviet Union,1949,?,250,?,La-9,fighter aircraft,250,?,1950; 1951,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": {
+    "fr": "Version d'entraînement La-9UTI",
+    "en": "La-9UTI trainer version"
+   },
+   "preuve": "Indonesia,China,1958,,3,,La-9,fighter aircraft,3,?,1958,Second hand,Second-hand; La-9UTI trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,Soviet Union,1949,?,175,?,La-9,fighter aircraft,175,?,1950,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "deliveries to the VVS commencing February 1947 from GAZ 21",
+   "source": "https://all-aero.com/2025/02/01/lavochkin-la-9-la-130-la-138",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Allemagne de l'Est": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Roumanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

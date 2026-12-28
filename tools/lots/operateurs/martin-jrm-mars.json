@@ -1,0 +1,19 @@
+{
+ "avion": "Martin JRM Mars",
+ "article": "https://en.wikipedia.org/wiki/Martin_JRM_Mars",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1943,
+   "fin": 1956,
+   "note": null,
+   "preuve": "In 1943, the industrialist [[Henry J. Kaiser]] offered to [[licensed production|license-build]] the Mars in quantity at multiple shipyards on the West Coast, however, Glenn Martin were uninterested",
+   "source": "https://en.wikipedia.org/wiki/Martin_JRM_Mars",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "bombardiers d'eau civils après le retrait de l'US Navy"
+ },
+ "remarques": ""
+}

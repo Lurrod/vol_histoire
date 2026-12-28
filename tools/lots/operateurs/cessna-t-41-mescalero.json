@@ -1,0 +1,188 @@
+{
+ "avion": "Cessna T-41 Mescalero",
+ "article": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+ "pays": {
+  "ARG": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Argentine Army Aviation]]<ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "BOL": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bolivian Air Force]]<ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "COL": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Colombian Air Force]] (30× T-41D)<ref name=\"Taylor\" /><ref name=\"Krivinyi\" /> - retired{{citation needed|reason=needs a source - as the October 2020 edition of Air International has an item",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "DOM": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Dominican Air Force]] (10× T-41D / R172)<ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Ecuadorian Air Force]] (8× T-41A,<ref name=\"Taylor\" /><ref name=\"Krivinyi\" /> 12× T-41D){{Citation needed|date=November 2026}}",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Hellenic Air Force]] (T-41A, 21× T-41D, retired)<ref>{{cite web |title=Tecnam Completes Delivery Of 12 Trainer Aircraft To The Hellenic Air Force {{!}} Tecnam",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Honduran Air Force]] (3× T-41B and 6× T-41D, retired)<ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Indonesian Air Force]] (T-41D)<ref>{{cite book |editor-last=Willis |editor-first=David |title=Aerospace Encyclopedia of World Air Forces |date=1999 |location=London, UK |publisher=Aerospace",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Imperial Iranian Air Force]] (T-41D)<ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Khmer Air Force]] (22× T-41D)<ref>{{cite web|url=http://www.aeroflight.co.uk/waf/aa-eastasia/cambodia/cam-af-history2.htm|title=Khmer Air Force History|work=aeroflight.co.uk|access-date=6 March",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Lao Air Force]] (T-41B, T-41D)<ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "LBR": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Armed Forces of Liberia]] (T-41D)<ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Pakistani Air Force]] (T-41D)<ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Peruvian Air Force]] (25× T-41A)<ref name=\"Taylor\" /><ref name=\"Krivinyi\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "PHL": {
+   "statut": null,
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "tail fillet).<ref name=\"Krivinyi\" /><ref name=\"3A17\" /><ref name=\"Phillips\" /> First T-41D delivered to the [[Philippine Air Force]] in 1968<ref name=\"t41-76\">Sheil/Forsgren/Little 1976, p.",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Paraguayan Air Force]] (5× T-41B, retired)<ref name=\"Paraguayan Air Force\">{{cite web|url= http://www.aeroflight.co.uk/user/every/paraguay-af-all-time-aircraft-used-listing.htm |title= Paraguayan",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Republic of Korea Air Force]] (15× T-41D)<ref name=\"Krivinyi\" /><ref name=\"ManillaStandard\" />",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "SLV": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Military of El Salvador|Salvadoran Air Force]]<ref>Hagedorn 1993, pp. 87, 92–93.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Turkish Air Force]] (30× T-41D)<ref name=\"t41-tc\">Sheil/Forsgren/Little 1976, pp. 91-92</ref>",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1964, the USAF decided to use the commercial, off-the-shelf Cessna 172F as a lead-in aircraft for student pilots rather than starting them out in the [[Cessna T-37 Tweet|T-37]] jet aircraft. The",
+   "source": "https://en.wikipedia.org/wiki/Cessna_T-41_Mescalero",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

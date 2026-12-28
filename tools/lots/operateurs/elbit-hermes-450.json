@@ -1,0 +1,136 @@
+{
+ "avion": "Elbit Hermes 450",
+ "article": "https://en.wikipedia.org/wiki/Elbit_Hermes_450",
+ "pays": {
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Azerbaijan,Israel,2008,,10,?,Hermes-450,reconnaissance drone,10,?,2011; 2012; 2013,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,Israel,2010,,2,?,Hermes-450,reconnaissance drone,2,?,2011,New,Brazilian designation RQ-450",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BWA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ";{{BOT}} <ref>{{cite web|url=http://www.flightglobal.com/directory/detail.aspx?aircraftCategory=uav&manufacturerType=uav&navigationItemId=372&aircraftId=3483&manufacturer=21975&keyword=&searchMode=Man",
+   "source": "https://en.wikipedia.org/wiki/Elbit_Hermes_450",
+   "appui": "ref"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Israel,2012,,3,?,Hermes-450,reconnaissance drone,3,?,2013,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 2007,
+   "fin": 2014,
+   "note": null,
+   "preuve": "United Kingdom,Israel,2007,,20,?,Hermes-450,reconnaissance drone,20,?,2007,New,$110 m 'Project Lydian'; for use in Iraq and Afghanistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GEO": {
+   "statut": null,
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Georgia,Israel,2007,,5,?,Hermes-450,reconnaissance drone,5,?,2007,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HRV": {
+   "statut": null,
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Croatia,Israel,2006,,2,,Hermes-450,reconnaissance drone,2,,2007,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Israeli Hermes 450 UAVs has seen service in the [[Gaza Strip]] operations, the [[2006 Israel-Lebanon conflict|Second Lebanon War]] as well as in the [[2009 Sudan air raids]].<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Elbit_Hermes_450",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Israel,2008,,2,,Hermes-450,reconnaissance drone,2,,2009,New,Part of $25 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MKD": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "North Macedonia,Israel,2008,,3,?,Hermes-450,reconnaissance drone,3,?,2009,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,Israel,2018,?,4,,Hermes-450,reconnaissance drone,4,?,2019,New,Incl 1 delivered for free by producer",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Singapore,Israel,2005,?,5,?,Hermes-450,reconnaissance drone,3,?,2006,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Israel,2017,,4,,Hermes-450,reconnaissance drone,4,,2018,New,$28 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Israel,2016,?,3,?,Hermes-450,reconnaissance drone,3,?,2017,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "programme d'essais et essais de la police des frontières"
+ },
+ "remarques": "GBR : la ligne SIPRI du Watchkeeper (autre désignation) n'est pas citée"
+}

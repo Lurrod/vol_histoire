@@ -1,0 +1,19 @@
+{
+ "avion": "RFB Fantrainer",
+ "article": "https://en.wikipedia.org/wiki/RFB_Fantrainer",
+ "pays": {
+  "THA": {
+   "statut": null,
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Germany,1983,,47,?,Fantrainer,trainer aircraft,24,?,1984; 1986; 1987; 1988; 1989,New,Incl 45 assembled in Thailand; incl F-400 and F-600 versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "prototypes commandés pour essais, aucune commande de série"
+ },
+ "remarques": ""
+}

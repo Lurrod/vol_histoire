@@ -1,0 +1,21 @@
+{
+ "avion": "Boeing VC-137",
+ "article": "https://en.wikipedia.org/wiki/Boeing_C-137_Stratoliner",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 2001,
+   "note": null,
+   "preuve": "707 was very limited, amounting to three Model 707-153s designated VC-137A. When delivered in 1959 these had four {{cvt|13500|lb|kg}} dry thrust [[Pratt & Whitney J57]] (JT3C6) turbojets; when",
+   "source": "https://en.wikipedia.org/wiki/Boeing_C-137_Stratoliner",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Brésil": "707 militaires, pas des VC-137",
+  "Iran": "707 militaires, pas des VC-137",
+  "Espagne": "707 militaires, pas des VC-137"
+ },
+ "remarques": ""
+}

@@ -292,6 +292,8 @@ describe('VH.settings.collection — rendu', () => {
     window.dispatchEvent(new window.Event('langChanged'));
     expect(auth.authFetch).not.toHaveBeenCalled();
     expect(document.querySelector('.col-country-name').textContent).toBe('United States');
+    // Liste reçue en anglais, page repassée en français : nom français.
+    expect(S.collection.countryStats([{ country_name: 'United States', country_name_fr: 'États-Unis', country_name_en: 'United States' }], 'fr')[0].name).toBe('États-Unis');
     expect(document.querySelector('#col-strip .col-item:nth-child(3) img').getAttribute('src')).toContain('placeholder-airplane-en.svg');
   });
 });

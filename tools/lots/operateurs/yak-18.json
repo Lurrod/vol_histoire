@@ -1,0 +1,209 @@
+{
+ "avion": "Yak-18",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-18",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1956,?,12,?,Yak-18A,trainer aircraft,12,?,1957; 1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ALB": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Albania,Soviet Union,1951,?,4,,Yak-18,trainer aircraft,4,,1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUT": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,Soviet Union,1955,,4,,Yak-18,trainer aircraft,4,,1955,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Bulgarian Air Force]] − Retired{{sfn|Wragg|2011|pages=77−78}}",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-18",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1949,?,450,?,Yak-18,trainer aircraft,450,?,1950; 1951; 1952; 1953; 1954; 1955; 1956; 1957; 1958,New,Most assembled/produced in China as Type-3 or CJ-5; later developed in China to C",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Hungary,1957,,12,?,Yak-18A,trainer aircraft,12,?,1957,New,Second-hand (but not used by Hungary before demobilization of Hungarian armed forces in 1956)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1952,?,35,?,Yak-18,trainer aircraft,35,?,1952,New,For police (since GDR was not allowed to have armed forces)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Soviet Union,1956,?,40,,Yak-18A,trainer aircraft,40,?,1956; 1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GIN": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea,Soviet Union,1964,?,7,?,Yak-18A,trainer aircraft,7,?,1965,New,Possibly Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1949,?,40,?,Yak-18,trainer aircraft,40,?,1950; 1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Iraqi Air Force]] − Retired{{sfn|Wragg|2011|pages=158−159}}",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-18",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Kazakh Air Defense Forces]] − Operated 4 Yak-18 in 2011,{{sfn|Wragg|2011|page=174}} retired",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-18",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,Soviet Union,1963,?,8,,Yak-18,trainer aircraft,8,?,1964,Second hand,Probably second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1967,?,4,?,Yak-18A,trainer aircraft,4,?,1967,New,Possibly second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Mongolia,Soviet Union,1955,?,10,?,Yak-18,trainer aircraft,10,?,1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,Hungary,1957,,12,?,Yak-18A,trainer aircraft,12,?,1957,New,Second-hand (but not used by Hungary before demobilization of Hungarian armed forces in 1956)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": null,
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,Soviet Union,1948,?,50,?,Yak-18,trainer aircraft,50,,1950; 1951; 1952; 1953,New,Incl for night combat role in Korean War",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1950,?,20,?,Yak-18,trainer aircraft,20,?,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "The Yak-18 became the standard trainer for Air Forces flying schools and DOSAAF",
+   "source": "https://airandspace.si.edu/collection-objects/yakovlev-yak-18-max/nasm_A19610014000",
+   "appui": "autre"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Soviet Union,1957,?,20,?,Yak-18A,trainer aircraft,20,?,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1960,?,30,?,Yak-18A,trainer aircraft,30,?,1961; 1962; 1963,New,Possibly Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Transnistrie": "entité non reconnue",
+  "Algérie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Arménie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Laos": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Somalie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Turkménistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Yémen": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Zambie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

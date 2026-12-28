@@ -1,0 +1,19 @@
+{
+ "avion": "B-47 Stratojet",
+ "article": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1977,
+   "note": null,
+   "preuve": "in occasional use to support the ''Fleet Electronic Warfare Systems Group (FEWSG)'' until December 1977, being replaced by government owned/contractor operated (GOCO) [[Boeing NC-135|NKC-135 modified",
+   "source": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "un B-47B prêté pour essais de moteur (1956)"
+ },
+ "remarques": ""
+}

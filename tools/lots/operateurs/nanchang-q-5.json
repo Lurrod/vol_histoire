@@ -1,0 +1,62 @@
+{
+ "avion": "Nanchang Q-5",
+ "article": "https://en.wikipedia.org/wiki/Nanchang_Q-5",
+ "pays": {
+  "BGD": {
+   "statut": "retire",
+   "debut": 1989,
+   "fin": 2015,
+   "note": null,
+   "preuve": "Bangladesh,China,1989,?,12,?,A-5C,fighter/ground-attack aircraft,6,?,1989,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": 2017,
+   "note": null,
+   "preuve": "China : Q-5, 118",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,China,1992,?,24,,A-5C,fighter/ground-attack aircraft,24,?,1997; 1998,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": 2011,
+   "note": null,
+   "preuve": "Pakistan,China,1981,,52,,A-5C,fighter/ground-attack aircraft,52,?,1983; 1984,New,A-5III version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": null,
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,China,1982,?,40,?,A-5,fighter/ground-attack aircraft,40,?,1982,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,China,2002,?,12,?,A-5C,fighter/ground-attack aircraft,12,?,2003,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

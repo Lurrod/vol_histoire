@@ -250,14 +250,16 @@
     bar.id = 'compare-bar';
     // `.hidden` suffit (display: none) : plus de style en ligne.
     bar.className = 'compare-bar hidden';
+    // data-i18n : la barre est souvent montée avant le chargement de la langue,
+    // applyToDOM traduit alors ses libellés.
     // Vignettes décoratives (le compteur dit déjà combien) : cibles du
     // morphing carte → barre.
     bar.innerHTML = VH.html`${[
       VH.html`<span class="cmp-thumbs" aria-hidden="true"></span>`,
       VH.html`<span id="compare-count"></span>`,
-      VH.html`<button type="button" id="compare-share" class="btn btn-secondary btn-sm">${linkSvg()}<span class="cmp-share-label">${t('hangar.compare_share', 'Copier le lien')}</span></button>`,
-      VH.html`<button type="button" id="compare-clear" class="btn btn-secondary btn-sm"><span class="cmp-clear-label">${t('hangar.compare_clear', 'Effacer')}</span></button>`,
-      VH.html`<button type="button" id="compare-view" class="btn btn-primary btn-sm">${t('hangar.compare_view', 'Comparer')}</button>`,
+      VH.html`<button type="button" id="compare-share" class="btn btn-secondary btn-sm">${linkSvg()}<span class="cmp-share-label" data-i18n="hangar.compare_share">${t('hangar.compare_share', 'Copier le lien')}</span></button>`,
+      VH.html`<button type="button" id="compare-clear" class="btn btn-secondary btn-sm"><span class="cmp-clear-label" data-i18n="hangar.compare_clear">${t('hangar.compare_clear', 'Effacer')}</span></button>`,
+      VH.html`<button type="button" id="compare-view" class="btn btn-primary btn-sm" data-i18n="hangar.compare_view">${t('hangar.compare_view', 'Comparer')}</button>`,
     ]}`;
     document.body.appendChild(bar);
 
@@ -268,7 +270,7 @@
     dlg.innerHTML =
       '<div class="compare-modal-header">' +
         '<h2 id="compare-modal-title"><i class="fas fa-crosshairs"></i><span>' + escapeHtml(t('hangar.compare_title', 'Comparaison')) + '</span></h2>' +
-        '<button type="button" class="compare-modal-close" aria-label="' + escapeHtml(t('common.close', 'Fermer')) + '"><i class="fas fa-times"></i></button>' +
+        '<button type="button" class="compare-modal-close" data-i18n-aria="common.close" aria-label="' + escapeHtml(t('common.close', 'Fermer')) + '"><i class="fas fa-times"></i></button>' +
       '</div>' +
       '<div id="compare-modal-body" class="compare-modal-body"></div>';
     document.body.appendChild(dlg);

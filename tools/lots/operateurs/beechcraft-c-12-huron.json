@@ -1,0 +1,32 @@
+{
+ "avion": "Beechcraft C-12 Huron",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_C-12_Huron",
+ "pays": {
+  "GRC": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ";C-12A: Used by the [[United States Army|U.S. Army]] and [[United States Air Force|U.S. Air Force]] for liaison and attache transport. Based on the King Air A200, with {{convert|750|shp|kW|abbr=on}}",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_C-12_Huron",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "United States : King Air 200/350 (C-12), 93",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Argentine": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Canada": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Israël": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Pakistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Philippines": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

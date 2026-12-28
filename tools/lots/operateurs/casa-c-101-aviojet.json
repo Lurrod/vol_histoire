@@ -1,0 +1,44 @@
+{
+ "avion": "CASA C-101 Aviojet",
+ "article": "https://en.wikipedia.org/wiki/CASA_C-101_Aviojet",
+ "pays": {
+  "CHL": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": 2022,
+   "note": null,
+   "preuve": "* [[Chilean Air Force]] (35 -12 C-101BB and 23 C-101CC) - retired in 2022<ref name=\":0\" />",
+   "source": "https://en.wikipedia.org/wiki/CASA_C-101_Aviojet",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2025,
+   "note": null,
+   "preuve": "* [[Spanish Air and Space Force]] (88 C-101EB) - retired in 2022 (Training) an 2025 (Patrulla Águila)<ref name=\":2\" />",
+   "source": "https://en.wikipedia.org/wiki/CASA_C-101_Aviojet",
+   "appui": "ref"
+  },
+  "HND": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,Spain,1983,,4,,C-101 Aviojet,trainer/combat aircraft,4,?,1984; 1985,New,$16 m deal; option on 4 to 8 more not used; CC-101BB version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1987,
+   "fin": 2018,
+   "note": null,
+   "preuve": "* [[Royal Jordanian Air Force]] (16 C-101CC) – retired in 2018<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/CASA_C-101_Aviojet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Honduras absent de l'annuaire 2020"
+}

@@ -1,0 +1,29 @@
+{
+ "avion": "Iliouchine Il-38",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-38",
+ "pays": {
+  "IND": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 2023,
+   "note": null,
+   "preuve": "End | date=9 November 2023 }}</ref> Operated a total of 7 aircraft. Of these, 3 were delivered in 1977, followed by 2 in 1983. Two were lost in a mid-air collision in 2002, and were replaced by two",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-38",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1967,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Naval Aviation]]<ref name=\"NRIL38\">{{cite web | url=https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/russian-navy-to-receive-about-30-upgraded-il-38-marit",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-38",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

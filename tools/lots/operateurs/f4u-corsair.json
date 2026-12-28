@@ -1,0 +1,71 @@
+{
+ "avion": "F4U Corsair",
+ "article": "https://en.wikipedia.org/wiki/Vought_F4U_Corsair",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1968,
+   "note": null,
+   "preuve": "Argentina,United States,1956,?,62,?,F4U Corsair,fighter/ground-attack aircraft,62,?,1956; 1958,Second hand,Second-hand; 'MDAP' aid; F-4U-7 version; incl for use on aircraft carrier",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1964,
+   "note": null,
+   "preuve": "France,United States,1952,?,90,?,F4U Corsair,fighter/ground-attack aircraft,90,?,1952,New,F-4U-7 version; incl for use on aircraft carriers for war in Indochina",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*The [[Royal Navy]]'s [[Fleet Air Arm]] operated 2,012 Corsairs of all types during World War II, including 95 Corsair Is (F4U-1), 510 Corsair IIs (F4U-1A), 430 Corsair IIIs (F3A-1D), and 977 Corsair",
+   "source": "https://en.wikipedia.org/wiki/Vought_F4U_Corsair",
+   "appui": "ref"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1979,
+   "note": null,
+   "preuve": "Honduras,United States,1956,,19,?,F4U Corsair,fighter/ground-attack aircraft,19,?,1956; 1958,Second hand,Second-hand; 'MDAP' aid; incl 9 F4U-4 and 10 F4U-5 versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1944,
+   "fin": 1947,
+   "note": null,
+   "preuve": "The first deliveries of lend-lease Corsairs began in March 1944 with the arrival of 30 F4U-1s at the RNZAF Base Depot Workshops (Unit 60) on the island of [[Espiritu Santo]] in the [[New Hebrides]].",
+   "source": "https://en.wikipedia.org/wiki/Vought_F4U_Corsair",
+   "appui": "ref"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1976,
+   "note": null,
+   "preuve": "El Salvador,United States,1957,?,20,?,F4U Corsair,fighter/ground-attack aircraft,20,,1957,Second hand,Second-hand; 'MDAP' aid; FG-1D (F4U-5) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1942,
+   "fin": null,
+   "note": null,
+   "preuve": "operated as a [[carrier-based aircraft]], and entered service in large numbers with the U.S. Navy and Marines in World War II. It quickly became one of the most capable carrier-based",
+   "source": "https://en.wikipedia.org/wiki/Vought_F4U_Corsair",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

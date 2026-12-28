@@ -1,0 +1,55 @@
+{
+ "avion": "Soko G-4 Super Galeb",
+ "article": "https://en.wikipedia.org/wiki/Soko_G-4_Super_Galeb",
+ "pays": {
+  "BIH": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Air Force and Anti-Aircraft Defence of Bosnia and Herzegovina]] − inherited 1 G-4 aircraft from Republika Srpska.<ref name=\"WORLD AIR FORCES 2013\">{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-4_Super_Galeb",
+   "appui": "ref"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Myanmar Air Force]] − 5 {{as of|December 2025|lc=yes}}{{sfn|Hoyle|2025|page=25}}",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-4_Super_Galeb",
+   "appui": "ref"
+  },
+  "MNE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Montenegrin Air Force]] − inherited 17 aircraft. Four of these were used, but have subsequently been put up for sale. By 2012, six aircraft were transferred to Serbia whilst seven were reportedly",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-4_Super_Galeb",
+   "appui": "ref"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Serbian Air Force]] − 16 {{as of|December 2025|lc=yes}}{{sfn|Hoyle|2025|page=29}}",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-4_Super_Galeb",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Yugoslav Air Force]] − 25 Super Galebs in the ground attack role plus 70 Super Galebs and [[Soko J-21 Jastreb]]s in the training role {{as of|1991|lc=yes}}.{{sfn|The Military",
+   "source": "https://en.wikipedia.org/wiki/Soko_G-4_Super_Galeb",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Republika Srpska": "entité non reconnue, pas de ligne"
+ },
+ "remarques": ""
+}

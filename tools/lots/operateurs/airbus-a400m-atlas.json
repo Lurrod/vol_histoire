@@ -1,0 +1,98 @@
+{
+ "avion": "Airbus A400M Atlas",
+ "article": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+ "pays": {
+  "BEL": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | December 2020<ref name=\"First_A400M_Belgium\">{{cite news |last=Hoyle |first=Craig |title=Belgium's first Atlas caps A400M deliveries for year",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | December 2014<ref>{{Cite web |last=Hoyle |first=Craig |date=18 December 2014 |title=Germany receives first A400M airlifter",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | November 2016<ref>{{Cite web |date=17 November 2016 |title=Spain receives its first A400M transport",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | August 2013<ref>{{Cite web |date=1 August 2013 |title=Airbus Military's initial A400M is delivered to the French Air Force",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | November 2014<ref>{{Cite web |title=UK's first A400M arrives at Brize Norton home",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | November 2025<ref name=\"Indofirst\">{{cite web |first=Hendrik |last=Yaputra",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | December 2024<ref name=\":1\">{{Cite web |date=2024-12-06 |title=Airbus delivers first A400M for Kazakhstan",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "LUX": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | October 2020<ref name=\"Lux_delivery\">{{Cite web |title=Luxembourg Takes Delivery Of A400M &#124; Aviation Week Network",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | March 2015<ref name=\"fgMalf\">{{Cite web |date=9 March 2017 |title=Fourth and Final A400M Delivered to Malaysia",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "| style=\"text-align: left\" | April 2014<ref>{{Cite web |title=Airbus Defence and Space delivers A400M to Turkish Air Force",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,28 @@
+{
+ "avion": "de Havilland Comet",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Comet",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1963,
+   "note": null,
+   "preuve": "Canada,United Kingdom,1952,,2,,Comet-1A,transport aircraft,2,,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1975,
+   "note": null,
+   "preuve": "192 Squadron RAF|192 Squadron]] (1957–1958; Comet C2, 2R), [[No. 216 Squadron RAF|216 Squadron]] (1956–1975; Comet C2 and C4), and the Royal Aircraft Establishment using the aircraft.<ref",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Comet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Arabie saoudite": "appareil du gouvernement pour le roi, pas une force armée"
+ },
+ "remarques": "Les lignes SIPRI « Kfir C-2 » et annuaire « C-2 » du dossier concernent d'autres avions"
+}

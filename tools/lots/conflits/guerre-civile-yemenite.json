@@ -161,7 +161,7 @@
         "fr": "Américains et Britanniques frappent les Houthis pour la première fois ; quatre Typhoon de la RAF bombardent le site de drones de Bani et l'aérodrome d'Abbs.",
         "en": "US and British forces strike the Houthis for the first time; four RAF Typhoons bomb the Bani drone site and Abbs airfield."
       },
-      "aircraft": "Eurofighter Typhoon Anglais",
+      "aircraft": "Eurofighter Typhoon",
       "source": "https://www.gov.uk/government/news/air-strikes-against-houthi-military-targets-in-yemen"
     },
     {
@@ -267,20 +267,21 @@
       "note": "Frappe datée du 16 octobre par l'US Air Force, du 17 par l'AP (décalage horaire). Pour 2025, l'emploi des B-2 repose sur un responsable américain anonyme (The War Zone, CNN) ; le nombre de missions n'est pas publié et les officiels démentent l'emploi de la bombe GBU-57."
     },
     {
-      "name": "Eurofighter Typhoon Anglais",
-      "side": "etats-unis-royaume-uni",
+      "name": "Eurofighter Typhoon",
+      "side": null,
       "attested": true,
       "role": {
-        "fr": "Partis d'Akrotiri avec des ravitailleurs Voyager, quatre Typhoon FGR4 bombardent à la Paveway IV le site de drones de Bani et l'aérodrome d'Abbs le 12 janvier 2024 ; ils reviennent en février et mai 2024, puis frappent le 29 avril 2025 une usine de drones près de Sanaa.",
-        "en": "Flying from Akrotiri with Voyager tankers, four Typhoon FGR4s bombed the Bani drone site and Abbs airfield with Paveway IVs on 12 January 2024; they returned in February and May 2024, then struck a drone factory near Sanaa on 29 April 2025."
+        "fr": "Les Typhoon saoudiens bombardent les Houthis pour la coalition ; l'un d'eux s'écrase en mission le 14 septembre 2017. Partis d'Akrotiri, quatre Typhoon de la RAF frappent à la Paveway IV le site de drones de Bani et l'aérodrome d'Abbs le 12 janvier 2024 ; ils reviennent en février et mai 2024, puis visent le 29 avril 2025 une usine de drones près de Sanaa.",
+        "en": "Saudi Typhoons bombed the Houthis for the coalition; one crashed on a mission on 14 September 2017. Flying from Akrotiri, four RAF Typhoons struck the Bani drone site and Abbs airfield with Paveway IVs on 12 January 2024; they returned in February and May 2024, then hit a drone factory near Sanaa on 29 April 2025."
       },
       "sources": [
         "https://www.gov.uk/government/news/air-strikes-against-houthi-military-targets-in-yemen",
         "https://www.flightglobal.com/defence/uk-details-typhoons-role-during-strikes-launched-against-houthi-rebels/156464.article",
         "https://en.wikipedia.org/wiki/2024_missile_strikes_in_Yemen",
-        "https://www.gov.uk/government/news/statement-on-air-strike-against-houthi-military-facility-in-yemen-29-april-2025"
+        "https://www.gov.uk/government/news/statement-on-air-strike-against-houthi-military-facility-in-yemen-29-april-2025",
+        "https://en.wikipedia.org/wiki/Eurofighter_Typhoon"
       ],
-      "note": "Fiche de la RAF : les Typhoon saoudiens engagés par la coalition (dont un perdu en septembre 2017) ne relèvent pas de cette fiche."
+      "note": "Engagé par les deux camps occidentaux et saoudien, d'où side null."
     },
     {
       "name": "F/A-18E Super Hornet",

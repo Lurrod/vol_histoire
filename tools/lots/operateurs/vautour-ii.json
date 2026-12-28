@@ -1,0 +1,26 @@
+{
+ "avion": "Vautour II",
+ "article": "https://en.wikipedia.org/wiki/Sud_Aviation_Vautour",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1979,
+   "note": null,
+   "preuve": "A fleet of 40 AdA-operated Vautour IIBs constituted the original air-based component of the French [[force de frappe]], the [[Strategic Air Forces Command|Commandement des Forces Aériennes",
+   "source": "https://en.wikipedia.org/wiki/Sud_Aviation_Vautour",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1972,
+   "note": null,
+   "preuve": "name=\"crosbie 113\">Crosbie 2015, p. 113.</ref> Deliveries of the type were completed in 1958. During August 1958, the existence of Israeli Vautours was publicly revealed in an air display.<ref",
+   "source": "https://en.wikipedia.org/wiki/Sud_Aviation_Vautour",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

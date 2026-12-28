@@ -1,0 +1,20 @@
+{
+ "avion": "IAR-93 Vultur",
+ "article": "https://en.wikipedia.org/wiki/IAR-93_Vultur",
+ "pays": {
+  "ROU": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 1998,
+   "note": null,
+   "preuve": "* [[Romanian Air Force]] – 116 total of which 87 were in service (including prototypes), and the other 29 were left unfinished. Additional 125 were ordered in 1989.<ref>{{Cite web |title=Chapter 5,",
+   "source": "https://en.wikipedia.org/wiki/IAR-93_Vultur",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Iran": "achat envisagé en 1988, jamais conclu",
+  "Mauritanie": "projet de vente, jamais conclu"
+ },
+ "remarques": ""
+}

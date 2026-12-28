@@ -1,0 +1,35 @@
+{
+ "avion": "Hongdu L-15",
+ "article": "https://en.wikipedia.org/wiki/Hongdu_L-15",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The first pair of Chinese Hongdu L-15A Falcons have been delivered to the UAE Air Force.",
+   "source": "https://theaviationist.com/2023/11/08/uae-receives-l-15-falcons",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "September 2016|url-status= dead}}</ref> The PLA used a few L-15s for flight-test evaluation before 2018.<ref name=\"ain_chen_2018-03\"/> The [[People's Liberation Army Navy]] received 12 L-15s in",
+   "source": "https://en.wikipedia.org/wiki/Hongdu_L-15",
+   "appui": "ref"
+  },
+  "ZMB": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,China,2014,?,6,,L-15,trainer/combat aircraft,6,,2016; 2017,New,L-15Z (L-15AFT) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

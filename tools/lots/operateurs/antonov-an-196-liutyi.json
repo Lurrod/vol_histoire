@@ -1,0 +1,17 @@
+{
+ "avion": "Antonov An-196 Liutyi",
+ "article": "https://en.wikipedia.org/wiki/Liutyi",
+ "pays": {
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Liutyi'''<ref name=\"Khomenko\">{{Cite news |last=Khomenko |first=Ivan |date=25 November 2024 |title=Ukrainian An-196 Liutyi Drone, Dubbed 'Ukrainian Shahed,' Receives Major Upgrade |url=",
+   "source": "https://en.wikipedia.org/wiki/Liutyi",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

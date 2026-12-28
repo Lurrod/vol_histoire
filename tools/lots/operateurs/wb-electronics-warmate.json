@@ -1,0 +1,74 @@
+{
+ "avion": "WB Electronics Warmate",
+ "article": "https://en.wikipedia.org/wiki/WB_Electronics_Warmate",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "**Including Warmate 2<ref name=\":7\">{{Cite web |last=Gruszczyński |first=Jerzy |date=September 2022 |title=Amunicja krążąca Warmate i BSPU Gladius dla Wojska Polskiego |trans-title=Warmate loitering",
+   "source": "https://en.wikipedia.org/wiki/WB_Electronics_Warmate",
+   "appui": "ref"
+  },
+  "GEO": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Georgia,Poland,2022,,100,?,Warmate,one-way attack drone,100,?,2023; 2024,New,Produced under licence in Georgia",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Poland,2020,?,100,,Warmate,one-way attack drone,100,?,2022,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Polish Armed Forces have now officially fielded WB Electronics' Warmate",
+   "source": "https://www.twz.com/39353/the-polish-military-is-now-officially-armed-with-the-warmate-suicide-drone",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,Poland,2024,,190,?,Warmate,one-way attack drone,190,?,2025,New,KRW14.6 b deal; Warmate-3 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{TUR}}<ref name=\":5\">{{Cite journal |date=2020 |title=Warmate odnotowany w Libii |trans-title=Warmate noted in Libya |journal=Nowa Technika Wojskowa |issue=4 |pages=6 |issn=1230-1655}}</ref><ref",
+   "source": "https://en.wikipedia.org/wiki/WB_Electronics_Warmate",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Ukraine,Poland,2017,,100,?,Warmate,one-way attack drone,100,?,2018,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Libye": "Armée nationale libyenne (Haftar), matériel fourni par les Émirats",
+  "Roumanie": "besoin inscrit au programme SAFE, rien de livré"
+ },
+ "remarques": "ARE : seul l'article le cite, sans référence propre à la ligne"
+}

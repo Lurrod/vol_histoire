@@ -1,0 +1,317 @@
+{
+ "avion": "Antonov An-2",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-2",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1956,?,8,?,An-2,light transport aircraft,8,?,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ALB": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Albanian Air Force]]<ref name=\"World Air Forces 2004 pg. 42\">{{cite book |title=World Air Forces 2004 pg. 42|date=2004 |publisher=FlightGlobal |location=UK |page=42 |url=",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "ARM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Armenian Air Force]]<ref name=\"World Air Forces 2004 pg. 43\">{{cite book |title=World Air Forces 2004 pg. 43|date=2004 |publisher=FlightGlobal |location=UK",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Azerbaijani Air Force]]<ref>{{cite news |last1=Trevithick |first1=Joseph |title=An-2 Biplane Caused Major Scare When Russians Thought It Was A Long-Range Kamikaze Drone",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "en_service",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bulgarian Air Force]]<ref name=\"World Air Forces 2004 pg. 51\">{{cite book |title=World Air Forces 2004 pg. 51|date=2004 |publisher=FlightGlobal |location=UK",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[People's Liberation Army Air Force]]<ref name=\"World Air Forces 2004 pg. 51\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1961,?,5,,An-2,light transport aircraft,5,,1962,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Cuban Air Force]]<ref name=\"World Air Forces 1994 pg. 38\">{{cite book |title=World Air Forces 1994 pg. 38|date=1994 |publisher=FlightGlobal |location=UK |page=38|url=",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Air Forces of the National People's Army]]<ref name=\"World Air Forces 1971 pg. 928\">{{cite book|url=http://www.flightglobal.com/pdfarchive/view/1971/1971%20-%201043.html|title=World Air Forces",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Egyptian Air Force]]<ref name=\"World Air Forces 1994 pg. 39\">{{cite book |title=World Air Forces 1994 pg. 39|date=1994 |publisher=FlightGlobal |location=UK |page=39|url=",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "EST": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Estonian Air Force]]<ref name=\"World Air Forces 1994 pg. 39\"/>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "GEO": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Georgian Air Force]]<ref name=\"Georgia Modernization\">{{Cite web|url=https://mod.gov.ge/en/news/read/7960/modernization-of-aviation-is-in-the-active-phase|title=Modernization of aviation is in the",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "HRV": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Croatian Air Force]]<ref name=\"World Air Forces 2004 pg. 53\">{{cite book |title=World Air Forces 2004 pg. 53|date=2004 |publisher=FlightGlobal |location=UK |page=53|url=",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Hungarian Air Force]]<ref name=\"World Air Forces 1971 pg. 930\">{{cite book |title=World Air Forces 1971 pg. 930|date=1971 |publisher=FlightGlobal |location=UK",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1958,?,14,?,An-2,light transport aircraft,14,?,1959; 1960,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KGZ": {
+   "statut": null,
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Kyrgyzstan,unknown supplier(s),2006,?,4,,An-2,light transport aircraft,4,,2006,Second hand,Second-hand; financed by aid from USA",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,China,1967,,2,,An-2,light transport aircraft,2,,1967,New,Aid; Y-5 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Laos,Soviet Union,1962,,3,,An-2,light transport aircraft,3,,1962,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LVA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Latvian Air Force]]<ref>{{cite web |url= https://www.sargs.lv/lv/nbs/2020-08-25/gaisa-speki-sanem-otru-atjaunoto-2-lidmasinu |title= The Air Force receives a second refurbished An - 2 aircraft",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1962,?,3,?,An-2,light transport aircraft,3,?,1962,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Mongolian People's Air Force]]<ref name=\"World Air Forces 1971 pg. 933\">{{cite book |title=World Air Forces 1971 pg. 933|date=1971 |publisher=FlightGlobal |location=UK",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "NIC": {
+   "statut": null,
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,Soviet Union,1985,?,10,?,An-2,light transport aircraft,10,?,1986; 1987,New,Probably from Polish production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Polish Air Force]]<ref name=\"World Air Forces 1971 pg. 935\">{{cite book |title=World Air Forces 1971 pg. 935|date=1971 |publisher=FlightGlobal |location=UK",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Korean People's Army Air and Anti-Air Force|Korean People's Air Force]]<ref name=\"World Air Forces 1971 pg. 932\">{{cite",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1955,?,17,?,An-2,light transport aircraft,17,?,1956; 1957,New,Possibly incl some from Polish production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Airborne Forces]]<ref>[https://function.mil.ru/news_page/country/more.htm?id=12519985@egNews Военнослужащие по призыву Воздушно-десантных войск совершили первые прыжки из самолёта Ан-2 в",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,Soviet Union,1965,?,3,,An-2,light transport aircraft,3,?,1966,New,Possibly aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Serbian Air Force and Air Defence]]<ref>{{Cite web|date=2016-05-10|title=Saznajemo raspored remonta: Transportna avijacija RV i PVO ipak",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ukrainian Naval Aviation]] − In service of the [[10th Naval Aviation Brigade (Ukraine)|10th Naval Aviation Brigade]]<ref>{{Cite web |url=https://www.ukrmilitary.com/2019/10/navy-an2.html",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Air Force]] - Used by the [[6th Special Operations Squadron]] for Combat Aviation Advisory Squadron, and to provide training.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Vietnam People's Air Force]]<ref name=\"World Air Forces 2004 pg. 100\">{{cite book |title=World Air Forces 2004 pg. 100|date=2004 |publisher=FlightGlobal |location=UK |page=100",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-2",
+   "appui": "ref"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "Yemen Arab Republic (North Yemen),Soviet Union,1967,,3,?,An-2,light transport aircraft,3,?,1967,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Yugoslavia,Soviet Union,1964,?,12,?,An-2,light transport aircraft,12,?,1966,New,From Polish production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "fédération aéronautique civile",
+  "Corée du Sud": "rôle d'adversaire : escadrons simulant les forces nord-coréennes",
+  "Tanzanie": "un Y-5 chinois, désignation distincte",
+  "Transnistrie": "entité non reconnue",
+  "Moldavie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

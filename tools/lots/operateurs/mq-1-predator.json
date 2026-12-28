@@ -1,0 +1,57 @@
+{
+ "avion": "MQ-1 Predator",
+ "article": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,United States,2014,?,10,?,RQ-1 Predator,reconnaissance drone,10,?,2017,New,AED722 m ($200 m) deal; Predator XP (RQ-1E) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Air Force]]<ref>{{cite web |url=https://www.ga.com/reaper-takes-to-the-air |title=Reaper Takes to the Air |website=General Atomics |date=8 November 2007 |access-date=11 May",
+   "source": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 2004,
+   "fin": 2022,
+   "note": null,
+   "preuve": "Italy,United States,2001,,5,?,RQ-1 Predator,reconnaissance drone,5,?,2004,New,$55 m deal; RQ-1A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Moroccan Air Force]] received four Predator A aircraft.<ref name=\"armada\" /><ref name=\"wordpress\" /><ref name=\"reuters\" />",
+   "source": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": 2018,
+   "note": null,
+   "preuve": "the MQ-1 Predator from operational service. The aircraft was first operationally deployed in 1995 and in 2011 the last of 268 Predators were delivered to the service, of which just over 100 were",
+   "source": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Philippines": "deux exemplaires civils non armés du bureau de sécurité nationale",
+  "Égypte": "vente autorisée, aucune livraison",
+  "Arabie saoudite": "vente autorisée, aucune livraison"
+ },
+ "remarques": ""
+}

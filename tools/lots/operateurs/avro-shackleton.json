@@ -1,0 +1,26 @@
+{
+ "avion": "Avro Shackleton",
+ "article": "https://en.wikipedia.org/wiki/Avro_Shackleton",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1991,
+   "note": null,
+   "preuve": "On 30 March 1951, the first Shackleton was delivered to [[No. 120 Squadron RAF]]; by the end of 1952 seven squadrons were operating the type,<ref name=\"jeff 70-72\">Jefford et al. 2005, pp.",
+   "source": "https://en.wikipedia.org/wiki/Avro_Shackleton",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1984,
+   "note": null,
+   "preuve": "South Africa,United Kingdom,1955,?,8,,Shackleton MR-3,anti-submarine aircraft,8,?,1957; 1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

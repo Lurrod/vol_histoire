@@ -56,6 +56,14 @@ describe('shared/card — carte « block link »', () => {
     expect(article.querySelectorAll('a')).toHaveLength(1);
   });
 
+  test('pastille de génération dans la langue affichée', () => {
+    expect(render(RAFALE).querySelector('.aircraft-badge.generation').textContent).toBe('4e Gén');
+    const card = boot();
+    window.i18n.currentLang = 'en';
+    document.body.innerHTML = `${card.renderAircraftCard(RAFALE)}`;
+    expect(document.querySelector('.aircraft-badge.generation').textContent).toBe('4th gen');
+  });
+
   test('l\'article n\'est plus un faux lien', () => {
     const article = render(RAFALE);
     expect(article.tagName).toBe('ARTICLE');

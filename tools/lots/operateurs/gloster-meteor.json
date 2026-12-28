@@ -1,0 +1,122 @@
+{
+ "avion": "Gloster Meteor",
+ "article": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1970,
+   "note": null,
+   "preuve": "* [[Argentine Air Force]] ordered 100 F.4s in May 1947, comprising 50 ex-RAF aircraft and 50 newly built.<ref name=\"James 262\">James 1971, p. 262.</ref> Deliveries started in July that year,<ref",
+   "source": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1963,
+   "note": null,
+   "preuve": "Australia,United Kingdom,1950,?,99,,Meteor,fighter aircraft,99,?,1950; 1951,New,For use in Korean War; Meteor F-8 version; incl 6 Meteor T-7 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,United Kingdom,1949,,38,?,Meteor,fighter aircraft,38,?,1950; 1951; 1952; 1953,New,Meteor F-4 version; incl 9 Meteor T-7 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United Kingdom,1952,,70,,Meteor,fighter aircraft,70,?,1953; 1954,New,Paid with 15000 ton cotton; Meteor F-8 version; incl 10 Meteor T-7 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": 1962,
+   "note": null,
+   "preuve": "* [[Royal Danish Air Force]] – 20 F.4/F.8, 20× NF.11 and 6× T.7 in service from 1949 to 1962, replaced by 30 Hunter Mk 51 since 1956.<ref name=\"Schrøder\">Schrøder 1991, pp. 1–64.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,United Kingdom,1954,?,12,,Meteor,fighter aircraft,12,,1954,Second hand,Second-hand; possibly modernized before delivery; Meteor FR-9 reconnaissance version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": 1958,
+   "note": null,
+   "preuve": "* [[Royal Egyptian Air Force]] – used 12× F.4, 6× T.7, 12× F.8 and 6× NF.13 from 1949 to 1958,<ref name=\"IAF-63\">IsraDecal Studio, IAF-63, Middle East Meteors, instruction booklet</ref> some of them",
+   "source": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United Kingdom,1950,?,2,,Meteor,fighter aircraft,2,,1951,New,Meteor T-7 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1944,
+   "fin": 1982,
+   "note": null,
+   "preuve": "by the squadron's six leading pilots, the first aircraft was delivered to Culmhead on 12 July 1944.<ref name= \"Mason p.339\"/>{{#tag:ref|Aviation author Edward Shacklady noted that pilot conversion",
+   "source": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,United Kingdom,1953,?,15,,Meteor,fighter aircraft,15,,1953,Second hand,Second-hand; Meteor Mk-8 version; incl 4 Meteor T-7 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1959,
+   "note": null,
+   "preuve": "74 and 222 squadrons were fully equipped with the F.4. Nine further RAF squadrons converted from 1948 onwards. From 1948, 38 F.4s were exported to the Dutch, equipping four squadrons (322, 323, 326",
+   "source": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Syrian Air Force]] – used some T.7, F.8, FR.9 variants, and 6× NF.13 variant, from 1951 to early 1960s.<ref name=\"IAF-63\"/>",
+   "source": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "essais et évaluation seulement, dont deux T.7 prêtés",
+  "États-Unis": "un exemplaire essayé puis rendu",
+  "Allemagne": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Nouvelle-Zélande": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Afrique du Sud": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Biafra : deux NF.14 achetés par une société écran (W296), entité non reconnue"
+}

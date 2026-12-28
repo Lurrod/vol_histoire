@@ -1,0 +1,35 @@
+{
+ "avion": "SIAI-Marchetti S.211",
+ "article": "https://en.wikipedia.org/wiki/SIAI-Marchetti_S.211",
+ "pays": {
+  "HTI": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": 1990,
+   "note": null,
+   "preuve": "*[[Haitian Air Corps|Haitian Air Force]] (HAF) – Four aircraft were delivered in June 1985, they were retired and put up for sale on 23 April 1990.<ref>{{cite web|",
+   "source": "https://en.wikipedia.org/wiki/SIAI-Marchetti_S.211",
+   "appui": "ref"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Philippine Air Force]] (PAF) – 3 units active in 2024.<ref name=\"World Air Forces 2025\">{{cite web |url= https://www.flightglobal.com/download?ac=106507 |title= World Air Forces 2025 |publisher=",
+   "source": "https://en.wikipedia.org/wiki/SIAI-Marchetti_S.211",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": 2008,
+   "note": null,
+   "preuve": "*[[Republic of Singapore Air Force]] (RSAF) – total of 32 aircraft including 24 assembled locally by [[ST Aerospace|Singapore Aircraft Industries]] and two former Haitian aircraft were acquired as",
+   "source": "https://en.wikipedia.org/wiki/SIAI-Marchetti_S.211",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

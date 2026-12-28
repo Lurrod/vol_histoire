@@ -1,0 +1,20 @@
+{
+ "avion": "F6U Pirate",
+ "article": "https://en.wikipedia.org/wiki/Vought_F6U_Pirate",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Évaluation opérationnelle et bref emploi en réserve",
+    "en": "Operational evaluation"
+   },
+   "preuve": "name=\"Proceedings\">O'Rourke, G.G, Capt USN. \"Of Hosenoses, Stoofs, and Lefthanded Spads\". ''United States Naval Institute Proceedings'', July 1968.</ref> On 30 October 1950, BuAer informed Vought of",
+   "source": "https://en.wikipedia.org/wiki/Vought_F6U_Pirate",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

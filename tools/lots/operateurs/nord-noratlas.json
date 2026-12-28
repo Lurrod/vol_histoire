@@ -1,0 +1,118 @@
+{
+ "avion": "Nord Noratlas",
+ "article": "https://en.wikipedia.org/wiki/Nord_Noratlas",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Portugal,1974,?,6,?,Noratlas,transport aircraft,6,?,1975,Second hand,Second-hand; left behind after Portugese withdrawal at independence",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,Angola,1979,,1,,Noratlas,transport aircraft,1,,1979,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,France,1956,,186,?,Noratlas,transport aircraft,186,?,1958; 1959; 1960; 1961; 1962; 1963; 1964,New,N-2501D version; incl 25 assembled from kits and 161 produced in FRG",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DJI": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Djibouti,France,1977,,1,,Noratlas,transport aircraft,1,,1977,Second hand,Second-hand; loan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1989,
+   "note": null,
+   "preuve": "Following the end of the [[World War II|Second World War]], the French [[French Air Force|Armée de l'Air]] was left with two primary transport aircraft: the German [[Junkers Ju 52]], which was",
+   "source": "https://en.wikipedia.org/wiki/Nord_Noratlas",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,Germany,1969,?,51,?,Noratlas,transport aircraft,51,,1970,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,France,1955,,6,?,Noratlas,transport aircraft,6,?,1956,New,N-2501IS version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,Portugal,1975,,2,,Noratlas,transport aircraft,2,?,1975,Second hand,Second-hand; handed over at independence",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NER": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Niger,Germany,1970,?,4,,Noratlas,transport aircraft,4,,1971,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Germany,1961,?,2,?,Noratlas,transport aircraft,2,,1963,Second hand,Probably Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,France,1960,,6,,Noratlas,transport aircraft,6,,1960,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RWA": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Rwanda,France,1984,?,2,,Noratlas,transport aircraft,2,,1984,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Ouganda": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

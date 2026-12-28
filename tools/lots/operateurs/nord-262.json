@@ -1,0 +1,53 @@
+{
+ "avion": "Nord 262",
+ "article": "https://en.wikipedia.org/wiki/Aérospatiale_N_262",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Algeria,1980,,4,,N-262 Fregate,transport aircraft,4,,1980,Second hand,Second-hand; incl for MP",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BFA": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Burkina Faso,France,1975,?,2,,N-262 Fregate,transport aircraft,2,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,France,1977,?,2,?,N-262 Fregate,transport aircraft,2,?,1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Aircraft Photo of 63 - Aerospatiale N-262E - France - Navy",
+   "source": "https://airhistory.net/photo/178285/63",
+   "appui": "autre"
+  },
+  "GAB": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,France,1970,?,3,,N-262 Fregate,transport aircraft,3,,1971; 1973,Second hand,Second-hand; N-262C version; incl for civil use",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

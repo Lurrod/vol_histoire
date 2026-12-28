@@ -1,0 +1,17 @@
+{
+ "avion": "Canadair CC-109 Cosmopolitan",
+ "article": "https://en.wikipedia.org/wiki/Canadair_CC-109_Cosmopolitan",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1994,
+   "note": null,
+   "preuve": "Canada,United States,1955,?,10,,Cosmopolitan,transport aircraft,10,?,1959; 1960,New,Developed in Canada from CV-440; Canadian designation CC-109",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

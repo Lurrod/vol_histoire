@@ -1,0 +1,239 @@
+{
+ "avion": "Pilatus PC-6 Porter",
+ "article": "https://en.wikipedia.org/wiki/Pilatus_PC-6_Porter",
+ "pays": {
+  "AGO": {
+   "statut": null,
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Switzerland,1976,,4,,PC-6 Porter,light transport aircraft,4,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARE": {
+   "statut": null,
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,Switzerland,1989,,2,,PC-6 Turbo Porter,light transport aircraft,2,,1989,New,For Dubai",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "en_service",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,United States,1968,?,4,,PC-6 Turbo Porter,light transport aircraft,4,,1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 1992,
+   "note": null,
+   "preuve": "* [[Australian Army Aviation]] - 19 entered service from February 1968.<ref>Meggs 1983, p. 315.</ref> Last two retired December 1992.<ref>\"Airscene: Military Affairs: Australia\". ''[[Air",
+   "source": "https://en.wikipedia.org/wiki/Pilatus_PC-6_Porter",
+   "appui": "ref"
+  },
+  "AUT": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,Switzerland,1975,,12,,PC-6 Turbo Porter,light transport aircraft,12,?,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BOL": {
+   "statut": null,
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,United States,1974,?,2,,PC-6 Turbo Porter,light transport aircraft,2,?,1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Switzerland : PC-6, 15",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": null,
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Switzerland,1963,,1,,PC-6 Porter,light transport aircraft,1,,1963,New,Possibly for SATENA (military) airline",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Switzerland,1998,?,1,?,PC-6 Turbo Porter,light transport aircraft,1,?,1998,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,United States,1970,?,2,,PC-6 Turbo Porter,light transport aircraft,2,,1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "France,Switzerland,1990,,5,,PC-6 Turbo Porter,light transport aircraft,5,,1992,New,$5.2 m deal (offsets incl Swiss order for AS-332B helicopters)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "**Agricultural Air Unit – Five PC-6/B2-H2<ref>{{Cite web|date=24 August 2020|title=Satud Tani, Perangi Hama dan",
+   "source": "https://en.wikipedia.org/wiki/Pilatus_PC-6_Porter",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Iran,Switzerland,1983,?,15,,PC-6 Turbo Porter,light transport aircraft,15,?,1983; 1984,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": null,
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Switzerland,1989,?,2,?,PC-6 Turbo Porter,light transport aircraft,2,?,1989,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,Switzerland,1963,,1,,PC-6 Porter,light transport aircraft,1,,1963,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Switzerland,1991,?,4,,PC-6 Turbo Porter,light transport aircraft,4,,1992,New,PC-6B2/H4 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,Switzerland,1975,?,7,?,PC-6 Turbo Porter,light transport aircraft,7,,1976; 1977; 1978,New,No. could be 8",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,Switzerland,2011,,1,,PC-6 Turbo Porter,light transport aircraft,1,,2012,New,Financed by USA; for training",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,Switzerland,1973,?,2,,PC-6 Porter,light transport aircraft,2,,1974; 1975,New,For police",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1967,?,1,,PC-6 Turbo Porter,light transport aircraft,1,,1967,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,Switzerland,1968,,1,,PC-6 Turbo Porter,light transport aircraft,1,,1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SVN": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Slovenia,Switzerland,1997,,2,,PC-6 Turbo Porter,light transport aircraft,2,,1998,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,Switzerland,1976,,2,,PC-6 Turbo Porter,light transport aircraft,2,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Switzerland,1973,?,9,?,PC-6 Turbo Porter,light transport aircraft,9,?,1973,New,For Border Police",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Switzerland,1978,?,2,,PC-6 Turbo Porter,light transport aircraft,2,?,1978,New,For use with US forces in Berlin; US designation UV-20A Chiricahua",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Soudan": "huit commandés en 1966, livraison non établie",
+  "Zaïre": "employé par des mercenaires français",
+  "Libye": "avion acheté par une société de mercenaires",
+  "Afrique du Sud": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Malaisie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

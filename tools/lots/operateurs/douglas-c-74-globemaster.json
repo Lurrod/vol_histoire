@@ -1,0 +1,17 @@
+{
+ "avion": "Douglas C-74 Globemaster",
+ "article": "https://en.wikipedia.org/wiki/Douglas_C-74_Globemaster",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1959,
+   "note": null,
+   "preuve": "The following USAAF/USAF units flew the C-74 Globemaster:<ref name=\"mats64\"/><ref>[http://airforcehistoryindex.org/search.php?q=C-74+Globemaster USAFHRA Document Search, C-74 Globemaster]</ref>",
+   "source": "https://en.wikipedia.org/wiki/Douglas_C-74_Globemaster",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

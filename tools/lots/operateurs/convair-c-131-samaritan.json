@@ -1,0 +1,26 @@
+{
+ "avion": "Convair C-131 Samaritan",
+ "article": "https://en.wikipedia.org/wiki/Convair_C-131_Samaritan",
+ "pays": {
+  "PRY": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Military of Paraguay|Paraguayan Air Force]] operated one former USAF Convair C-131D<ref>Andrade 1982, p. 176</ref>",
+   "source": "https://en.wikipedia.org/wiki/Convair_C-131_Samaritan",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1990,
+   "note": null,
+   "preuve": "(NFOs) selected to fly land-based aircraft. The first deliveries to the USAF were made in 1950 followed by large production quantities until early 1955. The USAF and the USN operated T-29s in",
+   "source": "https://en.wikipedia.org/wiki/Convair_C-131_Samaritan",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

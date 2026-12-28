@@ -1,0 +1,70 @@
+{
+ "avion": "RQ-7 Shadow",
+ "article": "https://en.wikipedia.org/wiki/AAI_RQ-7_Shadow",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 2011,
+   "fin": 2024,
+   "note": null,
+   "preuve": "Australia,United States,2010,,10,?,RQ-7 Shadow-200,reconnaissance drone,10,?,2011; 2012,New,AUD175 m ($157 m) deal (incl 4 control systems); for use in Afghanistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,2010,,16,,RQ-7 Shadow-200,reconnaissance drone,16,?,2015,New,EUR51 m deal; for 4 Shadow-200 UAV systems",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": null,
+   "debut": 1998,
+   "fin": null,
+   "note": {
+    "fr": "Version Shadow 600",
+    "en": "Shadow 600 version"
+   },
+   "preuve": "Air Force]]: The Romanian Air Force has purchased 11 Shadow 600s,<ref name=\"faqs.org\" /> The first six drones were acquired in 1998. One crashed in the country and three in Iraq.<ref",
+   "source": "https://en.wikipedia.org/wiki/AAI_RQ-7_Shadow",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Sweden,United States,2010,,8,,RQ-7 Shadow-200,reconnaissance drone,8,,2011,New,$31 m deal (part of $77 m deal incl 3-year training and support by Swedish company); Swedish designation AUV-3",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Version Shadow 600",
+    "en": "Shadow 600 version"
+   },
+   "preuve": "* [[Turkish Air Force]]: Turkish Air Force; The Turkish Air Force also operates 9 RQ-7 Shadow 600s.<ref>{{Cite web|title=AAI RQ-7B Shadow 200, U.S. Army",
+   "source": "https://en.wikipedia.org/wiki/AAI_RQ-7_Shadow",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Army]]: Estimated 500 RQ-7Bs as of January 2025<ref name=\"Military Balance 2025\">{{cite book |title=The Military Balance |date=2025 |publisher=[[International Institute for",
+   "source": "https://en.wikipedia.org/wiki/AAI_RQ-7_Shadow",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Corée du Sud": "Shadow 400, version navale distincte du RQ-7"
+ },
+ "remarques": "Shadow 600 (Roumanie, Turquie) : dérivé du Pioneer, sans désignation RQ-7, à trancher"
+}

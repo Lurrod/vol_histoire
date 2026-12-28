@@ -1,0 +1,44 @@
+{
+ "avion": "Fiat G.46",
+ "article": "https://en.wikipedia.org/wiki/Fiat_G.46",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Argentine Air Force]] operated 70 Fiat G.46<ref>[http://www.aeronautica.difesa.it/museoVdV/collezione_aeromobili/hangarBadoni/Pagine/FiatG46.aspx Official website Aeronautica Militare]",
+   "source": "https://en.wikipedia.org/wiki/Fiat_G.46",
+   "appui": "ref"
+  },
+  "AUT": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,Italy,1957,,5,,G-46,trainer aircraft,5,,1957,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": 1960,
+   "note": null,
+   "preuve": "*[[Italian Air Force]] operated 141 Fiat G.46 from 1949 until 1960<ref name=\"Aerei Italiani\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fiat_G.46",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Italy,1949,?,12,?,G-46,trainer aircraft,12,?,1950,New,G-46-2B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

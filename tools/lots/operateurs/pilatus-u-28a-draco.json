@@ -1,0 +1,17 @@
+{
+ "avion": "Pilatus U-28A Draco",
+ "article": "https://en.wikipedia.org/wiki/Pilatus_U-28_Draco",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "United States : PC-12 (U-28) (Recce), 23",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

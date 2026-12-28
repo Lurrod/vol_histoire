@@ -1,0 +1,28 @@
+{
+ "avion": "Aermacchi AM.3 Bosbok",
+ "article": "https://en.wikipedia.org/wiki/Aermacchi_AM.3",
+ "pays": {
+  "RWA": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Rwanda,Italy,1972,,3,,AM-3C,light aircraft,3,,1974,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1992,
+   "note": null,
+   "preuve": "South Africa,Italy,1970,,40,,AM-3C,light aircraft,40,?,1973; 1974; 1975,New,Incl 32 assembled in South Africa; AM-3CM version; South African designation Bosbok",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Italie": "appel d'offres de l'armée de terre perdu face au SM.1019"
+ },
+ "remarques": "L'article liste pourtant l'armée de terre italienne (20), référence Jane's 1974 (W60)"
+}

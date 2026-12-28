@@ -1,0 +1,197 @@
+{
+ "avion": "Harbin Y-12",
+ "article": "https://en.wikipedia.org/wiki/Harbin_Y-12",
+ "pays": {
+  "AFG": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Afghan Air Force]]<ref name=\"World Air Forces 2021\">{{cite web |url=https://www.flightglobal.com/download?ac=75345|title = World Air Forces 2021|publisher= FlightGlobal |date= 4 December 2020",
+   "source": "https://en.wikipedia.org/wiki/Harbin_Y-12",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Air Force]] - 12 Y-12D operated by the [[People's Liberation Army Air Force Airborne Corps|Airborne Corps]]{{sfn|IISS|2024|p=260}}",
+   "source": "https://en.wikipedia.org/wiki/Harbin_Y-12",
+   "appui": "ref"
+  },
+  "CRI": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Police aérienne",
+    "en": "Air police"
+   },
+   "preuve": "has delivered two Y-12Es turboprop aircraft to the Air Vigilance Service of Costa Rica’s Ministry of Public Security.",
+   "source": "https://www.defensemirror.com/news/17435/China_Delivers_Two_Y_12E_Turboprops_To_Costa_Rica_s_Air_Vigilance_Service",
+   "appui": "autre"
+  },
+  "DJI": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Djibouti,China,2015,,2,,Y-12,light transport aircraft,2,,2016,New,Y-12E version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ERI": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Eritrea,China,1994,,4,,Y-12,light transport aircraft,4,,1994,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ghana Air Force]]<ref name=\"fiwaf16 p36\">Hoyle ''Flight International'' 6–12 December 2016, p. 36.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Harbin_Y-12",
+   "appui": "ref"
+  },
+  "GUY": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Guyana,China,2001,?,1,,Y-12,light transport aircraft,1,,2002,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": {
+    "fr": "Gardiens de la révolution",
+    "en": "Revolutionary Guards"
+   },
+   "preuve": "Iran,China,1993,?,9,?,Y-12,light transport aircraft,9,?,1994; 1995,New,For Revolutionary Guards",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Kenya,China,1996,,6,,Y-12,light transport aircraft,6,?,1997,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,China,1994,?,2,,Y-12,light transport aircraft,2,,1994,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,China,1986,,6,,Y-12,light transport aircraft,6,?,1986; 1987; 1989,New,Possibly aid; incl for use as combat aircraft against LTTE rebels; Y-12-II version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,China,2016,?,2,,Y-12,light transport aircraft,2,,2017,New,Y-12E version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,China,1991,,2,?,Y-12,light transport aircraft,2,?,1992,New,Y-12-IV version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,China,1994,?,2,,Y-12,light transport aircraft,2,?,1995; 1996,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NAM": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Namibia,China,1997,?,2,,Y-12,light transport aircraft,2,,1997,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,China,1995,,6,?,Y-12,light transport aircraft,6,?,1996; 1997,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": null,
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,China,1991,,6,,Y-12,light transport aircraft,6,?,1991; 1992,New,Y-12-II version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SYC": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Seychelles,China,2011,,2,,Y-12,light transport aircraft,2,,2011,New,Aid; incl for maritime patrol",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,China,1994,?,2,,Y-12,light transport aircraft,2,,1994,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,China,1994,?,3,?,Y-12,light transport aircraft,3,?,1996,New,Y-12 (II) version; no. could be 5",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Congo": "exemplaires du ministère des Transports, service civil",
+  "Micronésie": "exemplaire gouvernemental civil"
+ },
+ "remarques": ""
+}

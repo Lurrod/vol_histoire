@@ -1,0 +1,17 @@
+{
+ "avion": "Breguet 941",
+ "article": "https://en.wikipedia.org/wiki/Bréguet_941",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1974,
+   "note": null,
+   "preuve": "The four Breguet 941S aircraft entered service with the French Air Force in 1967, serving until 1974.<ref name=\"aerostories\"/>",
+   "source": "https://en.wikipedia.org/wiki/Bréguet_941",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

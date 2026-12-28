@@ -1,0 +1,146 @@
+{
+ "avion": "Shenyang J-6",
+ "article": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+ "pays": {
+  "ALB": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 2005,
+   "note": null,
+   "preuve": "* [[Albanian Air Force]] – 71 F-6 and FT-6 delivered between 1965 and 1971 partly in exchange for MiG-19PMs according to the ''[[Stockholm International Peace Research Institute]] (SIPRI)'', while",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,China,1975,?,24,?,J-6,fighter aircraft,24,?,1976; 1977; 1978,Second hand,Second-hand; incl some FT-6 trainer version; no. delivered could be up to 36",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Air Force]] – Operated 35 JJ-6 ca. December 2019<ref>{{harvnb|Hoyle and Fafard ''Flight International'' 10–16 December 2019|p=35}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Egyptian Air Force]] – 40 delivered by China in exchange for [[MiG-23]]s in 1979. Between 1982 and 1983, a further 50 were delivered. This second batch was assembled in Egypt.<ref name=\"SIPRI\" />",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Islamic Republic of Iran Air Force]] − At least 16 were delivered between 1982 and 1984. According to SIPRI, the total number of aircraft delivered could be 22 or 25<ref name=\"SIPRI\" />",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Iraqi Air Force]] − 40 delivered between 1982 and 1983 through Egypt and Jordan.<ref name=\"SIPRI\" /> Operated an unknown number of aircraft prior to the [[2003 invasion of",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Force of the Revolutionary Army of Kampuchea|Air Force of the Revolutionary Army of Kampuchea]] − 6 donated by China in 1978 in response to the [[Cambodian–Vietnamese War]]<ref name=\"SIPRI\"",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Myanmar Air Force]] – 1 F-6 fighter as of December 2023{{sfn|Hoyle|2023|page=24}}",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1965,
+   "fin": null,
+   "note": {
+    "fr": "Chasseurs retirés en 2002, FT-6 en service",
+    "en": "Fighters retired 2002, FT-6 still in use"
+   },
+   "preuve": "* [[Pakistan Air Force]] − 9 FT-6 trainers as of December 2023{{sfn|Hoyle|2023|page=26}}, all F-6 fighters retired in 2002<ref>{{Cite web |date=2023-12-19 |title=F-6 of Pakistan Air Force",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Korean People's Army Air Force|North Korea Air Force]] – 97 F-6s fighters as of December 2023{{sfn|Hoyle|2023|page=25}}",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Sudanese Air Force]] – 8 F-6 fighters as of December 2023{{sfn|Hoyle|2023|page=30}}",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 1991,
+   "note": null,
+   "preuve": "* [[Somali Air Force]] – At least 30 delivered between 1980 and 1981. According to SIPRI, the total number of aircraft delivered could be up to 50.<ref name=\"SIPRI\" /> Somali F-6s were dumped and",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "TZA": {
+   "statut": "en_service",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Tanzanian Air Force]] – 3 F-6 fighters and 1 FT-6 trainer as of December 2023{{sfn|Hoyle|2023|page=31}}",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Vietnam People's Air Force]] – 44 delivered in 1968–1969, another 24 delivered in 1974.<ref>{{harvnb|Toperczer|2001|pp=14, 58, 64, 95}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 2025,
+   "note": null,
+   "preuve": "F-6 fighters and 2 FT-6 trainers as of December 2023,{{sfn|Hoyle|2023|page=34}} retired by end of 2025.<ref name=\"World Air Forces 2026\">{{cite report |last=Hoyle |first=Craig |year=2025 |title=World",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

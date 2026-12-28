@@ -1,0 +1,192 @@
+{
+ "avion": "DHC-1 Chipmunk",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-1_Chipmunk",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1972,
+   "note": null,
+   "preuve": "In 1948, the RCAF accepted its first DHC-1 Chipmunk trainers, having received the first batch of a production run of 217 Chipmunks that would be manufactured in Canada.<ref name=\"CASM\"/> The Chipmunk",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-1_Chipmunk",
+   "appui": "ref"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Denmark,United Kingdom,1948,?,27,,DHC-1 Chipmunk,trainer aircraft,27,?,1950; 1951; 1952; 1953,New,Chipmunk T-20 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "However, Canadian-built Chipmunks were also delivered to some overseas customers, including [[Egypt]], [[Lebanon]] and [[Thailand]].<ref name=\"CASM\">{{cite",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-1_Chipmunk",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1996,
+   "note": null,
+   "preuve": "The [[Royal Air Force]] (RAF) had been one of the operators to quickly take notice of the new Canadian trainer, and encouraged its formal evaluation with an eye towards procuring it. Accordingly, a",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-1_Chipmunk",
+   "appui": "ref"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,United Kingdom,1959,?,4,,DHC-1 Chipmunk,trainer aircraft,4,,1960,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRL": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Ireland,Canada,1949,?,8,,DHC-1 Chipmunk,trainer aircraft,8,,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,United Kingdom,1951,,21,?,DHC-1 Chipmunk,trainer aircraft,21,?,1952,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,Canada,1949,?,5,?,DHC-1 Chipmunk,trainer aircraft,5,?,1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,United Kingdom,1954,?,5,,DHC-1 Chipmunk,trainer aircraft,5,,1955; 1956,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Kenya,United Kingdom,1964,,6,,DHC-1 Chipmunk,trainer aircraft,6,,1964,Second hand,Second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Lebanon,Canada,1949,?,3,,DHC-1 Chipmunk,trainer aircraft,3,,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,United Kingdom,1951,,12,,DHC-1 Chipmunk,trainer aircraft,12,?,1952; 1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,Canada,1951,?,10,,DHC-1 Chipmunk,trainer aircraft,10,?,1951; 1952; 1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,United Kingdom,1958,,6,,DHC-1 Chipmunk,trainer aircraft,6,?,1958,Second hand,Second-hand Air Force",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "en_service",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,United Kingdom,1954,?,76,,DHC-1 Chipmunk,trainer aircraft,76,?,1955; 1956; 1957; 1958; 1959; 1960,New,Incl 66 assembled/produced in Portugal; Chipmunk T-20 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United Kingdom,1955,?,12,,DHC-1 Chipmunk,trainer aircraft,12,,1956,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Canada,1950,?,10,?,DHC-1 Chipmunk,trainer aircraft,10,?,1951,New,Ordered via UK",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Canada,1948,,18,,DHC-1 Chipmunk,trainer aircraft,18,?,1950,New,$0.23 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Uruguay,Canada,1954,,10,,DHC-1 Chipmunk,trainer aircraft,10,,1954; 1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Canada,1965,?,6,,DHC-1 Chipmunk,trainer aircraft,6,?,1966,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Rhodésie": "Chipmunk du Rhodesian Air Training Group, école de la RAF",
+  "Belgique": "deux appareils acquis pour évaluation en 1948",
+  "Espagne": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

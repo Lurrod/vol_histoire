@@ -1,0 +1,17 @@
+{
+ "avion": "FJ-4 Fury",
+ "article": "https://en.wikipedia.org/wiki/North_American_FJ-4_Fury",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "It was built by North American Aviation and was officially delivered to the Navy on December 14, 1956",
+   "source": "https://pimaair.org/museum-aircraft/north-american-fj-4b/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

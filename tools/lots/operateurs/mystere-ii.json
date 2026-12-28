@@ -1,0 +1,17 @@
+{
+ "avion": "Mystère II",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Mystère",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "In July, the Mystère II C entered into service in the Air Force at the Creil Wing",
+   "source": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/md-452-mystere-ii/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

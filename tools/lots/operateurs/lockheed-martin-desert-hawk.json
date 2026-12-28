@@ -1,0 +1,26 @@
+{
+ "avion": "Lockheed Martin Desert Hawk",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_Martin_Desert_Hawk",
+ "pays": {
+  "GBR": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Desert Hawk is also used by the [[32nd Regiment Royal Artillery]] of the [[British Army]] as a tactical surveillance system, and has been used in [[Afghanistan]] and [[Mali]].<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_Martin_Desert_Hawk",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 2002,
+   "fin": 2007,
+   "note": null,
+   "preuve": "Surveillance System (FPASS) Program on a quick-reaction contract issued late in the winter of 2002, with the first system delivered in the early summer. It was designed quickly, because the program",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_Martin_Desert_Hawk",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Les lignes SIPRI et annuaire du dossier concernent les Sea Hawk, Hawk et Global Hawk, pas le Desert Hawk"
+}

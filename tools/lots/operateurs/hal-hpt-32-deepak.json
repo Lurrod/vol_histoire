@@ -1,0 +1,17 @@
+{
+ "avion": "HAL HPT-32 Deepak",
+ "article": "https://en.wikipedia.org/wiki/HAL_HPT-32_Deepak",
+ "pays": {
+  "IND": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": 2009,
+   "note": null,
+   "preuve": "* [[Indian Air Force]] 144 <ref name=two></ref>",
+   "source": "https://en.wikipedia.org/wiki/HAL_HPT-32_Deepak",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

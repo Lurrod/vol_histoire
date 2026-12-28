@@ -1,0 +1,17 @@
+{
+ "avion": "AC-130 Spectre",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_AC-130",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[United States Air Force]]<ref>{{cite web |url=http://www.military.com/special-operations/1st-special-operations-wing.html |title=Spec Ops Profile: 1st Special Operations Wing |work=Military.com",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_AC-130",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

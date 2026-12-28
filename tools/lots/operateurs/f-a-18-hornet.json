@@ -1,0 +1,82 @@
+{
+ "avion": "F/A-18 Hornet",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": 2021,
+   "note": null,
+   "preuve": "|title=RAAF bids farewell to \"Classic\" Hornets after decades of service |first=Greg |last=Waldron |date=29 November 2021 |access-date=6 December",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada,United States,1980,,138,,F/A-18A Hornet,fighter/ground-attack aircraft,138,?,1982; 1983; 1984; 1985; 1986; 1987; 1988,New,$3.2 b deal; CF-18A version; incl 40 F/A-18B (CF-18B); Canadian designa",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Swiss Air Force]] - 25 F/A-18Cs and 5 F/A-18Ds in service as of 2021.<ref name=\"nzz.ch\">{{cite news |title=Swiss crashed military plane in France",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Spanish Air and Space Force]] - 85 F/A-18A+/B+ in service.<ref>{{cite web |url=https://flyingleathernecks.org/blog/mcdonnell-douglas/mcdonnel-douglas-fa-18-hornet/ |title=McDonnel Douglas F/A-18",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+   "appui": "ref"
+  },
+  "FIN": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Finnish Air Force]] - 53 F/A-18Cs and 7 F/A-18Ds in use as of 2025.<ref name=\"mlu2\">{{cite web |url=http://www.puolustusvoimat.fi/portal/puolustusvoimat.fi/!ut/p/c5/vdDNdrIwEAbga-kFtAkhEFjyEwMiASS",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+   "appui": "ref"
+  },
+  "KWT": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Kuwait Air Force]] - 31 F/A-18Cs and 8 F/A-18Ds in service {{as of|2008|11|lc=on}}.<ref name=FI_AirForces_2008>[http://www.flightglobal.com/assets/getasset.aspx?ItemID=26061 \"Directory: World Air",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+   "appui": "ref"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Malaysian Air Force]] - 7 F/A-18Ds in operation as of 2025.<ref name=FI_AirForces_2008/><ref>World Aircraft Directory, 2022 (FlightGlobal, part of DVV Media International Ltd, 2021)",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''[[United States Marine Corps]]''' [[United States Marine Corps Aviation|Aviation]]<ref>{{Cite web |title=2024 World Air Forces directory",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Ukraine": "livraison d'appareils australiens envisagée, sans suite confirmée"
+ },
+ "remarques": ""
+}

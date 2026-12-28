@@ -1,0 +1,31 @@
+{
+ "avion": "AeroVironment T-20",
+ "article": "https://en.wikipedia.org/wiki/AeroVironment_T-20",
+ "pays": {
+  "TWN": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": {
+    "fr": "Garde côtière",
+    "en": "Coast Guard"
+   },
+   "preuve": "In 2023 a JUMP 20 system was delivered to the [[Coast Guard Administration (Taiwan)]].<ref>{{cite web |last1=Li-yun |first1=Huang |last2=Yang-yu |first2=Wang |last3=Cheng-chung |first3=Wang",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_T-20",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "On 18 August 2022, the [[U.S. Army]] selected the AeroVironment Jump 20, the [[vertical takeoff and landing]] version of the T-20, as part of the first increment of the Future Tactical Unmanned",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_T-20",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Ukraine": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

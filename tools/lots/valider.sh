@@ -33,7 +33,7 @@ installer() { # base dossier journal
 
 exporter() { # base fichier
   psql -q -A -t -d "$1" >"$2" <<'SQL'
-SELECT 'A|' || a.name || '|' || (to_jsonb(a) - 'id' - 'created_at' - 'updated_at' - 'search_vector'
+SELECT 'A|' || a.name || '|' || (to_jsonb(a) - 'id' - 'created_at' - 'updated_at' - 'search_vector' - 'search_index'
        - 'id_manufacturer' - 'country_id' - 'type' - 'id_generation'
        - 'predecessor_id' - 'successor_id' - 'rival_id'
        || jsonb_build_object('m', m.code, 'c', c.code, 't', t.name, 'g', g.generation,
@@ -51,6 +51,7 @@ SELECT 'T|' || a.name || '|' || x.name FROM airplane_tech l JOIN airplanes a ON 
 SELECT 'R|' || a.name || '|' || x.name FROM airplane_armement l JOIN airplanes a ON a.id = l.id_airplane JOIN armement x ON x.id = l.id_armement ORDER BY 1;
 SELECT 'M|' || a.name || '|' || x.name FROM airplane_missions l JOIN airplanes a ON a.id = l.id_airplane JOIN missions x ON x.id = l.id_mission ORDER BY 1;
 SELECT 'W|' || a.name || '|' || x.name FROM airplane_wars l JOIN airplanes a ON a.id = l.id_airplane JOIN wars x ON x.id = l.id_wars ORDER BY 1;
+SELECT 'O|' || a.name || '|' || c.code || '|' || (to_jsonb(o) - 'id_airplane' - 'id_country')::text FROM airplane_operators o JOIN airplanes a ON a.id = o.id_airplane JOIN countries c ON c.id = o.id_country ORDER BY 1;
 SELECT 'C|' || (to_jsonb(x) - 'id')::text FROM countries x ORDER BY 1;
 SELECT 'F|' || (to_jsonb(x) - 'id' - 'country_id')::text || (SELECT code FROM countries WHERE id = x.country_id) FROM manufacturer x ORDER BY 1;
 SELECT 'X|' || (to_jsonb(x) - 'id')::text FROM tech x ORDER BY 1;
@@ -63,19 +64,34 @@ SELECT 'E|' || (to_jsonb(e) - 'id' - 'created_at' - 'updated_at' - 'airplane_id'
 SQL
 }
 
-echo "== installation neuve"
-recreer vh_lots_neuve
-installer vh_lots_neuve backend/db_backup "$SORTIE/neuve.log"
+# Les deux bases ne dépendent pas l'une de l'autre : construites en même temps.
+neuve() {
+  recreer vh_lots_neuve
+  installer vh_lots_neuve backend/db_backup "$SORTIE/neuve.log"
+}
 
-echo "== chemin de migration (HEAD -> dépôt de travail)"
-git archive HEAD backend/db_backup | tar -x -C "$TMP"
-recreer vh_lots_migr
-installer vh_lots_migr "$TMP/backend/db_backup" "$SORTIE/head.log"
-psql -q -v ON_ERROR_STOP=1 -d vh_lots_migr -f backend/migrations/001_mise_a_niveau.sql >"$SORTIE/migr.log" 2>&1
-DB_NAME=vh_lots_migr node backend/migrations/charger-fiches.js >>"$SORTIE/migr.log" 2>&1
-for zz in zz_backfill_relations zz_conflits zz_specs_strate7 zz_constructeurs zz_armement; do  # ordre de la production
-  psql -q -d vh_lots_migr -f "backend/db_backup/$zz.sql" >>"$SORTIE/migr.log" 2>&1
-done
+migration() {
+  git archive HEAD backend/db_backup | tar -x -C "$TMP"
+  recreer vh_lots_migr
+  installer vh_lots_migr "$TMP/backend/db_backup" "$SORTIE/head.log"
+  psql -q -v ON_ERROR_STOP=1 -d vh_lots_migr -f backend/migrations/001_mise_a_niveau.sql >"$SORTIE/migr.log" 2>&1
+  # Migrations du dépôt que HEAD n'avait pas encore.
+  for m in backend/migrations/0*.sql; do
+    nom=$(basename "$m" .sql)
+    [ -n "$(psql -A -t -d vh_lots_migr -c "SELECT 1 FROM schema_migrations WHERE name = '$nom'")" ] && continue
+    psql -q -v ON_ERROR_STOP=1 -d vh_lots_migr -f "$m" >>"$SORTIE/migr.log" 2>&1
+  done
+  DB_NAME=vh_lots_migr node backend/migrations/charger-fiches.js >>"$SORTIE/migr.log" 2>&1
+  for zz in zz_backfill_relations zz_conflits zz_specs_strate7 zz_constructeurs zz_armement zz_operateurs; do  # ordre de la production
+    psql -q -d vh_lots_migr -f "backend/db_backup/$zz.sql" >>"$SORTIE/migr.log" 2>&1
+  done
+}
+
+echo "== installation neuve et chemin de migration (HEAD -> dépôt de travail)"
+neuve & PID_NEUVE=$!
+migration & PID_MIGR=$!
+wait "$PID_NEUVE" || { echo "ÉCHEC de l'installation neuve : $SORTIE/neuve.log"; exit 1; }
+wait "$PID_MIGR" || { echo "ÉCHEC de la migration : $SORTIE/migr.log"; tail -5 "$SORTIE/migr.log"; exit 1; }
 
 echo "== contrôles"
 for b in vh_lots_neuve vh_lots_migr; do

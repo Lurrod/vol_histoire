@@ -44,8 +44,8 @@ MACH = {
 }
 EMPORT = {
     'A-4 Skyhawk': 5, 'Hawker Siddeley Harrier': 5, 'Su-7': 6, 'Bayraktar Kızılelma': 8,
-    'F-35 Lightning II': 10, 'F-35 Lightning II Italien': 10, 'F-35I Adir': 10,
-    'Shenyang J-35': 12, 'MiG-29': 7, 'MiG-29 Allemand': 7, 'IAR-93 Vultur': 5,
+    'F-35 Lightning II': 10, 'F-35I Adir': 10,
+    'Shenyang J-35': 12, 'MiG-29': 7, 'IAR-93 Vultur': 5,
     'OV-10 Bronco': 7, 'TAI Kaan': 14, 'Su-34': 12, 'Chengdu J-7': 5,
     'English Electric Lightning': 4, 'Boeing X-45': 8, 'Cessna O-2 Skymaster': 4,
     'F-15E Strike Eagle': None, "F-15I Ra'am": None, 'AIDC T-5 Brave Eagle': None,
@@ -79,20 +79,20 @@ RADAR = {
     'E-3 Sentry': 'AN/APY-1 / AN/APY-2', 'E-8 Joint STARS': 'AN/APY-7',
     'EA-18G Growler': 'AN/APG-79 (AESA)', 'EC-121 Warning Star': 'AN/APS-20 / AN/APS-45',
     'Embraer E-99': 'Erieye', 'English Electric Lightning': 'Ferranti AI.23', 'Étendard IV': 'Aïda',
-    'Eurofighter Typhoon Allemand': 'Euroradar CAPTOR', 'Eurofighter Typhoon Anglais': 'Euroradar CAPTOR',
-    'Eurofighter Typhoon Italien': 'Euroradar CAPTOR',
+    'Eurofighter Typhoon': 'Euroradar CAPTOR',
+
     'F-101 Voodoo': 'Hughes MG-13', 'F-102 Delta Dagger': 'Hughes MG-10',
-    'F-104 Starfighter': 'Autonetics NASARR', 'F-104 Starfighter Allemand': 'Autonetics NASARR',
-    'Mitsubishi F-104J': 'Autonetics NASARR', 'F-104S Starfighter Italien': 'NASARR R-21G',
+    'F-104 Starfighter': 'Autonetics NASARR',
+    'Mitsubishi F-104J': 'Autonetics NASARR', 'F-104S Starfighter': 'NASARR R-21G',
     'F-105 Thunderchief': 'NASARR R-14A', 'F-106 Delta Dart': 'Hughes MA-1',
     'F-111 Aardvark': 'AN/APQ-113', 'F-14 Tomcat': 'AN/AWG-9 / AN/APG-71',
     'F-15 Eagle': 'AN/APG-63 / AN/APG-70', 'F-15E Strike Eagle': 'AN/APG-70 / AN/APG-82 (AESA)',
     'F-15EX Eagle II': 'AN/APG-82 (AESA)', "F-15I Ra'am": 'AN/APG-70',
     'F-16 Fighting Falcon': 'AN/APG-66 / AN/APG-68', 'F-16I Sufa': 'AN/APG-68',
     'F-20 Tigershark': 'AN/APG-67', 'F-22 Raptor': 'AN/APG-77 (AESA)',
-    'F-35 Lightning II': 'AN/APG-81 (AESA)', 'F-35 Lightning II Italien': 'AN/APG-81 (AESA)',
+    'F-35 Lightning II': 'AN/APG-81 (AESA)',
     'F-35I Adir': 'AN/APG-81 (AESA)', 'F-4 Phantom II': 'AN/APQ-72 / AN/APQ-120',
-    'F-4 Phantom II Allemand': 'AN/APQ-120', 'F-4E Kurnass': 'AN/APQ-120',
+    'F-4E Kurnass': 'AN/APQ-120',
     'F-5EM Tiger II': 'FIAR Grifo-F', 'F-8 Crusader': 'AN/APQ-83 / AN/APQ-94',
     'F-8E (FN) Crusader': 'AN/APQ-104', 'F-86D Sabre': 'AN/APG-36',
     'F-89 Scorpion': 'AN/APG-33 / AN/APG-40', 'F-94 Starfire': 'AN/APG-33 / AN/APG-40',
@@ -106,9 +106,9 @@ RADAR = {
     'KAI KF-21 Boramae': 'APY-016K (AESA)', 'Kawasaki P-2J': 'AN/APS-80',
     'Lockheed YF-12': 'Hughes AN/ASG-18', 'Martin P4M Mercator': 'AN/APS-33',
     'Martin PBM Mariner': 'AN/APS-15', 'P5M Marlin': 'AN/APS-44 / AN/APS-80',
-    'North American AJ Savage': 'AN/APS-31', 'MiG-21': 'RP-21 Sapfir', 'MiG-21 Allemand': 'RP-21 Sapfir',
-    'MiG-23': 'Sapfir-23', 'MiG-23 Allemand': 'Sapfir-23', 'MiG-25': 'Smerch-A / RP-25 Sapfir-25',
-    'MiG-29': 'Phazotron N019', 'MiG-29 Allemand': 'Phazotron N019', 'MiG-31': 'Zaslon (PESA)',
+    'North American AJ Savage': 'AN/APS-31', 'MiG-21': 'RP-21 Sapfir',
+    'MiG-23': 'Sapfir-23', 'MiG-25': 'Smerch-A / RP-25 Sapfir-25',
+    'MiG-29': 'Phazotron N019', 'MiG-31': 'Zaslon (PESA)',
     'MiG-35': 'Phazotron Zhuk-M / Zhuk-A (AESA)', 'MiG 1.44': 'N014 (PESA)',
     'Mirage 2000': 'Thomson-CSF RDM / RDI / RDY', 'Mirage 2000H Vajra': 'Thomson-CSF RDM',
     'Mirage F1': 'Thomson-CSF Cyrano IV', 'Mirage III': 'Thomson-CSF Cyrano II',
@@ -134,10 +134,10 @@ RADAR = {
     'Xian JH-7': 'JL-10A',
 }
 SUPERCROISIERE = {n: True for n in (
-    'Eurofighter Typhoon Allemand', 'Eurofighter Typhoon Anglais', 'Eurofighter Typhoon Italien',
+    'Eurofighter Typhoon',
     'F-22 Raptor', 'YF-22', 'YF-23 Black Widow II', 'Rafale', 'Rafale EH', 'BAC TSR-2', 'F-16XL',
     'F-106 Delta Dart')}
-SUPERCROISIERE.update({n: False for n in ('F-35 Lightning II', 'F-35 Lightning II Italien', 'F-35I Adir')})
+SUPERCROISIERE.update({n: False for n in ('F-35 Lightning II', 'F-35I Adir')})
 
 SOUTE_OUI = {
     'A-26 Invader', 'A-3 Skywarrior', 'A-5 Vigilante', 'AF Guardian', 'AIDC AT-3 Tzu Chung',
@@ -147,7 +147,7 @@ SOUTE_OUI = {
     'Blackburn Buccaneer', 'Boeing X-45', 'Breguet Alizé', 'Breguet Atlantique', 'Canadair CP-107 Argus',
     'CASA C-101 Aviojet', 'Chengdu J-20', 'English Electric Canberra', 'F-101 Voodoo',
     'F-102 Delta Dagger', 'F-105 Thunderchief', 'F-106 Delta Dart', 'F-111 Aardvark',
-    'F-117 Nighthawk', 'F-22 Raptor', 'F-35 Lightning II', 'F-35 Lightning II Italien', 'F-35I Adir',
+    'F-117 Nighthawk', 'F-22 Raptor', 'F-35 Lightning II', 'F-35I Adir',
     'Fairey Gannet', 'FFA P-16', 'General Atomics YFQ-42A Dark Merlin', 'Handley Page Victor',
     'Hawker Siddeley Nimrod', 'Hongdu GJ-11 Sharp Sword', 'Il-28', 'Iliouchine Il-38',
     'Kawasaki P-1', 'Martin B-57 Canberra', 'Martin P4M Mercator', 'Martin P6M SeaMaster',
@@ -163,7 +163,7 @@ SOUTE_OUI = {
 }
 SOUTE_NON = {'B-58 Hustler', 'Tu-128', 'OV-10 Bronco', 'A-1 Skyraider', 'KAI KF-21 Boramae'}
 SOUTE_DOUTE = {  # ni oui ni non affichés
-    'F-104 Starfighter', 'F-104 Starfighter Allemand', 'Mitsubishi F-104J', 'F-104S Starfighter Italien',
+    'F-104 Starfighter', 'Mitsubishi F-104J', 'F-104S Starfighter',
     'English Electric Lightning', 'F-86D Sabre', 'Avro Canada CF-100 Canuck', 'Yak-25',
     'North American F-107', 'HAL AMCA', 'Lockheed Martin X-35', 'MiG 1.44',
     'Breguet 960 Vultur', 'EFW N-20 Aiguillon', 'I.Ae. 30 Ñancú',  # soute projetée ou d'une variante

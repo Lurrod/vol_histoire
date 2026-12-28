@@ -1,0 +1,19 @@
+{
+ "avion": "Shenyang J-35",
+ "article": "https://en.wikipedia.org/wiki/Shenyang_J-35",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "| introduction = 3 September 2025 (J-35/J-35A)<ref name=\"chinadaily_250903\"/>",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-35",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Pakistan": "commandé, pas encore livré"
+ },
+ "remarques": ""
+}

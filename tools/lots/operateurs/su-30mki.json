@@ -1,0 +1,19 @@
+{
+ "avion": "Su-30MKI",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-30MKI",
+ "pays": {
+  "IND": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indian Air Force]] – 260 in service.<ref>{{cite news|title=Upgrade of Sukhoi jets figured in Rajnath's talks with Russian",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-30MKI",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Arménie": "achat de Su-30MKI envisagé, non livré"
+ },
+ "remarques": ""
+}

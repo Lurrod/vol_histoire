@@ -1,0 +1,17 @@
+{
+ "avion": "Lockheed CP-140 Aurora",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_CP-140_Aurora",
+ "pays": {
+  "CAN": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada,United States,1976,,18,,P-3C Aurora,anti-submarine aircraft,18,?,1980; 1981,New,Canadian designation CP-140 Aurora",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,35 @@
+{
+ "avion": "OV-1 Mohawk",
+ "article": "https://en.wikipedia.org/wiki/Grumman_OV-1_Mohawk",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1992,
+   "fin": 2015,
+   "note": null,
+   "preuve": "Argentina,United States,1992,?,10,?,OV-1 Mohawk,reconnaissance aircraft,10,?,1992; 1995,Second hand,Second-hand; OV-1D version; 13 more for spares only",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,United States,1974,?,2,,OV-1 Mohawk,reconnaissance aircraft,2,,1974,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1996,
+   "note": null,
+   "preuve": "The '''Grumman OV-1 Mohawk''' is an American armed military observation and attack aircraft that was designed for battlefield surveillance, light strike and transport capabilities. It features a twin",
+   "source": "https://en.wikipedia.org/wiki/Grumman_OV-1_Mohawk",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

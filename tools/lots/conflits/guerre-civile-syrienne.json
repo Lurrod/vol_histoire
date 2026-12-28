@@ -522,30 +522,18 @@
       "side": "coalition",
       "attested": true,
       "role": {
-        "fr": "Les Tornado GR4 de la RAF, basés à Akrotiri (Chypre), frappent le champ pétrolier d'Omar quelques heures après le vote des Communes du 2 décembre 2015 ; le 14 avril 2018, quatre d'entre eux tirent huit Storm Shadow sur un site chimique près de Homs.",
-        "en": "RAF Tornado GR4s based at Akrotiri, Cyprus, struck the Omar oilfield hours after the Commons vote of 2 December 2015; on 14 April 2018 four of them fired eight Storm Shadows at a chemical weapons site near Homs."
+        "fr": "Les Tornado GR4 de la RAF, basés à Akrotiri (Chypre), frappent le champ pétrolier d'Omar quelques heures après le vote des Communes du 2 décembre 2015 ; le 14 avril 2018, quatre d'entre eux tirent huit Storm Shadow sur un site chimique près de Homs. Jusqu'à six Tornado allemands photographient les zones tenues par l'EI, depuis Incirlik dès le 8 janvier 2016, puis depuis la Jordanie.",
+        "en": "RAF Tornado GR4s based at Akrotiri, Cyprus, struck the Omar oilfield hours after the Commons vote of 2 December 2015; on 14 April 2018 four of them fired eight Storm Shadows at a chemical weapons site near Homs. Up to six German Tornados photographed ISIS-held areas, from Incirlik from 8 January 2016 and later from Jordan."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Operation_Shader",
         "https://en.wikipedia.org/wiki/April_2018_missile_strikes_against_Syria",
-        "https://www.twz.com/20120/heres-all-the-details-the-pentagon-just-released-regarding-its-missile-attack-on-syria"
-      ],
-      "note": "Fiche générique décrivant ici l'emploi britannique (il n'existe pas de fiche « Tornado anglais » distincte)."
-    },
-    {
-      "name": "Panavia Tornado Allemand",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "Jusqu'à six Tornado de reconnaissance de la Luftwaffe, équipés de nacelles RecceLite, photographient pour la coalition les zones tenues par l'EI en Syrie et en Irak, depuis Incirlik (premier vol le 8 janvier 2016) puis la Jordanie ; l'Allemagne cesse ses opérations en Syrie en janvier 2022.",
-        "en": "Up to six Luftwaffe reconnaissance Tornados with RecceLite pods photographed ISIS-held areas in Syria and Iraq for the coalition, from Incirlik (first flight on 8 January 2016) and later Jordan; Germany ended its Syria operations in January 2022."
-      },
-      "sources": [
+        "https://www.twz.com/20120/heres-all-the-details-the-pentagon-just-released-regarding-its-missile-attack-on-syria",
         "https://www.journal-aviation.com/actualites-defense-espace/les-tornado-allemands-debutent-leurs-missions-au-moyen-orient-20160108.html",
         "https://en.wikipedia.org/wiki/German_intervention_against_ISIL",
         "https://en.wikipedia.org/wiki/American-led_intervention_in_the_Syrian_civil_war"
       ],
-      "note": "Le ministère allemand n'a pas précisé si le premier vol survolait la Syrie ou l'Irak."
+      "note": "Emplois britannique et allemand réunis. Le ministère allemand n'a pas précisé si le premier vol survolait la Syrie ou l'Irak."
     },
     {
       "name": "B-1 Lancer",
@@ -796,7 +784,7 @@
       "note": "Tonnage : 50 t (CBS) ou 45 t (Rudaw) ; de 100 à 112 palettes selon les sources ; quatre C-17 selon un responsable."
     },
     {
-      "name": "Eurofighter Typhoon Anglais",
+      "name": "Eurofighter Typhoon",
       "side": "coalition",
       "attested": true,
       "role": {
@@ -923,7 +911,7 @@
         "https://www.twz.com/41213/hms-queen-elizabeth-is-first-british-carrier-to-send-jets-into-combat-in-over-two-decades",
         "https://en.wikipedia.org/wiki/Operation_Shader"
       ],
-      "note": "Fiche générique : décrit ici l'emploi américain (les fiches israélienne, britannique et italienne sont distinctes). Missions de 2021 au-dessus de la Syrie selon l'article *Shader*, au-dessus de l'Irak selon The War Zone."
+      "note": "Fiche générique : décrit ici l'emploi américain (les fiches du F-35I israélien et du F-35B sont distinctes). Missions de 2021 au-dessus de la Syrie selon l'article *Shader*, au-dessus de l'Irak selon The War Zone."
     },
     {
       "name": "Airbus A330 MRTT",
@@ -955,7 +943,7 @@
       "note": "Frappes au sol guidées : revendication russe seulement. Six Su-35S visibles à Hmeimim en juillet 2017 selon The War Zone."
     },
     {
-      "name": "F-35B Lightning II Anglais",
+      "name": "F-35B Lightning II",
       "side": "coalition",
       "attested": true,
       "role": {

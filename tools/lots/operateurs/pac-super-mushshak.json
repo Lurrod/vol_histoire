@@ -1,0 +1,98 @@
+{
+ "avion": "PAC Super Mushshak",
+ "article": "https://en.wikipedia.org/wiki/PAC_MFI-17_Mushshak",
+ "pays": {
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Azerbaijan,Pakistan,2017,,10,,MFI-17 Supporter,(armed) trainer aircraft,10,?,2018,New,Super Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Iran,Pakistan,2002,,1,,MFI-17 Supporter,(armed) trainer aircraft,1,,2002,New,Super Mushshak version; gift from producer",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Pakistan,2021,,12,,MFI-17 Supporter,(armed) trainer aircraft,8,?,2023; 2024,New,$33 m deal; MFI-395 Super Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Pakistan,2016,,10,,MFI-17 Supporter,(armed) trainer aircraft,10,,2016; 2017; 2018,New,Super Mushshak version; deal incl 4 additional on loan from Pakistan armed forces until delivery of 10 new",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,Pakistan,2002,,5,,MFI-17 Supporter,(armed) trainer aircraft,5,,2002,New,Super Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan : MFI-395, 120",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Qatar,Pakistan,2016,,8,,MFI-17 Supporter,(armed) trainer aircraft,8,?,2017,New,Super Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,Pakistan,2004,,20,,MFI-17 Supporter,(armed) trainer aircraft,20,?,2005,New,$34 m deal; Super Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,Pakistan,2017,,52,,MFI-17 Supporter,(armed) trainer aircraft,52,?,2022; 2023; 2024; 2025,New,$50 m deal; MFI-395 Super Mushshak version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Bangladesh": "en commande, non livré",
+  "Ouzbékistan": "en commande, non livré",
+  "Zimbabwe": "en commande, livraison non établie",
+  "Syrie": "version Mushshak, pas la Super Mushshak",
+  "Danemark": "Saab MFI-17, autre version",
+  "Norvège": "Saab MFI-15, autre version",
+  "Zambie": "Saab MFI-17, autre version",
+  "Sierra Leone": "Saab MFI-15, autre version"
+ },
+ "remarques": "Fiche traitée comme la seule version Super (MFI-395) : les utilisateurs du Mushshak de base sont écartés"
+}

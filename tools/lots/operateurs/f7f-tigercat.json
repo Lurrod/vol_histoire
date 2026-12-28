@@ -1,0 +1,17 @@
+{
+ "avion": "F7F Tigercat",
+ "article": "https://en.wikipedia.org/wiki/Grumman_F7F_Tigercat",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1944,
+   "fin": 1954,
+   "note": null,
+   "preuve": "T. |title=Top secret: an informal history of electronic warfare & photographic reconnaissance in Marine Corps aviation 1940-2000 |date=2004 |publisher=Equidata Pub. Co |isbn=978-0-9714185-3-0",
+   "source": "https://en.wikipedia.org/wiki/Grumman_F7F_Tigercat",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

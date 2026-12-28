@@ -1,0 +1,44 @@
+{
+ "avion": "Fairey Gannet",
+ "article": "https://en.wikipedia.org/wiki/Fairey_Gannet",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,United Kingdom,1953,,36,,Gannet,anti-submarine aircraft,36,?,1955; 1956; 1957; 1958,New,Gannet AS-1 version; incl for use on aircraft carrier",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1966,
+   "note": null,
+   "preuve": "Germany,United Kingdom,1956,,16,,Gannet,anti-submarine aircraft,16,?,1957; 1958,New,Incl 1 Gannet T-5 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1978,
+   "note": null,
+   "preuve": "Gannet''' is a [[naval aviation|carrier-borne]] aircraft that was designed and produced by the British aircraft manufacturer the [[Fairey Aviation Company]]. It was developed for the [[Royal Navy]],",
+   "source": "https://en.wikipedia.org/wiki/Fairey_Gannet",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,United Kingdom,1957,?,18,,Gannet,anti-submarine aircraft,18,?,1960; 1961; 1962,Second hand but modernized,Second-hand Gannet As-1 but modernized before delivery to Gannet AS-4; incl 2 Gannet",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,35 @@
+{
+ "avion": "CAC CA-27 Sabre",
+ "article": "https://en.wikipedia.org/wiki/CAC_Sabre",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1971,
+   "note": null,
+   "preuve": "The RAAF operated the CA-27 from 1954 to 1971. The [[Aircraft Research and Development Unit]] (ARDU) received the first example in August 1954; re-delivered to No. 2 (Fighter) Operational Training",
+   "source": "https://en.wikipedia.org/wiki/CAC_Sabre",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1982,
+   "note": null,
+   "preuve": "with Indonesia, 23 CAC Sabres were donated to the [[Indonesian Air Force]] (''TNI-AU'') between 1973 and 1975, and operated by [[14th Air Squadron (Indonesia)|14th Air Squadron]] TNI-AU; five of",
+   "source": "https://en.wikipedia.org/wiki/CAC_Sabre",
+   "appui": "ref"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 1972,
+   "note": null,
+   "preuve": "RAAF CAC Sabres were operated by 11 Squadron [[Royal Malaysian Air Force]] (11 Sqn RMAF) between 1969 and 1972. Following the establishment of better relations with Indonesia, 23 CAC Sabres were",
+   "source": "https://en.wikipedia.org/wiki/CAC_Sabre",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

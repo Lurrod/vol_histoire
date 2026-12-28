@@ -1,0 +1,264 @@
+{
+ "avion": "Antonov An-24",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-24",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Moldova,2000,,2,,An-24,transport aircraft,2,,2000; 2006,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,Soviet Union,1972,?,1,,An-24,transport aircraft,1,,1973,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1969,?,4,?,An-24,transport aircraft,4,?,1970; 1974,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,Soviet Union,1968,?,3,?,An-24,transport aircraft,3,?,1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1967,?,7,,An-24,transport aircraft,3,,1968,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": null,
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1965,?,5,?,An-24,transport aircraft,5,,1966,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2005,
+   "note": null,
+   "preuve": "withdrawn from operation at a ceremony held at the 24th Air Transportation Base at Prague - Kbely on 26 October 2005.",
+   "source": "https://mocr.mo.gov.cz/scripts/detail.php?id=6198",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 1992,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1968,?,2,,An-24,transport aircraft,2,,1969,New,An-24V version; for VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1967,?,10,,An-24,transport aircraft,10,?,1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": null,
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,Soviet Union,1987,?,3,?,An-24,transport aircraft,3,?,1988; 1989,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Laos,Soviet Union,1976,,6,,An-24,transport aircraft,6,,1976; 1977,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1971,?,2,?,An-24,transport aircraft,2,?,1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": {
+    "fr": "Avions aussi employés par la compagnie d'État MIAT",
+    "en": "Also used by state airline MIAT"
+   },
+   "preuve": "Mongolia,Soviet Union,1965,?,2,?,An-24,transport aircraft,2,?,1968,New,Incl for civilian use by MIAT (military-operated) airline",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1977,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1965,?,6,,An-24,transport aircraft,5,,1966; 1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea : An-24, 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 2007,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1965,?,10,?,An-24,transport aircraft,8,?,1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1962,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Russia : An-24/26, 24",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,Soviet Union,1969,,8,?,An-24,transport aircraft,8,?,1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,Soviet Union,1965,?,2,,An-24,transport aircraft,2,,1966,New,Possibly aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SVK": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "since 1993, when two other such aircraft operated by the Czechoslovak Air Force were handed over",
+   "source": "https://mocr.mo.gov.cz/scripts/detail.php?id=6198",
+   "appui": "autre"
+  },
+  "SYR": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "; {{Flagu|Syria}}: [[Syrian Arab Air Force]] – 1 as of 2023.<ref>{{Cite book |title=The military balance. 2023 |date=2023 |editor=James Hackett |isbn=978-1-003-40022-6 |location=London",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-24",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Ukraine : An-24/26, 24",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1966,?,1,?,An-24,transport aircraft,1,?,1966,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "North Yemen,Soviet Union,1980,?,3,,An-24,transport aircraft,3,,1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "South Yemen,Soviet Union,1972,?,4,,An-24,transport aircraft,4,,1974,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Chine": "Xian Y-7, copie de désignation distincte",
+  "Sri Lanka": "avions loués, pilotés par un équipage kazakh",
+  "Afghanistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Algérie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Arménie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Azerbaïdjan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Biélorussie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Allemagne de l'Est": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Égypte": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Géorgie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Guinée": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Guinée-Bissau": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Guinée équatoriale": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Iran": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Kazakhstan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Lituanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Moldavie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Mozambique": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Nicaragua": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Turkménistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Ouzbékistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

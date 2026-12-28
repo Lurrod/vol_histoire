@@ -136,6 +136,31 @@ describe('chargement des locales', () => {
 });
 
 // =============================================================================
+// ready : attendre le dictionnaire
+// =============================================================================
+describe('ready', () => {
+  test('résout à l\'arrivée du dictionnaire, aussitôt ensuite, ou après le délai', async () => {
+    let deliver;
+    global.fetch = jest.fn(() => new Promise((r) => { deliver = () => r({ ok: true, json: () => Promise.resolve(LOCALES.en) }); }));
+    const i18n = await loadI18n({ url: '/?lang=en' });
+    const done = jest.fn();
+    i18n.ready().then(done);
+    await flush();
+    expect(done).not.toHaveBeenCalled();
+    deliver();
+    await flush();
+    expect(done).toHaveBeenCalledTimes(1);
+    expect(i18n.isLoaded).toBe(true);
+    await expect(i18n.ready()).resolves.toBeUndefined();
+
+    global.fetch = jest.fn(() => new Promise(() => {}));
+    const slow = await loadI18n({ url: '/?lang=en' });
+    await slow.ready(5);
+    expect(slow.isLoaded).toBe(false);
+  });
+});
+
+// =============================================================================
 // applyToDOM
 // =============================================================================
 describe('applyToDOM', () => {
@@ -145,7 +170,10 @@ describe('applyToDOM', () => {
       <span id="t" data-i18n="nav.home">x</span>
       <a id="i" data-i18n="nav.hangar"><i class="fas fa-plane"></i> x</a>
       <input id="p" data-i18n-placeholder="nav.home" placeholder="x">
-      <button id="a" data-i18n-aria="nav.home" aria-label="x"></button>`;
+      <button id="a" data-i18n-aria="nav.home" aria-label="x"></button>
+      <button id="b" data-i18n-title="nav.home" title="x"></button>
+      <button id="c" data-i18n-title="nav.absente" title="garde"></button>
+      <img id="d" data-i18n-alt="nav.home" alt="x"><img id="e" data-i18n-alt="nav.absente" alt="garde">`;
     const i18n = await loadI18n({ url: '/?lang=en' });
     const en = LOCALES.en.nav;
 
@@ -155,6 +183,10 @@ describe('applyToDOM', () => {
     expect(link.textContent.trim()).toBe(en.hangar);
     expect(document.getElementById('p').placeholder).toBe(en.home);
     expect(document.getElementById('a').getAttribute('aria-label')).toBe(en.home);
+    expect(document.getElementById('b').title).toBe(en.home);
+    expect(document.getElementById('c').title).toBe('garde');
+    expect(document.getElementById('d').alt).toBe(en.home);
+    expect(document.getElementById('e').alt).toBe('garde');
     expect(document.title).toBe(en.home);
     expect(document.documentElement.lang).toBe('en');
     expect(i18n.currentLang).toBe('en');

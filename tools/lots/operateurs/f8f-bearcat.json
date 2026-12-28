@@ -1,0 +1,44 @@
+{
+ "avion": "F8F Bearcat",
+ "article": "https://en.wikipedia.org/wiki/Grumman_F8F_Bearcat",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1954,
+   "note": null,
+   "preuve": "France,United States,1950,?,80,?,F8F Bearcat,fighter aircraft,80,?,1951,Second hand,Second-hand; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1950,,140,?,F8F Bearcat,fighter aircraft,140,?,1951; 1952; 1953; 1954; 1955,Second hand,Second-hand; aid; some 29 more delivered for spare parts",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1945,
+   "fin": null,
+   "note": null,
+   "preuve": "Postwar, the F8F became a major U.S. Navy and U.S. Marine Corps fighter, equipping 24 fighter squadrons in the Navy and a smaller number in the Marines. Often mentioned as one of the best-handling,",
+   "source": "https://en.wikipedia.org/wiki/Grumman_F8F_Bearcat",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1963,
+   "note": null,
+   "preuve": "South Vietnam,United States,1954,?,53,?,F8F Bearcat,fighter aircraft,53,,1955; 1956,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

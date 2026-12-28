@@ -1,0 +1,205 @@
+{
+ "avion": "de Havilland Devon",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Argentine Air Force]]<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "BEL": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,United Kingdom,1948,?,2,?,Dove,light transport aircraft,2,?,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": {
+    "fr": "Congo belge puis Congo",
+    "en": "Belgian Congo, then Congo"
+   },
+   "preuve": "DR Congo,Belgium,1961,?,3,,Dove,light transport aircraft,3,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Egyptian Air Force]] – Six series 1 delivered between 1947 and 1948.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Air Force|Imperial Ethiopian Air Force]] – 3, two former Ethiopian government series 1 transferred to air force in 1952 and one new series 7 in 1965.<ref name=\"ab56\">Sykes 1973, p.",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Air Force]]- 30 series 4 aircraft as the ''Devon C.1'' from 1948.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United Kingdom,1948,?,4,?,Dove,light transport aircraft,4,?,1950,New,Devon C-1 version; mainly for military VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRL": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Ireland,United Kingdom,1949,?,2,?,Dove,light transport aircraft,2,?,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Iraqi Air Force]] – 7 – One Series 1 for the Royal Flight delivered in 1947 followed by six Series 1 in 1948.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,United Kingdom,1964,?,2,,Dove,light transport aircraft,2,,1965,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Kuwait,United Kingdom,1954,?,2,,Dove,light transport aircraft,2,,1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Lebanese Air Force]] – One series 1 delivered in 1951, a further aircraft on order was not delivered.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,United Kingdom,1954,?,6,,Dove,light transport aircraft,6,,1955; 1956; 1957; 1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,United Kingdom,1960,?,3,,Dove,light transport aircraft,3,,1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal New Zealand Air Force]] – 30<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Pakistan Air Force]] – Two, one former Government of Sind series 1 used until 1962, a new VIP series 2 delivered in 1949.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Paraguayan Air Force]]- One former Argentine Air Force series 1 delivered in 1963.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1967,
+   "note": null,
+   "preuve": "* [[Swedish Air Force]] – One Series 1 delivered in 1947 and sold in 1967.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United Kingdom,1955,?,1,,Dove,light transport aircraft,1,,1955,New,Dove-2A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[SFR Yugoslav Air Force]] – Two former Jugoslav Air Transport series 2B transferred to air force.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[South African Air Force]] – Nine series 1 delivered in 1949.<ref name=\"ab56\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Dove",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Biafra": "entité non reconnue, un appareil saisi",
+  "Katanga": "entité non reconnue",
+  "Brésil": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Laos": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Chengdu J-20",
+ "article": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "revealed at the 2016 [[China International Aviation & Aerospace Exhibition]].<ref name=\"Dominguez_2017-08-01\">{{cite web |last1=Dominguez |first1=Gabriel",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

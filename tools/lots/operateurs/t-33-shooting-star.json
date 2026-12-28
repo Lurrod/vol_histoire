@@ -1,0 +1,380 @@
+{
+ "avion": "T-33 Shooting Star",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,United States,1951,?,38,,T-33A Shooting Star,(armed) trainer aircraft,38,,1952; 1953; 1954; 1955; 1956,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BOL": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2017,
+   "note": null,
+   "preuve": "standard in 2000–2001.<ref>''International Air Power Review'' Summer 2001, p. 28.</ref> Retired in 2017.<ref>{{cite web |last1=Wasserbly |first1=Daniel |last2=Olguin |first2=Jonathan R |title=Bolivia",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United States,1956,?,28,?,T-33A Shooting Star,(armed) trainer aircraft,28,?,1956; 1957; 1958; 1959; 1960,Second hand,Second-hand; possibly incl some as 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada,United States,1947,?,30,,T-33A Shooting Star,(armed) trainer aircraft,30,,1950,New,Canadian designation CT-33 Silver Star",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United States,1955,?,4,,T-33A Shooting Star,(armed) trainer aircraft,4,,1956,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,United States,1954,,6,,T-33A Shooting Star,(armed) trainer aircraft,6,,1954,New,$1.2 m deal; sold under US 'RMA' ('RAP') programme; from Canadian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,United States,1954,,8,?,T-33A Shooting Star,(armed) trainer aircraft,8,?,1954,New,Sold under US 'RMA' ('RAP') programme",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,United States,1955,?,192,,T-33A Shooting Star,(armed) trainer aircraft,192,?,1956; 1957; 1958,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Danish Air Force]]<ref name=\"Schrøder\">Schrøder 1991, pp. 1–64.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "DOM": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Dominican Republic,United States,1975,?,2,?,T-33A Shooting Star,(armed) trainer aircraft,2,?,1975,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,United States,1956,?,12,,T-33A Shooting Star,(armed) trainer aircraft,12,?,1956; 1960; 1964,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,United States,1954,?,58,?,T-33A Shooting Star,(armed) trainer aircraft,58,?,1954; 1955; 1956,New,'MAP' aid; Spanish designation E-15",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,United States,1958,?,6,,T-33A Shooting Star,(armed) trainer aircraft,6,,1958,Second hand,Second-hand; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1950,?,154,,T-33A Shooting Star,(armed) trainer aircraft,154,?,1951; 1952; 1953; 1954; 1955; 1956; 1957; 1958; 1959; 1960,Second hand,Second-hand; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,United States,1950,?,47,,T-33A Shooting Star,(armed) trainer aircraft,47,?,1951; 1952; 1953; 1954; 1955,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GTM": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Guatemala,United States,1963,?,4,,T-33A Shooting Star,(armed) trainer aircraft,4,,1963,Second hand,Second-hand; 'MAP' aid; for use against FAR rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,Netherlands,1966,?,1,,T-33A Shooting Star,(armed) trainer aircraft,1,,1966,Second hand,Second-hand; sold via US company",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1980,
+   "note": null,
+   "preuve": "The [[Indonesian Air Force]] received 19 unarmed T-33A in 1973 to supplant its [[Aero L-29 Delfin]] trainers. Several aircraft were later rearmed with two machine guns, gunsight taken from scrapped",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1982,
+   "note": null,
+   "preuve": "of Iran|Imperial Iranian Air force]] Operated 60 Lockheed T-33A and 14 Lockheed RT-33A from 1952 until 1982<ref>{{cite web | url =",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,1953,?,55,,T-33A Shooting Star,(armed) trainer aircraft,55,,1953; 1954; 1955; 1956; 1957; 1959,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Japan Air Self Defense Force]] T-33A – assembled and later manufactured by [[Kawasaki Heavy Industries Aerospace Company]] from 1956.<ref>{{cite web |url =",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Libyan Air Force|Royal Libyan Air Force]] – two T-33As donated by the United States.<ref>{{harvnb|Cooper|Grandolini|Delalande|2015|page=8}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,United States,1961,,15,,T-33A Shooting Star,(armed) trainer aircraft,15,,1961,Second hand,Second-hand; incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,United States,1962,,12,,T-33A Shooting Star,(armed) trainer aircraft,12,,1962; 1963,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NIC": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1979,
+   "note": null,
+   "preuve": "Nicaragua,United States,1961,?,7,?,T-33A Shooting Star,(armed) trainer aircraft,7,,1962; 1963,Second hand,Second-hand; 'MAAG' aid; no. could be 10",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Netherlands,United States,1952,?,49,,T-33A Shooting Star,(armed) trainer aircraft,49,?,1953; 1954; 1955; 1956; 1957,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,United States,1952,?,22,,T-33A Shooting Star,(armed) trainer aircraft,22,,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1993,
+   "note": null,
+   "preuve": "Pakistan,United States,1954,,15,?,T-33A Shooting Star,(armed) trainer aircraft,15,?,1955; 1956,Second hand,Second-hand; 'MAP' aid; no. could be 32",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1981,
+   "note": null,
+   "preuve": "Peru,United States,1955,?,9,?,T-33A Shooting Star,(armed) trainer aircraft,9,?,1955; 1956,New,Sold under US 'RMA' ('RAP') programme",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1994,
+   "note": null,
+   "preuve": "* [[Philippine Air Force]] - 7 units T-33A and 3 units RT-33A. 1955 to 1994.<ref>{{Cite web | title=1987 {{!}} 2528 {{!}} Flight Archive |",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,United States,1952,?,15,?,T-33A Shooting Star,(armed) trainer aircraft,15,,1953,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": 1990,
+   "fin": 1998,
+   "note": null,
+   "preuve": "Paraguay,Taiwan,1990,?,6,,T-33A Shooting Star,(armed) trainer aircraft,6,,1990,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,1954,?,35,?,T-33A Shooting Star,(armed) trainer aircraft,35,?,1956; 1957; 1958,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Saudi Air Force]]<ref>{{harvnb|Cooper|2017|page=14}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Singapore Air Force]]: 12 x Former [[French Air Force]] T-33A delivered in 1980, followed by 8 more in 1982.<ref>Pocock 1986, p. 92.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1954,?,6,,T-33A Shooting Star,(armed) trainer aircraft,6,,1955,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "web |title=www.tayyareci.com T-33 tayyaresi, T-33, T-33MKIII, RT-33A, Silverstar. 1951 - 2006 Period TUAF AIRCRAFT 1951 - 2006 dönemi Turk HvKK UCAKLARI",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1952,?,80,,T-33A Shooting Star,(armed) trainer aircraft,80,,1953; 1954; 1955; 1956; 1957; 1958,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1997,
+   "note": null,
+   "preuve": "* [[Uruguayan Air Force]] operated 13 AT-33A-1s from 1956 to 1997.<ref>{{Cite web |url=http://www.pilotoviejo.com/ |title=Memorias del Tiempo de Vuelo |website=www.pilotoviejo.com}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": null,
+   "preuve": "On 22 March 1948, the prototype T-33 conducted its [[maiden flight]] with Lockheed test pilot [[Tony LeVier]] at the controls.<ref name=\"amcmuseum\">{{Cite web |title=T-33A Shooting Star - Air",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Yugoslav Air Force]] – Operated 125 Shooting Stars in four variants: 25 T-33A, 22 RT-33A, 70 TV-2, and 8 TT-33A<ref name=\"paluba.info\">{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_T-33_Shooting_Star",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Bangladesh": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Salvador": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

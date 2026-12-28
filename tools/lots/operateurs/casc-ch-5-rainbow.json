@@ -1,0 +1,17 @@
+{
+ "avion": "CASC CH-5 Rainbow",
+ "article": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+ "pays": {
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,China,2023,?,6,?,CH-5,armed drone,1,,2024,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "La section de l'article couvre toute la famille CH ; seule l'Irak (SIPRI) est attestée pour le CH-5"
+}

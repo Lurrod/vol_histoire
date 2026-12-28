@@ -1,0 +1,262 @@
+{
+ "avion": "Douglas C-118 Liftmaster",
+ "article": "https://en.wikipedia.org/wiki/Douglas_DC-6",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,United States,1966,?,5,?,DC-6/C-118,transport aircraft,5,?,1967,Second hand,Second-hand; no. could be 6",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,United States,1958,,2,,DC-6/C-118,transport aircraft,2,,1958,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BOL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Bolivian Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Brazilian Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United States,1965,,4,?,DC-6/C-118,transport aircraft,4,?,1965; 1966,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,United States,1961,?,2,,DC-6/C-118,transport aircraft,2,?,1961,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,United States,1965,?,5,?,DC-6/C-118,transport aircraft,5,?,1966,Second hand,Probably second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[German Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,United States,1965,?,2,,DC-6/C-118,transport aircraft,2,,1965,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[French Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "GAB": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,United States,1967,?,1,,DC-6/C-118,transport aircraft,1,,1969,Second hand,Second-hand; incl for civilian use",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GTM": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Guatemala,United States,1974,,3,,DC-6/C-118,transport aircraft,3,,1975,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,United States,1961,?,1,,DC-6/C-118,transport aircraft,1,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1981,
+   "note": null,
+   "preuve": "* [[Italian Air Force]]<ref name=\"piston\" /> operated six former civilian aircraft from 1962 until 1981<ref>[http://www.aeroflight.co.uk/waf/italy/af/ital-af2-all-time.htm aeroflight]</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,United States,1966,,4,,DC-6/C-118,transport aircraft,4,,1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,United States,1970,,1,,DC-6/C-118,transport aircraft,1,,1971,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal New Zealand Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "PAN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Panama Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1960,?,5,?,DC-6/C-118,transport aircraft,5,?,1961; 1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,United States,1961,,8,,DC-6/C-118,transport aircraft,8,,1961,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,Brazil,1975,,5,,DC-6/C-118,transport aircraft,5,,1975,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Korea Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "El Salvador,United States,1977,?,1,,DC-6/C-118,transport aircraft,1,,1977,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1961,?,1,,DC-6/C-118,transport aircraft,1,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": null,
+   "preuve": "USAF [[Air Force One|presidential transport]] used by [[Harry S. Truman|Harry S Truman]], from 1947–53, with special 25-seat interior and 12 beds. Named the ''Independence'', this aircraft has been",
+   "source": "https://en.wikipedia.org/wiki/Douglas_DC-6",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Vietnam Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[SFR Yugoslav Air Force|Yugoslav Air Force]]<ref name=\"piston\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Douglas_DC-6_operators",
+   "appui": "ref"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Yugoslavia,1970,?,2,,DC-6/C-118,transport aircraft,2,,1971,Second hand,Second-hand; DC-6B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Nicaragua": "un DC-6 livré aux Contras, groupe armé"
+ },
+ "remarques": ""
+}

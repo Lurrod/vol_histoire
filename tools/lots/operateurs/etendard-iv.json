@@ -1,0 +1,20 @@
+{
+ "avion": "Étendard IV",
+ "article": "https://en.wikipedia.org/wiki/Dassault_%C3%89tendard_IV",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 2000,
+   "note": null,
+   "preuve": "On 9 December 1961, the first Étendard was delivered to the French Navy, using a [[Douglas D-704]] refuelling pod.<ref>{{Cite web |last=Tailspin |date=2015-06-27 |title=Tailhook Topics: Things Under",
+   "source": "https://en.wikipedia.org/wiki/Dassault_%C3%89tendard_IV",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Argentine": "Super Étendard, fiche distincte",
+  "Irak": "Super Étendard, fiche distincte"
+ },
+ "remarques": ""
+}

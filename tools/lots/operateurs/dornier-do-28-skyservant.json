@@ -1,0 +1,190 @@
+{
+ "avion": "Dornier Do 28 Skyservant",
+ "article": "https://en.wikipedia.org/wiki/Dornier_Do_28",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Angolan Air Force]]<ref name=\"fiwaf12 p45\">{{Harvnb|Hoyle|2012|p=45}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Dornier_Do_28",
+   "appui": "ref"
+  },
+  "BEN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2026,
+   "note": null,
+   "preuve": "* [[Benin Air Force]]; retired as of 2026<ref name=\"fiwaf12 p46\">{{Harvnb|Hoyle|2012|p=46}}</ref><ref name=\"World Air Forces 2026\">{{cite report |last=Hoyle |first=Craig |year=2025 |title=World Air",
+   "source": "https://en.wikipedia.org/wiki/Dornier_Do_28",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "121 further Dornier Do 28 D-2 Skyservants were built in Oberpfaffenhofen for the German Armed Forces",
+   "source": "https://www.airpower.gv.at/dornier-do-28/?lang=en",
+   "appui": "autre"
+  },
+  "ERI": {
+   "statut": "retire",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Eritrea,Germany,1993,?,5,?,Do-28D Skyservant,light transport aircraft,5,?,1994,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Germany,1974,,2,,Do-28D Skyservant,light transport aircraft,2,,1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,Germany,1985,?,15,,Do-28D Skyservant,light transport aircraft,15,,1985,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HRV": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Croatia,Germany,1994,?,2,?,Do-28D Skyservant,light transport aircraft,2,?,1995,Second hand,Second-hand; Do-28D-2 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,Germany,1970,?,15,?,Do-28D Skyservant,light transport aircraft,15,?,1971,New,Do-28B version; Israeli designation Agoor; no. delivered could be 28",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Kenya,Germany,1977,,6,,Do-28D Skyservant,light transport aircraft,6,?,1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,Germany,1979,?,10,?,Do-28D Skyservant,light transport aircraft,10,?,1981; 1982,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MWI": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Malawi,Germany,1975,?,4,,Do-28D Skyservant,light transport aircraft,4,,1976; 1979,New,Do-128D-2 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NER": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Niger,Germany,1978,?,3,?,Do-28D Skyservant,light transport aircraft,3,?,1978; 1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Germany,1973,?,20,,Do-28D Skyservant,light transport aircraft,20,?,1974; 1975; 1976; 1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "El Salvador,Germany,1993,?,5,,Do-28D Skyservant,light transport aircraft,5,,1993,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": {
+    "fr": "Police",
+    "en": "Police"
+   },
+   "preuve": "Somalia,Germany,1977,?,2,,Do-28D Skyservant,light transport aircraft,2,?,1978,New,For Police",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,Germany,1970,?,15,?,Do-28D Skyservant,light transport aircraft,15,?,1970; 1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Tanzania Air Force Command]]<ref>{{cite book |last1=Cooper |first1=Tom |last2=Weinert |first2=Peter |last3=Hinz |first3=Fabian |last4=Lepko |first4=Mark |title=African MiGs, Volume 2: Madagascar",
+   "source": "https://en.wikipedia.org/wiki/Dornier_Do_28",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Yugoslavia,Germany,1975,?,2,,Do-28D Skyservant,light transport aircraft,2,?,1976,New,Do-28D-2 version; incl for survey",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Germany,1973,,10,?,Do-28D Skyservant,light transport aircraft,10,?,1974,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Katanga": "entité non reconnue, Do 28B",
+  "Lesotho": "un Do 28B, autre version que le Skyservant",
+  "Cambodge": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Cameroun": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Mozambique": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Serbie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Espagne": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Fiche Skyservant : les livraisons de Do-28B (Katanga, Lesotho, Cameroun 1968, Turquie 1966) sont écartées Israël : le SIPRI donne « Do-28D, Do-28B version » ; version à vérifier"
+}

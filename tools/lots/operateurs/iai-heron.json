@@ -1,0 +1,146 @@
+{
+ "avion": "IAI Heron",
+ "article": "https://en.wikipedia.org/wiki/IAI_Heron",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 2009,
+   "fin": 2017,
+   "note": null,
+   "preuve": "* [[Royal Australian Air Force]] – 2, retired in 2017<ref name=\"RAAF Heron retire\"/>",
+   "source": "https://en.wikipedia.org/wiki/IAI_Heron",
+   "appui": "ref"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Azerbaijani Air Forces]] – 5<ref>{{cite web |url=http://news.az/articles/politics/57003 |title=List of ammunition purchased by Azerbaijan made public |publisher=News.Az |date=2012-03-27",
+   "source": "https://en.wikipedia.org/wiki/IAI_Heron",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Brazilian Air Force]] – 2 (formerly with Federal Police)<ref name=\"JanesBrazil\">{{cite web |last1=Barreira |first1=Victor |title=Brazil to resume operations with Heron 1 UAVs",
+   "source": "https://en.wikipedia.org/wiki/IAI_Heron",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 2008,
+   "fin": 2011,
+   "note": null,
+   "preuve": "* [[Royal Canadian Air Force]] – 2 in service as of 2011, formerly operated 3<ref name=\"Flt8\">{{cite web |url=http://web.ncf.ca/fn352/flight8/recent.html#UAV |title=Canadian Forces Briefing on UAVs",
+   "source": "https://en.wikipedia.org/wiki/IAI_Heron",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,Israel,2009,,5,?,Heron,reconnaissance drone,5,?,2010; 2011,New,'SAATEG-ZwL' programme; leased for use in Afghanistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Israel,2008,,2,,Heron,reconnaissance drone,2,,2009,New,Part of $23 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,Israel,2020,,2,,Heron,maritime patrol drone,2,,2020,Second hand,Probably second-hand; $39 m 3-year lease",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Israel,2000,,12,?,Heron,reconnaissance drone,12,?,2001; 2002,New,Possibly $90 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "On 11 September 2005, it was announced that the [[Israel Defense Forces]] purchased US$50 million worth of Heron systems.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/IAI_Heron",
+   "appui": "ref"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,France,2013,,3,,Heron,reconnaissance drone,3,?,2014,Second hand,Second-hand; part of Harfang UAV system",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,Israel,2015,?,3,,Heron,reconnaissance drone,3,?,2016,New,KRW30 b deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Singapore,Israel,2010,?,10,?,Heron,reconnaissance drone,10,?,2012; 2013,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,Israel,2007,,1,?,Heron,reconnaissance drone,1,,2007,New,Lease; $10 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Navy]] – 2<ref>{{cite web |url=http://www.flightglobal.com/articles/2009/06/15/327986/paris-air-show-heron-sees-frontline-el-salvador-anti-drugs.html |title=PARIS AIR SHOW: Heron",
+   "source": "https://en.wikipedia.org/wiki/IAI_Heron",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Israel,2018,,3,,Heron,reconnaissance drone,3,?,2021,New,$120-160 m deal; incl for maritime patrol; delivery delayed from 2020 to 2021 due to the COVID-19 pandemic",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "France": "Harfang, dérivé sous une autre désignation",
+  "Malte": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

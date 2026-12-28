@@ -915,7 +915,7 @@ describe('VH.settings.security', () => {
     expect(toasts).toContainEqual(['error', 't:settings.toast_profile_error']);
     auth.authFetch.mockRejectedValueOnce(new Error('réseau'));
     submit(); await tick();
-    expect(toasts.pop()[1]).toMatch(/^API non disponible/);
+    expect(toasts.pop()[1]).toBe('t:settings.toast_network_error');
   });
 });
 

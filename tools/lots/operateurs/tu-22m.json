@@ -1,0 +1,29 @@
+{
+ "avion": "Tu-22M",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-22M",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1972,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Russia : Tu-22M, 67",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2006,
+   "note": null,
+   "preuve": "August 2018 |url-status=live |df=dmy-all}}</ref><ref>{{cite web|url=https://www.aviaport.ru/digest/2006/01/26/100145.html|title=В ПОЛТАВЕ ГОТОВЯТСЯ К УТИЛИЗАЦИИ ПОСЛЕДНЕГО",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-22M",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

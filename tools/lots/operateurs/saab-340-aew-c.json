@@ -1,0 +1,68 @@
+{
+ "avion": "Saab 340 AEW&C",
+ "article": "https://en.wikipedia.org/wiki/Saab_340_AEW%26C",
+ "pays": {
+  "ARE": {
+   "statut": "retire",
+   "debut": 2010,
+   "fin": 2020,
+   "note": null,
+   "preuve": "United Arab Emirates,Sweden,2009,,2,,Saab-340AEW,airborne early-warning aircraft,2,,2010; 2011,Second hand but modernized,Second-hand S-100B version modernized to S-100D before delivery; SEK1.5 b ($23",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 2001,
+   "fin": null,
+   "note": {
+    "fr": "Deux appareils prêtés par la Suède",
+    "en": "Two aircraft loaned by Sweden"
+   },
+   "preuve": "Greece,Sweden,1999,,2,,Saab-340AEW,airborne early-warning aircraft,2,,2001,New,Orginally produced for Sweden but on loan for training until delivery of EMB-145H AEW&C aircraft",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,Sweden,2023,,2,,Saab-340AEW,airborne early-warning aircraft,2,,2024,Second hand,Second-hand; SEK600 m ($58 m) deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Swedish Air Force]] operated two aircraft (2 S100D / ASC890).<ref>{{cite web|url=https://www.forsvarsmakten.se/sv/information-och-fakta/materiel-och-teknik/luft/s-100-d/|language=sv|access-date=20",
+   "source": "https://en.wikipedia.org/wiki/Saab_340_AEW%26C",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Sweden,2008,,1,,Saab-340AEW,airborne early-warning aircraft,1,,2010,Second hand,Second-hand; part of THB19 b ($637 m) deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Ukraine,Sweden,2024,,2,,Saab-340AEW,airborne early-warning aircraft,2,?,2025,Second hand,Second-hand; aid after 2022 Russian invasion of Ukraine",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Pakistan": "Saab 2000 AEW&C, désignation distincte du Saab 340",
+  "Arabie saoudite": "Saab 2000 AEW&C, désignation distincte du Saab 340"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,31 @@
+{
+ "avion": "MiG-29K",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29K",
+ "pays": {
+  "IND": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Russia,2005,,16,,MiG-29SMT,fighter/ground-attack aircraft,16,?,2010; 2011,New,$252-740 m deal; MiG-29K version; incl 4 MiG-29KUB trainer/combat version; for use on Gorshkov (Vikramaditya) aircra",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Navy]] – ordered 20 MiG-29KR and 4 MiG-29KUBR in 2012.<ref>{{cite web |url=http://ria.ru/defense_safety/20141202/1036129267.html |title=РСК \"МиГ\" выполнила оборонзаказ-2014 по корабельным",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29K",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Cuba": "les lignes SIPRI « MiG-29 » concernent d'autres versions"
+ },
+ "remarques": ""
+}

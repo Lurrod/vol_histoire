@@ -1,0 +1,41 @@
+{
+ "avion": "Fairchild C-82 Packet",
+ "article": "https://en.wikipedia.org/wiki/Fairchild_C-82_Packet",
+ "pays": {
+  "BRA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1969,
+   "note": null,
+   "preuve": "Brazil,United States,1954,?,12,,C-82 Packet,transport aircraft,12,,1955,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": {
+    "fr": "Un seul exemplaire",
+    "en": "A single aircraft"
+   },
+   "preuve": "Fairchild C-82A Packet: One received Sep 1957: FAH-793, 44-22981.",
+   "source": "https://silverhawkauthor.com/?p=51483",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1954,
+   "note": null,
+   "preuve": "The C-82 was retired from the United States Air Force inventory in 1954.<ref>[http://www.mcchordairmuseum.org/REV%20B%20MAM%20COLLECTION%20C-82%20BORDER.htm \"Fairchild C-82A Packet\"]. McChord Air",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-82_Packet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Chili": "compagnie privée (Linea Aerea Taxpa)",
+  "Mexique": "compagnie aérienne civile"
+ },
+ "remarques": ""
+}

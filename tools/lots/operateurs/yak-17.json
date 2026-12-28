@@ -1,0 +1,58 @@
+{
+ "avion": "Yak-17",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-17",
+ "pays": {
+  "BGR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1954,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1951,?,5,?,Yak-17UTI,trainer aircraft,5,?,1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1950,?,10,?,Yak-17UTI,trainer aircraft,10,?,1950; 1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1955,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1949,?,3,,Yak-17,fighter aircraft,3,,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1958,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1950,?,5,?,Yak-17UTI,trainer aircraft,5,?,1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "*ex-Soviet AF. *1948: Built. *4/1951: Delivered to the Polish AF.",
+   "source": "https://forgottenjets.warbirdsresourcegroup.org/Yak17Feather.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Tchécoslovaquie": "un seul exemplaire essayé"
+ },
+ "remarques": ""
+}

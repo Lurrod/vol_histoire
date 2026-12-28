@@ -1,0 +1,17 @@
+{
+ "avion": "Convair XC-99",
+ "article": "https://en.wikipedia.org/wiki/Convair_XC-99",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": 1957,
+   "note": null,
+   "preuve": "1947 in [[San Diego, California]], and after testing, it was delivered to the Air Force on 26 May 1949, serving in varying capacities until 1957.<ref name=\"Jacobsen & Wagner 1980 p41\">Jacobsen &",
+   "source": "https://en.wikipedia.org/wiki/Convair_XC-99",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,29 @@
+{
+ "avion": "Su-15",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-15",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 1994,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "the fall of the Soviet Union, the Su-15 was abruptly retired from the new [[Russian Air Force]] in 1994 to comply with the [[Treaty on Conventional Armed Forces in Europe]].<ref",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-15",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1996,
+   "note": null,
+   "preuve": "* [[Ukrainian Air Force]] retired in 1996.<ref name=Su-15retirement/>",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-15",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

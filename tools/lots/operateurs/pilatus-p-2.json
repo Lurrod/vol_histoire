@@ -1,0 +1,19 @@
+{
+ "avion": "Pilatus P-2",
+ "article": "https://en.wikipedia.org/wiki/Pilatus_P-2",
+ "pays": {
+  "CHE": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1981,
+   "note": null,
+   "preuve": "During 1946, after the successful completion of trials using the second prototype, the Swiss Air Force placed an initial order for 26 P-2.05 aircraft.<ref name = \"official summary\"/> Furthermore, a",
+   "source": "https://en.wikipedia.org/wiki/Pilatus_P-2",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Haïti": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

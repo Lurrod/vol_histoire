@@ -1,0 +1,80 @@
+{
+ "avion": "MiG-27",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-27",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* The [[Afghan Air Force]] received MiG-27s as military aid from the Soviet Union following the [[Soviet withdrawal from Afghanistan]].<ref>{{Cite web |title=Lessons of the Soviet Withdrawal from",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-27",
+   "appui": "ref"
+  },
+  "BLR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Appareils hérités de l'URSS, vite réformés",
+    "en": "Inherited from the USSR, soon scrapped"
+   },
+   "preuve": "The [[Belarusian Air Force]] inherited a small number of MiG-27s of the 911th APIB, based at Lida, after the dissolution of the [[Soviet Union]].<ref>{{Cite book |last=Gordon |first=E. |title=Mikoyan",
+   "source": "https://en.wikipedia.org/wiki/List_of_MiG-27_operators",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": 2019,
+   "note": null,
+   "preuve": "India,Soviet Union,1983,,111,?,MiG-27,fighter/ground-attack aircraft,77,?,1984; 1985; 1986; 1987; 1988; 1989,New,'Tactical Air Support Aircraft' programme; MiG-27ML version; produced under licence in",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KAZ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2023,
+   "note": null,
+   "preuve": "*The Kazakh Air Force operated 12 MiG-27Ms as of December 2022.<ref>{{cite report |title=2023 World Air Forces |publisher=FlightGlobal |page=22 |url=https://www.flightglobal.com/download?ac=90688",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-27",
+   "appui": "ref"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,Ukraine,2000,,4,,MiG-27,fighter/ground-attack aircraft,4,,2000,Second hand,Second-hand; $8 m deal; MiG-27M version; for use against LTTE rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 1993,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "The MiG-27 entered frontline service with Soviet Air Force Tactical Aviation in 1975, with the 722nd Regiment. It replaced earlier MiG-23B/BN and outdated [[Sukhoi Su-7]] attack aircraft and equipped",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-27",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Appareils hérités de l'URSS",
+    "en": "Inherited from the USSR"
+   },
+   "preuve": "* The [[Ukrainian Air Force]] has retired their MiG-27M/D/K.<ref>{{Cite web |date=2026-10-17 |title=MiG-27 Flogger: History, Variants and Retirement",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-27",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "BLR : hérités puis ferraillés ou cellules d'instruction, mise en service réelle douteuse ; AFG : une seule référence"
+}

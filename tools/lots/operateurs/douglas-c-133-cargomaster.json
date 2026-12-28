@@ -1,0 +1,17 @@
+{
+ "avion": "Douglas C-133 Cargomaster",
+ "article": "https://en.wikipedia.org/wiki/Douglas_C-133_Cargomaster",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1971,
+   "note": null,
+   "preuve": "Fifty aircraft (35 C-133A and 15 C-133B) were constructed and put into service with the USAF.<ref name=\"USAF Museum\">{{cite web|title=Douglas C-133A Cargo",
+   "source": "https://en.wikipedia.org/wiki/Douglas_C-133_Cargomaster",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

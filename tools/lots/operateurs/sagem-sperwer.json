@@ -1,0 +1,56 @@
+{
+ "avion": "Sagem Sperwer",
+ "article": "https://en.wikipedia.org/wiki/SAGEM_Sperwer",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 2003,
+   "fin": 2009,
+   "note": null,
+   "preuve": "Canada,France,2003,,6,,Sperwer,reconnaissance drone,6,,2003,New,CAD34 m ($24 m) deal (incl 2 ground control stations); originally 4 delivered but 2 more delivered after 2 crashed; for use in Afghanist",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ":[[French Army]]. In service with three more ordered and an option on another five, all with enhanced",
+   "source": "https://en.wikipedia.org/wiki/SAGEM_Sperwer",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,France,2002,,8,?,Sperwer,reconnaissance drone,8,?,2004; 2006,New,Part of EUR36 m ($35 m) deal for 2 Sperwer UAV systems",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Netherlands,France,1995,,34,?,Sperwer,reconnaissance drone,34,?,2000; 2001,New,$82 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Sweden,France,1998,,4,?,Sperwer,reconnaissance drone,4,?,1999; 2000,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Danemark": "livré en 2001-2002 mais programme annulé avant la mise en service",
+  "États-Unis": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Danemark à trancher : douze drones livrés (S4789), programme abandonné"
+}

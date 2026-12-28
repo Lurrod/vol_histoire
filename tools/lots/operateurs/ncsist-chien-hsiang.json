@@ -1,0 +1,17 @@
+{
+ "avion": "NCSIST Chien Hsiang",
+ "article": "https://en.wikipedia.org/wiki/NCSIST_Chien_Hsiang",
+ "pays": {
+  "TWN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Air Defense and Missile Command has deployed about 200 Chien Hsiang loitering munitions in Taiwan proper",
+   "source": "https://www.taipeitimes.com/News/front/archives/2026/08/14/2003862464",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

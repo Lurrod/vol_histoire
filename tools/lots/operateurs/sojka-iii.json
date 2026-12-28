@@ -1,0 +1,17 @@
+{
+ "avion": "Sojka III",
+ "article": "https://en.wikipedia.org/wiki/Sojka_III",
+ "pays": {
+  "CZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2011,
+   "note": null,
+   "preuve": "History: SOJKA III (decommissioned in December 2011)",
+   "source": "https://www.mo.gov.cz/scripts/detail.php?id=6312",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

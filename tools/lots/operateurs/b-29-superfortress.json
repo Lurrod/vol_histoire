@@ -1,0 +1,29 @@
+{
+ "avion": "B-29 Superfortress",
+ "article": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1954,
+   "note": null,
+   "preuve": "United Kingdom,United States,1949,,87,,B-29 Superfortress,bomber aircraft,87,?,1950; 1951; 1952,Second hand,Second-hand; UK designation Washington B-1; 'MDAP' aid; incl 3 RB-29A reconnaissance version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1943,
+   "fin": 1960,
+   "note": null,
+   "preuve": "Delivery of the first YB-29 test aircraft (YB-29-BW 41-36954) to the USAAF was made in June 1943, being delivered to the 58th Bombardment Wing, 40th Bombardment",
+   "source": "https://en.wikipedia.org/wiki/List_of_Boeing_B-29_Superfortress_operators",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Australie": "deux avions de la RAF utilisés pour des essais (1952)",
+  "Union soviétique": "B-29 internés en 1944-1945, copiés pour le Tu-4, pas mis en service"
+ },
+ "remarques": ""
+}

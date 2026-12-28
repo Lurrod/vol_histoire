@@ -1,0 +1,41 @@
+{
+ "avion": "Cessna AC-208 Combat Caravan",
+ "article": "https://en.wikipedia.org/wiki/Cessna_208_Caravan",
+ "pays": {
+  "AFG": {
+   "statut": null,
+   "debut": 2018,
+   "fin": null,
+   "note": {
+    "fr": "Cessna 208B armés",
+    "en": "Armed Cessna 208Bs"
+   },
+   "preuve": "Afghanistan,United States,2018,,10,,Cessna-208 Caravan,light transport aircraft,10,?,2018; 2019; 2020,New,$86 m deal; aid; armed Cessna-208B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,United States,2005,?,11,?,Cessna-208 Caravan,light transport aircraft,11,?,2007; 2008; 2009,New,Including 3 AC-208B armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Lebanon,United States,2008,?,1,,Cessna-208 Caravan,light transport aircraft,1,,2009,New,Cessna-208B (AC-208) armed version; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Yémen": "le registre hésite entre version de reconnaissance et AC-208B armé",
+  "Jordanie": "RC-208B de reconnaissance, pas des AC-208 armés"
+ },
+ "remarques": "Fiche de la seule version armée ; Yémen à trancher"
+}

@@ -1,0 +1,19 @@
+{
+ "avion": "B-52 Stratofortress",
+ "article": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "The [[United States Air Force]] operates 72 aircraft of the original 744 B-52 aircraft as of 2022.<ref name=WAF_2023>",
+   "source": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "États-Unis (NASA)": "agence civile : B-52 porteurs d'essai, hors forces armées"
+ },
+ "remarques": "Année d'entrée et statut : introduction de l'article principal (« operated by the USAF since 1955 », 76 appareils en service en 2024)."
+}

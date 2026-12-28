@@ -1,0 +1,35 @@
+{
+ "avion": "Piaggio P.148",
+ "article": "https://en.wikipedia.org/wiki/Piaggio_P.148",
+ "pays": {
+  "COD": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,Italy,1963,?,12,,P-148,trainer aircraft,12,,1965,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1979,
+   "note": null,
+   "preuve": "* [[Italian Air Force]] operated 70 aircraft from 1951 until 1979<ref>{{cite web|url = http://www.aeroflight.co.uk/waf/italy/af/ital-af2-all-time.htm | title = Italian Air Force | publisher =",
+   "source": "https://en.wikipedia.org/wiki/Piaggio_P.148",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,Italy,1960,,8,?,P-148,trainer aircraft,8,?,1960,Second hand,Second-hand; aid (originally used since 1953 by Italian Somali Air Corps and handed over upon independence)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

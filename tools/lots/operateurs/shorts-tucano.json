@@ -1,0 +1,35 @@
+{
+ "avion": "Shorts Tucano",
+ "article": "https://en.wikipedia.org/wiki/Short_Tucano",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": 2019,
+   "note": null,
+   "preuve": "* [[Royal Air Force]] (June 1988 – October 2019)<ref>{{cite web |first=Derek |last=Bower |url=https://airforcesmonthly.keypublishing.com/2019/08/20/special-marks-for-no-72-squadron-as-raf-prepares-to-",
+   "source": "https://en.wikipedia.org/wiki/Short_Tucano",
+   "appui": "ref"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Kenya Air Force]] (1990 – present)<ref>{{cite web |url=https://www.globalsecurity.org/military/world/kenya/air-force-modernization.htm |title=Kenya Air Force - Modernization |website=Global",
+   "source": "https://en.wikipedia.org/wiki/Short_Tucano",
+   "appui": "ref"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": 2025,
+   "note": null,
+   "preuve": "* [[Kuwait Air Force]] (1995 – 2025)<ref>{{cite web |url=http://www.arabaviation.com/en-us/airpower/kuwaitiairforce.aspx |title=Kuwait Air Force |website=Arab Aviation |access-date=31 January",
+   "source": "https://en.wikipedia.org/wiki/Short_Tucano",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

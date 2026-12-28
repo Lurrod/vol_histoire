@@ -58,7 +58,9 @@
   .page-details .meta-item .icon,
   .page-details .war-more, .page-details .related-img, .page-details .related-arrow,
   .page-details .source-link .icon, .page-details .source-arrow,
-  .page-details .hidden {
+  /* Classe doublée : la règle « .content-section { display: block } », plus bas
+     et de même poids, imprimait le titre seul des sections masquées. */
+  .page-details .hidden.hidden {
     display: none !important;
   }
 
@@ -169,6 +171,23 @@
   .page-details .milestone-span::before { content: ' (' }
   .page-details .milestone-span::after { content: ')' }
   .page-details .milestone-span[hidden] { display: none !important; }
+
+  /* Pays utilisateurs : « Algérie (1965 – 2003), Angola… », un paragraphe par
+     statut, sans drapeau. */
+  .page-details .operator-group { margin: 0 0 2mm !important; }
+  .page-details .operator-count { margin: 0 !important; font-size: 8.5pt !important; }
+  .page-details .operator-count::before { content: '('; }
+  .page-details .operator-count::after { content: ')'; }
+  .page-details .operator-list { display: block !important; padding: 0 !important; }
+  .page-details .operator, .page-details .operator-text,
+  .page-details .operator-name, .page-details .operator-years, .page-details .operator-note { display: inline !important; margin: 0 !important; padding: 0 !important; font-size: 10pt !important; }
+  .page-details .operator-name { font-weight: 600 !important; }
+  .page-details .operator-years::before, .page-details .operator-note::before { content: '('; }
+  .page-details .operator-years::after, .page-details .operator-note::after { content: ')'; }
+  .page-details .operator + .operator::before { content: ', '; }
+  .page-details .operator-flag { display: none !important; }
+  .page-details .operator-sources { display: block !important; margin: 1mm 0 0 !important; font-size: 8.5pt !important; }
+  .page-details .operator-sources a + a::before { content: ', '; }
 
   /* Capacités : trois listes à la suite. */
   .page-details .capabilities-grid { display: block !important; }

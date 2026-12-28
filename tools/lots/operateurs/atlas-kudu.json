@@ -1,0 +1,20 @@
+{
+ "avion": "Atlas Kudu",
+ "article": "https://en.wikipedia.org/wiki/Aermacchi_AL-60",
+ "pays": {
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,Italy,1971,?,40,,AL-60,light transport aircraft,40,?,1975; 1976; 1977; 1978; 1979,New,AL-60C-4M version; South African designation Kudu",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Zimbabwe": "AL-60 Trojan d'origine italienne, pas des Kudu",
+  "Mexique": "LASA-60, pas des Kudu"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Northrop YC-125 Raider",
+ "article": "https://en.wikipedia.org/wiki/Northrop_YC-125_Raider",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "The first flight of the YC-125A occurred on Aug. 1, 1949, and deliveries to the USAF began in 1950.",
+   "source": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195982/northrop-yc-125b-raider",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

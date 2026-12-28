@@ -96,10 +96,26 @@ describe('filters — facettes, valeurs, statistiques', () => {
 
   test('filterValues : valeurs distinctes triées, vides exclues', () => {
     expect(filters.filterValues(FAVS)).toEqual({
-      countries: ['France', 'États-Unis'],
+      countries: [{ value: 'États-Unis', label: 'États-Unis' }, { value: 'France', label: 'France' }],
       generations: [2, 4, 5],
-      types: ['Bombardier', 'Chasseur'],
+      types: [{ value: 'Bombardier', label: 'Bombardier' }, { value: 'Chasseur', label: 'Chasseur' }],
     });
+  });
+
+  test('page anglaise : libellés traduits, filtre et facettes sur le nom français', () => {
+    const favorites = [
+      { id: 1, name: 'F-22', country_name: 'United States', country_name_fr: 'États-Unis', type_name: 'Fighter', type_name_fr: 'Chasseur' },
+      { id: 2, name: 'Rafale', country_name: 'France', country_name_fr: 'France', type_name: 'Fighter', type_name_fr: 'Chasseur' },
+    ];
+    expect(filters.filterValues(favorites)).toEqual({
+      countries: [{ value: 'France', label: 'France' }, { value: 'États-Unis', label: 'United States' }],
+      generations: [],
+      types: [{ value: 'Chasseur', label: 'Fighter' }],
+    });
+    // Une adresse /favorites?country=États-Unis vaut dans les deux langues.
+    const state = makeState({ favorites, filters: { country: 'États-Unis' } });
+    expect(filters.selectFavorites(state).map((a) => a.id)).toEqual([1]);
+    expect(filters.computeFacets(state)).toEqual({ countries: { 'États-Unis': 1, France: 1 }, generations: {}, types: { Chasseur: 1 } });
   });
 
   test('computeStats compte favoris, nations et générations', () => {

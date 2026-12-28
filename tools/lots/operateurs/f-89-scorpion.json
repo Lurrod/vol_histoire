@@ -1,0 +1,17 @@
+{
+ "avion": "F-89 Scorpion",
+ "article": "https://en.wikipedia.org/wiki/Northrop_F-89_Scorpion",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1969,
+   "note": null,
+   "preuve": "[[night fighter|all-weather]], twin-engined [[interceptor aircraft]] designed and produced by the American aircraft manufacturer [[Northrop Corporation]]. It was the first [[jet",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-89_Scorpion",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

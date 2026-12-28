@@ -1,0 +1,104 @@
+{
+ "avion": "Aeritalia G.222",
+ "article": "https://en.wikipedia.org/wiki/Aeritalia_G.222",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 2009,
+   "fin": 2013,
+   "note": null,
+   "preuve": "Alenia delivered the first of 20 G222 aircraft in September 2009 to the ANAAC.",
+   "source": "https://flightglobal.com/afghan-g222s-scrapped-for-pennies-on-the-dollar/114761.article",
+   "appui": "autre"
+  },
+  "ARE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Dubaï seulement",
+    "en": "Dubai only"
+   },
+   "preuve": "one (illustrated) being the fourth production example delivered to the Dubaian element of the United Arab Emirates Air Force",
+   "source": "https://aviadejavu.ru/Site/Arts/Art6942.htm",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Argentine Army Aviation]] had 3 aircraft.<ref>",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_G.222",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 2005,
+   "note": null,
+   "preuve": "* [[Italian Air Force]] operated 56 aircraft (44 G.222A, 4 G.222RM, 4 G.222SAA, 2 G.222TCM and 2 G.222VS). Officially retired in September 2005",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_G.222",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Libyan Air Force (1951-2011)|Libyan Air Force]] operated 20 aircraft.<ref name= \"tyne intern\">",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_G.222",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Nigerian Air Force]] operated a total of 6 aircraft, all now stored.<ref>",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_G.222",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Somali Air Corps]] received 4-6 aircraft.<ref>",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_G.222",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Thai Air Force]] operated 6 aircraft; retired as of 2010.<ref>",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_G.222",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1990,
+   "fin": 1999,
+   "note": null,
+   "preuve": "* [[United States Air Force]] operated 10 C-27A (1990–99) based at Howard AFB, Panama <ref>",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_G.222",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "En 1983 se optó por Ia compra del Aeritalia G-222 incorporándose ese material volante en agosto del año siguiente.",
+   "source": "https://www.defensa.com/laminas-historicas/grupo-aereo-transporte-no-6-fuerza-aerea-venezolana",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Pérou": "à confirmer : ligne sans référence, aucune autre source trouvée",
+  "Tunisie": "à confirmer : l'article dit « commandés, jamais livrés », d'autres sources disent le contraire"
+ },
+ "remarques": "Tunisie : l'article dit « commandés, jamais livrés » (base de données de Scramble), mais la page Tunisie de Scramble, vue en résultat de recherche, donne « two G222's (2001, ex AMI) », comme Aviation Week (2) en 2007 et l'INSS (5) en 2015 ; ligne retenue, seule page ouverte = copie de Wikipédia en français, donc appui « article » : à trancher. Pérou (police) : aucune confirmation, plutôt à écarter. Italie : retrait officiel en 2005, mais au moins un G.222VS volait encore en 2019 selon l'article. Afghanistan : fin du programme en mars 2013 selon le SIGAR, cité par FlightGlobal. Début italien (1978) et libyen (1980) : corps de l'article. États-Unis : C-27A de l'US Air Force ; les quatre avions du Département d'État ne comptent pas."
+}

@@ -1,0 +1,28 @@
+{
+ "avion": "Vestel Karayel",
+ "article": "https://en.wikipedia.org/wiki/Vestel_Karayel",
+ "pays": {
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,Turkiye,2020,,3,?,Karayel,armed drone,3,?,2020,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{TUR}} - 10 Karayel-SU-TUAV-SOTM.<ref>{{Cite web|author=The Editor|title=Turkey's Vestel Tests Karayel UAS – UAS VISION|date=3 June 2014",
+   "source": "https://en.wikipedia.org/wiki/Vestel_Karayel",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Hongrie": "essai sur une base en 2021, vente seulement envisagée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Gloster Javelin",
+ "article": "https://en.wikipedia.org/wiki/Gloster_Javelin",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1968,
+   "note": null,
+   "preuve": "*** [[No. 23 Squadron RAF]] : April 1957 to September 1964, initially based at [[RAF Horsham St Faith]] and then at [[RAF Coltishall]], moving to [[RAF Leuchars]] in March 1963. It was equipped with",
+   "source": "https://en.wikipedia.org/wiki/Gloster_Javelin",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

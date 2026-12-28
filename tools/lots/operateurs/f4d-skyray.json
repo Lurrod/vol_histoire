@@ -1,0 +1,17 @@
+{
+ "avion": "F4D Skyray",
+ "article": "https://en.wikipedia.org/wiki/Douglas_F4D_Skyray",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1964,
+   "note": null,
+   "preuve": "During April 1956, VC-3 became the first squadron to attain operational status with the F4D-1.<ref name=\"Enzo92\"/> This unit was later redesignated [[VFAW-3]] and assigned to [[NORAD]], becoming the",
+   "source": "https://en.wikipedia.org/wiki/Douglas_F4D_Skyray",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

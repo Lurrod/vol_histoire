@@ -24,7 +24,7 @@
   function populateFilterOptions(state) {
     const named = (x) => optionButton(x.name_fr || x.name, x.name);
     fillOptions('country-options', state.countries.map(named));
-    fillOptions('generation-options', state.generations.map(g => optionButton(g, `${g}e Génération`)));
+    fillOptions('generation-options', state.generations.map(g => optionButton(g, VH.generation.label(g))));
     fillOptions('type-options', state.types.map(named));
     // Conflits : ordre chronologique (celui de l'API), période en complément.
     fillOptions('war-options', (state.wars || []).map(w => optionButton(w.name_fr || w.name,
@@ -94,7 +94,7 @@
       filters.push({ type: 'country', label: c ? c.name : state.filters.country });
     }
     if (state.filters.generation) {
-      filters.push({ type: 'generation', label: `${state.filters.generation}e Génération` });
+      filters.push({ type: 'generation', label: VH.generation.label(state.filters.generation) });
     }
     if (state.filters.type) {
       const t = state.types.find(x => (x.name_fr || x.name) === state.filters.type);
@@ -122,14 +122,15 @@
     }
     container.classList.remove('hidden');
     container.innerHTML = VH.html`
-      <div class="active-filters-label">Filtres actifs:</div>
+      <div class="active-filters-label" data-i18n="hangar.active_filters">Filtres actifs :</div>
       ${filters.map(f => VH.html`
         <div class="active-filter" data-type="${f.type}">
           <span>${f.label}</span>
           <button class="remove-filter-btn" data-filter-type="${f.type}"><i class="fas fa-times"></i></button>
         </div>`)}
-      <button class="clear-all-filters">Effacer tout</button>
+      <button class="clear-all-filters" data-i18n="common.clear_all">Effacer tout</button>
     `;
+    i18n.applyToDOM?.(container);
     container.querySelectorAll('.remove-filter-btn').forEach(btn => {
       btn.addEventListener('click', () => removeFilter(state, btn.dataset.filterType));
     });

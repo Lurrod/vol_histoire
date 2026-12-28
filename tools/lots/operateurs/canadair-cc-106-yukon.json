@@ -1,0 +1,17 @@
+{
+ "avion": "Canadair CC-106 Yukon",
+ "article": "https://en.wikipedia.org/wiki/Canadair_CL-44",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1971,
+   "note": null,
+   "preuve": "The CC-106 Yukons retired in March 1971 and were replaced by the [[Boeing CC-137|CC-137]] ([[Boeing 707]]). The Yukons might have served longer with the Canadian Forces Air Transport Command but for",
+   "source": "https://en.wikipedia.org/wiki/Canadair_CL-44",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

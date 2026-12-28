@@ -1,0 +1,32 @@
+{
+ "avion": "Beriev Be-200",
+ "article": "https://en.wikipedia.org/wiki/Beriev_Be-200",
+ "pays": {
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "option for two or four more.<ref name=Delivered/><ref>{{cite web|url= https://www.aviacionline.com/2023/05/algeria-receives-its-first-beriev-be-200/ |title=Algeria receives its first Beriev",
+   "source": "https://en.wikipedia.org/wiki/Beriev_Be-200",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": {
+    "fr": "Marine russe ; protection civile (EMERCOM) depuis 2003",
+    "en": "Russian Navy; EMERCOM civil protection since 2003"
+   },
+   "preuve": "(Russia)|Ministry of Defence]] – ordered three Be-200s in 2018. The first one was delivered in 2020.<ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/Beriev_Be-200",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Azerbaïdjan": "ministère des Situations d'urgence, protection civile",
+  "Chili": "commande d'une société privée, non livrée"
+ },
+ "remarques": "AZE à trancher si la protection civile compte comme service de l'État"
+}

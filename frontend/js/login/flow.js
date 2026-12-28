@@ -364,6 +364,7 @@
       ctx.state.otp = VH.otpInput.create(els.codeOtp, {
         // Langue pas encore chargée : i18n.t renvoie la clé, d'où le repli.
         label: i18n.t('login.code_label') === 'login.code_label' ? 'Code à 6 chiffres' : i18n.t('login.code_label'),
+        labelKey: 'login.code_label',
         describedBy: 'code-hint',
         onComplete: (code) => onCodeComplete(ctx, code),
         onChange: () => { if (!ctx.state.checking) setStatus(ctx, null); },

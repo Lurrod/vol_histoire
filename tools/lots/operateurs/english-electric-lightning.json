@@ -1,0 +1,35 @@
+{
+ "avion": "English Electric Lightning",
+ "article": "https://en.wikipedia.org/wiki/English_Electric_Lightning",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1988,
+   "note": null,
+   "preuve": "p43\">Lake 1997, p. 43.</ref> The production Lightning F.1 entered service with the AFDS in May 1960, allowing the unit to take part in the air defence exercise \"Yeoman\" later that month. The",
+   "source": "https://en.wikipedia.org/wiki/English_Electric_Lightning",
+   "appui": "ref"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 1977,
+   "note": null,
+   "preuve": "Kuwait,United Kingdom,1966,,14,,Lightning,fighter aircraft,14,?,1968; 1969,New,Lightning F-53K version; incl 2 T-55K trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1986,
+   "note": null,
+   "preuve": "Saudi Arabia,United Kingdom,1966,,6,?,Lightning,fighter aircraft,6,,1966,Second hand but modernized,Second-hand; part of GDP1 b 'Operation Magic Carpet' deal; incl 4 Lightning F-2 version modernized b",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

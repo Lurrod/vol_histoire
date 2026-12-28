@@ -1,0 +1,17 @@
+{
+ "avion": "Rheinmetall KZO",
+ "article": "https://en.wikipedia.org/wiki/Rheinmetall_KZO",
+ "pays": {
+  "DEU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2026,
+   "note": null,
+   "preuve": "Die Aufklärungsdrohne KZO wurde im November 2026 nach fast 20 Jahren von der Bundeswehr außer Dienst gestellt.",
+   "source": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/drohne-kzo",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

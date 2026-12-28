@@ -1,0 +1,17 @@
+{
+ "avion": "Lockheed L-1249 Super Constellation",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_L-1249_Super_Constellation",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1953, the [[United States Air Force]] became interested in the L-1249A project. Two R7V-1 aircraft were again taken off the production lines in 1955 and converted to L-1249A standards. These",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_L-1249_Super_Constellation",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

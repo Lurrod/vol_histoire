@@ -7,10 +7,6 @@
 
   const FILTER_KEYS = ['country', 'generation', 'type'];
 
-  function generationLabel(g) {
-    return `${g}e Génération`;
-  }
-
   function optionButton(value, label) {
     return VH.html`<button type="button" class="filter-option" aria-pressed="false" data-value="${value}">${label}</button>`;
   }
@@ -39,9 +35,9 @@
 
   function populateFilterOptions(state) {
     const values = VH.favorites.filters.filterValues(state.favorites);
-    fillOptions('country-options', values.countries.map(c => optionButton(c, c)));
-    fillOptions('generation-options', values.generations.map(g => optionButton(g, generationLabel(g))));
-    fillOptions('type-options', values.types.map(t => optionButton(t, t)));
+    fillOptions('country-options', values.countries.map(c => optionButton(c.value, c.label)));
+    fillOptions('generation-options', values.generations.map(g => optionButton(g, VH.generation.label(g))));
+    fillOptions('type-options', values.types.map(t => optionButton(t.value, t.label)));
 
     // Click handlers pour les options
     document.querySelectorAll('.filter-option').forEach(option => {
@@ -85,24 +81,26 @@
     apply('#type-options .filter-option', el => facets.types[el.dataset.value]);
   }
 
-  function activeFilterList(filters) {
+  function activeFilterList(filters, favorites = []) {
     const list = [];
-    if (filters.country) list.push({ type: 'country', label: filters.country });
-    if (filters.generation) list.push({ type: 'generation', label: generationLabel(filters.generation) });
-    if (filters.type) list.push({ type: 'type', label: filters.type });
+    const { countries, types } = VH.favorites.filters.filterValues(favorites);
+    const labelOf = (options, value) => options.find(o => o.value === value)?.label || value;
+    if (filters.country) list.push({ type: 'country', label: labelOf(countries, filters.country) });
+    if (filters.generation) list.push({ type: 'generation', label: VH.generation.label(filters.generation) });
+    if (filters.type) list.push({ type: 'type', label: labelOf(types, filters.type) });
     return list;
   }
 
   function activeFiltersHtml(list) {
     return VH.html`
-      <div class="active-filters-label">Filtres :</div>
+      <div class="active-filters-label" data-i18n="favorites.active_filters">Filtres :</div>
       ${list.map(f => VH.html`
         <div class="active-filter" data-type="${f.type}">
           <span>${f.label}</span>
           <button class="remove-filter-btn" data-filter-type="${f.type}"><i class="fas fa-times"></i></button>
         </div>
       `)}
-      <button class="clear-all-filters">Effacer tout</button>
+      <button class="clear-all-filters" data-i18n="common.clear_all">Effacer tout</button>
     `;
   }
 
@@ -131,7 +129,7 @@
   function updateActiveFilters(state) {
     syncFilterUi(state);
     const container = document.getElementById('active-filters');
-    const list = activeFilterList(state.filters);
+    const list = activeFilterList(state.filters, state.favorites);
 
     if (list.length === 0) {
       container.classList.add('hidden');
@@ -141,6 +139,7 @@
 
     container.classList.remove('hidden');
     container.innerHTML = VH.html`${activeFiltersHtml(list)}`;
+    i18n.applyToDOM?.(container);
     bindActiveFilters(container, state);
   }
 

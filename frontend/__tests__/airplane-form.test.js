@@ -23,7 +23,7 @@ function boot(fetchImpl = jest.fn()) {
   window.VH = {};
   global.i18n = {
     currentLang: 'fr',
-    t: (k, p) => (k === 'details.admin_generation_option' ? `${p.n}e génération` : k),
+    t: (k, p) => ({ 'details.admin_generation_first': '1re génération', 'details.admin_generation_option': `${p?.n}e génération` }[k] || k),
   };
   global.escapeHtml = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -132,6 +132,7 @@ describe('shared/airplane-form — listes', () => {
     expect(values('edit-country')).toEqual(['', '1', '2']);
     expect(values('edit-generation')).toEqual(['', '1', '2', '3', '4', '5']);
     expect(document.querySelector('#edit-generation option[value="4"]').textContent).toBe('4e génération');
+    expect(document.querySelector('#edit-generation option[value="1"]').textContent).toBe('1re génération');
     expect(document.querySelector('#edit-manufacturer option[value="7"]').textContent).toBe('Mikoyan (URSS)');
     expect(document.querySelector('#edit-manufacturer option[value="8"]').textContent).toBe('Dassault');
   });

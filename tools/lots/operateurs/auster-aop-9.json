@@ -1,0 +1,35 @@
+{
+ "avion": "Auster AOP.9",
+ "article": "https://en.wikipedia.org/wiki/Auster_AOP.9",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Army Air Corps (United Kingdom)|Army Air Corps]]<ref name=\"Ketley, 2005, p. 83\"/>",
+   "source": "https://en.wikipedia.org/wiki/Auster_AOP.9",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United Kingdom,1955,,35,,Auster AOP,light aircraft,35,,1955; 1956,New,AOP-9 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Auster AOP-6s and 9s entered service between 1953 and 1957.",
+   "source": "https://mail.saairforce.co.za/the-airforce/squadrons/35/42-squadron",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

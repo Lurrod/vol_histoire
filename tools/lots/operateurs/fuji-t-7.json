@@ -1,0 +1,17 @@
+{
+ "avion": "Fuji T-7",
+ "article": "https://en.wikipedia.org/wiki/Fuji_T-7",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "The first production aircraft was handed over to the JASDF in September 2002.<ref name=\"Ripley p57\">Ripley 25–31 May 2004, p.57.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Fuji_T-7",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "HAL Ajeet",
+ "article": "https://en.wikipedia.org/wiki/HAL_Ajeet",
+ "pays": {
+  "IND": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 1991,
+   "note": null,
+   "preuve": "initiation.<ref name = \"kumar 373\"/> The aircraft built had relatively short and uneventful careers, and were retired from IAF service during 1991. The Ajeet was never deployed in combat",
+   "source": "https://en.wikipedia.org/wiki/HAL_Ajeet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

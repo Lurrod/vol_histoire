@@ -1,0 +1,17 @@
+{
+ "avion": "Mirage IV",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Mirage_IV",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 2005,
+   "note": null,
+   "preuve": "The last Mirage IV (P) were retired from operational service in 2005.",
+   "source": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-iv/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Bombardiers retirés en 1996, version de reconnaissance en 2005. Seul utilisateur."
+}

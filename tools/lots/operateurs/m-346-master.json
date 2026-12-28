@@ -1,0 +1,89 @@
+{
+ "avion": "M-346 Master",
+ "article": "https://en.wikipedia.org/wiki/Leonardo_M-346_Master",
+ "pays": {
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,Italy,2021,,10,,M-346 Master,trainer/combat aircraft,10,?,2023; 2024; 2025,New,Part of $1.7 b deal with Israeli company for training center for Greece; M-346B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,Italy,2012,,30,,M-346 Master,trainer/combat aircraft,30,?,2014; 2015; 2016,New,$600 m deal (without engines; offsets 100%); Israeli designation Lavi",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": ":** 6 T-346A ordered in June 2009<ref>{{Cite web |date=2025-06-04 |title=History of the M-346: Development of the M-346A “Master”",
+   "source": "https://en.wikipedia.org/wiki/Leonardo_M-346_Master",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria has accepted the first of 24 Leonardo M-346FA (Fighter Attack) light combat aircraft, the country's air force announced on 27 July 2026",
+   "source": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/nigeria-accepts-first-m-346fa-light-combat-aircraft",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "The first two M-346s arrived at [[Polish Air Force University|Dęblin]] in November 2016.<ref name=\"flightglobal.com\">{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Leonardo_M-346_Master",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Qatar,Italy,2021,,6,,M-346 Master,trainer/combat aircraft,6,?,2022; 2025,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Singapore,Italy,2010,,12,,M-346 Master,trainer/combat aircraft,12,?,2012; 2013; 2014,New,EUR250 m deal (part of $411 m 'AJT' deal); based in France",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TKM": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkmenistan,Italy,2019,?,6,,M-346FA,fighter/ground-attack aircraft,6,,2021,New,Incl 2 M-346FT versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Autriche": "commande, livraisons prévues à partir de 2028",
+  "Indonésie": "commande de 2026, livraisons prévues à partir de 2030",
+  "Canada": "société privée ITPS et négociations pour l'armée de l'air",
+  "Azerbaïdjan": "achat annoncé, non livré",
+  "Émirats arabes unis": "choisi en 2009, commande non conclue",
+  "Royaume-Uni": "élèves formés en Italie sur des avions italiens",
+  "Japon": "pilotes formés en Italie sur des avions italiens",
+  "États-Unis": "formation prévue en Italie, sans avions en propre"
+ },
+ "remarques": ""
+}

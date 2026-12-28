@@ -1,0 +1,291 @@
+{
+ "avion": "MiG-23",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1988,?,53,?,MiG-23MS,fighter aircraft,30,?,1988; 1989,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[National Air Force of Angola]] – 22 MiG-23 in service as of December 2024.{{sfn|Hoyle|2024|page=12}}",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": 2004,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1975,?,43,,MiG-23BN,fighter/ground-attack aircraft,43,,1976; 1978; 1980; 1981; 1984,New,Incl 7 MiG-23UB; incl for use with nuclear bombs (owned and controlled by Soviet Union)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BLR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Belarus Air Force]] – 35 were in service in 2000, later scrapped.{{sfn|IISS|2000|page=88}}",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "COD": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Air Force of the Democratic Republic of the Congo|DR Congo Air Force]] – 2 MiG-23s were in service as of December 2023, one used for training.<ref",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1977,?,25,?,MiG-23M,fighter aircraft,25,?,1977; 1978; 1979,New,MiG-23MF version; incl some MiG-23UB",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 2026,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1976,?,7,?,MiG-23MS,fighter aircraft,7,?,1977,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1998,
+   "note": null,
+   "preuve": "* [[Czech Air Force]] – MiG-23BN and MiG-23MF retired shortly after the [[dissolution of Czechoslovakia]], while the MiG-23ML were retired in 1998.<ref name=\"Willis\" />{{rp|171}}",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 1990,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1974,,15,?,MiG-23M,fighter aircraft,15,?,1978,New,Incl some MiG-23U",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": 2008,
+   "note": null,
+   "preuve": "* [[Algerian Air Force]] – 40 MiG-23BN ordered in 1975, with deliveries starting in 1976.<ref>{{harvnb|Cooper|2018|page=17}}</ref> 16 MiG-23MF delivered in",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 1975,
+   "note": null,
+   "preuve": "Egypt became one of the first export customers when it bought in 1974 eight MiG-23MS interceptors, eight MiG-23BN strikers and four MIG-23UB trainers, concentrating them into a single squadron based",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ethiopian Air Force]] – 9 MiG-23 in service as of December 2024.{{sfn|Hoyle|2024|page=18}}",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 1997,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1978,?,15,,MiG-23M,fighter aircraft,15,,1979; 1981,New,MiG-23MF version; incl 3 MiG-23UM version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2019,
+   "note": null,
+   "preuve": "India,Soviet Union,1980,?,110,,MiG-23BN,fighter/ground-attack aircraft,110,?,1980; 1981; 1982; 1983,New,'Tactical Air Support Aircraft' programme; incl 15 MiG-23UB trainer/combat version; designated V",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1974,?,20,?,MiG-23MS,fighter aircraft,20,?,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KAZ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Kazakhstan : MiG-23, 3",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Libyan Air Force (2011–present)|Libyan Air Force]] – 2 MiG-23BN in service with the internationally recognized [[Government of National Unity (Libya)|Government of National Unity]] and 2 MiG-23ML",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 2007,
+   "fin": 2019,
+   "note": null,
+   "preuve": "* [[Sri Lanka Air Force]] – One MiG-23UB trainer used only for training purposes for their MiG-27M fleet<ref>world air forces 2017</ref>",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "NAM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Namibian Air Force]] – Had two MiG-23 aircraft in service.<ref>[http://www.iss.co.za/Af/profiles/Namibia/SecInfo.html \"Namibia – Security Information.\"]",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 1999,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1977,,42,,MiG-23M,fighter aircraft,42,?,1978; 1979; 1980,New,MiG-23MF version; incl 6 MiG-23UM",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Korean People's Army Air Force|North Korean Air Force]]; 56 MiG-23 in service as of December 2024{{sfn|Hoyle|2024|page=26}}",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2003,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1978,,45,,MiG-23M,fighter aircraft,45,,1979; 1980; 1981; 1982; 1983; 1985,New,MiG-23MF version; incl 7 MiG-23UB",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1998,
+   "note": {
+    "fr": "Union soviétique puis Russie",
+    "en": "Soviet Union, then Russia"
+   },
+   "preuve": "with peaks of up to forty a month. The first MiG-23Ms entered service with the [[4th TsBPiPLS]] in 1973, soon followed by frontline VVS regiments stationed in [[East Germany]]; by the mid-1970s a",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Sudanese Air Force]]; 3 MiG-23MS/UBs in service as of December 2023.{{sfn|Hoyle|2024|page=30}} Four were refurbished locally in 2016, after nearly 20 years in storage. One was lost during",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": {
+    "fr": "Chute du régime Assad fin 2024",
+    "en": "Assad government fell in late 2024"
+   },
+   "preuve": "Syria,Soviet Union,1973,?,52,?,MiG-23MS,fighter aircraft,52,?,1974; 1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TKM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2000,
+   "note": null,
+   "preuve": "* [[Turkmen Air Force]] – 172 MiG-23M were kept in reserve in 1999<ref name=\"Willis\">{{cite book |editor1-last=Willis |editor1-first=David |title=Aerospace Encyclopedia of World Air Forces |date=1999",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "UGA": {
+   "statut": "retire",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ugandan Air Force]] – Received 2 MiG-23BNs from Libya in 2002<ref>{{cite web |title=Arms transfer database |url=https://armstransfers.sipri.org/ArmsTransfer/TransferRegister |website=SIPRI",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2001,
+   "note": null,
+   "preuve": "* [[Ukrainian Air Force]] – 80 MiG-23 in 1992<ref name=\"IISS_1992\">{{cite book |last1=International Institute for Strategic Studies |author1-link=International Institute for Strategic Studies",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "South Yemen,Soviet Union,1979,?,25,?,MiG-23BN,fighter/ground-attack aircraft,25,?,1979,New,Incl some MiG-23UB trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "retire",
+   "debut": 2003,
+   "fin": 2026,
+   "note": null,
+   "preuve": "* [[Air Force of Zimbabwe]] – 3 in service as of December 2024.{{sfn|Hoyle|2024}} Retired as of 2026.<ref>{{cite report |last=Hoyle |first=Craig |year=2025 |title=World Air Forces 2026",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Côte d'Ivoire": "appareils saisis au Togo peu après livraison, jamais mis en service",
+  "Allemagne": "hérités de la RDA, sans remise en service",
+  "Chine": "évaluation et rétro-ingénierie",
+  "États-Unis": "évaluation et rôle d'adversaire",
+  "Israël": "un exemplaire d'un transfuge",
+  "Yougoslavie": "exemplaires irakiens au centre d'essais"
+ },
+ "remarques": "COG : l'annuaire 2020 (F519) donne 2 MiG-23 au « Congo » ; lu comme la RD Congo (W427, S4803)"
+}

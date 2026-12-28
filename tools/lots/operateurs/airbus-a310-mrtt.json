@@ -1,0 +1,26 @@
+{
+ "avion": "Airbus A310 MRTT",
+ "article": "https://en.wikipedia.org/wiki/Airbus_A310_MRTT",
+ "pays": {
+  "CAN": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "A310 MRTs to MRTT configuration, which are known as the [[Airbus CC-150 Polaris|CC-150 Polaris]] in Canadian service, the first also delivered October 2004.<ref",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A310_MRTT",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "upgraded A310&nbsp;MRTT with new [[Avionics#Mission or tactical avionics|mission avionics]] to the German Air Force. This new mission avionics suite facilitated the allocation of the upgraded A310",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A310_MRTT",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

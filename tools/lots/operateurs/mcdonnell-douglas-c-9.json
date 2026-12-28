@@ -1,0 +1,26 @@
+{
+ "avion": "McDonnell Douglas C-9",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas_C-9",
+ "pays": {
+  "KWT": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* '''C-9K''' - 2 aircraft for the Kuwait Air Force.<ref name=becher/>",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_C-9",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 2017,
+   "note": null,
+   "preuve": "transport aircraft and ordered C-9A Nightingale aircraft the following year. Deliveries began in 1968.<ref name=\"World Air Power\">Gunston, Bill, ed. ''The Encyclopedia of World Air Power''. New York,",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_C-9",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Un C-9B encore utilisé comme banc d'essai par l'USAF en 2020 (W25) : fiche laissée « retiré »"
+}
