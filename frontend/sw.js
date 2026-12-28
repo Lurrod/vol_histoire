@@ -24,7 +24,7 @@
  *   Chaque cache runtime est borné (éviction FIFO : ordre d'insertion).
  */
 
-const CACHE_VERSION = 'v4.43.0';
+const CACHE_VERSION = 'v4.43.1';
 const CACHE_PREFIX = 'vh-';
 
 const LIMITS = {

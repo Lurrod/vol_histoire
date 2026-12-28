@@ -7,6 +7,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.43.1] - 2026-12-28
+
 ### Fixed
 
 - « En service » ou « Retiré » : le statut suit maintenant la même règle pour tous. Un avion est en service tant
@@ -15,7 +17,7 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 - Le T-1 Jayhawk, le Buffalo, le Fantrainer et le Yak-18 sont indiqués retirés, et le B-250 en développement
   tant qu'aucune livraison n'est confirmée.
 - Pays utilisateurs : huit lignes corrigées, dont le Nomad philippin, retiré en décembre 2026, et le Pucará
-  argentin. Les récits de sept avions, dont l'Orao et le J-8, sont mis à jour.
+  argentin. Les textes de huit avions, dont l'Orao et le J-8, sont mis à jour.
 
 ## [4.43.0] - 2026-12-28
 
@@ -1127,7 +1129,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.43.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.43.1...HEAD
+[4.43.1]: https://github.com/Lurrod/vol_histoire/compare/v4.43.0...v4.43.1
 [4.43.0]: https://github.com/Lurrod/vol_histoire/compare/v4.42.0...v4.43.0
 [4.42.0]: https://github.com/Lurrod/vol_histoire/compare/v4.41.0...v4.42.0
 [4.41.0]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...v4.41.0
