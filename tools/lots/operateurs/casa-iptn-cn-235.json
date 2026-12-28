@@ -1,0 +1,353 @@
+{
+ "avion": "CASA/IPTN CN-235",
+ "article": "https://en.wikipedia.org/wiki/CASA/IPTN_CN-235",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,Indonesia,1992,,7,,CN-235,transport aircraft,7,?,1993; 1994; 1995,New,$108 m deal; CN-235-100M version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUT": {
+   "statut": "retire",
+   "debut": 2000,
+   "fin": null,
+   "note": {
+    "fr": "Un appareil loué",
+    "en": "A single leased aircraft"
+   },
+   "preuve": "Austria,Spain,2000,,1,,CN-235,transport aircraft,1,,2000,New,2-year lease; CN-235-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Azerbaijani Air and Air Defence Force]] and [[Azerbaijani Navy]] operates four CN235.<ref>{{Cite web|title=Azərbaycan və Türkiyə Hərbi Hava Qüvvələrinin birgə təlimləri",
+   "source": "https://en.wikipedia.org/wiki/CASA/IPTN_CN-235",
+   "appui": "ref"
+  },
+  "BFA": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Burkina Faso,Philippines,2006,?,1,,CN-235,transport aircraft,1,,2007,Second hand,Second-hand (modernized in Indonesia before delivery); CN-220M-220 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRN": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Brunei,Indonesia,1995,,1,,CN-235,transport aircraft,1,,1997,New,$13.5 m deal; CN-235-110 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BWA": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Botswana,Spain,1986,,2,,CN-235,transport aircraft,2,,1987; 1988,New,CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Spain,1989,,3,,CN-235,transport aircraft,1,?,1989,New,CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CMR": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Cameroon,Spain,2012,,1,,CN-235,transport aircraft,1,,2013,New,CN-235M-300 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,South Africa,2012,?,1,,CN-235,transport aircraft,1,,2013,Second hand,Second-hand; possibly modernized in South Africa before delivery; CN-235M version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Spain,1997,,3,,CN-235,transport aircraft,3,,1998,New,$55 m deal; CN-235-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Spain,1988,,2,,CN-235,transport aircraft,2,,1989,New,CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*The [[Spanish Air and Space Force]] operates eighteen aircraft.<ref name=\":0\"/><ref name=\"fiwaf12 p60\">Hoyle ''Flight International'' 11–17 December 2012, p. 60.</ref>",
+   "source": "https://en.wikipedia.org/wiki/CASA/IPTN_CN-235",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "France,Spain,1988,,2,,CN-235,transport aircraft,2,,1991,New,CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GAB": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,Spain,1989,,1,,CN-235,transport aircraft,1,,1990,New,CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GIN": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea,unknown supplier(s),2009,?,1,,CN-235,transport aircraft,1,?,2010,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*The [[Indonesian Air Force]] operates the CN235 and [[Indonesian Navy]] operates the CN235-MPA;<ref name=\"fiwaf12 p52\">Hoyle ''Flight International'' 11–17 December 2012, p. 52.</ref> as 2018, eight",
+   "source": "https://en.wikipedia.org/wiki/CASA/IPTN_CN-235",
+   "appui": "ref"
+  },
+  "IRL": {
+   "statut": "retire",
+   "debut": 1991,
+   "fin": 2024,
+   "note": null,
+   "preuve": "Ireland,Spain,1991,,1,,CN-235,transport aircraft,1,,1991,New,Part of $54 m deal; 5-year lease; CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": null,
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Turkiye,1998,,2,,CN-235,transport aircraft,2,,1999,New,Lease; CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,Spain,1989,,7,,CN-235,transport aircraft,7,,1990,New,$99 m deal; CN-235M-100 version; incl 1 for VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MDG": {
+   "statut": "retire",
+   "debut": 2019,
+   "fin": 2020,
+   "note": {
+    "fr": "Un seul appareil, saisi par le vendeur",
+    "en": "Single aircraft, seized by seller"
+   },
+   "preuve": "received a single CN235 that was formerly operated by the [[Botswana Defence Force]] in June 2019;<ref>{{cite magazine |last= Martin |first= Guy |title= Madagascar's military receives more aircraft",
+   "source": "https://en.wikipedia.org/wiki/CASA/IPTN_CN-235",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Spain,2008,,2,,CN-235MP,maritime patrol aircraft,2,,2010,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,South Africa,2021,,1,,CN-235,transport aircraft,1,,2022,Second hand,Second-hand; CN-235-10 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,United Arab Emirates,2018,,2,,CN-235,transport aircraft,2,,2019,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,Indonesia,1995,,6,,CN-235,transport aircraft,6,,1999,New,$101 m deal (RM500 m barter/offsets incl 20 MD-3-160 trainer aircraft and 500 cars to Indonesia); delivery delayed from 1997 to 1999;",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NPL": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Nepal,Indonesia,2017,,1,,CN-235,transport aircraft,1,,2019,New,CN-235-220M version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,Indonesia,2002,,3,,CN-235,transport aircraft,3,?,2004,New,Part of $49-54 m deal (incl $24 m for 1 more for VIP transport); CN-235-220 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAN": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": 1995,
+   "note": null,
+   "preuve": "Panama,Spain,1987,,1,,CN-235,transport aircraft,1,,1988,New,CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PNG": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Papua New Guinea,Spain,1991,,2,,CN-235,transport aircraft,2,,1991; 1992,New,CN-235M version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,Spain,1992,,12,,CN-235,transport aircraft,12,,1993; 1994,New,Deal worth $164 m; 'C-X' programme; CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,Spain,1984,,4,,CN-235,transport aircraft,4,,1987,New,$100 m deal; CN-235-100 version; incl 2 for VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SEN": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Senegal,Indonesia,2010,,1,,CN-235,transport aircraft,1,,2011,Second hand,Second-hand; CN-235-220AT version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": {
+    "fr": "Police et police des frontières",
+    "en": "Police and border police"
+   },
+   "preuve": "Thailand,Spain,1995,,1,,CN-235,transport aircraft,1,,1996,New,For border police; CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,Spain,1991,,52,,CN-235,transport aircraft,52,?,1992; 1993; 1994; 1995; 1996; 1997; 1998,New,$550 m deal; CN-235-100 version; 50 assembled or produced under licence in Turkiye",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,United Arab Emirates,2025,,1,,CN-235,transport aircraft,1,,2025,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Spain,2004,,18,,CN-235MP,maritime patrol aircraft,18,?,2007; 2008; 2009; 2010; 2011; 2012; 2013; 2014,New,Part of coast guard 'Deepwater-2000' programme; CN-235M-300M/C-235ER version; US",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 2013,
+   "fin": 2015,
+   "note": null,
+   "preuve": "Yemen,Spain,2011,,1,,CN-235,transport aircraft,1,,2013,New,Financed by USA",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1991,
+   "fin": 2011,
+   "note": null,
+   "preuve": "South Africa,Spain,1990,?,1,,CN-235,transport aircraft,1,,1991,New,For 'homeland' Bophuthatswana; CN-235-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Côte d'Ivoire": "ligne d'annuaire « C295/CN235 » : il s'agit d'un C-295",
+  "Oman": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,104 @@
+{
+ "avion": "Tu-16",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+ "pays": {
+  "ARM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1995,
+   "note": null,
+   "preuve": "*[[Armenian Air Force]]: 30 aircraft inherited from the Soviet Union. Out of service by 1995.<ref name=\"WAF4\">{{cite web|url=http://www.worldairforces.com/Countries/armenia/arm.html|title=World Air",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+   "appui": "ref"
+  },
+  "AZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1995,
+   "note": null,
+   "preuve": "*[[Azerbaijan Air Force]]: 10 aircraft inherited from the Soviet Union. Out of service by 1995.<ref name=\"WAF1\">{{cite web|url=http://www.worldairforces.com/Countries/azerbaijan/aze.html|title=World",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+   "appui": "ref"
+  },
+  "BLR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1995,
+   "note": null,
+   "preuve": "Aircraft Profile:Tupolev Tu-16 ''Badger'' |journal= Air International }}</ref> out of service by 1995.<ref name=\"WAF2\">{{cite",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": {
+    "fr": "Ensuite produit sur place sous le nom H-6",
+    "en": "Later built locally as the H-6"
+   },
+   "preuve": "China,Soviet Union,1957,,5,?,Tu-16,bomber aircraft,5,?,1959,New,Tu-16A (Badger-A) version; incl 3 assembled from kits in China; Chinese designation H-6 (B-6); more produced after 1960 China-Soviet Uni",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 2000,
+   "note": null,
+   "preuve": "Egypt,Soviet Union,1960,?,25,?,Tu-16,bomber aircraft,25,?,1961; 1962,Second hand,Second-hand; no. could be up to 30",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GEO": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1995,
+   "note": null,
+   "preuve": "*[[Georgian Air Force]]: 20 aircraft inherited from the Soviet Union. Out of service by 1995.<ref name=\"WAF3\">{{cite web|url=http://www.worldairforces.com/Countries/georgia/geo.html|title=World Air",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Soviet Union,1961,?,26,,Tu-16,bomber aircraft,26,,1961; 1962,Second hand,Second-hand; incl 12 Tu-16KS versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1991,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1961,?,10,?,Tu-16,bomber aircraft,10,?,1962,Second hand,Probably Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1995,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "; {{RUS}}: Retired from military service by 1995. A few aircraft were maintained and operated by designers and manufacturers for testing until 2001−2002, when it was finally retired<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Ukrainian Air Force]]: 121 aircraft inherited from USSR.<ref name=\"AI\" /> All retired from service.",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

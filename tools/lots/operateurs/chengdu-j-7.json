@@ -1,0 +1,146 @@
+{
+ "avion": "Chengdu J-7",
+ "article": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+ "pays": {
+  "ALB": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 2004,
+   "note": null,
+   "preuve": "* [[Albanian Air Force]]: Total 12 F-7A in service from 1969 through 2004, now retired.<ref name=\"wafhl\">{{Cite web |url=http://www.worldairforces.com/Countries/countriesindex.html",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+   "appui": "ref"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Bangladesh Air Force]]: 20 aircraft delivered between 1989 and 1990, with an additional 20 aircraft delivered between 1999 and 2006. 16 F-7BGI delivered between 2012 and 2013.<ref",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 2023,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Air Force]]: Significant sum in service from 1966 through 2023, now retired.<ref name=\"ADN 23\">{{cite web |last1=Vinholes |first1=Thiago |title=China aims to retire its",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": null,
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,China,1980,,30,,J-7,fighter aircraft,30,,1980,New,F-7B (J-7II) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Iran,China,1985,?,5,?,J-7,fighter aircraft,5,?,1986,New,No. could be 25; designation uncertain",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": 2003,
+   "note": null,
+   "preuve": "Iraq,China,1983,,90,?,J-7,fighter aircraft,90,?,1983; 1984; 1985; 1986; 1987,New,F-7B version; assembled in Egypt and transferred via Jordan; no. could be up to 100",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,China,1990,,5,,J-7,fighter aircraft,5,,1991,New,F-7B version (incl 1 FT-7 version); mainly for use against LTTE rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Myanmar Air Force]]: 64 aircraft were received between 1990 and 1999. 36 F-7M and F-7IIK and 6 FT-7 trainers remained in service ({{as of|February 2012}}).<ref name=\"AMR\">{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+   "appui": "ref"
+  },
+  "NAM": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "6 × F-7NM and 2 × FT-7NM in active service. A total of 12 F/FT-7NM aircraft were delivered between 2006 and 2008.<ref name=\"SipriNam\">{{cite web |title=Namibia Arms Trade Register (1950-2017)",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Nigerian Air Force]]: 12 × F-7 and 2 × FT-7.<ref name=\"Flight WAF10 p44\">''Flight International'' 14–20 December 2011, p. 44.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Pakistan Air Force]]: {{As of|2025}}, 72 × F-7 and 21 × FT-7 <ref>{{Cite web |last=Hoyle |first=Craig |title=2026 World Air Forces directory",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+   "appui": "ref"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,China,1988,?,30,?,J-7,fighter aircraft,10,?,1989,New,F-7B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,China,1986,?,12,?,J-7,fighter aircraft,12,?,1987,New,F-7B version; incl 2 FT-7; no. could be 15",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,China,1980,,12,?,J-7,fighter aircraft,12,?,1981,New,F-7A (J-7I) version; incl 2 FT-7 version; possibly aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Zimbabwe,China,1984,,12,?,J-7,fighter aircraft,12,?,1986,New,F-7BS version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "acquis pour évaluation et rôle d'adversaire",
+  "Jordanie": "appareils en transit vers l'Irak"
+ },
+ "remarques": ""
+}

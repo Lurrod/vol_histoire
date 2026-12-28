@@ -1,0 +1,20 @@
+{
+ "avion": "MiG I-250",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_I-250",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1948,
+   "note": {
+    "fr": "Quelques appareils en essais dans la marine",
+    "en": "A few aircraft in navy trials"
+   },
+   "preuve": "surviving examples were retired by the Navy in May 1948",
+   "source": "https://all-aero.com/2025/02/18/mikoyan-gurevich-mig-13-i-250",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "MiG I-250 : essais officiels échoués, unité d'évaluation de la marine seulement ; à trancher (RUS ou AUCUN)"
+}

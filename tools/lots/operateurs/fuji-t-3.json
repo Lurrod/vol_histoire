@@ -1,0 +1,17 @@
+{
+ "avion": "Fuji T-3",
+ "article": "https://en.wikipedia.org/wiki/Fuji_T-3",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2007,
+   "note": null,
+   "preuve": "The Fuji T-3 served with the 11 and 12 Hiko-Kyoikudan of the JASDF. The T-3 was retired in 2007 and replaced by the [[Fuji T-7]], a [[turboprop]] variant of the T-3, with a",
+   "source": "https://en.wikipedia.org/wiki/Fuji_T-3",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "L'annuaire 2020 compte 49 « T-3 » japonais (F1053) alors que le retrait date de 2007 : probable confusion avec le T-7"
+}

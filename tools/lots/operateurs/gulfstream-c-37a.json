@@ -1,0 +1,43 @@
+{
+ "avion": "Gulfstream C-37A",
+ "article": "https://en.wikipedia.org/wiki/Gulfstream_V",
+ "pays": {
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": {
+    "fr": "Version de renseignement",
+    "en": "Intelligence version"
+   },
+   "preuve": "was delivered to the [[Ministry of Defense (Israel)|Israeli Ministry of Defense]] in June 2005.<ref>{{cite press release |url=",
+   "source": "https://en.wikipedia.org/wiki/Gulfstream_V",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Japan Coast Guard]] received the sole C-37A on January 17, 2005.<ref>{{cite press release |url= http://gulfstreamnews.com/news/gulfstream-aerospace-delivers-four-special-missionaircraft-and-receiv",
+   "source": "https://en.wikipedia.org/wiki/Gulfstream_V",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Coast Guard]] operates one C-37A and one C-37B for executive transportation of the [[United States Secretary of Homeland Security|Secretary of Homeland Security]] and the [[Coast",
+   "source": "https://en.wikipedia.org/wiki/Gulfstream_V",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Algérie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Grèce": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Koweït": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Arabie saoudite": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "C-37A : les G550 (Italie, Singapour, Israël) relèvent d'une autre désignation et sont écartés"
+}

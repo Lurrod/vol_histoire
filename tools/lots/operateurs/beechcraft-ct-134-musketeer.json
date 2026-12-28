@@ -1,0 +1,20 @@
+{
+ "avion": "Beechcraft CT-134 Musketeer",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_CT-134_Musketeer",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 1992,
+   "note": null,
+   "preuve": "Canada,United States,1971,?,25,,Musketeer,light aircraft,25,,1972; 1973,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Algérie": "Musketeer Sierra civil-militaire, pas la version CT-134",
+  "Mexique": "Beechcraft Musketeer, pas la version CT-134"
+ },
+ "remarques": ""
+}

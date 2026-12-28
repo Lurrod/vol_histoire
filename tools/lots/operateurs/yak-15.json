@@ -1,0 +1,20 @@
+{
+ "avion": "Yak-15",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-15",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "the Yak-15 proved to be very easy to fly, even for pilots accustomed to piston-engined fighters, and caused the VVS to accept the fighter as a conversion trainer.<ref>Gordon 2002, pp.",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-15",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,21 @@
+{
+ "avion": "Bayraktar TB3",
+ "article": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB3",
+ "pays": {
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Land Forces]]: Entered service in September 2025.<ref>{{Cite web |date=2025-09-04 |title=Bayraktar TB3 armed drone enters Türkiye's land forces",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB3",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "commandé, non livré",
+  "Italie": "version Astore Levante commandée, non livrée",
+  "Espagne": "simples discussions"
+ },
+ "remarques": ""
+}

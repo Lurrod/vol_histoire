@@ -1,0 +1,35 @@
+{
+ "avion": "Aerotec T-23 Uirapuru",
+ "article": "https://en.wikipedia.org/wiki/Aerotec_A-122_Uirapuru",
+ "pays": {
+  "BOL": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,Brazil,1974,,18,,A-122 Uirapuru,trainer aircraft,18,,1974,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "In October 1967, the [[Brazilian Air Force]] ordered 30 aircraft to replace the obsolete [[Fokker S.11]]s and [[Fokker S.12|S.12]]s (T-21s and T-22s) that were operating in the Air Force Academy.<ref",
+   "source": "https://en.wikipedia.org/wiki/Aerotec_A-122_Uirapuru",
+   "appui": "ref"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,Brazil,1975,?,8,,A-122 Uirapuru,trainer aircraft,8,,1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

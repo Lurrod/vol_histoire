@@ -1,0 +1,17 @@
+{
+ "avion": "Convair R3Y Tradewind",
+ "article": "https://en.wikipedia.org/wiki/Convair_R3Y_Tradewind",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "After service trials the aircraft were delivered to US Navy transport squadron VR-2 on 31 March 1956.",
+   "source": "https://warbirdsresourcegroup.org/NARG/tradewind_history.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

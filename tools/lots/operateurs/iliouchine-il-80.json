@@ -1,0 +1,17 @@
+{
+ "avion": "Iliouchine Il-80",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-80",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Russia : Il-80 (Recce), 3",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

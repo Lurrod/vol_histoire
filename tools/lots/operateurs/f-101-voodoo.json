@@ -1,0 +1,35 @@
+{
+ "avion": "F-101 Voodoo",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_F-101_Voodoo",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1984,
+   "note": null,
+   "preuve": "Canada,United States,1961,,66,,F-101B Voodoo,fighter aircraft,66,,1961,New,Incl 10 TF-101B version; Canadian designations CF-101B and TF-101B",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1973,
+   "note": null,
+   "preuve": "Taiwan,United States,1959,,4,,RF-101A Voodoo,reconnaissance aircraft,4,,1960,New,Second-hand (but only few years old); 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1982,
+   "note": null,
+   "preuve": "|url-status=live }}</ref> Interceptor versions served with the Air National Guard until 1982, and in Canadian service, they were a front line part of [[NORAD]] until their replacement with the",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_F-101_Voodoo",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

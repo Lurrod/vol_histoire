@@ -1,0 +1,146 @@
+{
+ "avion": "S-2 Tracker",
+ "article": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 2025,
+   "note": null,
+   "preuve": ";{{ARG}} (retired)<ref>{{Cite web |last=Solá |first=Mariano Germán Videla |date=2025-12-02 |title=After more than 60 years of service, the Argentine Navy retired the last of its S-2T Turbo Tracker",
+   "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1984,
+   "note": null,
+   "preuve": "Between 1967 and 1984 the [[Royal Australian Navy]] operated two Squadrons of S-2E and S-2G variants, based at [[Naval air station|NAS]] [[Nowra]] ({{HMAS|Albatross|air station|6}}).<ref",
+   "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United States,1961,,11,,S-2A Tracker,anti-submarine aircraft,11,,1961,New,Brazilian designation P-16; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1990,
+   "note": null,
+   "preuve": "*[[Canadian Forces]] 99 CP-121 (1968–1990)<ref name=\"RCN\" />",
+   "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1978,
+   "note": null,
+   "preuve": "*[[Italian Air Force]] operated 45 Grumman S2F-1 Tracker delivered in 1957 and retired in 1978<ref>{{cite web|url=https://www.aeroflight.co.uk/waf/italy/af/ital-af2-all-time.htm|title=Italian Air",
+   "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1984,
+   "note": null,
+   "preuve": "|date=14 May 2011 }} Retrieved 29 August 2016</ref> in 1957 from U.S. stocks, and they were operated until 1984. After being received, six S2F-1s were reconfigured into four S2F-U and two S2F-C",
+   "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1976,
+   "note": null,
+   "preuve": "|access-date=2013-07-26}}</ref> S-2A (S2F-1) aircraft under MDAP from the US Navy in 1960. An additional 17<ref>{{cite web|url=https://www.aeroflight.co.uk/waf/neth/mld/types/trackerCS-2.htm",
+   "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1969,?,9,,S-2A Tracker,anti-submarine aircraft,9,,1970,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,1968,?,6,,S-2E Tracker,anti-submarine aircraft,6,?,1969,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1966,,10,?,S-2E Tracker,anti-submarine aircraft,10,?,1967; 1968,Second hand,Second-hand; S-2F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 1994,
+   "note": null,
+   "preuve": "Turkiye,Netherlands,1970,?,4,?,S-2A Tracker,anti-submarine aircraft,4,,1971,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 2017,
+   "note": null,
+   "preuve": "Taiwan,United States,1965,,10,,S-2A Tracker,anti-submarine aircraft,10,,1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Uruguay,United States,1959,?,3,,S-2A Tracker,anti-submarine aircraft,3,,1965,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1976,
+   "note": null,
+   "preuve": "to provide excellent service with the naval forces of other countries for years after the U.S. retired them. For example, the [[Royal Australian Navy]] continued to use Trackers as front line ASW",
+   "source": "https://en.wikipedia.org/wiki/Grumman_S-2_Tracker",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United States,1972,,6,,S-2E Tracker,anti-submarine aircraft,6,?,1974; 1975,Second hand,Second-hand; 1 more delivered for spare parts",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Colombie": "OT-47B Tracker, avion Cessna Citation sans rapport",
+  "Somalie": "S-2RT de la police du Puntland, autre appareil"
+ },
+ "remarques": ""
+}

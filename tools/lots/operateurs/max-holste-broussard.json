@@ -1,0 +1,181 @@
+{
+ "avion": "Max Holste Broussard",
+ "article": "https://en.wikipedia.org/wiki/Max_Holste_MH.1521_Broussard",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,France,1957,?,10,,MH-1521 Broussard,light aircraft,10,,1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BEN": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Benin,France,1960,?,3,,MH-1521 Broussard,light aircraft,3,?,1964,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BFA": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Burkina Faso,France,1964,,2,,MH-1521 Broussard,light aircraft,2,,1965,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAF": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Central African Republic,France,1961,?,3,,MH-1521 Broussard,light aircraft,3,,1961,Second hand,Second-hand; aid on independence",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CIV": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Cote d'Ivoire,France,1961,?,2,,MH-1521 Broussard,light aircraft,2,,1962,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CMR": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Cameroon,France,1960,?,3,,MH-1521 Broussard,light aircraft,3,,1961,Second hand,Second-hand; gift",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,France,1960,,2,,MH-1521 Broussard,light aircraft,2,?,1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DJI": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Djibouti Air Force|''Force Aérienne du Djibouti'']]<ref name=\"waf82p1366\">{{Harvnb|Gaines|1982|p=1366}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Max_Holste_MH.1521_Broussard",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1996,
+   "note": null,
+   "preuve": "and with the French Army until December 1993, while the French Navy retired its last examples in 1996.<ref name=\"abaw122p11\"/> Civil-owned Broussards can still be seen in Denmark, France, the UK, and",
+   "source": "https://en.wikipedia.org/wiki/Max_Holste_MH.1521_Broussard",
+   "appui": "ref"
+  },
+  "GAB": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,France,1961,?,3,,MH-1521 Broussard,light aircraft,3,,1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,France,1956,?,2,,MH-1521 Broussard,light aircraft,2,,1957,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MDG": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Madagascar,France,1960,?,2,,MH-1521 Broussard,light aircraft,2,,1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,France,1961,,2,,MH-1521 Broussard,light aircraft,2,,1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,France,1961,?,4,,MH-1521 Broussard,light aircraft,4,?,1961; 1962; 1963,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NER": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Niger,France,1963,?,4,,MH-1521 Broussard,light aircraft,4,,1964,Second hand,Probably second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Portuguese Air Force]]<ref>{{Harvnb|Lopes|1998|pp=41–42}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Max_Holste_MH.1521_Broussard",
+   "appui": "ref"
+  },
+  "SEN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Senegal,France,1960,?,4,,MH-1521 Broussard,light aircraft,4,,1960; 1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,France,1960,?,3,,MH-1521 Broussard,light aircraft,3,,1960,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TGO": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Togo,France,1963,?,2,,MH-1521 Broussard,light aircraft,2,?,1964; 1965,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Cambodge": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

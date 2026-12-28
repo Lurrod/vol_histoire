@@ -1,0 +1,37 @@
+{
+ "avion": "Shaanxi Y-9",
+ "article": "https://en.wikipedia.org/wiki/Shaanxi_Y-9",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "The Y-9 entered [[People's Liberation Army Air Force]] (PLAAF) service in 2012,<ref name=\"tate_surveillance_2019\"/> with full operating capability being announced in December 2017.<ref name=",
+   "source": "https://en.wikipedia.org/wiki/Shaanxi_Y-9",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Kazakh Air Defense Forces]] – Introduced Y-9E in August 2026.<ref>{{cite web |url=https://www.scramble.nl/military-news/kazakhstan-goes-chinese |title=Kazakhstan goes Chinese |website=Scramble.nl",
+   "source": "https://en.wikipedia.org/wiki/Shaanxi_Y-9",
+   "appui": "ref"
+  },
+  "NAM": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Namibia,China,2023,,2,,Y-9,transport aircraft,2,,2024,New,Y-9E version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Birmanie": "un Y-9E commandé en 2017, aucune livraison établie"
+ },
+ "remarques": ""
+}

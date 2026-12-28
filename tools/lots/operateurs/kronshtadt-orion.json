@@ -1,0 +1,35 @@
+{
+ "avion": "Kronshtadt Orion",
+ "article": "https://en.wikipedia.org/wiki/Kronshtadt_Orion",
+ "pays": {
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "deployment of the Kronshtadt Orion during the live-fire exercises 'Ouragan' conducted on April 8, 2026.<ref>{{Cite web |last=Nzeadibe |first=Camila |last2=Chukwuma |first2=Israel |title=Algeria",
+   "source": "https://en.wikipedia.org/wiki/Kronshtadt_Orion",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ethiopian Air Force]]<ref> https://defenceweb.co.za/aerospace/aerospace-aerospace/ethiopia-acquires-yak-130-trainers-orion-e-uavs-from-russia/</ref>",
+   "source": "https://en.wikipedia.org/wiki/Kronshtadt_Orion",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "incursion]], the lower presence of anti-aircraft capabilities in the operational area allowed Russian forces to use Orion drones in attack and reconnaissance missions against Ukrainian",
+   "source": "https://en.wikipedia.org/wiki/Kronshtadt_Orion",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

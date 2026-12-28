@@ -1,0 +1,17 @@
+{
+ "avion": "A-3 Skywarrior",
+ "article": "https://en.wikipedia.org/wiki/Douglas_A-3_Skywarrior",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1991,
+   "note": null,
+   "preuve": "of EA-3Bs remained in service long enough to participate in the [[Gulf War|first Gulf War in 1991]].<ref name = \"bomber 133\">{{cite book |last1=Gunston |first1=Bill |last2=Gilchrist |first2=Peter",
+   "source": "https://en.wikipedia.org/wiki/Douglas_A-3_Skywarrior",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

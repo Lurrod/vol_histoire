@@ -1,0 +1,17 @@
+{
+ "avion": "Aeritalia G.91Y",
+ "article": "https://en.wikipedia.org/wiki/Fiat_G.91Y",
+ "pays": {
+  "ITA": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 1994,
+   "note": null,
+   "preuve": "The Italian Air Force (AMI) placed orders for two batches; 35 fighters followed by another 20, later cut to 10. The last one was delivered around mid 1976, making a total of two prototypes, 20",
+   "source": "https://en.wikipedia.org/wiki/Fiat_G.91Y",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

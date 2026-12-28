@@ -1,0 +1,146 @@
+{
+ "avion": "Su-24",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Belarus,1997,,1,?,Su-24,bomber aircraft,1,?,2000,Second hand,Second-hand; Su-24M version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Azerbaijani Air and Air Defence Force]] - 11 in service as of 2008.<ref name=\"FI_AirForces_2008\" /> Not in service anymore as of December 2021.<ref>{{harvnb|Hoyle ''Flight International'' 2021",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "BLR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* Eight ex-[[Belarusian Air Force]] Su-24s were transferred to the [[Sudanese Air Force]] starting in 2013.<ref>{{cite book |last1=Cooper |first1=Tom |title=Hot Skies Over Yemen, Volume 2: Aerial",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Algerian Air Force]] – 33 Su-24M/MKs and 3 Su-24MR as of 2024{{sfn|IISS|2024a|page=344}}",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Islamic Republic of Iran Air Force]] – 21 Su-24MKs as of 2026<ref>{{Cite web |title=ProMedia Supplements",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1988,?,25,?,Su-24,bomber aircraft,12,?,1989,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KAZ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2023,
+   "note": null,
+   "preuve": "* [[Kazakhstan Air Defense Force]] - Operated 13 aircraft until retired in 2023 or earlier. The aircraft were put up for auction in October 2023, and reportedly purchased by the US in April",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": {
+    "fr": "Appareils récents aux mains de l'armée de Haftar",
+    "en": "Recent aircraft held by Haftar's forces"
+   },
+   "preuve": "* [[Libyan National Army]] − Unknown number of aircraft were supplied by Russia to the LNA, these are operated by Russian mercenaries.<ref>{{cite news |last1=Newdick |first1=Thomas",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": {
+    "fr": "Probablement aux mains de l'Africa Corps russe",
+    "en": "Likely flown by Russia's Africa Corps"
+   },
+   "preuve": "Mali,Russia,2025,,2,?,Su-24,bomber aircraft,2,?,2025,Second hand,Second-hand; Su-24M version; probably operated by 'Africa Corps' mercenaries from Russia",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Aerospace Forces]] – 260 as of 2025<ref name=\"World Air Forces 2025\">{{cite web |url=https://www.flightglobal.com/defence/2025-world-air-forces-directory/160846.article |title=World Air",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "ex-[[Belarusian Air Force]] Su-24s were transferred to the [[Sudanese Air Force]] starting in 2013.<ref>{{cite book |last1=Cooper |first1=Tom |title=Hot Skies Over Yemen, Volume 2: Aerial Warfare",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Syrian Arab Air Force]] – 22 received. 20 Su-24MKs from the Soviet Union starting in 1987, one Su-24MK and one Su-24MR from Libya.<ref>{{harvnb|Cooper|2022|page=84}}</ref> It was estimated that",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ukrainian Air Force]] − Estimated to have 5 Su-24M and 8 Su-24MR as of 2024{{sfn|IISS|2024|page=213}}",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Fencers were used by the [[Uzbekistan Air and Air Defence Forces|Uzbek Air Force]] (UzAF) against [[United Tajik Opposition]] operating from [[Afghanistan]] (which also had a [[Civil war in",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "exemplaires rachetés au Kazakhstan, pas de mise en service",
+  "Turkménistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

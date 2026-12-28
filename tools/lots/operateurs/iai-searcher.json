@@ -1,0 +1,134 @@
+{
+ "avion": "IAI Searcher",
+ "article": "https://en.wikipedia.org/wiki/IAI_Searcher",
+ "pays": {
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "web |url=http://news.az/articles/politics/57003 |title=List of ammunition purchased by Azerbaijan made public |publisher=News.Az |date=2012-03-27 |access-date=2012-11-18",
+   "source": "https://en.wikipedia.org/wiki/IAI_Searcher",
+   "appui": "ref"
+  },
+  "CYP": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Cyprus,Israel,2002,?,2,?,Searcher,reconnaissance drone,2,?,2002,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Israel,2008,,4,,Searcher,reconnaissance drone,4,,2009,New,Part of $23 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,Israel,2007,,16,?,Searcher,reconnaissance drone,16,?,2007; 2008,New,EUR14 m deal; Searcher-2 version; for use in Afghanistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": {
+    "fr": "Service de renseignement militaire",
+    "en": "Military intelligence agency"
+   },
+   "preuve": "Indonesia,Israel,2006,,4,,Searcher,reconnaissance drone,4,?,2012,New,Searcher-2 version; ordered via Philippine company",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Israel,1996,?,36,?,Searcher,reconnaissance drone,36,?,1998; 1999; 2000,New,Searcher-1 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "| introduction = Searcher 1 - 1992<ref name=years>{{cite web|url=http://www.idf.il/1133-13389-he/Dover.aspx|archive-url=https://web.archive.org/web/20160304063144/http://www.idf.il/1133-13389-he/Dover",
+   "source": "https://en.wikipedia.org/wiki/IAI_Searcher",
+   "appui": "ref"
+  },
+  "LKA": {
+   "statut": null,
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,Israel,2000,?,2,?,Searcher,reconnaissance drone,2,?,2001,New,Searcher-2 version; for use against LTTE rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "The Searcher used by corps was introduced in 1999",
+   "source": "https://view.asiae.co.kr/en/article/2022112909133767534",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": {
+    "fr": "Produit sous le nom de Forpost",
+    "en": "Produced as Forpost"
+   },
+   "preuve": "Russia,Israel,2009,,2,,Searcher,reconnaissance drone,2,?,2009; 2010,New,$12 m deal (part of $53 m deal); Searcher-2 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1994,
+   "fin": 2011,
+   "note": null,
+   "preuve": "Singapore,Israel,1993,?,40,?,Searcher,reconnaissance drone,40,?,1994; 1995,New,Searcher-2 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Israel,2000,?,4,,Searcher,reconnaissance drone,4,?,2001,New,$12 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": null,
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,Israel,2008,,1,,Searcher,reconnaissance drone,1,?,2008,New,Interim solution after delay in delivery of Heron UAV",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Canada": "exemplaires du service de renseignement civil",
+  "Syrie": "Forpost-R russe, désignation distincte"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,221 @@
+{
+ "avion": "DHC-4 Caribou",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-4_Caribou",
+ "pays": {
+  "ARE": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": {
+    "fr": "Abou Dabi puis Émirats arabes unis",
+    "en": "Abu Dhabi, then United Arab Emirates"
+   },
+   "preuve": "United Arab Emirates,Canada,1967,?,4,,DHC-4 Caribou,transport aircraft,4,,1968; 1969,New,For Abu Dhabi",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 2009,
+   "note": null,
+   "preuve": "Australia,Canada,1963,,18,,DHC-4 Caribou,transport aircraft,18,?,1963; 1964; 1965,New,GBP8 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,India,1972,,1,,DHC-4 Caribou,transport aircraft,1,,1972,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1971,
+   "note": null,
+   "preuve": "* [[Royal Canadian Air Force]] – nine delivered; retired from [[Canadian Forces]] in 1971.<ref name=\"ae74 p24\" />",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-4_Caribou",
+   "appui": "ref"
+  },
+  "CMR": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 1987,
+   "note": null,
+   "preuve": "Cameroon,Canada,1970,?,2,?,DHC-4 Caribou,transport aircraft,2,?,1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,Canada,1964,?,2,,DHC-4 Caribou,transport aircraft,2,,1966,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CRI": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Air Surveillance Service]] – Two ex-USAF C-7As delivered in the 1980s.<ref name=\"ae74 p26\" /> Refurbished in July 2010 for the Fuerza Publica.<ref name=\"Nacion Newspaper",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-4_Caribou",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1991,
+   "note": null,
+   "preuve": "Spain,Canada,1967,?,12,,DHC-4 Caribou,transport aircraft,12,?,1967; 1968; 1969,New,Spanish designation T-9",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1975,
+   "note": null,
+   "preuve": "Ghana,Canada,1960,?,8,,DHC-4 Caribou,transport aircraft,8,,1961,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Canada,1963,?,16,,DHC-4 Caribou,transport aircraft,16,,1963; 1964,New,$12.5 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 1987,
+   "note": null,
+   "preuve": "Kenya,Canada,1964,?,4,,DHC-4 Caribou,transport aircraft,4,,1965,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Kuwait,Canada,1965,?,2,,DHC-4 Caribou,transport aircraft,2,,1966,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBR": {
+   "statut": "retire",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Liberia,United Arab Emirates,1989,,1,,DHC-4 Caribou,transport aircraft,1,,1990,Second hand,Second-hand (modernized in Malta before delivery)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,Canada,1965,,4,,DHC-4 Caribou,transport aircraft,4,,1966,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,Canada,1968,?,3,,DHC-4 Caribou,transport aircraft,3,,1970,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 2005,
+   "note": {
+    "fr": "Police royale",
+    "en": "Royal Thai Police"
+   },
+   "preuve": "* [[Royal Thai Police]] – used three DHC-4A from 1966 to 2005.<ref>[http://www.fader.dyndns.org/wings/18Police/thaipoliceplane12.htm \"Royal Thai Police.\"]{{dead link|date=January 2018",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-4_Caribou",
+   "appui": "ref"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,Canada,1965,,4,,DHC-4 Caribou,transport aircraft,4,?,1966,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UGA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": {
+    "fr": "Police",
+    "en": "Police"
+   },
+   "preuve": "Uganda,Canada,1965,,1,,DHC-4 Caribou,transport aircraft,1,,1966,New,For police",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Canada,1960,?,159,,DHC-4 Caribou,transport aircraft,159,?,1961; 1962; 1963; 1964,New,US designation CV-2A/B",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Appareils pris au Sud-Vietnam",
+    "en": "Captured from South Vietnam"
+   },
+   "preuve": "some DHC-4 Caribou aircraft were captured by North Vietnamese forces",
+   "source": "https://www.baesystems.com/heritage/page/de-havilland-canada-dhc-4-caribou",
+   "appui": "autre"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "South Vietnam,United States,1971,?,36,?,DHC-4 Caribou,transport aircraft,36,?,1972,Second hand,Second-hand; no. delivered could be 33; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Canada,1963,?,4,,DHC-4 Caribou,transport aircraft,4,,1965,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Suède": "un appareil pour évaluation (1962-1965)",
+  "Iran": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Les lignes SIPRI « Kfir C-7 » du dossier concernent un autre avion"
+}

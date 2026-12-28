@@ -1,0 +1,60 @@
+{
+ "avion": "Chengdu FC-1/JF-17",
+ "article": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+ "pays": {
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Azerbaijani Air Forces]]: 9 delivered,<ref name=\"azeri1\"/>",
+   "source": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+   "appui": "ref"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Myanmar Air Force]]: 13 delivered, 3 on order<ref>",
+   "source": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Nigerian Air Force]]: 3 delivered<ref name=\"fg_waldron_2021-05-21\">",
+   "source": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Pakistan Air Force]]: 180 delivered, 8 on order<ref name=\"SHEPHARD\">",
+   "source": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Chine": "pays constructeur, jamais mis en service",
+  "Libye": "16 avions commandés par l'Armée nationale libyenne, aucune livraison constatée",
+  "Somalie": "24 avions commandés en 2026, aucune livraison",
+  "Bangladesh": "négociations",
+  "Indonésie": "négociations",
+  "Irak": "intérêt déclaré",
+  "Maroc": "intérêt déclaré",
+  "Arabie saoudite": "négociations",
+  "Argentine": "évaluation, F-16 choisi",
+  "Bolivie": "simple candidat",
+  "République démocratique du Congo": "offre commerciale",
+  "Malaisie": "FA-50 choisi",
+  "Qatar": "intérêt sans suite",
+  "Sri Lanka": "commande démentie",
+  "Zimbabwe": "projet d'achat sans suite"
+ },
+ "remarques": "Statuts confirmés par World Air Forces 2027 (novembre 2026) : Azerbaïdjan 7, Birmanie 7, Nigeria 3, Pakistan 156. Libye et Somalie n'y ont aucun JF-17. Birmanie : la presse d'opposition disait la plupart des avions cloués au sol en 2022. Pakistan : premiers avions en mars 2007, premier escadron en février 2010."
+}

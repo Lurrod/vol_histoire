@@ -7,6 +7,34 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 ## [Unreleased]
 
+## [4.43.0] - 2026-12-28
+
+### Added
+
+- Pays utilisateurs : la fiche nomme les pays qui ont fait voler l'avion, avec leur drapeau, leurs années de
+  service et les sources. La liste couvre 692 avions et 175 pays, d'aujourd'hui ou disparus ; les autres fiches
+  sont surtout des prototypes qu'aucune armée n'a reçus.
+
+### Changed
+
+- Une seule fiche par avion : quinze fiches racontaient le même appareil vu d'un seul pays (« MiG-29 Allemand »,
+  « Tornado Italien »…). Leur histoire rejoint la fiche générale, qui nomme maintenant tous ses utilisateurs.
+  Les anciennes adresses y mènent, et vos favoris ont suivi.
+
+### Fixed
+
+- La recherche du hangar trouve un avion même sans son tiret ni ses accents : « F16 », « mig21 », « B52 » ou
+  « Algerie » donnent enfin des résultats, et la liste reste juste pendant la frappe.
+- Huit fiches remises à jour : l'AT-3, l'An-22, le CT-114 Tutor des Snowbirds, le KZO et l'Apoena sont
+  indiqués retirés, le Tejas Mk1A en développement tant qu'aucun n'est livré. Le Crusader français retrouve
+  ses 42 exemplaires, au lieu des 1 261 de toute la famille, et le Patroller l'ordre réel de ses commandes.
+- Site en anglais : plusieurs textes restaient en français, comme « Partager » et l'année du premier vol sur les
+  fiches, « 4e Gén » et les filtres du hangar, ou les pays et descriptions de vos favoris. Ils suivent maintenant
+  la langue choisie.
+- Avec une connexion lente, le hangar et les favoris n'affichent plus de codes comme « hangar.results » à la
+  place des textes.
+- La première génération s'écrit « 1re génération » dans le hangar et sur les fiches, au lieu de « 1e ».
+
 ## [4.42.0] - 2026-12-23
 
 ### Added
@@ -1089,7 +1117,8 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/),
 
 - Première version de Vol d'Histoire : un catalogue d'avions militaires.
 
-[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.42.0...HEAD
+[unreleased]: https://github.com/Lurrod/vol_histoire/compare/v4.43.0...HEAD
+[4.43.0]: https://github.com/Lurrod/vol_histoire/compare/v4.42.0...v4.43.0
 [4.42.0]: https://github.com/Lurrod/vol_histoire/compare/v4.41.0...v4.42.0
 [4.41.0]: https://github.com/Lurrod/vol_histoire/compare/v4.40.3...v4.41.0
 [4.40.3]: https://github.com/Lurrod/vol_histoire/compare/v4.40.2...v4.40.3

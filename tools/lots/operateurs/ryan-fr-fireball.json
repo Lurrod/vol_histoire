@@ -1,0 +1,17 @@
+{
+ "avion": "Ryan FR Fireball",
+ "article": "https://en.wikipedia.org/wiki/Ryan_FR_Fireball",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1945,
+   "fin": 1947,
+   "note": null,
+   "preuve": "* VF-66 (March 1945 – 15 October 1945)<ref>Ginter 1995, pp. 45–46.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Ryan_FR_Fireball",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,40 @@
+{
+ "avion": "Tu-22",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-22",
+ "pays": {
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1972,?,12,,Tu-22,bomber aircraft,12,,1973,Second hand,Second-hand; incl 2 Tu-22U trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,Soviet Union,1975,?,10,?,Tu-22,bomber aircraft,10,?,1976; 1977,Second hand,Second-hand; probably incl 2 Tu-22U trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique surtout",
+    "en": "Mainly the Soviet Union"
+   },
+   "preuve": "**[[341st Heavy Bomber Aviation Regiment]], military unit 27882, [[Ozerne Air Base|Ozernoye Air Base]],<ref>{{Cite web |url=http://www.ww2.dk/new/air%20force/regiment/bap/341tbap.htm |title=341st",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-22",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Ukraine": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Des régiments soviétiques basés en Biélorussie (Baranovitchi, Matchoulichtchi) volent jusqu'en 1994, Biélorussie non listée"
+}

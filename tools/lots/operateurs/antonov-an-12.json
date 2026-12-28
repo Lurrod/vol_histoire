@@ -1,0 +1,291 @@
+{
+ "avion": "Antonov An-12",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-12",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1989,?,12,,An-12,transport aircraft,12,,1989,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Soviet Union,1982,?,12,?,An-12,transport aircraft,12,?,1983; 1984; 1985,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": {
+    "fr": "Exploité par la compagnie d'État et l'armée de l'air",
+    "en": "State airline and air force"
+   },
+   "preuve": "China,Soviet Union,1965,?,4,?,An-12,transport aircraft,4,?,1965,New,Operated by government airline but also used by air force",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CIV": {
+   "statut": "retire",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Cote d'Ivoire,Belarus,2002,?,1,,An-12,transport aircraft,1,,2002,Second hand,Second-hand; An-12BP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": null,
+   "debut": 2008,
+   "fin": null,
+   "note": {
+    "fr": "Probablement loué",
+    "en": "Probably leased"
+   },
+   "preuve": "DR Congo,unknown supplier(s),2008,,3,,An-12,transport aircraft,3,,2008; 2009,Second hand,Probably second-hand; lease",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Republic of the Congo : An-12, 3",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1962,,2,,An-12,transport aircraft,2,,1962,New,Possibly Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Soviet Union,1964,?,8,,An-12,transport aircraft,8,?,1964; 1965,New,An-12B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1997,
+   "note": null,
+   "preuve": "were commonly supplied with the type.<ref name = \"tucker 66\"/> Egypt received its first An-12s in 1959 and operated a 34-strong fleet until the last aircraft was withdrawn in 1997. In 1962, Iraq took",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Soviet Union,1977,,2,,An-12,transport aircraft,2,,1977,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GEO": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "|title=Armament of the Georgian Army |publisher=Georgian Army |access-date=25 June 2007 |url-status=dead",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,Soviet Union,1960,?,2,,An-12,transport aircraft,2,,1961,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1970,
+   "note": null,
+   "preuve": "Indonesia,Soviet Union,1960,?,3,,An-12,transport aircraft,3,,1961,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Soviet Union,1960,,8,,An-12,transport aircraft,8,,1961,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 2003,
+   "note": null,
+   "preuve": "An-12s in 1959 and operated a 34-strong fleet until the last aircraft was withdrawn in 1997. In 1962, Iraq took delivery of its first An-12 and flew 12 examples through to the start of the [[Gulf",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Kazakhstan : An-12, 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Mongolian Air Force]] - Retired 12 An-12<ref>{{cite web|url=http://www.worldairforces.com/countries/mongolia/mon.html |title=World Air Forces Mongolia Air Force |access-date=8 January 2013",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1995,
+   "note": null,
+   "preuve": "* [[Polish Air Force]] used two An-12B from 1966 until 1977 (crashed) and 1995<ref>Gołąbek, Adam: ''13. Pułk Lotnictwa Transportowego'' in: ''Lotnictwo z szachownicą'' nr. 9 and nr. 10</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1959,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Developed during the 1950s and introduced by the [[Soviet Air Forces]] in 1959, it remained the standard medium-range cargo and paratroop transport aircraft of the service throughout the rest of the",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,Soviet Union,1968,?,8,?,An-12,transport aircraft,2,?,1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SVK": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 1999,
+   "note": null,
+   "preuve": "* [[Slovak Air Force]] received one An-12BP registered 2209 in 1993. It was sold to Moldavia in 1999 and now serves with Angolan Air Force.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1991,
+   "note": null,
+   "preuve": "In 1962, Iraq took delivery of its first An-12 and flew 12 examples through to the start of the [[Gulf War|First Gulf War]]. Syria operated six An-12s between 1973 and 1991.<ref name = \"tucker",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Chadian Air Force]]<ref name=\"World Air Forces 2022\">{{cite web |last= |first= |url= https://www.flightglobal.com/reports/world-air-forces-directory-2022/146695.article |title= World Air Forces",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-12",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Uzbekistan : An-12, 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1979,?,12,?,An-12,transport aircraft,12,?,1979,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": null,
+   "debut": 1983,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "North Yemen,Soviet Union,1982,?,1,,An-12,transport aircraft,1,?,1983,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "South Yemen,Soviet Union,1985,?,2,?,An-12,transport aircraft,2,?,1985,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Yugoslavia,Soviet Union,1966,?,2,,An-12,transport aircraft,2,,1969,New,An-12BP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": null,
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "Zimbabwe,Ukraine,2000,?,1,?,An-12,transport aircraft,1,?,2001,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Birmanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Nigeria": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Arménie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Bangladesh": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Tchéquie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Jordanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Tanzanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Turkménistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Ukraine": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Boeing C-32",
+ "article": "https://en.wikipedia.org/wiki/Boeing_C-32",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "United States : 757 (C-32B) (Recce), 4",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

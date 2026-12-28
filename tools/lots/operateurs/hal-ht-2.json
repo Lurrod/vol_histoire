@@ -1,0 +1,26 @@
+{
+ "avion": "HAL HT-2",
+ "article": "https://en.wikipedia.org/wiki/HAL_HT-2",
+ "pays": {
+  "GHA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1974,
+   "note": null,
+   "preuve": ":12 HAL HT-2s were delivered and used between 1959 and 1974.<ref>{{Cite web |last=Bhargava |first=Gp Capt Kapil |date=1999-11-30 |title=HT-2 – India’s First Powered Aircraft",
+   "source": "https://en.wikipedia.org/wiki/HAL_HT-2",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1989,
+   "note": null,
+   "preuve": "IAF’s 150 HT-2 aircraft were used for initial training of pilots till 1989.",
+   "source": "https://www.bharat-rakshak.com/iaf/aircraft/past/hal-ht2/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

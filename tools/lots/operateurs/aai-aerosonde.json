@@ -1,0 +1,17 @@
+{
+ "avion": "AAI Aerosonde",
+ "article": "https://en.wikipedia.org/wiki/AAI_Aerosonde",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "was performing Aerosonde operations in \"eight or nine\" countries for its users, including the [[U.S. Marine Corps]], [[U.S. Air Force]], and SOCOM, as well as for commercial users consisting of a",
+   "source": "https://en.wikipedia.org/wiki/AAI_Aerosonde",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Emploi facturé à l'heure de vol par le constructeur (SOCOM, Marines, Air Force) ; à trancher"
+}

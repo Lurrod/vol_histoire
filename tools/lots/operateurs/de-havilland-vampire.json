@@ -1,0 +1,277 @@
+{
+ "avion": "de Havilland Vampire",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,United Kingdom,1948,?,70,,Vampire FB-5,fighter aircraft,70,?,1950; 1951; 1952; 1953,New,Incl 57 Vampire F-30 and 23 Vampire FB-31 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUT": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,United Kingdom,1956,?,9,,Vampire T-55,trainer aircraft,9,,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1956,
+   "note": null,
+   "preuve": "1951 the RCAF aerobatic team \"The Blue Devils\" flew airshows throughout North America. In November 1956, the type was retired having been replaced in RCAF service by the [[Canadair Sabre]].{{Sfn |",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "CHE": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1990,
+   "note": null,
+   "preuve": "In 1946, the [[Swiss Air Force]] purchased an initial four Vampire F.1s, one of which crashed on 2 August 1946 while the other three remained in service until 1961. In 1949, the Swiss government",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United Kingdom,1953,,5,,Vampire T-55,trainer aircraft,5,,1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DOM": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Dominican Republic,Sweden,1954,,10,,Vampire FB-5,fighter aircraft,10,?,1955; 1956,Second hand,Second-hand; incl some Vampire F-1 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "The [[Egyptian Air Force]] received its first of a planned 66 Vampire FB.52s in December 1950,{{Sfn | Nicolle | Cattaneo | 1997 |p=2}} eventually receiving 50 from de Havilland production.{{Sfn|",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1965,
+   "note": null,
+   "preuve": "Finland,United Kingdom,1951,?,6,,Vampire FB-5,fighter aircraft,6,,1952,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": null,
+   "preuve": "[[French Air Force]], a number of Goblin-powered Vampire FB.5s were delivered to France from 1949 onwards. This variant of the Vampire was subsequently [[Licensed production|manufactured under",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1966,
+   "note": null,
+   "preuve": "In 1946, the first Vampire Mk I fighters entered RAF service in the [[Interceptor aircraft|interceptor]] role.{{sfn|Mason|1965|p=3}}{{efn|Watkins: \"The Vampire had been conceived during the war as a",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1963,
+   "note": null,
+   "preuve": "*[[Indonesian Air Force]] operated eight T.55s between 1956 and 1963. All aircraft were sold to Indian Air Force in 1963.<ref name=\"dispenau\">{{cite book |author=Tim Subdisjarah Dispenau |title=Alat",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Vampire_operators",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": null,
+   "preuve": "On 6 November 1948, the [[Indian Air Force]] (IAF) took delivery of its first three de Havilland Vampires at [[Indira Gandhi International Airport#History|Palam Air Force Station]], [[Delhi]]; these",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "IRL": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1976,
+   "note": null,
+   "preuve": "Ireland,United Kingdom,1955,?,6,,Vampire T-55,trainer aircraft,6,?,1956,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,United Kingdom,1953,,12,,Vampire FB-5,fighter aircraft,12,,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1960,
+   "note": null,
+   "preuve": "Italy,United Kingdom,1949,,85,,Vampire FB-5,fighter aircraft,85,?,1950; 1951; 1952; 1953,New,Incl 80 assembled/produced in Italy; Vampire FB-52 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,United Kingdom,1954,?,10,,Vampire FB-5,fighter aircraft,10,,1955; 1956,Second hand,Second-hand; aid; Vampire FB-9 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Lebanon,United Kingdom,1952,?,3,,Vampire T-55,trainer aircraft,3,,1953; 1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1967,
+   "note": null,
+   "preuve": "Mexico,Canada,1960,,15,,Vampire F-3,fighter aircraft,15,?,1960; 1961,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1978,
+   "note": null,
+   "preuve": "*[[Burmese Air Force]] 1954–1978, 8 x T.55s<ref>Watkins 2013, p. 222</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Vampire_operators",
+   "appui": "ref"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1957,
+   "note": null,
+   "preuve": "and six T.55 trainers.{{sfn|Mason|1965|p=8}} The Vampire was in Norwegian use as a fighter from 1948 to 1957, equipping a three-squadron Vampire wing stationed at [[Gardermoen]]. In 1957, the type",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "New Zealand,United Kingdom,1950,,18,,Vampire FB-5,fighter aircraft,18,?,1951; 1952,New,Vampire FB-52 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,United Kingdom,1951,?,2,,Vampire T-55,trainer aircraft,2,,1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1958,
+   "note": null,
+   "preuve": "Saudi Arabia,Egypt,1957,,17,?,Vampire FB-5,fighter aircraft,17,?,1957,Second hand,Second-hand; aid; Vampire FB-52 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "were affected to No. 5 Squadron.<ref>{{harvnb|Sipos|Cooper|2020|page=40}}</ref> At least one T.55 was donated to Somalia in 1964.<ref name=\"WoI",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Vampire_operators",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1968,
+   "note": null,
+   "preuve": "In 1946, the [[Swedish Air Force]] purchased its first batch of 70 FB&nbsp;1 Vampires, having looked for a jet-powered fighter to replace the outdated [[FFVS J 22|J 22]] and [[Saab 21|SAAB 21]]",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ":{{Flag|Syria}}<ref name=AirVector/>",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Vampire",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United Kingdom,1950,,19,?,Vampire FB-5,fighter aircraft,19,?,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,United Kingdom,1952,,30,,Vampire FB-5,fighter aircraft,30,?,1952; 1953; 1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "Zimbabwe,United Kingdom,1953,?,16,,Vampire FB-5,fighter aircraft,16,?,1953; 1954,Second hand,Second-hand; Vampire FB-9 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Japon": "un T.55 pour évaluation",
+  "Sri Lanka": "trois appareils livrés en 1954, jamais utilisés et rendus",
+  "Katanga": "entité non reconnue",
+  "Biafra": "entité non reconnue"
+ },
+ "remarques": ""
+}

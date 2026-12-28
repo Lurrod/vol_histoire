@@ -1,0 +1,17 @@
+{
+ "avion": "Boeing T-43",
+ "article": "https://en.wikipedia.org/wiki/Boeing_T-43",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 2010,
+   "note": null,
+   "preuve": "Navigator Training System. The Boeing aircraft was selected in preference to a trainer based on the [[Douglas DC-9]].<ref name=\"aisep73 p111\">''Air Enthusiast'' September 1973, p.",
+   "source": "https://en.wikipedia.org/wiki/Boeing_T-43",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

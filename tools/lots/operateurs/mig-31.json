@@ -1,0 +1,32 @@
+{
+ "avion": "MiG-31",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+ "pays": {
+  "KAZ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2023,
+   "note": null,
+   "preuve": "Soviet Union]] in 1991. The other operator, the [[Kazakh Air Defence Forces]], retired the type in 2023.<ref name=\":2\">{{cite",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "|date=18 May 2024 |language=en}}</ref> It continues to be operated by the [[Russian Aerospace Forces]] following the end of the [[Cold War]] and the [[Dissolution of the Soviet Union|collapse of the",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Syrie": "commande signalée puis démentie ou suspendue, pas de livraison établie",
+  "Algérie": "offre sans suite"
+ },
+ "remarques": ""
+}

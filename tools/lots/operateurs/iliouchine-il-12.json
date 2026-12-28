@@ -1,0 +1,67 @@
+{
+ "avion": "Iliouchine Il-12",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-12",
+ "pays": {
+  "CHN": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1986,
+   "note": null,
+   "preuve": "China,Soviet Union,1950,?,50,?,Il-12,transport aircraft,50,?,1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Czechoslovak Air Force]]<ref name=\"Gordon p170\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-12",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Polish Air Force]]<ref name=\"Gordon p170\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-12",
+   "appui": "ref"
+  },
+  "PRK": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,Soviet Union,1956,?,10,?,Il-12,transport aircraft,10,?,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Soviet Navy]]<ref name=\"Gordon p1690\">{{harvnb|Gordon|Komissarov|Komissarov|2004|pp=169–170}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-12",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1954,,6,,Il-12,transport aircraft,6,,1955; 1956,New,Possibly second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Laos": "livré au Pathet Lao, groupe armé à l'époque"
+ },
+ "remarques": "PRK : l'article ne cite que la compagnie Korean Airways ; ligne fondée sur le SIPRI"
+}

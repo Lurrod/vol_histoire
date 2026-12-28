@@ -1,0 +1,17 @@
+{
+ "avion": "LWD Junak",
+ "article": "https://en.wikipedia.org/wiki/LWD_Junak",
+ "pays": {
+  "POL": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1961,
+   "note": null,
+   "preuve": "używanego w polskim lotnictwie wojskowym od 1952 do 1961 roku",
+   "source": "https://dlapilota.pl/wiadomosci/dlapilota/rocznica-oblotu-samolotu-szkolno-treningowego-lwd-junak",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

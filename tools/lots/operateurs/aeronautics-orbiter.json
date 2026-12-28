@@ -1,0 +1,136 @@
+{
+ "avion": "Aeronautics Orbiter",
+ "article": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+ "pays": {
+  "AZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{AZE}} - [[Azerbaijani Land Forces]] - Orbiter-3 - has a local plant for manufacturing<ref>{{cite web |last1= |first1= |date=15 October 2014 |title=Orbiter 3 to be manufactured in Azerbaijan - iHLS",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{ESP}} - [[Ministry of Defence (Spain)|Ministry of Defence]] - Orbiter-3.<ref>{{cite web |last1=Ing |first1=David |title=Spain procures Aeronautics Orbiter UAVs",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "FIN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{FIN}} - [[Finnish Army]] - two sets delivered - Orbiter-2B<ref>{{cite web|url=http://www.puolustusvoimat.fi/portal/puolustusvoimat.fi/!ut/p/c5/vZHLjqpAFEW_xQ_QKiykZKhYQFEgaPEQJgQfzatL6aYDwtdfk57dpB",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{GRE}} - [[Hellenic Army]] - \"Large numbers\" were procured in April 2023 for use with the [[Spike (missile)|SPIKE-NLOS]] systems<ref>{{Cite web |last=Νικήτας |first=Γιάννης |date=2023-04-17",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{IDN}} - [[Paskhas]] - Orbiter-2B <ref>{{cite news|title=Jenderal Andika Tak Sabar Lihat Kecanggihan Aksi Pesawat Tanpa Awak Buatan Israel Yang Dimiliki",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "IRL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{IRL}} - [[Irish Army|Irish Army - Orbiter-2B]]<ref>{{cite news|last1=Lavery|first1=Don|title=Defence Forces to use Israeli robot spy",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{ISR}} - [[Israeli Sea Corps]]<ref name=\"auto\">{{Cite web |url=http://www.nrg.co.il/online/1/ART2/152/487.html |title=Israeli Sea Corps |access-date=2010-09-02 |archive-date=2022-04-03",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Police fédérale",
+    "en": "Federal Police"
+   },
+   "preuve": "*{{MEX}} - [[Federal Preventive Police|Mexican Federal Police]]<ref>{{cite web|url=http://www.defenseworld.net/go/defensenews.jsp?subcatid%3D127%26id%3D2789%26h%3DMexico+receive+Orbiter+UAV+from+Israe",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{POL}} - [[Polish Land Forces]] and [[Polish Special Forces]] - 11 sets delivered - Orbiter-2B<ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{flag|Singapore}} - [[Republic of Singapore Air Force]] - Orbiter-4 <ref>{{Cite web |title=Singapore Acquires Orbiter 4 Under Close-Range UAS Program {{!}} Aviation Week Network",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "TKM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{flag|Turkmenistan}} - Orbiter 2B<ref>{{cite web |last1=Mitzer |first1=Stijn |title=Turkmenistan's Path To Drone Power",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{UKR}} - Witnessed in the Ukrainian skies on November 17, 2022<ref name=\"auto\"/>",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "**[[Vietnam People's Ground Force]] - Orbiter 2 - Orbiter 3<ref>{{Cite web |date=2015-03-05 |title=Pháo binh Việt Nam đặt mua loại UAV Orbiter 3 của Israel",
+   "source": "https://en.wikipedia.org/wiki/Aeronautics_Defense_Orbiter",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Royaume-Uni": "commande de trois exemplaires, livraison non attestée",
+  "Croatie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Pérou": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Serbie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Afrique du Sud": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Thaïlande": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "États-Unis": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

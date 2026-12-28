@@ -1,0 +1,56 @@
+{
+ "avion": "KC-135 Stratotanker",
+ "article": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+ "pays": {
+  "CHL": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Chilean Air Force]] operates 3 KC-135Es. It received its first KC-135E in February 2010.<ref>{{cite web |url=http://www.modocharlie.com/2010/02/llego-el-1er-kc-135e-para-la-fach/ |title=Llegó el",
+   "source": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 2023,
+   "note": null,
+   "preuve": "* [[French Air and Space Force]] operated 12 C-135FRs, beginning in 1964. They were replaced by [[Airbus A330 MRTT]]s, French military designation Phénix, from October 2020 to December 2023.<ref",
+   "source": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1999,
+   "fin": 2019,
+   "note": null,
+   "preuve": "of Singapore Air Force]] operated 4 former USAF KC-135R tankers, first delivered September 1999.<ref>{{Cite web |url=http://www.boeing.com/news/releases/1999/news_release_990910n.htm",
+   "source": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,United States,1995,,2,,KC-135 Stratotanker,tanker/transport aircraft,2,,1995,Second hand,Second-hand; lease",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Air Force]] operates 375 KC-135s (157 [[active duty]], 62 Air Force Reserve, and 156 Air National Guard) {{as of|2026|6|df=US|lc=y}}.<ref>{{Cite web |title=2026 USAF & USSF Almanac",
+   "source": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Inde": "un KC-135R loué avec équipage à une société privée (wet lease)",
+  "Italie": "Boeing 707 ravitailleurs, pas des KC-135"
+ },
+ "remarques": "Inde : location avec équipage Metrea pour l'instruction des pilotes (SIPRI S6110), à trancher"
+}

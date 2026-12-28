@@ -1,0 +1,22 @@
+{
+ "avion": "Yak-38",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-38",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": 1991,
+   "note": {
+    "fr": "Union soviétique",
+    "en": "Soviet Union"
+   },
+   "preuve": "'''Yakovlev Yak-38''' ({{langx|ru|Яковлев Як-38}}; [[NATO reporting name]]: \"'''Forger'''\") was [[Soviet Naval Aviation]]'s only operational [[VTOL]] [[strike aircraft]] in addition to being its",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-38",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Ukraine": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "UKR : les sources divergent (retrait en 1991, peut-être sans emploi ukrainien réel)"
+}

@@ -1,0 +1,160 @@
+{
+ "avion": "F-35 Lightning II",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II_operators",
+ "pays": {
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "today declared Initial Operational Capability (IOC) for Australia's F-35As, making Australia the seventh country to declare IOC for its F-35 fleet.",
+   "source": "https://news.lockheedmartin.com/2020-12-28-Initial-Operational-Capability-Declared-for-Australias-RAAF-F-35A",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium’s first F-35A Lightning II arrived at Luke AFB (Air Force Base) in Arizona on Dec. 3, 2024",
+   "source": "https://theaviationist.com/2024/12/09/first-belgian-f-35a-luke-afb/",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "The aircraft arrived at Luke Air Force Base, Arizona, on Oct. 22, 2026, where they will support the initial phase of the country’s F-35 program.",
+   "source": "https://theaviationist.com/2026/10/26/canada-receives-first-two-cf-35a-fighters/",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany received the first of nearly three dozen F-35 stealth warplanes it ordered four years ago from Lockheed Martin.",
+   "source": "https://www.aljazeera.com/news/2026/9/18/germany-receives-first-f-35-jet-from-us-as-nato-boosts-military-spending",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "On April 7, Denmark's first F-35A, L-001, was delivered to the Royal Danish Air Force.",
+   "source": "https://www.dvidshub.net/news/printable/393272",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "Ilmavoimien ensimmäinen F-35A-monitoimihävittäjä JF-501 saapui Ebbingin tukikohtaan Fort Smithiin Arkansasiin 20. tammikuuta 2026.",
+   "source": "https://ilmavoimat.fi/-/suomen-ensimmainen-f-35a-monitoimihavittaja-saapui-ebbingin-lentotukikohtaan",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Speaking at RAF Marham, the Defence Secretary announced the UK now has 9 F-35 Lightning jets ready to be deployed on operations around the world.",
+   "source": "https://www.gov.uk/government/news/defence-secretary-sets-sights-on-next-century-of-british-air-power",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "The Israel Air Force declared its F-35 fleet operationally capable on December 6, 2017.",
+   "source": "https://web.archive.org/web/20200926042134/https://f35.com/news/detail/israel-declares-f-35i-adir-combat-capable",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Italian Air Force F-35 fighter jets have reached initial operating capability",
+   "source": "https://www.defensenews.com/air/2018/11/30/italy-f-35s-reach-initial-operating-capability/",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "its first F-35A shipment, which makes up part of the service's 302nd Tactical Fighter Squadron, has achieved Initial Operational Capability (IOC) status",
+   "source": "https://www.globalsecurity.org/wmd/library/news/japan/2019/japan-190402-sputnik01.htm",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "The Netherlands Ministry of Defence and Royal Netherlands Air Force (RNLAF) have officially declared Initial Operational Capability (IOC) for their F-35A fleet.",
+   "source": "https://lockheedmartin.com/f35/news-and-features/royal-netherlands-air-force-declares-f35-ioc.html",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "On 6 November Norway declared IOC for its F-35A fleet.",
+   "source": "https://www.janes.com/defence-intelligence-insights/defence-news/norway-declares-f-35a-initial-operational-capability",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Do bazy Gwardii Narodowej Ebbing przebazowano dwa pierwsze polskie myśliwce F-35A Husarz.",
+   "source": "https://defence24.pl/sily-zbrojne/polskie-f-35-w-bazie-gwardii-narodowej-beda-sluzyc-do-szkolenia",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "The Republic of Korea Air Force has declared initial operating capability for its first batch of F-35A fighter jets this week.",
+   "source": "https://thediplomat.com/2019/12/f-35a-stealth-fighter-formally-enters-service-in-south-korea",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Marine Corps' F-35B Lightning II aircraft reached initial operational capability today with a squadron of 10 F-35Bs ready for worldwide deployment.",
+   "source": "https://www.dvidshub.net/news/printable/171756",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Singapour": "premier F-35B sorti d'usine le 19 décembre 2026, pas encore remis",
+  "Suisse": "commandé, livraisons à partir de 2027",
+  "Tchéquie": "commandé, rien de livré",
+  "Grèce": "commandé, rien de livré",
+  "Roumanie": "commandé, rien de livré",
+  "Turquie": "exclue du programme en 2019, avions remis à Luke puis gardés par les États-Unis",
+  "Arabie saoudite": "acheteur potentiel",
+  "Maroc": "acheteur potentiel",
+  "Portugal": "acheteur potentiel",
+  "Chili": "acheteur potentiel",
+  "Inde": "acheteur potentiel",
+  "Taïwan": "demande refusée",
+  "Égypte": "demande refusée",
+  "Espagne": "projet abandonné",
+  "Thaïlande": "demande refusée",
+  "Émirats arabes unis": "vente jamais conclue"
+ },
+ "remarques": "Début : année de la capacité opérationnelle initiale déclarée quand une source la donne (USA, GBR, AUS, ISR, ITA, JPN, NLD, NOR, ROK), sinon année du premier avion remis, même basé aux États-Unis pour la formation (BEL, CAN, DNK, FIN, DEU, POL). Turquie : quatre avions remis à Luke puis retenus, exclue du programme en 2019, jamais mis en service, donc écartée. Singapour est à reprendre dès la première remise officielle."
+}

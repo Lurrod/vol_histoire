@@ -1,0 +1,19 @@
+{
+ "avion": "North American FJ-1 Fury",
+ "article": "https://en.wikipedia.org/wiki/North_American_FJ-1_Fury",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1953,
+   "note": null,
+   "preuve": "the first of 30 deliveries of the improved ''NA-141'', designated ''FJ-1'', took place in March 1948.{{sfn|Swanborough|Bowers|1976|pp=344–345}} Flown by Navy squadron [[VF-51|VF-5A]], the FJ-1 made",
+   "source": "https://en.wikipedia.org/wiki/North_American_FJ-1_Fury",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Australie": "Sea Fury britannique, autre avion (idem pour les autres lignes du registre)"
+ },
+ "remarques": ""
+}

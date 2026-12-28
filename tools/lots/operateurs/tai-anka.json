@@ -1,0 +1,76 @@
+{
+ "avion": "TAI Anka",
+ "article": "https://en.wikipedia.org/wiki/TAI_Anka",
+ "pays": {
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Turkiye,2023,,12,,Anka-S,armed drone,3,?,2025,New,$300 m deal; incl 6 assembled in Indonesia; delivery planned by 2026",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Kazakhstan,Turkiye,2021,,3,,Anka-S,armed drone,3,?,2022; 2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KGZ": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Kyrgyzstan,Turkiye,2022,,2,?,Anka-S,armed drone,2,?,2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Royal Malaysian Air Force (RMAF) has test-flown its newly acquired Turkish Aerospace Anka-S unmanned aerial vehicle",
+   "source": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/malaysia-operates-newly-acquired-anka-uavs",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,Turkiye,2022,?,2,,Anka-S,armed drone,2,,2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUN": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Tunisia,Turkiye,2020,,5,,Anka-B,reconnaissance drone,5,,2021; 2022; 2023,New,$80 m deal (incl 3 ground control stations); unarmed Anka-S version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Air Force]] — 36 active.<ref>{{Cite web |last=Merkezi |first=Haber |date=2022-06-07 |title=ANKA İHA'da Teslimat Sayısı 36'ya Ulaştı, İhracatlar Sürüyor",
+   "source": "https://en.wikipedia.org/wiki/TAI_Anka",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Algérie": "commandé, aucune livraison signalée",
+  "Égypte": "contrat annulé",
+  "Pakistan": "pièces produites à Kamra, aucune mise en service documentée",
+  "Ouzbékistan": "vente annoncée en 2025, aucune livraison signalée"
+ },
+ "remarques": ""
+}

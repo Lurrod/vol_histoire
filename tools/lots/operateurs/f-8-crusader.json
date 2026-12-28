@@ -1,0 +1,35 @@
+{
+ "avion": "F-8 Crusader",
+ "article": "https://en.wikipedia.org/wiki/Vought_F-8_Crusader",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1999,
+   "note": null,
+   "preuve": "France,United States,1963,,42,,F-8 Crusader,fighter aircraft,42,?,1964; 1965,New,F-8E(FN) version; incl 6 TF-8E version; for use on aircraft carriers",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 1991,
+   "note": null,
+   "preuve": "Philippines,United States,1977,,25,,F-8 Crusader,fighter aircraft,25,,1978,Second hand,Second-hand; $35 m deal (incl $20 m for aircraft and 10 more for spares); F-8H version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1987,
+   "note": null,
+   "preuve": "During March 1957, the F-8 was introduced into regular operations with the US Navy. In addition to the Navy, the type was also operated by the [[French Navy]], and the [[Philippine Air",
+   "source": "https://en.wikipedia.org/wiki/Vought_F-8_Crusader",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

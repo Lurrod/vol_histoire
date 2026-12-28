@@ -1,0 +1,22 @@
+{
+ "avion": "Raytheon T-1 Jayhawk",
+ "article": "https://en.wikipedia.org/wiki/Raytheon_T-1_Jayhawk",
+ "pays": {
+  "USA": {
+   "statut": null,
+   "debut": 1992,
+   "fin": null,
+   "note": {
+    "fr": "Retrait engagé depuis 2024",
+    "en": "Being retired since 2024"
+   },
+   "preuve": "The first T-1A was delivered to Reese Air Force Base, Texas, in January 1992",
+   "source": "https://www.af.mil/about-us/fact-sheets/display/article/104542/t-1a-jayhawk/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Japon": "T-400, désignation distincte du T-1"
+ },
+ "remarques": "af.mil annonce en 2024 les derniers vols à Randolph et Laughlin : retrait complet à vérifier"
+}

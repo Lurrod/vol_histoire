@@ -1,0 +1,43 @@
+{
+ "avion": "Antonov An-14",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-14",
+ "pays": {
+  "DDR": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1965,?,4,,An-14,light transport aircraft,4,,1966,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GIN": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea,Soviet Union,1966,?,4,?,An-14,light transport aircraft,4,?,1967,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Production began both for Aeroflot and the Soviet armed forces at the Progress Plant at Arsenyev in 1965",
+   "source": "https://all-aero.com/2023/12/25/antonov-an-14-pcheika",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Bulgarie": "Balkan Bulgarian Airlines, compagnie civile",
+  "Yougoslavie": "exploitant civil à Maribor",
+  "Afghanistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Mongolie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,90 @@
+{
+ "avion": "Percival Provost",
+ "article": "https://en.wikipedia.org/wiki/Percival_Provost",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1969,
+   "note": null,
+   "preuve": "Central Air Traffic Control School) at [[RAF Shawbury]], the last example being retired during 1969. Several retired airframes were renumbered with maintenance serials and used for training of",
+   "source": "https://en.wikipedia.org/wiki/Percival_Provost",
+   "appui": "ref"
+  },
+  "IRL": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Ireland,United Kingdom,1955,?,8,,Provost,(armed) trainer aircraft,8,?,1956,New,Incl Provost T-53 armed version for ground-attack and T-51 version for training",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,United Kingdom,1954,?,15,,Provost,(armed) trainer aircraft,15,,1955,New,Provost T-Mk-53 armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,United Kingdom,1952,?,6,,Provost,(armed) trainer aircraft,6,,1954,New,Provost T-53 armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,United Kingdom,1961,,12,,Provost,(armed) trainer aircraft,12,?,1961; 1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,United Kingdom,1958,?,5,?,Provost,(armed) trainer aircraft,5,?,1959; 1960,Second hand,Second-hand; armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,United Kingdom,1955,?,4,,Provost,(armed) trainer aircraft,4,,1957,New,Armed Provost T-53 version; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "Zimbabwe,United Kingdom,1953,?,16,,Provost,(armed) trainer aircraft,16,,1955,New,Provost T-52 armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Koweït": "Jet Provost, autre appareil",
+  "Venezuela": "Jet Provost, autre appareil",
+  "Nigeria": "Jet Provost, autre appareil",
+  "Sri Lanka": "Jet Provost, autre appareil",
+  "Singapour": "Jet Provost, autre appareil",
+  "Yémen du Sud": "Jet Provost, autre appareil"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,20 @@
+{
+ "avion": "Su-11",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-11",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "the aircraft served in the same role within the Soviet Union as an interceptor during the Cold War.",
+   "source": "https://vintageaviationnews.com/warbird-articles/today-in-aviation-history-first-flight-of-the-sukhoi-su-11-fishpot-c.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

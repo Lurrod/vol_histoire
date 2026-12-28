@@ -1,0 +1,20 @@
+{
+ "avion": "La-15",
+ "article": "https://en.wikipedia.org/wiki/Lavochkin_La-15",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": 1953,
+   "note": {
+    "fr": "Union soviétique",
+    "en": "Soviet Union"
+   },
+   "preuve": "* [[Soviet Air Force]]<ref name=\"LLJ\"/>",
+   "source": "https://en.wikipedia.org/wiki/Lavochkin_La-15",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

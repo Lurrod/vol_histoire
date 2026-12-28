@@ -1,0 +1,17 @@
+{
+ "avion": "Kawasaki C-1",
+ "article": "https://en.wikipedia.org/wiki/Kawasaki_C-1",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2025,
+   "note": null,
+   "preuve": ":As of March 2022, the JASDF operated 7 C-1s.<ref name=\"doj2022\">[https://web.archive.org/web/20221206231056/https://www.mod.go.jp/j/publication/wp/wp2022/pdf/R04shiryo.pdf Defence of Japan 2022",
+   "source": "https://en.wikipedia.org/wiki/Kawasaki_C-1",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

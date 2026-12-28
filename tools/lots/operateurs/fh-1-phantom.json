@@ -1,0 +1,17 @@
+{
+ "avion": "FH-1 Phantom",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_FH_Phantom",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1954,
+   "note": null,
+   "preuve": "were delivered to USN fighter squadron [[VF-171|VF-17A]] (later redesignated VF-171) in August 1947;<ref name=\"AI Nov 87 p259\">''Air International'' November 1987, p. 259.</ref><ref name = \"navnews",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_FH_Phantom",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

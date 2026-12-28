@@ -1,0 +1,17 @@
+{
+ "avion": "Nord 3400",
+ "article": "https://en.wikipedia.org/wiki/Nord_3400",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "The '''Nord 3400 Norbarbe''' was a French two-seat observation and casualty-evacuation aircraft built by [[Nord Aviation]] for the [[French Army Light Aviation]].<ref name=Flying>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Nord_3400",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

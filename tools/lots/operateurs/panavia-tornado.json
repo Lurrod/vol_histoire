@@ -1,0 +1,47 @@
+{
+ "avion": "Panavia Tornado",
+ "article": "https://en.wikipedia.org/wiki/Panavia_Tornado",
+ "pays": {
+  "DEU": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": {
+    "fr": "Luftwaffe et aéronavale (jusqu'en 2005)",
+    "en": "Luftwaffe and naval aviation (until 2005)"
+   },
+   "preuve": "on 29 July 1976.<ref name= 'Wellington'/> The first flight of a production aircraft was on 10 July 1979 by ZA319 at BAe Warton.<ref name=\"firstprdctn\"/> The first aircraft were delivered to the RAF",
+   "source": "https://en.wikipedia.org/wiki/Panavia_Tornado",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2019,
+   "note": null,
+   "preuve": "on 29 July 1976.<ref name= 'Wellington'/> The first flight of a production aircraft was on 10 July 1979 by ZA319 at BAe Warton.<ref name=\"firstprdctn\"/> The first aircraft were delivered to the RAF",
+   "source": "https://en.wikipedia.org/wiki/Panavia_Tornado",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Times]] |date=23 September 1979}}</ref> The first Italian Tornado was delivered on 25 September 1981. On 29 January 1981, the [[Tri-National Tornado Training Establishment]] (TTTE) officially opened",
+   "source": "https://en.wikipedia.org/wiki/Panavia_Tornado",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United Kingdom,1986,,48,,Tornado IDS,fighter/ground-attack aircraft,30,?,1986; 1987; 1989,New,Part of $7 b 'Al Yamamah-1' deal; incl 6 Tornado GR-1A reconnassance version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

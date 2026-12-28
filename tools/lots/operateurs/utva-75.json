@@ -1,0 +1,59 @@
+{
+ "avion": "UTVA 75",
+ "article": "https://en.wikipedia.org/wiki/UTVA_75",
+ "pays": {
+  "BIH": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Air Force and Anti-Aircraft Defence of Bosnia and Herzegovina]]<ref name=\"MilBal2007\">{{cite book |editor1-last=Langton |editor1-first=Christopher |title=The Military Balance |date=2007",
+   "source": "https://en.wikipedia.org/wiki/UTVA_75",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,Serbia,2008,?,3,?,UTVA-75,light/trainer aircraft,3,?,2009,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Serbian Air Force and Air Defence|Serbian Air Force]]<ref>{{cite web|url= https://www.flightglobal.com/pdfarchive/view/1997/1997%20-%202331.html |title= World Air Forces 1997 pg. 71 |publisher=",
+   "source": "https://en.wikipedia.org/wiki/UTVA_75",
+   "appui": "ref"
+  },
+  "SVN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Slovenian Air Force and Air Defence|Slovenian Air Force]]<ref>{{cite web|url= https://www.flightglobal.com/pdfarchive/view/1997/1997%20-%202331.html |title= World Air Forces 1997 pg. 621",
+   "source": "https://en.wikipedia.org/wiki/UTVA_75",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "The plane was introduced into service in 1979.",
+   "source": "https://www.mod.gov.rs/eng/9626/obelezeno-40-godina-od-prvog-leta-utve-75-9626",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Somaliland": "entité non reconnue",
+  "République serbe de Bosnie": "entité non reconnue",
+  "Croatie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Monténégro": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Macédoine du Nord": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

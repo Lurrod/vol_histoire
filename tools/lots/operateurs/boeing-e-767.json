@@ -1,0 +1,17 @@
+{
+ "avion": "Boeing E-767",
+ "article": "https://en.wikipedia.org/wiki/Boeing_E-767",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1993,,2,,E-767,airborne early-warning aircraft,2,,1998,New,$840 m deal; Japanese designation E-767",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,19 @@
+{
+ "avion": "Grumman C-1 Trader",
+ "article": "https://en.wikipedia.org/wiki/Grumman_C-1_Trader",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1988,
+   "note": null,
+   "preuve": "|location= Norwalk, CT |isbn= 1-880588-43-9 }}</ref> The last C-1 was retired from USN service in 1988; it was the second-to-last [[radial engine]] aircraft in US military service, preceding the",
+   "source": "https://en.wikipedia.org/wiki/Grumman_C-1_Trader",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Brésil": "KC-2 commandés à partir de C-1 d'occasion, livraison non attestée"
+ },
+ "remarques": ""
+}

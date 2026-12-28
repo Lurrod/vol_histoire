@@ -1,0 +1,84 @@
+{
+ "avion": "AC-47 Spooky",
+ "article": "https://en.wikipedia.org/wiki/Douglas_AC-47_Spooky",
+ "pays": {
+  "COL": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,United States,1990,?,2,?,AC-47T,ground-attack aircraft,2,?,1991,New,Second-hand C-47 transport aircraft (incl probably Colombian C-47) rebuilt to AC-47T Fantasma in USA; for use against ELN;",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1970, the [[Indonesian Air Force]] converted a former civilian DC-3. The converted aircraft was armed with three .50 cal machine guns. During 1975, the Indonesian Air Force used its \"AC-47\" in the",
+   "source": "https://en.wikipedia.org/wiki/Douglas_AC-47_Spooky",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,United States,1972,?,2,?,AC-47D Spooky,ground-attack aircraft,2,?,1973; 1974,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Laos,United States,1969,?,7,,AC-47D Spooky,ground-attack aircraft,3,?,1969,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "El Salvador,United States,1984,?,2,,AC-47D Spooky,ground-attack aircraft,2,,1984; 1985,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1967, Thailand converted its first AC-47D installing it the SUU-11/A minigun pods. It kept converting a few more airframes and also received some former Khmer Air Force AC-47Ds from Cambodia in",
+   "source": "https://en.wikipedia.org/wiki/Douglas_AC-47_Spooky",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1969,
+   "note": null,
+   "preuve": "the [[Medal of Honor]] for saving his aircraft, ''Spooky 71'', from destruction on 24 February 1969 during a fire-support mission at [[Long Binh Post|Long Binh]]. The aircraft was struck by an 82-mm",
+   "source": "https://en.wikipedia.org/wiki/Douglas_AC-47_Spooky",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "South Vietnam,United States,1969,,26,?,AC-47D Spooky,ground-attack aircraft,20,?,1969,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Philippines": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Afrique du Sud": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Uruguay": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

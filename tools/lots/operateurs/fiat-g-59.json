@@ -1,0 +1,29 @@
+{
+ "avion": "Fiat G.59",
+ "article": "https://en.wikipedia.org/wiki/Fiat_G.55_Centauro",
+ "pays": {
+  "ITA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1965,
+   "note": null,
+   "preuve": "* [[Italian Air Force]] operated 74 Fiat G.59 retired in 1965<ref>[http://www.aerei-italiani.net/Militari_Dal_Secondo_Dopoguerra_Fiat_G.59_4A_Aerei_Italiani.html Aerei Italiani]</ref>",
+   "source": "https://en.wikipedia.org/wiki/Fiat_G.55_Centauro",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Italy,1949,,30,?,G-55A,fighter aircraft,30,?,1950,New,G-59-2A version (incl 4 G-59-2B trainer/combat version)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Argentine": "un seul G.59 acheté pour évaluation",
+  "Égypte": "a reçu des G.55, pas le G.59"
+ },
+ "remarques": ""
+}

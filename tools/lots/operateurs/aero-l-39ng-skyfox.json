@@ -1,0 +1,45 @@
+{
+ "avion": "Aero L-39NG Skyfox",
+ "article": "https://en.wikipedia.org/wiki/Aero_L-39NG",
+ "pays": {
+  "CZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Exploités par l'entreprise publique LOM Praha",
+    "en": "Operated by state firm LOM Praha"
+   },
+   "preuve": "::[[Flight Training Center Pardubice]]<ref>https://www.idnes.cz/zpravy/nato/skyfox-liska-pardubice-vycvik-pilot-aero-armada-l-39.A250210_161257_zpr_nato_inc</ref>",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-39NG",
+   "appui": "ref"
+  },
+  "HUN": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Czechia,2022,,12,,L-39NG,trainer/combat aircraft,8,,2025,New,Incl 4 for reconnaissance role; delivery planned by 2028",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Czechia,2021,,12,,L-39NG,trainer/combat aircraft,12,,2024; 2025,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Angola": "commandés, non livrés",
+  "Arménie": "commandés, non livrés",
+  "Ukraine": "commandés, non livrés",
+  "Ghana": "achat approuvé, livraison non attestée",
+  "Portugal": "commande d'une société privée",
+  "États-Unis": "commandes de sociétés privées"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "B-58 Hustler",
+ "article": "https://en.wikipedia.org/wiki/Convair_B-58_Hustler",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1970,
+   "note": null,
+   "preuve": "On 1 August 1960, the B-58 was declared operational, nine months after the delivery of the first aircraft to the USAF.<ref name = \"bomber 178\"/> One month later, a single B-58 participated in the",
+   "source": "https://en.wikipedia.org/wiki/Convair_B-58_Hustler",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

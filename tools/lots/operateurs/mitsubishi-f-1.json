@@ -1,0 +1,17 @@
+{
+ "avion": "Mitsubishi F-1",
+ "article": "https://en.wikipedia.org/wiki/Mitsubishi_F-1",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 2006,
+   "note": null,
+   "preuve": "During late 1977, the F-1 entered operational service with the [[Japan Air Self-Defense Force]] (JASDF).<ref name = \"airforce 75\"/> Deliveries of the type continued until March 1987. A total of 77",
+   "source": "https://en.wikipedia.org/wiki/Mitsubishi_F-1",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

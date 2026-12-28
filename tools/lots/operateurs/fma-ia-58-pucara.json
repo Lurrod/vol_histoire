@@ -1,0 +1,46 @@
+{
+ "avion": "FMA IA 58 Pucará",
+ "article": "https://en.wikipedia.org/wiki/FMA_IA_58_Pucar%C3%A1",
+ "pays": {
+  "ARG": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "The first units were delivered in May 1975 to the [[Argentine Air Force]] ({{langx|es|Fuerza Aérea Argentina}}, FAA), equipping the 2° {{lang|es|Escuadron de Exploración y Ataque}}, part of the 3rd",
+   "source": "https://en.wikipedia.org/wiki/FMA_IA_58_Pucar%C3%A1",
+   "appui": "ref"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Argentina,1989,,3,,IA-58A Pucara,ground-attack aircraft,3,,1990,Second hand,Second-hand; aid; for anti-narcotics operations",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 1999,
+   "note": null,
+   "preuve": "Sri Lanka,Argentina,1992,,4,,IA-58A Pucara,ground-attack aircraft,4,,1993; 1994,New,$11 m deal; produced 1980s on speculation for export and sold to Sri Lanka 1992",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 2017,
+   "note": null,
+   "preuve": "Uruguay,Argentina,1980,,6,,IA-58A Pucara,ground-attack aircraft,6,,1981,New,$3.5 m deal; option on 2 more not used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Royaume-Uni": "un appareil capturé, évalué puis donné à un musée"
+ },
+ "remarques": ""
+}

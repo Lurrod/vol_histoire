@@ -274,43 +274,19 @@
       "side": "coalition",
       "attested": true,
       "role": {
-        "fr": "Deux Tornado GR4 de la RAF mènent la première frappe britannique en Irak le 30 septembre 2014 ; quatre autres ouvrent la campagne britannique en Syrie sur le champ pétrolier d'Omar juste après le vote du 2 décembre 2015. Leur dernière mission, le 31 janvier 2019, clôt la carrière du type.",
-        "en": "Two RAF Tornado GR4s flew the first British strike in Iraq on 30 September 2014; four more opened the British campaign in Syria on the Omar oilfield right after the 2 December 2015 vote. Their last sortie, on 31 January 2019, ended the type's operational career."
+        "fr": "Deux Tornado GR4 de la RAF mènent la première frappe britannique en Irak le 30 septembre 2014 ; leur dernière mission a lieu le 31 janvier 2019. Les Tornado allemands photographient le terrain, sans mission de frappe, depuis la Turquie puis la Jordanie, de décembre 2015 au 31 mars 2020. Les italiens font de même depuis le Koweït, de la fin 2014 à mars 2016, puis à partir d'août 2020.",
+        "en": "Two RAF Tornado GR4s flew the first British strike in Iraq on 30 September 2014; their last sortie came on 31 January 2019. German Tornados photographed the ground, flying no strike missions, from Turkey and then Jordan, from December 2015 to 31 March 2020. Italian ones did the same from Kuwait, from late 2014 to March 2016 and again from August 2020."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Operation_Shader",
-        "https://www.gov.uk/government/news/the-end-of-an-era-raf-tornado-returns-from-operations-for-the-last-time"
-      ],
-      "note": "Fiche générique = usage britannique ; les Tornado allemands et italiens ont leur propre fiche."
-    },
-    {
-      "name": "Panavia Tornado Allemand",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "La Luftwaffe engage contre l'EI des Tornado de reconnaissance, sans armement offensif : arrivés à Incirlik (Turquie) en décembre 2015, ils passent à Al-Azraq (Jordanie) en 2017 après un différend avec Ankara, puis la mission s'achève le 31 mars 2020.",
-        "en": "The Luftwaffe committed reconnaissance Tornados against ISIS, flying no strike missions: arriving at Incirlik, Turkey, in December 2015, they moved to Al-Azraq, Jordan, in 2017 after a dispute with Ankara, and the mission ended on 31 March 2020."
-      },
-      "sources": [
+        "https://www.gov.uk/government/news/the-end-of-an-era-raf-tornado-returns-from-operations-for-the-last-time",
         "https://www.janes.com/defence-news/news-detail/germany-to-end-anti-is-tornado-reconnaissance-mission",
         "https://jordantimes.com/news/region/germany-redeploys-anti-daesh-surveillance-jets-jordan",
-        "https://www.bundesregierung.de/breg-en/news/tornado-jets-fly-first-missions-433264"
-      ],
-      "note": "Pages Janes et Jordan Times vues par les extraits du moteur de recherche. Mandat limité à la reconnaissance et au ravitaillement."
-    },
-    {
-      "name": "Panavia Tornado Italien",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "Les Tornado du 6e Stormo de Ghedi volent depuis le Koweït pour l'opération *Prima Parthica* : reconnaissance de la fin 2014 à mars 2016 (environ 2 000 objectifs), puis de nouveau depuis Ahmed Al Jaber à partir d'août 2020, avec la nacelle RecceLite II.",
-        "en": "Tornados of the 6th Stormo from Ghedi flew from Kuwait for Operation *Prima Parthica*: reconnaissance from late 2014 to March 2016 (about 2,000 targets), then again from Ahmed Al Jaber from August 2020, carrying the RecceLite II pod."
-      },
-      "sources": [
+        "https://www.bundesregierung.de/breg-en/news/tornado-jets-fly-first-missions-433264",
         "https://theaviationist.com/2021/02/25/italian-tornado-ids-aircraft-have-logged-more-than-4000-hours-flying-recce-missions-over-5000-targets-in-iraq/",
         "https://theaviationist.com/2020/12/03/focus-on-the-tornado-ids-with-reccelite-ii-pod-flying-isr-missions-in-support-of-operation-inherent-resolve"
       ],
-      "note": "Missions de reconnaissance uniquement selon les sources. The Aviationist donne « plus de 4 000 heures et 5 000 objectifs » pour le second déploiement sans préciser la période exacte : chiffre non repris."
+      "note": "Emplois britannique, allemand et italien réunis ; Allemands et Italiens limités à la reconnaissance. The Aviationist donne « plus de 4 000 heures et 5 000 objectifs » pour le second déploiement italien sans préciser la période : chiffre non repris."
     },
     {
       "name": "Super Étendard",
@@ -371,34 +347,22 @@
       "note": ""
     },
     {
-      "name": "Eurofighter Typhoon Anglais",
+      "name": "Eurofighter Typhoon",
       "side": "coalition",
       "attested": true,
       "role": {
-        "fr": "Envoyés à Akrotiri (Chypre) en décembre 2015 pour la campagne en Syrie, les Typhoon de la RAF remplacent les Tornado fin janvier 2019 ; ils tirent leurs premiers Storm Shadow en 2021 contre des grottes près d'Erbil et frappent un dépôt d'armes de l'EI près de Palmyre le 3 janvier 2026.",
-        "en": "Sent to Akrotiri, Cyprus, in December 2015 for the Syria campaign, RAF Typhoons replaced the Tornados in late January 2019; they fired their first Storm Shadows in 2021 at caves near Erbil and struck an ISIS weapons site near Palmyra on 3 January 2026."
+        "fr": "Envoyés à Akrotiri (Chypre) en décembre 2015, les Typhoon de la RAF remplacent les Tornado fin janvier 2019, tirent leurs premiers Storm Shadow en 2021 contre des grottes près d'Erbil et frappent un dépôt d'armes de l'EI près de Palmyre le 3 janvier 2026. Au Koweït, les Eurofighter italiens font de la reconnaissance avec la nacelle RecceLite II de mars 2019 à août 2020, puis à partir d'avril 2021.",
+        "en": "Sent to Akrotiri, Cyprus, in December 2015, RAF Typhoons replaced the Tornados in late January 2019, fired their first Storm Shadows in 2021 at caves near Erbil and struck an ISIS weapons site near Palmyra on 3 January 2026. In Kuwait, Italian Eurofighters flew reconnaissance with the RecceLite II pod from March 2019 to August 2020 and again from April 2021."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Operation_Shader",
         "https://www.janes.com/osint-insights/defence-news/raf-typhoons-replace-tornados-in-operation-shader-armed-with-brimstone-for-first-time",
-        "https://www.twz.com/39792/british-typhoons-have-used-storm-shadow-cruise-missiles-for-the-first-time-in-combat"
-      ],
-      "note": ""
-    },
-    {
-      "name": "Eurofighter Typhoon Italien",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "Les Eurofighter italiens de la *Task Group Typhoon* relèvent les AMX au Koweït le 26 mars 2019 pour des missions de reconnaissance avec la nacelle RecceLite II au profit d'*Inherent Resolve*, cèdent la place aux Tornado en août 2020, puis reviennent à Ali Al Salem en avril 2021.",
-        "en": "Italian Eurofighters of Task Group Typhoon replaced the AMXs in Kuwait on 26 March 2019, flying reconnaissance with the RecceLite II pod for *Inherent Resolve*; they handed over to Tornados in August 2020 and returned to Ali Al Salem in April 2021."
-      },
-      "sources": [
+        "https://www.twz.com/39792/british-typhoons-have-used-storm-shadow-cruise-missiles-for-the-first-time-in-combat",
         "https://theaviationist.com/2019/03/28/italian-typhoons-deployed-to-kuwait-to-replace-amx-jets-and-carry-out-isr-missions-in-support-of-air-war-on-daesh",
         "https://theaviationist.com/2021/04/23/italian-typhoons-kuwait",
         "https://theaviationist.com/2021/02/25/italian-tornado-ids-aircraft-have-logged-more-than-4000-hours-flying-recce-missions-over-5000-targets-in-iraq/"
       ],
-      "note": "Engagement limité à la reconnaissance, sans frappe."
+      "note": "Emplois britannique et italien réunis ; les Italiens ne font que de la reconnaissance."
     },
     {
       "name": "F/A-18E Super Hornet",

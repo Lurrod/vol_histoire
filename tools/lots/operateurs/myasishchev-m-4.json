@@ -1,0 +1,20 @@
+{
+ "avion": "Myasishchev M-4",
+ "article": "https://en.wikipedia.org/wiki/Myasishchev_M-4",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1994,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "** 1230th Aviation Regiment of Tanker Aircraft, Engels airfield, [[Saratov Oblast]].<ref>{{Cite web|url=https://www.ww2.dk/new/air%20force/regiment/bap/1230apsz.htm|title=1230th Aviation Regiment of",
+   "source": "https://en.wikipedia.org/wiki/Myasishchev_M-4",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

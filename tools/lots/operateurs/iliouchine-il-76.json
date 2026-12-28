@@ -1,0 +1,259 @@
+{
+ "avion": "Iliouchine Il-76",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+ "pays": {
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[National Air Force of Angola]] – 7 Il-76MD and Il-76TD in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "ARM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Armenian Air Force]] – 3 Il-76M/Il-76TD in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Azerbaijani Air Forces|Azerbaijani Air Forces and Air Defense Troops]] – 2 Il-76TD in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "BLR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Belarusian Air Force|Air Force and Air Defence Forces of Belarus]] – 2 Il-76MD in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "CAF": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Central African Republic,Belarus,2021,?,1,,Il-76M,heavy transport aircraft,1,,2021,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Air Force]] – 26 Il-76MD / Il-76TD, 3 [[Ilyushin Il-78|Il-78M]], and 4 [[Shaanxi KJ-2000|KJ-2000]] in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "COD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Air Force of the Democratic Republic of the Congo]] - 3 Il-76TD in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "COG": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Republic of the Congo : Il-76, 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1984,?,2,,Il-76M,heavy transport aircraft,2,,1986,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Algerian Air Force]] – 11 Il-76MD / Il-76TD and 5 Il-78TD in service.<ref name=\":1\">{{Cite web |last=Embraer |first=In association with |title=2025 World Air Forces directory",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Egyptian Air Force]] – 2 Il-76MF in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "GNQ": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Armed Forces of Equatorial Guinea|Equatorial Guinea National Guard]] - 1 Il-76TD in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indian Air Force]] – 17 Il-76MD, 6 [[Ilyushin Il-78|Il-78MKI]], and 3 [[Beriev A-50|A-50EI]] in service. 2 A-50EI on order.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Islamic Republic of Iran Air Force]] – 6 Il-76TD in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1978,?,33,?,Il-76M,heavy transport aircraft,33,?,1978; 1979; 1980; 1981; 1982; 1983; 1984,New,Incl some modified to tanker aircraft in Iraq; incl for Iraqi airline but mainly for mil",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Jordanian Air Force]] – 1 Il-76TD in service.<ref>{{Cite AV media |title=Royal Jordanian Air Force (RJAF-360) IL-76TD Prestwick Airport [4K/UHD] | date=7 September 2023",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": null,
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Kazakhstan,Russia,1998,,1,,Il-76M,heavy transport aircraft,1,,2000,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,Soviet Union,1978,?,4,?,Il-76M,heavy transport aircraft,4,?,1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,unknown supplier(s),2023,?,1,,Il-76M,heavy transport aircraft,1,,2023,Second hand,Second-hand; Il-76TD version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "name=\"Trevithick\">{{cite news |last=Trevithick |first=Joseph |date=27 March 2025 |title=First North Korean Airborne Early Warning Jet Flies, Kim Shows Off Interior",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Aerospace Forces]] – Approximately 130 Il-76, 19 [[Ilyushin Il-78|Il-78]] and 12 [[Beriev A-50|A-50]]/[[Beriev A-100|A-100]] in service. 7 Il-76MD-90A, 31 Il-78M-90A on order. More in",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Sudanese Air Force]] – 1 Il-76TD in service<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria : Il-76, 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ukrainian Air Force]] - Unknown Il-76 in service{{sfn|IISS|2024|page=213}}",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Uzbekistan Air and Air Defence Forces]] – 3 Il-76MD in service.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Yemeni Air Force]]<ref>{{cite book |last1=Cooper |first1=Tom |title=Hot Skies Over Yemen, Volume 2: Aerial Warfare Over the South Arabian Peninsula, 1994-2017 |date=2018 |publisher=Helion &",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  },
+  "ZWE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "* [[Air Force of Zimbabwe]]<ref>{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|page=210}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Pakistan": "seulement des Il-78, désignation distincte"
+ },
+ "remarques": "Cuba, Kazakhstan et Centrafrique : fondés sur le seul SIPRI, à vérifier (équipages civils ou étrangers possibles) Il-78 et A-50 non comptés comme versions de l'Il-76 (le Pakistan en dépend)"
+}

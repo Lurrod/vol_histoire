@@ -544,29 +544,20 @@
       "side": "coalition",
       "attested": true,
       "role": {
-        "fr": "Les Tornado GR4 de la RAF relèvent les Harrier à Kandahar en juin 2009 et y assurent appui aérien rapproché et reconnaissance jusqu'au 11 novembre 2014 : plus de 5 000 sorties par paire et 33 500 heures de vol selon le ministère britannique.",
-        "en": "RAF Tornado GR4s took over from the Harriers at Kandahar in June 2009 and flew close air support and reconnaissance until 11 November 2014: more than 5,000 paired sorties and 33,500 flying hours according to the UK Ministry of Defence."
+        "fr": "Six Tornado de reconnaissance allemands, basés à Mazar-i-Charif, photographient le terrain pour la FIAS de 2007 à 2010 ; des Tornado italiens les y rejoignent de novembre 2008 à la fin 2009. Les GR4 de la RAF relèvent les Harrier à Kandahar en juin 2009 et y assurent appui aérien rapproché et reconnaissance jusqu'au 11 novembre 2014 : plus de 5 000 sorties par paire.",
+        "en": "Six German reconnaissance Tornados based at Mazar-i-Sharif photographed the ground for ISAF from 2007 to 2010; Italian Tornados joined them there from November 2008 to the end of 2009. RAF GR4s took over from the Harriers at Kandahar in June 2009 and flew close air support and reconnaissance until 11 November 2014: more than 5,000 paired sorties."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Operation_Herrick_aerial_order_of_battle",
         "https://flightglobal.com/tornado-departure-ends-uks-fast-jet-role-in-afghanistan/115096.article",
-        "https://www.gov.uk/government/news/raf-tornados-leave-afghanistan-for-the-last-time"
-      ],
-      "note": "Fiche générique limitée ici à la RAF : les Tornado allemands ont leur fiche, rattachée ; les Tornado italiens, remplacés par les AMX en novembre 2009, ont aussi la leur (« Panavia Tornado Italien »), non rattachée à ce conflit."
-    },
-    {
-      "name": "Panavia Tornado Allemand",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "Six Tornado de reconnaissance de la Luftwaffe, basés à Mazar-i-Charif, photographient le terrain au profit de la FIAS de 2007 à 2010, sans mission de bombardement. Leur retrait est décidé le 22 septembre 2010.",
-        "en": "Six Luftwaffe reconnaissance Tornados based at Mazar-i-Sharif photographed the ground for ISAF from 2007 to 2010, with no bombing role. Their withdrawal was decided on 22 September 2010."
-      },
-      "sources": [
+        "https://www.gov.uk/government/news/raf-tornados-leave-afghanistan-for-the-last-time",
         "https://www.auswaertiges-amt.de/en/newsroom/news/100923-tornados-afg-233968",
-        "https://www.bundeswehr.de/de/organisation/luftwaffe/aktuelles/ende-einer-aera-rueckkehrer-appell-fuer-heron-in-jagel-5087902"
+        "https://www.bundeswehr.de/de/organisation/luftwaffe/aktuelles/ende-einer-aera-rueckkehrer-appell-fuer-heron-in-jagel-5087902",
+        "https://flightglobal.com/four-italian-tornados-head-for-afghanistan/83989.article",
+        "https://theaviationist.com/2009/02/05/italian-tornados-over-afghanistan",
+        "https://aviationnews.eu/news/2009/11/italian-amxs-head-to-afghanistan-on-november-4/"
       ],
-      "note": "Départ des six avions attendu en novembre 2010 selon l'Auswärtiges Amt."
+      "note": "Emplois britannique, allemand et italien réunis. Départ des six avions allemands attendu en novembre 2010 selon l'Auswärtiges Amt."
     },
     {
       "name": "Super Étendard",
@@ -1233,20 +1224,6 @@
       "note": "Engagement bref (quelques semaines avant le départ britannique). Volume divergent : environ 140 vols selon Wikipédia, environ 140 heures de vol selon Flightglobal (cité en résumé de recherche, page non accessible) ; chiffre laissé hors du rôle."
     },
     {
-      "name": "Panavia Tornado Italien",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "Partis de Ghedi fin novembre 2008, des Tornado du 6e Stormo opèrent depuis Mazar-i-Charif à partir du 28 novembre : reconnaissance avec la nacelle RecceLite au profit de la FIAS et du contingent italien d'Hérat, jusqu'à leur relève par les AMX fin 2009.",
-        "en": "Leaving Ghedi in late November 2008, 6° Stormo Tornados flew from Mazar-i-Sharif from 28 November: reconnaissance with the RecceLite pod for ISAF and the Italian contingent in Herat, until the AMXs took over at the end of 2009."
-      },
-      "sources": [
-        "https://flightglobal.com/four-italian-tornados-head-for-afghanistan/83989.article",
-        "https://theaviationist.com/2009/02/05/italian-tornados-over-afghanistan",
-        "https://aviationnews.eu/news/2009/11/italian-amxs-head-to-afghanistan-on-november-4/"
-      ]
-    },
-    {
       "name": "MC-130 Combat Talon",
       "side": "coalition",
       "attested": true,
@@ -1272,6 +1249,20 @@
         "https://en.wikipedia.org/wiki/EMT_Luna_X-2000"
       ],
       "note": "Shephard (23 novembre 2012) : Luna en Afghanistan depuis 2003 avec l'armée allemande. Le chiffre de 6 000 vols (juin 2010) et la perte du 28 juillet 2010 de la fiche n'ont pas été revérifiés ici. La page Wikipédia EN du Luna n'a pas pu être ouverte (404)."
+    },
+    {
+      "name": "F-35B Lightning II",
+      "side": "coalition",
+      "attested": true,
+      "role": {
+        "fr": "Le 27 septembre 2018, des F-35B du VMFA-211 partis de l'USS *Essex* frappent un objectif taliban en appui de troupes au sol, dans le cadre de *Freedom's Sentinel* : première frappe au combat d'un F-35 américain.",
+        "en": "On 27 September 2018, VMFA-211 F-35Bs flying from USS *Essex* struck a Taliban target in support of ground forces under *Freedom's Sentinel*, the first combat strike by any US F-35."
+      },
+      "sources": [
+        "https://www.militarytimes.com/news/your-military/2018/09/27/f-35-flies-first-combat-mission-in-afghanistan/",
+        "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+      ],
+      "note": "Le VMFA-211 vole sur F-35B."
     }
   ],
   "sources": [

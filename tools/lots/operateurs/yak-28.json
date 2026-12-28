@@ -1,0 +1,24 @@
+{
+ "avion": "Yak-28",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-28",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "|introduction = 1964<ref>[https://www.cia.gov/readingroom/docs/nie_11_3_65.pdf Soviet Strategic Air and Missile Defense, Number 11-3-65], CIA, 18 November 1965, retrieved 18 October 2024.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-28",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Biélorussie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Turkménistan": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Ukraine": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

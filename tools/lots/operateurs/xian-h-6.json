@@ -1,0 +1,35 @@
+{
+ "avion": "Xian H-6",
+ "article": "https://en.wikipedia.org/wiki/Xian_H-6",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[People's Liberation Army Air Force]] (PLAAF) — ~ 219 H-6 aircraft in active service as of April, 2025.<ref>{{Cite web|url =",
+   "source": "https://en.wikipedia.org/wiki/Xian_H-6",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 2000,
+   "note": null,
+   "preuve": "Egypt,China,1974,?,5,?,H-6,bomber aircraft,5,?,1975,New,B-6A (H-6A) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": 1991,
+   "note": null,
+   "preuve": "Iraq,China,1987,?,4,,H-6,bomber aircraft,4,?,1988,New,B-6D (H-6D) anti-ship version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

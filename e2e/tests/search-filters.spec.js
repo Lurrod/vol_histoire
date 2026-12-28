@@ -31,6 +31,21 @@ test.describe('Search & Filters — Hangar', () => {
     expect(countAfter).toBeLessThanOrEqual(countBefore);
   });
 
+  // « F22 », « f 22 » et « multirole » ne trouvaient rien, ou n'importe quoi :
+  // la recherche exigeait le tiret et l'accent exacts. Liste finale comparée en
+  // entier : pendant le rafraîchissement, elle passe par un état vide.
+  for (const [saisie, attendus] of [
+    ['f22', ['F-22 Raptor']],
+    ['f 22', ['F-22 Raptor']],
+    ['multirole francais', ['Mirage 2000', 'Rafale']],
+  ]) {
+    test(`« ${saisie} » trouve ${attendus.join(' et ')}, sans tiret ni accent`, async ({ page }) => {
+      await page.locator('#search-input').fill(saisie);
+      await expect.poll(async () => (await page.locator('.aircraft-card h3').allTextContents())
+        .map((nom) => nom.trim()).sort()).toEqual(attendus);
+    });
+  }
+
   test('recherche sans résultat affiche un état vide', async ({ page }) => {
     const searchInput = page.locator('input[placeholder*="echercher"], input[type="search"], #search-input').first();
     await searchInput.fill('xyznonexistent999');

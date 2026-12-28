@@ -1,0 +1,43 @@
+{
+ "avion": "Embraer EMB-326 Xavante",
+ "article": "https://en.wikipedia.org/wiki/Embraer_EMB-326_Xavante",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Ex-appareils brésiliens, aux côtés de MB-326 italiens",
+    "en": "Ex-Brazilian aircraft"
+   },
+   "preuve": "A number of MB-326 aircraft, together with the more modern MB-339, formed the equipment of the Argentine Navy's ''1 Escuadrilla de Ataque'' in 1982, when Argentina [[Falkland War|invaded]] the",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB-326_Xavante",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2010,
+   "note": null,
+   "preuve": "and 12 Atlas Impala ex-South African Air Force. The last examples were retired on 2 December 2010.<ref>{{cite web |url =",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB-326_Xavante",
+   "appui": "ref"
+  },
+  "PRY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "samoloty EMB312 Tucano i EMB-326 Xavante",
+   "source": "https://www.altair.com.pl/wiadomosci/pdf/2179",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Afrique du Sud": "MB-326M et Impala, pas des Xavante brésiliens",
+  "Australie": "MB-326H, pas la version brésilienne",
+  "Italie": "MB-326 d'origine, fiche voisine",
+  "Togo": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Fiche limitée à la version Embraer : les autres utilisateurs relèvent du MB-326"
+}

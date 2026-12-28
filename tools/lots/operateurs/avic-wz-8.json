@@ -1,0 +1,17 @@
+{
+ "avion": "AVIC WZ-8",
+ "article": "https://en.wikipedia.org/wiki/AVIC_WZ-8",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "[[Liu'an Airbase]] in [[Anhui]] province.<ref name=\":0\" /> The H-6M bombers are reported to belong to the [[10th Bomber Division (People's Republic of China)|10th Bomber Division]].<ref name=\":0\"",
+   "source": "https://en.wikipedia.org/wiki/AVIC_WZ-8",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

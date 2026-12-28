@@ -1,0 +1,26 @@
+{
+ "avion": "PZL TS-11 Iskra",
+ "article": "https://en.wikipedia.org/wiki/PZL_TS-11_Iskra",
+ "pays": {
+  "IND": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 2004,
+   "note": null,
+   "preuve": "India,Poland,1975,,50,,TS-11 Iskra,(armed) trainer aircraft,50,?,1975; 1976,New,Iskra-Bis D armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 2021,
+   "note": null,
+   "preuve": "Poland : TS-11, 36",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -5,7 +5,7 @@
   "date_start": "1947-03-11T23:00:00.000Z",
   "date_end": "1991-12-25T23:00:00.000Z",
   "description": "Confrontation indirecte entre les États-Unis et l'Union soviétique, marquée par des tensions géopolitiques et des conflits par procuration à travers le monde.",
-  "count": 161,
+  "count": 159,
   "outcome": null,
   "context": null,
   "narrative": null,
@@ -1438,20 +1438,8 @@
       "role_sources": []
     },
     {
-      "id": 407,
-      "name": "MiG-21 Allemand",
-      "little_description": "Chasseur supersonique soviétique de 3e génération au service de l'Allemagne de l'Est puis réunifiée",
-      "image_url": "/assets/airplanes/mig21-allemand.jpg",
-      "date_first_fly": "1956-06-13T23:00:00.000Z",
-      "date_operationel": "1962-05-31T23:00:00.000Z",
-      "country_code": "DEU",
-      "country_name": "Allemagne",
-      "type_name": "Chasseur",
-      "generation": 3,
-      "side_key": null,
-      "role": null,
-      "type_name_fr": "Chasseur",
-      "role_sources": []
+      "id": null,
+      "name": "MiG-21"
     },
     {
       "id": 374,
@@ -1643,22 +1631,6 @@
       "side_key": null,
       "role": null,
       "type_name_fr": "Reconnaissance",
-      "role_sources": []
-    },
-    {
-      "id": 204,
-      "name": "F-104 Starfighter Allemand",
-      "little_description": "Intercepteur supersonique de 2e génération surnommé le \"Witwenmacher\"",
-      "image_url": "/assets/airplanes/f104-allemand.jpg",
-      "date_first_fly": "1960-10-04T23:00:00.000Z",
-      "date_operationel": "1961-05-31T23:00:00.000Z",
-      "country_code": "DEU",
-      "country_name": "Allemagne",
-      "type_name": "Intercepteur",
-      "generation": 2,
-      "side_key": null,
-      "role": null,
-      "type_name_fr": "Intercepteur",
       "role_sources": []
     },
     {
@@ -1966,20 +1938,8 @@
       "role_sources": []
     },
     {
-      "id": 409,
-      "name": "MiG-23 Allemand",
-      "little_description": "Chasseur multirôle soviétique de 3e génération à géométrie variable au service de l'Allemagne de l'Est",
-      "image_url": "/assets/airplanes/mig23-allemand.jpg",
-      "date_first_fly": "1967-06-09T23:00:00.000Z",
-      "date_operationel": "1978-05-31T22:00:00.000Z",
-      "country_code": "DEU",
-      "country_name": "Allemagne",
-      "type_name": "Multirôle",
-      "generation": 3,
-      "side_key": null,
-      "role": null,
-      "type_name_fr": "Multirôle",
-      "role_sources": []
+      "id": null,
+      "name": "MiG-23"
     },
     {
       "id": 304,
@@ -2047,7 +2007,7 @@
     },
     {
       "id": 205,
-      "name": "F-104S Starfighter Italien",
+      "name": "F-104S Starfighter",
       "little_description": "Intercepteur supersonique de 2e génération produit sous licence par Aeritalia",
       "image_url": "/assets/airplanes/f104-italien.jpg",
       "date_first_fly": "1968-12-21T23:00:00.000Z",
@@ -2158,20 +2118,8 @@
       "role_sources": []
     },
     {
-      "id": 236,
-      "name": "F-4 Phantom II Allemand",
-      "little_description": "Chasseur multirôle de 3e génération au service de la Luftwaffe",
-      "image_url": "/assets/airplanes/f4-phantom-2-allemand.jpg",
-      "date_first_fly": "1973-05-17T23:00:00.000Z",
-      "date_operationel": "1973-08-31T23:00:00.000Z",
-      "country_code": "DEU",
-      "country_name": "Allemagne",
-      "type_name": "Multirôle",
-      "generation": 3,
-      "side_key": null,
-      "role": null,
-      "type_name_fr": "Multirôle",
-      "role_sources": []
+      "id": null,
+      "name": "F-4 Phantom II"
     },
     {
       "id": 95,
@@ -2191,7 +2139,7 @@
     },
     {
       "id": 33,
-      "name": "Alpha Jet Allemand",
+      "name": "Alpha Jet",
       "little_description": "Avion d'appui aérien léger et d'entraînement avancé franco-allemand",
       "image_url": "/assets/airplanes/alpha-jet-allemand.jpg",
       "date_first_fly": "1973-10-25T23:00:00.000Z",
@@ -2206,36 +2154,8 @@
       "role_sources": []
     },
     {
-      "id": 610,
-      "name": "Panavia Tornado Allemand",
-      "little_description": "Avion d'attaque et de suppression des défenses aériennes de 4e génération",
-      "image_url": "/assets/airplanes/tornado-allemand.jpg",
-      "date_first_fly": "1974-08-13T23:00:00.000Z",
-      "date_operationel": "1981-05-31T22:00:00.000Z",
-      "country_code": "DEU",
-      "country_name": "Allemagne",
-      "type_name": "Multirôle",
-      "generation": 4,
-      "side_key": null,
-      "role": null,
-      "type_name_fr": "Multirôle",
-      "role_sources": []
-    },
-    {
-      "id": 611,
-      "name": "Panavia Tornado Italien",
-      "little_description": "Chasseur-bombardier à géométrie variable de 4e génération en service dans l'Aeronautica Militare",
-      "image_url": "/assets/airplanes/tornado-italien.jpg",
-      "date_first_fly": "1974-08-13T23:00:00.000Z",
-      "date_operationel": "1982-07-31T22:00:00.000Z",
-      "country_code": "ITA",
-      "country_name": "Italie",
-      "type_name": "Multirôle",
-      "generation": 4,
-      "side_key": null,
-      "role": null,
-      "type_name_fr": "Multirôle",
-      "role_sources": []
+      "id": null,
+      "name": "Panavia Tornado"
     },
     {
       "id": 80,
@@ -2318,20 +2238,8 @@
       "role_sources": []
     },
     {
-      "id": 410,
-      "name": "MiG-29 Allemand",
-      "little_description": "Chasseur de supériorité aérienne de 4e génération, joyau hérité de l'Allemagne de l'Est",
-      "image_url": "/assets/airplanes/mig29-allemand.jpg",
-      "date_first_fly": "1977-10-05T23:00:00.000Z",
-      "date_operationel": "1988-04-30T22:00:00.000Z",
-      "country_code": "DEU",
-      "country_name": "Allemagne",
-      "type_name": "Chasseur",
-      "generation": 4,
-      "side_key": null,
-      "role": null,
-      "type_name_fr": "Chasseur",
-      "role_sources": []
+      "id": null,
+      "name": "MiG-29"
     },
     {
       "id": 14,

@@ -1,0 +1,23 @@
+{
+ "avion": "PZL M26 Iskierka",
+ "article": "https://en.wikipedia.org/wiki/PZL_M26_Iskierka",
+ "pays": {
+  "VEN": {
+   "statut": null,
+   "debut": 1998,
+   "fin": null,
+   "note": {
+    "fr": "Garde nationale",
+    "en": "National Guard"
+   },
+   "preuve": "Venezuela,Poland,1997,,2,,M26 Iskierka,trainer aircraft,2,,1998,New,For National Guard",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "usage civil uniquement",
+  "Pologne": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Pologne : aucun emploi militaire attesté dans l'article, à trancher"
+}

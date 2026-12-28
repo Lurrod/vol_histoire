@@ -1,0 +1,46 @@
+{
+ "avion": "Scottish Aviation Twin Pioneer",
+ "article": "https://en.wikipedia.org/wiki/Scottish_Aviation_Twin_Pioneer",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1972,
+   "note": null,
+   "preuve": "The [[Royal Air Force]] ordered 39 aircraft, which were built between 1958 and 1959, deployed in [[Aden]] and the Far East.<ref name=\"BAe1\"/> It was used extensively by British forces in the",
+   "source": "https://en.wikipedia.org/wiki/Scottish_Aviation_Twin_Pioneer",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Malaysia,1970,?,12,,Twin Pioneer,light transport aircraft,12,,1971,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,United Kingdom,1958,,1,,Twin Pioneer,light transport aircraft,1,,1958,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NPL": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Nepal,United Kingdom,1964,?,3,?,Twin Pioneer,light transport aircraft,3,,1965,Second hand,Second-hand; incl for VIP transport with Royal Flight; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Oman": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

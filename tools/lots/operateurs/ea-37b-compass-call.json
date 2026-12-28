@@ -1,0 +1,19 @@
+{
+ "avion": "EA-37B Compass Call",
+ "article": "https://en.wikipedia.org/wiki/L3Harris_EA-37B_Compass_Call",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "service with the [[United States Air Force]] with the first example delivered on 23 August 2024 to [[Davis–Monthan Air Force Base]] for crew training.<ref name=\"Hadley37\">{{Citation |last=Hadley",
+   "source": "https://en.wikipedia.org/wiki/L3Harris_EA-37B_Compass_Call",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Italie": "systèmes commandés, avions non livrés"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,119 @@
+{
+ "avion": "F-4 Phantom II",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": 1973,
+   "note": {
+    "fr": "Loués en attendant le F-111",
+    "en": "Leased while awaiting the F-111"
+   },
+   "preuve": "The Royal Australian Air Force (RAAF) leased 24 USAF F-4Es from 1970 to 1973 while waiting for their order for the [[General Dynamics F-111C]] to be delivered. They were so well-liked that the RAAF",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 2013,
+   "note": null,
+   "preuve": "* [[German Air Force]] (RF-4E 1971 to 1994; F-4F 1973 to 2013; F-4E 1978 to 1992)<ref>{{cite web |first=Joseph F. |last=Baugher |url=http://www.joebaugher.com/usaf_fighters/f4_43.html |title=Phantom",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2020,
+   "note": null,
+   "preuve": "In 1979, the [[Egyptian Air Force]] purchased 35 former USAF F-4Es along with a number of Sparrow, Sidewinder and Maverick missiles from the U.S. for $594&nbsp;million as part of the \"Peace Pharaoh\"",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 2002,
+   "note": null,
+   "preuve": "* [[Spanish Air Force]] (F-4C 1971 to 1990; RF-4C 1978 to 2002)<ref>{{cite web |first=Joseph F. |last=Baugher |url=http://www.joebaugher.com/usaf_fighters/f4_49.html |title=Phantom with Spain",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 1992,
+   "note": null,
+   "preuve": "* [[Fleet Air Arm]] (F-4K 1968 to 1978)<ref name=\"Thunder\"/>",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Hellenic Air Force]] – 16 F-4E AUPs (Peace Icarus 2000 variant) in service {{as of|2026|September|lc=on|url=https://apnews.com/article/greece-jet-crash-air-show-athens-532058afd7757cbf8725b95b34dc",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Islamic Republic of Iran Air Force]] – 60 F-4D, F-4E, and RF-4Es in service {{as of|2021|lc=on}}<ref name=\"SamuraiSunset2\">{{cite magazine |last=Taghvaee|first=Babak|date=April 2021|title=Samurai",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 2004,
+   "note": null,
+   "preuve": "* [[Israeli Air Force]] (F-4E 1969 to 2004;<ref>{{cite web |first=Joseph F. |last=Baugher |url=http://www.joebaugher.com/usaf_fighters/f4_41.html |title=Phantom with Israel |website=Joe Baugher",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 2021,
+   "note": null,
+   "preuve": "* [[Japan Air Self-Defense Force]] (F-4EJ 1971 to 2021;<ref name=\"Japanretired\"/> RF-4E 1974 to 2020; RF-4EJ 1992 to 2020)<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 2024,
+   "note": null,
+   "preuve": "* [[Republic of Korea Air Force]] (F-4D 1969 to 2010;<ref>{{cite web |first=David |last=Donald |url=https://www.ainonline.com/aviation-news/defense/2010-07-02/mcdonnell-f-4d-phantom-bows-out-service",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Air Force]] – 30 F-4E 2020 Terminators in service {{as of|2024|lc=on}}<ref name=\":1\">{{Cite book |title=Military Balance 2024 |publisher=IISS |year=2024 |isbn=978-1032780047}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 2016,
+   "note": null,
+   "preuve": "1967 to 1991;<ref name=\"ANGPhantom\"/> F-4G 1978 to 1996;<ref name=\"USAFPhantom\"/> QF-4 1997 to 2016)<ref>{{cite web |first=Paul |last=Holcomb",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,20 @@
+{
+ "avion": "Kawasaki KAT-1",
+ "article": "https://en.wikipedia.org/wiki/Kawasaki_KAT-1",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Un seul prototype, dans la force terrestre",
+    "en": "A single prototype, with the ground force"
+   },
+   "preuve": "T-34 Mentor|Beech Mentor]] was chosen in preference by the JADF as its primary trainer.<ref name=JAWA57/> The first prototype served with the [[Japan Ground Self-Defense Force]].<ref",
+   "source": "https://en.wikipedia.org/wiki/Kawasaki_KAT-1",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Fiche « Annulé » mais l'article dit que le 1er prototype a servi dans la JGSDF"
+}

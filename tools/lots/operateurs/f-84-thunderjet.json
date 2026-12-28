@@ -1,0 +1,134 @@
+{
+ "avion": "F-84 Thunderjet",
+ "article": "https://en.wikipedia.org/wiki/Republic_F-84_Thunderjet",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1956,
+   "note": null,
+   "preuve": "* [[Belgian Air Force]] operated 21 F-84Es and 192 F-84Gs, with deliveries from April 1951.{{sfn|Willis|2008|p=162}} Replaced by F-84Fs and RF-84Fs in 1956. 54 Thunderjets were destroyed in crashes",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84_Thunderjet",
+   "appui": "ref"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1962,
+   "note": null,
+   "preuve": "Denmark,United States,1951,?,244,?,F-84 Thunderjet,fighter/ground-attack aircraft,244,?,1951; 1952; 1953; 1954,New,'MDAP' aid; incl 6 F-84E and 238 F-84G versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1952,?,354,?,F-84 Thunderjet,fighter/ground-attack aircraft,354,?,1952; 1953; 1954,New,'MDAP' aid; incl some 30 F-84E and some 324 F-84G version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1960,
+   "note": null,
+   "preuve": "Greece,United States,1951,?,171,?,F-84 Thunderjet,fighter/ground-attack aircraft,171,?,1951; 1952; 1954; 1955,New,'MDAP' aid; F-84G version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1965,
+   "note": null,
+   "preuve": "* [[Imperial Iranian Air Force]] operated 34 F-84Gs from May 1957 until February 1965 as part of a military aid program by the United States.{{sfn|Willis|2008|p=163}}",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84_Thunderjet",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,1951,?,250,,F-84 Thunderjet,fighter/ground-attack aircraft,250,,1952; 1953,New,F-84G version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Netherlands,United States,1950,?,207,,F-84 Thunderjet,fighter/ground-attack aircraft,207,?,1951; 1952; 1953,New,'MDAP' aid; incl 41 F-84E (incl 21 F-84E modified in Netherlands to RF-84E reconnaissanc",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1960,
+   "note": null,
+   "preuve": "Norway,United States,1951,?,206,,F-84 Thunderjet,fighter/ground-attack aircraft,206,?,1951; 1952; 1953,New,'MDAP' aid; incl 6 F-84E and 200 F-84G versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1973,
+   "note": null,
+   "preuve": "Portugal,United States,1951,?,109,?,F-84 Thunderjet,fighter/ground-attack aircraft,109,?,1952; 1953; 1954; 1955,New,Incl second-hand (but maximum only few years old); 'MDAP' aid; F-84G version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1966,
+   "note": null,
+   "preuve": "* [[Royal Thai Air Force]] operated 31 F-84Gs (designated B.Kh.16{{sfn|Thai Military Aircraft Designations}}) from 1956 until 1966.{{sfn|Willis|2008|p=165}}",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84_Thunderjet",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,United States,1951,,358,?,F-84 Thunderjet,fighter/ground-attack aircraft,358,?,1952; 1953; 1954; 1955,Second hand,Second-hand; 'MDAP' aid; F-84G version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1964,
+   "note": null,
+   "preuve": "Taiwan,United States,1951,,170,,F-84 Thunderjet,fighter/ground-attack aircraft,170,?,1951; 1952; 1953,New,'MDAP' aid; F-84G version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1964,
+   "note": null,
+   "preuve": "* [[United States Air Force]] operated 226 F-84Bs, 191 F-84Cs, 154 F-84Ds, 743 F-84Es and 789 F-84Gs.{{sfn|Willis|2008|p=159}}",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84_Thunderjet",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1974,
+   "note": null,
+   "preuve": "* [[Yugoslav Air Force]] operated 219 F-84Gs from June 1953 until 1974.{{sfn|Willis|2008|p=165}} In May 1963, one Thunderjet crashed and exploded on a building in [[Slavina, Postojna]], killing two",
+   "source": "https://en.wikipedia.org/wiki/Republic_F-84_Thunderjet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

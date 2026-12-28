@@ -1,0 +1,37 @@
+{
+ "avion": "Chengdu J-10",
+ "article": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "PLA training units received the J-10 ahead of schedule starting in 2003.{{sfn|Wood|Stewart|2019|p=62}} Weapons tests occurred in the fall of that year.{{sfn|Wood|Stewart|2019|p=63}} The design was",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,China,2021,,25,?,J-10C,fighter/ground-attack aircraft,20,?,2022; 2023,New,FC-20E (J-10CE) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Uzbekistan Air and Air Defence Forces]]: At least six aircraft are in service as of August 2026.<ref>{{Cite news |date=2026-08-16 |title=Global Defense Insight (@Defense_Talks) on X",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "commande de J-10CE non confirmée officiellement"
+ },
+ "remarques": ""
+}

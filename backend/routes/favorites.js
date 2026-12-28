@@ -3,6 +3,7 @@ const { authorize } = require('../middleware/auth');
 const asyncHandler = require('../middleware/asyncHandler');
 const favoritesRepo = require('../repositories/favorites');
 const { idParam } = require('../middleware/input-guards');
+const { localizeSummaries } = require('../utils/airplane-summary');
 
 module.exports = function createFavoritesRouter(getPool) {
   const router = express.Router();
@@ -14,7 +15,11 @@ module.exports = function createFavoritesRouter(getPool) {
   // Favoris
   // -----------------------------------------------------------------------------
   router.get('/favorites', authorize([1, 2, 3]), asyncHandler(async (req, res) => {
-    res.json(await favoritesRepo.listForUser(getPool(), req.user.id));
+    const rows = await favoritesRepo.listForUser(getPool(), req.user.id);
+    // Nom anglais du pays gardé dans les deux langues : les réglages changent
+    // de langue sans redemander la liste.
+    res.json(localizeSummaries(rows, req.lang)
+      .map((row, i) => ({ ...row, country_name_en: rows[i].country_name_en })));
   }));
 
   router.post('/favorites/:airplaneId', authorize([1, 2, 3]), asyncHandler(async (req, res) => {

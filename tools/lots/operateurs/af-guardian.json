@@ -1,0 +1,17 @@
+{
+ "avion": "AF Guardian",
+ "article": "https://en.wikipedia.org/wiki/Grumman_AF_Guardian",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1955,
+   "note": null,
+   "preuve": "as AF-2W (TB3F-1S) and AF-2S (TB3F-2S), the Guardian entered fleet service on 27 September 1950 with three aircraft delivered to [[VS-24]],<ref>Kowalski 1991, p. 14.</ref> with full service",
+   "source": "https://en.wikipedia.org/wiki/Grumman_AF_Guardian",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

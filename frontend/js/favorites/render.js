@@ -89,10 +89,11 @@
       container.innerHTML = `
         <div class="empty-state">
           <i class="fas fa-search"></i>
-          <h3>Aucun résultat</h3>
-          <p>Aucun favori ne correspond à votre recherche</p>
+          <h3 data-i18n="favorites.empty_search_title">Aucun résultat</h3>
+          <p data-i18n="favorites.empty_search_desc">Aucun favori ne correspond à votre recherche</p>
         </div>
       `;
+      i18n.applyToDOM?.(container);
       return;
     }
 

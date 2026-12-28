@@ -1,0 +1,19 @@
+{
+ "avion": "C-2 Greyhound",
+ "article": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 2026,
+   "note": null,
+   "preuve": "| retired = 28 July 2026<ref name=twz20260629/>",
+   "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Japon": "Kawasaki C-2, autre avion"
+ },
+ "remarques": ""
+}

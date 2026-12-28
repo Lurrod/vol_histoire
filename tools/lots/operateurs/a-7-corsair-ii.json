@@ -1,0 +1,46 @@
+{
+ "avion": "A-7 Corsair II",
+ "article": "https://en.wikipedia.org/wiki/LTV_A-7_Corsair_II",
+ "pays": {
+  "GRC": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 2014,
+   "note": null,
+   "preuve": "Greece,United States,1974,,60,,A-7E Corsair-2,fighter/ground-attack aircraft,60,?,1975; 1976; 1977; 1978,New,$259 m deal; A-7H version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 1999,
+   "note": null,
+   "preuve": "Portugal,United States,1980,,20,,A-7A Corsair-2,fighter/ground-attack aircraft,20,?,1981; 1982,Second hand but modernized,Second-hand but modernized to A-7P before delivery; $198 m deal (incl 8 more f",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": 2007,
+   "note": null,
+   "preuve": "Thailand,United States,1994,,18,,A-7E Corsair-2,fighter/ground-attack aircraft,18,?,1995; 1996; 1997,Second hand,Second-hand; $82 m deal (incl 3-7 more for spare parts only); incl 4 TA-7C trainer vers",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1993,
+   "note": null,
+   "preuve": "is required to run on the [[IBM System/4 Pi|IBM 4PI TC-2]] computer.}}</ref> It was the first U.S. aircraft to have a modern [[head-up display]], (made by [[Marconi Electronic",
+   "source": "https://en.wikipedia.org/wiki/LTV_A-7_Corsair_II",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Pakistan": "achat négocié puis refusé, jamais livré"
+ },
+ "remarques": ""
+}

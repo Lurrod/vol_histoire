@@ -1,0 +1,138 @@
+{
+ "avion": "English Electric Canberra",
+ "article": "https://en.wikipedia.org/wiki/English_Electric_Canberra",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": 2000,
+   "note": null,
+   "preuve": "Argentina,United Kingdom,1968,?,12,,Canberra B-2,bomber aircraft,12,?,1970; 1971,Second hand but modernized,Second-hand but modernized before delivery to Canberra B-62 and Canberra B-64; $9.6 m or $22",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,United Kingdom,1951,?,50,,Canberra B-2,bomber aircraft,50,?,1951; 1952; 1953; 1954; 1955; 1956; 1957; 1958,New,Canberra B-20 version; incl 48 assembled from kits in Australia and 2 Canberra",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United Kingdom,1982,,3,,Canberra PR-9,reconnaissance aircraft,3,,1982,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,United Kingdom,1954,,6,,Canberra B-2,bomber aircraft,6,,1955,New,Canberra B-6 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,United Kingdom,1968,,4,,Canberra B-2,bomber aircraft,4,,1969,Second hand but modernized,Second-hand; Canberra B-2 version modernized before delivery to Canberra B-52",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 2006,
+   "note": null,
+   "preuve": "The Canberra served for more than 50&nbsp;years with some operators. In June&nbsp;2006, the RAF retired the last three of its Canberras 57&nbsp;years after its first flight. Three of the",
+   "source": "https://en.wikipedia.org/wiki/English_Electric_Canberra",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 2007,
+   "note": null,
+   "preuve": "India,United Kingdom,1957,,54,,Canberra B(I)-8,bomber aircraft,54,?,1957; 1958; 1959,New,Canberra B(I)-58 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1970,
+   "note": null,
+   "preuve": "New Zealand,United Kingdom,1957,?,12,,Canberra B-2,bomber aircraft,12,,1958,Second hand,Second-hand; lease",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United Kingdom,1955,,8,,Canberra B(I)-8,bomber aircraft,8,,1956,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": {
+    "fr": "Deux avions d'écoute électronique",
+    "en": "Two signals-intelligence aircraft"
+   },
+   "preuve": "Sweden,United Kingdom,1960,?,2,,Canberra B-2,bomber aircraft,2,?,1961,Second hand but modernized,Second-hand; modified to Canberra T-11 trainer version before delivery and modified in Sweden to SIGINT",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United Kingdom,1952,,6,,Canberra B-2,bomber aircraft,6,,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,United Kingdom,1962,,6,,Canberra B(I)-8,bomber aircraft,6,,1962,New,Canberra B(I)-12 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1983,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "Zimbabwe,United Kingdom,1958,?,18,,Canberra B-2,bomber aircraft,18,,1958,Second hand,Second-hand; incl 3 Canberra T-4 trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "France": "exemplaires du Centre d'essais en vol, emploi d'essais",
+  "États-Unis": "deux Canberra pour la mise au point du B-57, fiche distincte",
+  "Pakistan": "B-57, fiche distincte",
+  "Sud-Vietnam": "B-57, fiche distincte",
+  "Taïwan": "RB-57, fiches distinctes",
+  "Allemagne": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

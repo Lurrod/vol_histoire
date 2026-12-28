@@ -1,0 +1,17 @@
+{
+ "avion": "AISA I-115",
+ "article": "https://en.wikipedia.org/wiki/AISA_I-115",
+ "pays": {
+  "ESP": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1976,
+   "note": null,
+   "preuve": "I-115s were delivered to the Spanish airforce, 150<ref name=\"Janes56\"/> by the Spring of 1956; at that time there was an order for another 150. They were initially known as the type EE.6, EE being",
+   "source": "https://en.wikipedia.org/wiki/AISA_I-115",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,131 @@
+{
+ "avion": "C-123 Provider",
+ "article": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+ "pays": {
+  "EGY": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Saudi Arabia,1980,?,1,,C-123K Provider,transport aircraft,1,,1981,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Khmer Air Force]] - received 21 C-123Ks in 1973<ref name=\"am222p123\">Beck 2022, p. 123</ref>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Lao Air Force]] - received 10 in 1973<ref name=\"am222p123\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1987,
+   "fin": null,
+   "note": {
+    "fr": "Police antidrogue",
+    "en": "Anti-narcotics police"
+   },
+   "preuve": "Peru,United States,1987,?,1,,C-123K Provider,transport aircraft,1,,1987,Second hand,Second-hand; aid; for Police anti-narcotics operations",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Philippine Air Force]] - received 19 from 1973<ref name=\"am222p123\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Korea Air Force]] - C-123Ks from 1973 and C-123Js from 1977<ref name=\"am222p123\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Saudi Air Force]] - Six C-123Bs acquired in 1957. Five returned to US in 1966–67.<ref name=\"am222p123\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Salvadoran Air Force]] - received three C-123Ks in 1982<ref name=\"am222p123\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1995,
+   "note": null,
+   "preuve": "* [[Royal Thai Air Force]]<ref name=\"am222p123\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1981,
+   "note": null,
+   "preuve": ":: 34th \"[[Black Bat Squadron]]\", 1962 to 1973<ref name=\"Pocock\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1958, the [[United States Coast Guard]] (USCG) received its first HC-123B from the USAF, followed by seven more<ref name=\":0\">{{Cite web |title=Fairchild C-123B \"Provider\" (1958)",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1983,
+   "note": null,
+   "preuve": "* [[Venezuelan Air Force]] - 18 C-123Bs acquired 1958, in use until 1983<ref name=\"am222p123\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Vietnam Air Force]] - 64 C-123Ks acquired 1971–72.<ref name=\"am222p123\"/>",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_C-123_Provider",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Nicaragua": "appareils de la CIA au profit des Contras, groupe armé",
+  "Brésil": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

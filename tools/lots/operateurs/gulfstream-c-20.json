@@ -1,0 +1,78 @@
+{
+ "avion": "Gulfstream C-20",
+ "article": "https://en.wikipedia.org/wiki/Gulfstream_III",
+ "pays": {
+  "CIV": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Armed Forces of the Republic of Ivory Coast|Ivory Coast Air Force]]<ref>{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|page=225}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Gulfstream_III",
+   "appui": "ref"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Denmark,United States,1979,,3,,Gulfstream-3 SMA-3,maritime patrol aircraft,3,,1981; 1982,New,$34 m deal; also used for VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United States,1987,,2,,Gulfstream-3,light transport aircraft,2,?,1988,New,Incl for reconnaissance role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": 2003,
+   "note": null,
+   "preuve": "* [[Italian Air Force]] operated two Gulfstream III from 1985 until 2003.<ref>{{cite web|url=http://www.aeroflight.co.uk/waf/italy/af/ital-af2-all-time.htm|title=Italian Air Force Aircraft",
+   "source": "https://en.wikipedia.org/wiki/Gulfstream_III",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "United States : Gulfstream IV (C-20G), 3",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "* [[Air Force of Zimbabwe]] - No. 3 Squadron (former operator)<ref>{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|pages=210,235–236}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Gulfstream_III",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Algérie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Cameroun": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Gabon": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Ghana": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Irlande": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Mexique": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Maroc": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Oman": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Arabie saoudite": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Togo": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Ouganda": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Venezuela": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "C-20 : Gulfstream III militaires retenus ; les Gulfstream IV étrangers (Japon, Suède, Turquie) sont écartés"
+}

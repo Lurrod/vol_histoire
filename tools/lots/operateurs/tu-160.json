@@ -1,0 +1,31 @@
+{
+ "avion": "Tu-160",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-160",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Aerospace Forces]] – 18 Tu-160/M operational, of which 5 Tu-160 in repair and modernization. There are a further 2 Tu-160M under construction. According to [[Newsweek]], 2 Tu-160M and 2",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-160",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": 1991,
+   "fin": 1999,
+   "note": null,
+   "preuve": "Soviet Union, and subsequently handed over 8 Tu-160s to Russia as exchange for gas debt relief in 1999; the remainder were scrapped under the [[Nunn–Lugar Cooperative Threat Reduction]] agreement led",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-160",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Inde": "intention d'achat seulement"
+ },
+ "remarques": ""
+}

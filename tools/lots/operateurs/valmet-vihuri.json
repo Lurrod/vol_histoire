@@ -1,0 +1,17 @@
+{
+ "avion": "Valmet Vihuri",
+ "article": "https://en.wikipedia.org/wiki/Valmet_Vihuri",
+ "pays": {
+  "FIN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "The first serial-produced Vihuri IIs were handed over to the Air Force in October 1953.",
+   "source": "https://airforcemuseum.fi/museum%20objects/valmet-vihuri-vh-18/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,20 @@
+{
+ "avion": "Lockheed A-12",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_A-12",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1968,
+   "note": {
+    "fr": "Exploité par la CIA",
+    "en": "Operated by the CIA"
+   },
+   "preuve": "longer variant able to carry a heavier fuel and camera load. The A-12 began flying missions in 1967 and its final mission was in May 1968; the program and aircraft were retired in June. The program",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_A-12",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "A-12 exploité par la CIA, une agence : à trancher (AUCUN si les agences sont exclues)"
+}

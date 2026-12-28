@@ -1,0 +1,19 @@
+{
+ "avion": "BAE Systems Phoenix",
+ "article": "https://en.wikipedia.org/wiki/BAE_Systems_Phoenix",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1999,
+   "fin": 2008,
+   "note": null,
+   "preuve": "|archive-date=14 August 2014 |url-status=dead }}</ref> The Phoenix eventually entered service in 1999, and saw limited operational use as part of the British contribution to [[Kosovo Force]] (KFOR)",
+   "source": "https://en.wikipedia.org/wiki/BAE_Systems_Phoenix",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Ukraine": "Phoenix Ghost, drone américain sans rapport"
+ },
+ "remarques": ""
+}

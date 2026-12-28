@@ -1,0 +1,17 @@
+{
+ "avion": "Canadair CP-107 Argus",
+ "article": "https://en.wikipedia.org/wiki/Canadair_CP-107_Argus",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1981,
+   "note": null,
+   "preuve": "***2 (Maritime) Operational Training Unit (2 (M) OTU) - April 1958 to 31 January 1968<ref name=Baker93>Baker, 2011, p.93</ref>",
+   "source": "https://en.wikipedia.org/wiki/Canadair_CP-107_Argus",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

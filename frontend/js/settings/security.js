@@ -109,7 +109,7 @@
         showToast(data.message || i18n.t('settings.toast_profile_error'), 'error');
       }
     } catch {
-      showToast('API non disponible. Connectez votre backend pour changer le mot de passe.', 'error');
+      showToast(i18n.t('settings.toast_network_error'), 'error');
     } finally {
       setButtonLoading(submitBtn, false, { done: saved, label: VH.settings.ui.tr('settings.btn_saved', 'Enregistré') });
     }

@@ -1,0 +1,20 @@
+{
+ "avion": "Soko J-20 Kraguj",
+ "article": "https://en.wikipedia.org/wiki/Soko_J-20_Kraguj",
+ "pays": {
+  "YUG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Kraguj was in operational use in the Territorial Defense.",
+   "source": "https://muzejvazduhoplovstva.mod.gov.rs/eng/243/soko-j-20-kraguj-243",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Republika Srpska": "entité non reconnue, pas de ligne",
+  "Croatie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

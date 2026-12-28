@@ -1,0 +1,33 @@
+{
+ "avion": "Aero L-159 ALCA",
+ "article": "https://en.wikipedia.org/wiki/Aero_L-159_Alca",
+ "pays": {
+  "CZE": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Czech Air Force]] – 16 L-159A, 5 L-159T1 and 3 L-159T2 aircraft in service as of August 2016.<ref name=\"CAFY2016\" />",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-159_Alca",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Czechia,2014,?,9,,L-159A ALCA,fighter/ground-attack aircraft,9,?,2015; 2016,New,Part of $200 m deal; originally produced for Czech Republic but declared surplus and not used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Hongrie": "un L-159B loué pour évaluation (2008-2010)",
+  "Irlande": "évalué, non acheté",
+  "Espagne": "échange conclu avec la société EADS-CASA",
+  "Royaume-Uni": "société privée d'entraînement (rôle d'adversaire)",
+  "États-Unis": "société privée Draken",
+  "Ukraine": "offre envisagée, aucune livraison connue"
+ },
+ "remarques": ""
+}

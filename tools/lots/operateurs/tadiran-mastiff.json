@@ -1,0 +1,35 @@
+{
+ "avion": "Tadiran Mastiff",
+ "article": "https://en.wikipedia.org/wiki/Tadiran_Mastiff",
+ "pays": {
+  "ISR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "combination of its long flight endurance of over seven hours and real-time video streaming gave Israeli forces unprecedented depth of coverage, speed of information delivery and on-station",
+   "source": "https://en.wikipedia.org/wiki/Tadiran_Mastiff",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Republic of Singapore Air Force]]<ref>https://www.straitstimes.com/singapore/rsafs-new-drone-heron-1-now-combat-ready</ref>",
+   "source": "https://en.wikipedia.org/wiki/Tadiran_Mastiff",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[United States Navy]]<ref>https://www.usni.org/magazines/naval-history-magazine/2013/september/historic-aircraft-pioneering-pioneer</ref>",
+   "source": "https://en.wikipedia.org/wiki/Tadiran_Mastiff",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

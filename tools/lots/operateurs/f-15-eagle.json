@@ -1,0 +1,82 @@
+{
+ "avion": "F-15 Eagle",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+ "pays": {
+  "ISR": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,United States,1976,,4,,F-15A Eagle,fighter/ground-attack aircraft,4,,1976,Second hand but modernized,Second-hand; part of $625 m 'Peace Fox-2' deal; modernized before delivery; Israeli designat",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1978,,213,,F-15C Eagle,fighter/ground-attack aircraft,135,?,1980; 1981; 1982; 1983; 1984; 1985; 1986; 1987; 1988; 1989,New,Including 199 assembled/produced in Japan; F-15J version;",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": {
+    "fr": "Version F-15QA",
+    "en": "F-15QA version"
+   },
+   "preuve": "Qatar,United States,2017,,36,,F-15 Advanced Eagle,fighter/ground-attack aircraft,36,?,2021; 2022; 2023,New,$12 b deal; F-15QA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": {
+    "fr": "Version F-15K dérivée du F-15E",
+    "en": "F-15K version, based on the F-15E"
+   },
+   "preuve": "South Korea,United States,2002,,40,,F-15E Strike Eagle,fighter/ground-attack aircraft,18,?,2005; 2006,New,$4.2 b 'F-X' programme (offsets 65-83% incl production of components for 32 F-15K and all prod",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United States,1978,,62,,F-15C Eagle,fighter/ground-attack aircraft,62,?,1981; 1982; 1983,New,$2.85 b 'Peace Sun' deal; incl 15 F-15D; incl 2 kept in storage in USA (after Israeli protests",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": {
+    "fr": "Version F-15SG dérivée du F-15E",
+    "en": "F-15SG version, based on the F-15E"
+   },
+   "preuve": "Singapore,United States,2005,,12,,F-15E Strike Eagle,fighter/ground-attack aircraft,12,?,2009; 2010,New,$1 b 'NFRP' or 'Peace Carvin 5' programme; F-15SG version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "F-15 is the [[United States Air Force]]. The first Eagle, an F-15B, was delivered on 13 November 1974.<ref name=scutts>Scutts 1989, p. 47.</ref> In January 1976, the first Eagle destined for a combat",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Soudan": "F-15C saoudien d'un pilote déserteur, rendu trois mois plus tard"
+ },
+ "remarques": ""
+}

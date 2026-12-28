@@ -1,0 +1,17 @@
+{
+ "avion": "Sagem Crécerelle",
+ "article": "https://en.wikipedia.org/wiki/SAGEM_Crecerelle",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "In-service in the French Army: Summer 1994",
+   "source": "https://man.fas.org/dod-101/sys/ac/row/crecerelle.htm",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

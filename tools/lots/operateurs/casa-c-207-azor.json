@@ -1,0 +1,17 @@
+{
+ "avion": "CASA C-207 Azor",
+ "article": "https://en.wikipedia.org/wiki/CASA_C-207_Azor",
+ "pays": {
+  "ESP": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "the Spanish Air Force ordered ten. The first model, designated T.7A entered service in 1960.",
+   "source": "https://all-andorra.com/the-casa-c-207-azor/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

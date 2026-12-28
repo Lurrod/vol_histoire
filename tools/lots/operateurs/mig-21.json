@@ -1,0 +1,457 @@
+{
+ "avion": "MiG-21",
+ "article": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "received 40 MiG-21F-13 ({{transliteration|ru|izd}}. 74) in 1973",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "AGO": {
+   "statut": null,
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "The first MiG-21 deliveries to Angola included 12 MiG-21MFs, delivered from the USSR starting in January 1976.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "AZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The MiG-21 was phased out in 2023-24.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "BFA": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Eight 'MiG-21bis' ({{transliteration|ru|izd}}. 75A) and two 'MiG-21UM' delivered in 1984; all non-operational by 1993.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Received 12 MiG-21MF and 2 MiG-21UM second hand from Soviet Union in 1973.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 2015,
+   "note": null,
+   "preuve": "On 18 December 2015, Bulgaria retired their last three serviceable MiG-21s",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": {
+    "fr": "MiG-21F-13 soviétiques seulement, J-7 chinois non comptés",
+    "en": "Soviet MiG-21F-13s only, Chinese-built J-7s not counted"
+   },
+   "preuve": "Three complete 'MiG-21F-13' and 20 kits were sent from the USSR to China in 1961",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "and two 'MiG-21UM' were delivered starting in 1988; all out of use by 1997.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1992,
+   "note": null,
+   "preuve": "Legendární letoun MiG-21 působil ve službě Československa a následně ve službě ČR již od roku 1962.",
+   "source": "https://www.novinky.cz/clanek/domaci-mig-21-naposledy-proletl-nad-ceskou-republikou-40102858",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "The radar-less MiG-21F-13s were all retired in 1995, and the MiG-21s that remain are stored, not flying.",
+   "source": "https://aerocorner.com/blog/cuban-air-force/",
+   "appui": "autre"
+  },
+  "CZE": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 2005,
+   "note": null,
+   "preuve": "THE SERVICE OF MiG-21 AIRCRAFT IN THE CZECH AIR FORCE WAS TERMINATED ON 1 JULY 2005 AFTER 43 YEARS, AND THEY WERE REPLACED BY JAS-39 GRIPEN SUPERSONICS.",
+   "source": "https://mocr.mo.gov.cz/scripts/detail.php?id=6226",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1990,
+   "note": null,
+   "preuve": "251 MiG-21s of seven versions were handed over to the Luftwaffe upon reunification",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "First received MiG-21F-13s starting in 1965, a total of 40 delivered;",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt's remaining MiG-21 fighters were apparently taken out of service sometime after 2010",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "48 MiG-21MF and MiG-21UM received 1977–1978",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 1998,
+   "note": null,
+   "preuve": "Fighters: MiG-21bis Fishbed-N (26; 1977–1998), MiG-21F-13 Fishbed-C (22; 1963–1986)",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "GIN": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "8 'MiG-21MF' and one 'MiG-21U' delivered in 1986.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "GNB": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Six 'MiG-21MF' and one 'MiG-21UM' were delivered from Soviet surplus in the late 1980s. All are out of service.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "HRV": {
+   "statut": "retire",
+   "debut": 1992,
+   "fin": 2024,
+   "note": null,
+   "preuve": "In November 2024, the last remaining MiG-21s (four fighters and two trainers) were retired.",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+   "appui": "ref"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 2000,
+   "note": null,
+   "preuve": "Due to growing financial problems the retirement was moved up and sealed with a large-scale farewell event on August 24, 2000.",
+   "source": "https://www.mig-21.de/english/inservice.htm",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1970,
+   "note": null,
+   "preuve": "spare part embargo by the Soviet Union and removed from service in 1970.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 2025,
+   "note": null,
+   "preuve": "The final aircraft were retired on 26 September 2025, ending over six decades of service in the IAF.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq received its first 16 MiG-21F-13s in 1962;",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "As of 2007, all MiG-21 are reported to be stored and out of service.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Thirteen MiG-21PFM and two MiG-21U were delivered in 1975, followed by ten MiG-21MF in 1985; none are now airworthy.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "[[Libyan Air Force]] - 9 in service as of 2026.",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+   "appui": "ref"
+  },
+  "MDG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "All MiG-21s were placed in storage by 2001.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya, Mali, Mozambique and Sudan are also listed as owning small numbers of MiG-21s.",
+   "source": "https://www.flightglobal.com/fixed-wing/2025/09/india-retires-last-mig-21-bison-fighters-after-six-decades/",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Received 44 aircraft in 1977–1984.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "MOZ": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya, Mali, Mozambique and Sudan are also listed as owning small numbers of MiG-21s.",
+   "source": "https://www.flightglobal.com/fixed-wing/2025/09/india-retires-last-mig-21-bison-fighters-after-six-decades/",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "24 MiG-21MF and 6 MiG-21UM were delivered in 1975",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 2003,
+   "note": null,
+   "preuve": "Between 1971 and 1981 Poland received 54 'MiG-21UM's; all were likewise retired at the end of 2003.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Air forces with significant numbers of MiG-21s in their inventory include North Korea (26), Angola (23) and Yemen (19).",
+   "source": "https://www.flightglobal.com/fixed-wing/2025/09/india-retires-last-mig-21-bison-fighters-after-six-decades/",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 2023,
+   "note": null,
+   "preuve": "All MiG-21 aircraft were withdrawn from service in May 2023.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1998,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "As a result of the fleet rationalization in early 1998 Russia has withdrawn from use the MiG-21 (as well as the MiG-23).",
+   "source": "https://www.mig-21.de/english/inservice.htm",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": null,
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "18 MiG-21M fighters were delivered from the USSR starting in 1969, together with some MiG-21US trainers.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "The SAC received 33 MiG-21MF fighters and 3 MiG-21US trainers starting in 1974.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "SRB": {
+   "statut": "retire",
+   "debut": 1992,
+   "fin": 2021,
+   "note": {
+    "fr": "RF de Yougoslavie, puis Serbie-et-Monténégro jusqu'en 2006",
+    "en": "FR Yugoslavia, then Serbia and Montenegro until 2006"
+   },
+   "preuve": "The event symbolically marked the end of the aircraft’s service life in our Air Force.",
+   "source": "https://www.mod.gov.rs/eng/17410/svecani-ispracaj-legendarnog-lovca-mig-21-17410",
+   "appui": "autre"
+  },
+  "SVK": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 2003,
+   "note": null,
+   "preuve": "The last few MiG-21MFs and UMs still in service were grounded on January 1, 2003.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2024,
+   "note": null,
+   "preuve": "Syria’s entire inventory was destroyed, removing 414 aircraft from our listing",
+   "source": "https://www.flightglobal.com/fixed-wing/2025/11/how-regime-change-in-syria-affected-our-annual-world-air-forces-fleet-review/",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Fourteen MiG-21MFs and two MiG-21UMs were delivered from the USSR in 1974.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "UGA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Uganda retired its Mig-21 fleet between late 2023 and late 2024.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 2015,
+   "note": null,
+   "preuve": "[[Vietnam People's Air Force]] – retired from service in November 2015",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+   "appui": "ref"
+  },
+  "YEM": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "The service inherited MiG-21s from the air forces of both [[Yemen Arab Republic|North]] and [[South Yemen]]",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1990,
+   "note": null,
+   "preuve": "More than 40 MiG-21MF were delivered to South Yemen in 1973–1974.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1992,
+   "note": null,
+   "preuve": "operated up to 261 MiG-21s in 10 variants from 1962 till 1992.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2009,
+   "note": null,
+   "preuve": "The entire ZAFADC MiG-21 fleet was withdrawn in early 2009.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_operators",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "avions repris à la réunification mais non mis en service par la Luftwaffe, ferraillés à partir de 1992",
+  "RD Congo": "quatre avions vendus au Zaïre par la Yougoslavie, qui n'ont jamais volé",
+  "Érythrée": "avions éthiopiens capturés en 1991, non volants ou rendus à l'Éthiopie ; aucune preuve de mise en service",
+  "États-Unis": "évaluation (Have Doughnut) et rôle d'adversaire (4477th TES)",
+  "Géorgie": "un ou deux MiG-21UM gardés par l'usine de Tbilissi, transfert à l'armée de l'Air seulement supposé",
+  "Iran": "deux biplaces est-allemands livrés vers 1990, aucun vol attesté ; avions irakiens réfugiés en 1991 ; F-7 chinois non comptés",
+  "Israël": "avions capturés ou livrés par un transfuge, évaluation seulement",
+  "Kirghizistan": "avions soviétiques stockés, jamais mis en œuvre",
+  "Ukraine": "avions soviétiques restés sur place, jamais pris en compte officiellement",
+  "État islamique": "groupe armé, avions capturés en Syrie",
+  "Biélorussie": "à confirmer : ligne sans référence, aucune autre source trouvée",
+  "Turkménistan": "à confirmer : ligne sans référence, aucune autre source trouvée",
+  "Namibie": "à confirmer : une seule référence, confusion possible avec ses F-7NM chinois"
+ },
+ "remarques": "Statut null : Angola, Soudan, Yémen (inventaire FlightGlobal de septembre 2025 contre retraits signalés par Gordon 2008 ou guerre civile). Mali, Mozambique, Corée du Nord : en service d'après ce même inventaire, qui juge l'état de vol incertain. Biélorussie et Turkménistan : aucune preuve trouvée, mig-21.de ne cite pas la première et reste vague sur le second. Namibie : livre cité par l'article seulement, confusion possible avec les F-7NM. Années divergentes selon mig-21.de : Afghanistan 1974, Congo 1986, Cambodge 1986 (1982 dans l'article, laissé à null), fin en Algérie 2000 (2003 sans référence dans l'article, laissée à null). Hongrie : fin en 2001 dans l'article, cérémonie du 24 août 2000 retenue. Zambie : retrait début 2009 selon African MiGs, mais des inventaires plus récents la citaient encore. Serbie : dernier avion en vol perdu en septembre 2020, retrait officiel le 21 mai 2021."
+}

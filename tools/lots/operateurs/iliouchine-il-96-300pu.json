@@ -1,0 +1,20 @@
+{
+ "avion": "Iliouchine Il-96-300PU",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-96",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Flotte présidentielle, escadron spécial Rossiya",
+    "en": "Presidential fleet, Rossiya squadron"
+   },
+   "preuve": "A highly customized version of the Il-96-300, called the Il-96-300PU (''PU'' in [[Russian language|Russian]] stands for ''command post''), is used as the primary aircraft in the [[Russian",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-96",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Il-96-300PU exploité par le détachement d'État Rossiya, non militaire : à trancher"
+}

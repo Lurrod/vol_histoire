@@ -1,0 +1,44 @@
+{
+ "avion": "Hawker Sea Hawk",
+ "article": "https://en.wikipedia.org/wiki/Hawker_Sea_Hawk",
+ "pays": {
+  "DEU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,United Kingdom,1956,?,68,,Sea Hawk,fighter aircraft,68,?,1957; 1958; 1959,New,Incl 34 Sea Hawk F-100 fighter and 34 Sea Hawk F-101 fighter/reconnaissance version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "The Sea Hawks in Fleet Air Arm service began being removed from first line service in 1958, the year in which the Supermarine Scimitar and de Havilland Sea Vixen entered service, both of which types",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Sea_Hawk",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1983,
+   "note": null,
+   "preuve": "In Indian Navy service (beginning in 1960) Sea Hawks were used aboard the aircraft carrier {{INS|Vikrant|1961|6}}, ex-HMS ''Hercules'' and saw service during the [[Indo-Pakistani War of 1965]] and",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Sea_Hawk",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1964,
+   "note": null,
+   "preuve": "[[AIM-9 Sidewinder]] [[infrared]]-guided [[air-to-air missile]]s.<ref name = \"mason 9\"/> Between 1957 and 1964, the Dutch Navy operated 22 aircraft.<ref name=\"James p. 66\">James 1982, p. 66.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Sea_Hawk",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

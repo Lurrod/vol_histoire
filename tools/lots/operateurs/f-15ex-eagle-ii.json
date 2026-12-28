@@ -1,0 +1,24 @@
+{
+ "avion": "F-15EX Eagle II",
+ "article": "https://en.wikipedia.org/wiki/Boeing_F-15EX_Eagle_II",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Air Force]] – 22 delivered out of 268 planned<ref>{{Cite web |title=FY27 PB |url=https://www.saffm.hq.af.mil/LinkClick.aspx?fileticket=QFoSTSB9KRs%3d&portalid=84}}</ref><ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Boeing_F-15EX_Eagle_II",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Qatar": "F-15QA, désignation distincte du F-15EX",
+  "Arabie saoudite": "F-15SA, désignation distincte du F-15EX",
+  "Israël": "F-15IA commandés, non livrés",
+  "Égypte": "pourparlers sans livraison",
+  "Pologne": "avion seulement proposé",
+  "Inde": "avion seulement proposé"
+ },
+ "remarques": ""
+}

@@ -57,6 +57,10 @@
     // Langue pas encore chargée (i18n.t renvoie la clé) : on garde celui du
     // HTML plutôt que d'afficher « details.add_favorite ».
     const key = on ? 'details.remove_favorite' : 'details.add_favorite';
+    // Les clés suivent l'état : applyToDOM pose le bon nom si la langue
+    // n'arrive qu'ensuite.
+    btn.setAttribute('data-i18n-aria', key);
+    btn.setAttribute('data-i18n-title', key);
     const name = i18n.t(key);
     if (name !== key) {
       btn.setAttribute('aria-label', name);

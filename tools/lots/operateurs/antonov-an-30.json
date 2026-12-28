@@ -1,0 +1,122 @@
+{
+ "avion": "Antonov An-30",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-30",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1984,?,1,?,An-30,reconnaissance aircraft,1,,1985,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Angolan Air Force]]<ref name=\"World Air Forces 2014p9\">{{harvnb|Hoyle ''Flight International'' 2014|p=9}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-30",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Bulgarian Air Force]] – one (as of 2017)<ref name=sp>{{cite magazine |last=Przeworski |first=Marcin |date=July 2017 |title=Transportowa Europa cz.II |language= pl|magazine=Skrzydlata Polska",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-30",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "China : An-30 (EW), 3",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1975,?,1,,An-30,reconnaissance aircraft,1,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1970,?,1,?,An-30,reconnaissance aircraft,1,?,1972,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1979,?,1,,An-30,reconnaissance aircraft,1,,1980,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania : An-30 (Recce), 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Russia : An-30 (Recce), 15",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan : An-30/32, 6",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Ukraine : An-30 (Recce), 3",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1980,?,2,?,An-30,reconnaissance aircraft,2,?,1980,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Tchéquie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Mongolie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

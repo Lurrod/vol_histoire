@@ -1,0 +1,167 @@
+{
+ "avion": "MiG-19",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1963,?,18,?,MiG-19,fighter aircraft,18,?,1965,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ALB": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Albania,Soviet Union,1959,?,12,?,MiG-19PM,fighter aircraft,12,?,1959,New,Possibly second-hand (but maximum only few years old)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Bulgarian Air Force]] – The MiG-19 served in the Bulgarian Air Force from 1957/58 into the 1970s. Both MiG-19S day fighters and MiG-19P and PM all-weather fighters were operated.<ref",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1957,?,200,?,MiG-19,fighter aircraft,200,?,1958; 1959; 1960; 1962; 1963; 1964,New,Most assembled/produced in China from kits delivered before 1960 China-Soviet Union break; more pro",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1956,,53,?,MiG-19,fighter aircraft,53,?,1958; 1959; 1960,New,MiG-19S version; Czechoslovakian designation S-105",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1961,?,12,,MiG-19,fighter aircraft,12,,1961,Second hand,Second-hand; MiG-19P version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1969,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1959,?,12,,MiG-19,fighter aircraft,12,,1959,New,MiG-19S version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Soviet Union,1958,?,80,?,MiG-19,fighter aircraft,80,?,1958; 1959,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1973,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1959,,40,,MiG-19PM,fighter aircraft,40,?,1959; 1960,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Soviet Union,1961,?,35,?,MiG-19,fighter aircraft,35,?,1961; 1962,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1964,
+   "note": null,
+   "preuve": "* [[Iraqi Air Force]] – 30 MiG-19S, 10 MiG-19P, and 10 MiG-19PM were delivered in 1959 and 1960. However, only 16 MiG-19S were taken up by the Iraqi Air Force; the other aircraft were not accepted",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Pakistan Air Force]] – Received 5 ex-[[Indonesian Air Force]] MiG-19S in December 1965.<ref>{{cite web|url=https://secondtononepaf.com/2020/07/27/faithful-warrior/|title=Faithful",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1974,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1956,?,24,,MiG-19,fighter aircraft,24,,1957; 1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": null,
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,Soviet Union,1965,?,20,?,MiG-19,fighter aircraft,20,?,1966; 1967,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1972,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1958,?,17,,MiG-19,fighter aircraft,17,?,1958; 1959,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Deliveries of the new fighter to the [[Soviet Air Forces]] (VVS) began in June 1955, with the type being publicly unveiled on 3 July that year, when 48 MiG-19s took part in a flypast during an",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1966,?,30,?,MiG-19PM,fighter aircraft,15,?,1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Iran": "désignation incertaine au registre (S3120), probablement des J-6 chinois",
+  "États-Unis": "un J-6 pakistanais essayé en 1969"
+ },
+ "remarques": ""
+}

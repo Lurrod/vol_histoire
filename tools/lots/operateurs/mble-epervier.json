@@ -1,0 +1,17 @@
+{
+ "avion": "MBLE Épervier",
+ "article": "https://en.wikipedia.org/wiki/MBLE_%C3%89pervier",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1999,
+   "note": null,
+   "preuve": "The last flight with an Epervier took place on 3 September 1999.",
+   "source": "https://www.belgian-wings.be/mble-epervier",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

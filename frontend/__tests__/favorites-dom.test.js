@@ -184,7 +184,7 @@ describe('toolbar', () => {
 
   test('options : valeurs distinctes, libellé de génération, compteurs', () => {
     setup();
-    expect([...document.querySelectorAll('#country-options .filter-option')].map(o => o.dataset.value)).toEqual(['France', 'États-Unis']);
+    expect([...document.querySelectorAll('#country-options .filter-option')].map(o => o.dataset.value)).toEqual(['États-Unis', 'France']);
     expect(option('generation', '4').firstChild.textContent).toBe('4e Génération');
     expect(option('country', 'France').querySelector('.fc').textContent).toBe(' (2)');
     expect(option('type', 'Bombardier').getAttribute('aria-pressed')).toBe('false');
@@ -238,6 +238,11 @@ describe('toolbar', () => {
     const { F } = setup();
     expect(F.toolbar.activeFilterList({ country: null, generation: 2, type: 'X' })).toEqual([
       { type: 'generation', label: '2e Génération' }, { type: 'type', label: 'X' },
+    ]);
+    // Le filtre porte le nom français, la pastille montre le nom traduit.
+    const favorites = [{ country_name: 'United States', country_name_fr: 'États-Unis', type_name: 'Fighter', type_name_fr: 'Chasseur' }];
+    expect(F.toolbar.activeFilterList({ country: 'États-Unis', generation: null, type: 'Chasseur' }, favorites)).toEqual([
+      { type: 'country', label: 'United States' }, { type: 'type', label: 'Fighter' },
     ]);
   });
 

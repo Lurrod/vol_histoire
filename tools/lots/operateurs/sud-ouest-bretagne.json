@@ -1,0 +1,20 @@
+{
+ "avion": "Sud-Ouest Bretagne",
+ "article": "https://en.wikipedia.org/wiki/Sud-Ouest_Bretagne",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Armée de l'air et marine",
+    "en": "Air Force and Navy"
+   },
+   "preuve": "*[[French Air Force]]<ref name=\"stroud p203\">Stroud 1966, p. 203.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Sud-Ouest_Bretagne",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

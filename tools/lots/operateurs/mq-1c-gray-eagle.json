@@ -1,0 +1,17 @@
+{
+ "avion": "MQ-1C Gray Eagle",
+ "article": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1C_Gray_Eagle",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "**[[US Army]], Estimated 180 MQ-1C Gray Eagle as of January 2025<ref name=\"Military Balance 2025\">{{cite book |title=The Military Balance |date=2025 |publisher=[[International Institute for Strategic",
+   "source": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1C_Gray_Eagle",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

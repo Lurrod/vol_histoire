@@ -1,0 +1,17 @@
+{
+ "avion": "Kawasaki T-4",
+ "article": "https://en.wikipedia.org/wiki/Kawasaki_T-4",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "On 28 June 1988, the first production T-4 conducted its first flight; deliveries to the JASDF began in September of that year. It was observed by Kawasaki that the programme had not only been",
+   "source": "https://en.wikipedia.org/wiki/Kawasaki_T-4",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

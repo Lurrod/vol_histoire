@@ -171,21 +171,16 @@
   "TC-2 Tien Chien II": "4× Sky Sword II",
   "Wan Chien": "Wan Chien air-to-ground cruise missile"
  },
- "AMX A-1 Brésilien": {
-  "AIM-9 Sidewinder": "2× AIM-9 Sidewinders or MAA-1 Piranha",
-  "Bernardini Mk-164 30 mm": "Bernardini Mk-164 cannon (Brazilian aircraft)",
-  "Lizard": "la FAB compró a AEL un lote de 120 kits Lizard II para usar en bombas MK-83 [https://www.defensa.com/brasil/fuerza-aerea-brasilena-lanza-bombas-inteligentes-lizard-ii]",
-  "MAA-1 Piranha": "AIM-9 Sidewinders or MAA-1 Piranha",
-  "MAR-1": "including MAR-1 missiles",
-  "Mk 82": "uma carga típica consiste de seis bombas tipo Mk. 82 [https://historiadafab.rudnei.cunha.nom.br/2021/01/09/amx-international-a-1/]",
-  "Mk 83": "kits Lizard II para usar en bombas MK-83 [https://www.defensa.com/brasil/fuerza-aerea-brasilena-lanza-bombas-inteligentes-lizard-ii]"
- },
  "AMX International AMX": {
   "AIM-9 Sidewinder": "2× AIM-9 Sidewinders",
+  "Bernardini Mk-164 30 mm": "Bernardini Mk-164 cannon (Brazilian aircraft)",
   "GBU-12 Paveway II": "si poterono utilizzare anche le bombe equivalenti nella versione GBU a guida laser: GBU-10 (Mk.84), GBU-12 (Mk.82) e GBU-16 (Mk.83) [https://it.wikipedia.org/wiki/AMX_International_AMX]",
   "GBU-16 Paveway II": "si poterono utilizzare anche le bombe equivalenti nella versione GBU a guida laser: GBU-10 (Mk.84), GBU-12 (Mk.82) e GBU-16 (Mk.83) [https://it.wikipedia.org/wiki/AMX_International_AMX]",
   "JDAM": "la bombe JDAM",
+  "Lizard": "la FAB compró a AEL un lote de 120 kits Lizard II para usar en bombas MK-83 [https://www.defensa.com/brasil/fuerza-aerea-brasilena-lanza-bombas-inteligentes-lizard-ii]",
   "M61 Vulcan": "M61A1 Vulcan 6-barreled Gatling cannon (Italian aircraft)",
+  "MAA-1 Piranha": "AIM-9 Sidewinders or MAA-1 Piranha",
+  "MAR-1": "including MAR-1 missiles",
   "Mk 82": "dozens of Mk 82 bombs",
   "Mk 83": "bombe a caduta libera (Mk.82 e Mk.83) [https://it.wikipedia.org/wiki/AMX_International_AMX]"
  },
@@ -271,7 +266,7 @@
  "Alenia C-27J Spartan": {
   "Canon de 30 mm": "MC-27J 30 mm cannon"
  },
- "Alpha Jet Allemand": {
+ "Alpha Jet": {
   "AGM-65 Maverick": "2 × LAU-117A-Startschiene für je eine Raytheon AGM-65A/B „Maverick“ [https://de.wikipedia.org/wiki/Alpha_Jet]",
   "AIM-9 Sidewinder": "LAU-7/A-Startschienen für je 1 × Philco-Ford AIM-9P „Sidewinder“ [https://de.wikipedia.org/wiki/Alpha_Jet]",
   "BL755": "bis zur jeweiligen Ausmusterung für F-104G, Alpha Jet A und F-4F [https://de.wikipedia.org/wiki/BL755]",
@@ -817,32 +812,17 @@
   "Red Top": "2 × Red Top (missile) on fuselage",
   "SNEB 68 mm": "two 1000 lb bombs or four SNEB rocket pods each carrying eighteen 68 mm rockets [https://en.wikipedia.org/wiki/English_Electric_Lightning]"
  },
- "Eurofighter Typhoon Allemand": {
+ "Eurofighter Typhoon": {
   "AIM-120 AMRAAM": "AIM-120 AMRAAM",
   "AIM-9 Sidewinder": "AIM-9 Sidewinder",
-  "GBU-16 Paveway II": "German aircraft can carry four GBU-48 1000 lb bombs. [https://en.wikipedia.org/wiki/Eurofighter_Typhoon]",
-  "IRIS-T": "IRIS-T",
-  "Mauser BK-27": "Der Eurofighter ist mit der einläufigen gasbetriebenen Fünfkammerrevolverkanone Mauser BK-27 im Kaliber 27 × 145 mm ausgestattet. [https://de.wikipedia.org/wiki/Eurofighter_Typhoon]",
-  "Meteor": "MBDA Meteor"
- },
- "Eurofighter Typhoon Anglais": {
-  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
   "ASRAAM": "AIM-132 ASRAAM",
   "Brimstone": "Brimstone",
   "GBU-12 Paveway II": "the Tranche 1 version had used the GBU-12 Paveway II in combat over Libya [https://en.wikipedia.org/wiki/Eurofighter_Typhoon]",
   "GBU-16 Paveway II": "The Typhoon dropped four Enhanced Paveway II bombs, the first time it has done that operationally. [https://www.gov.uk/government/news/raf-destroys-military-vehicle-depot-in-libya]",
-  "Mauser BK-27": "Mauser BK-27 autocannon (27mm): Germany, Spain, Italy, UK, Austria, Saudi Arabia, Oman [https://en.wikipedia.org/wiki/Eurofighter_Typhoon]",
-  "Meteor": "MBDA Meteor",
-  "Paveway IV": "500-lb Paveway IV",
-  "Storm Shadow": "Storm Shadow/Scalp EG"
- },
- "Eurofighter Typhoon Italien": {
-  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
-  "AIM-9 Sidewinder": "AIM-9 Sidewinder",
-  "GBU-16 Paveway II": "4 × EGBU-16/Paveway-IV",
   "IRIS-T": "IRIS-T",
   "Mauser BK-27": "Mauser BK-27 autocannon (27mm): Germany, Spain, Italy, UK, Austria, Saudi Arabia, Oman [https://en.wikipedia.org/wiki/Eurofighter_Typhoon]",
   "Meteor": "MBDA Meteor",
+  "Paveway IV": "500-lb Paveway IV",
   "Storm Shadow": "Storm Shadow/Scalp EG"
  },
  "F-100 Super Sabre": {
@@ -874,24 +854,18 @@
  },
  "F-104 Starfighter": {
   "AIM-9 Sidewinder": "4 × AIM-9 Sidewinder",
+  "AS.34 Kormoran": "Kormoran 1 on a German Navy F-104G in 1984 [https://en.wikipedia.org/wiki/AS.34_Kormoran]",
   "B28": "the ability to carry one Mk 28 or Mk 43 nuclear weapon on the centerline pylon [https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter]",
   "B43": "the ability to carry one Mk 28 or Mk 43 nuclear weapon on the centerline pylon [https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter]",
+  "B61": "Die Bomben stammten zunächst vom Typ B43, später vom Typ B61. [https://de.wikipedia.org/wiki/Nukleare_Teilhabe]",
   "Bombes au napalm": "BLU-1 napalm tanks [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]",
   "FFAR Mighty Mouse": "LAU-3 rocket pods [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]",
   "M117": "M117 750-pounds (340 kg) bombs [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]",
   "M61 Vulcan": "M61A1 Vulcan",
-  "Mk 82": "Mark 82 500-pound (230 kg) bombs [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]"
- },
- "F-104 Starfighter Allemand": {
-  "AIM-9 Sidewinder": "4 × AIM-9 Sidewinder",
-  "AS.34 Kormoran": "Kormoran 1 on a German Navy F-104G in 1984 [https://en.wikipedia.org/wiki/AS.34_Kormoran]",
-  "B43": "West German F-104G with a ZELL-Verfahren rocket booster and a B-43 nuclear bomb at Gatow, Germany. [https://en.wikipedia.org/wiki/B43_nuclear_bomb]",
-  "B61": "Die Bomben stammten zunächst vom Typ B43, später vom Typ B61. [https://de.wikipedia.org/wiki/Nukleare_Teilhabe]",
-  "M61 Vulcan": "M61A1 Vulcan",
-  "Mk 82": "5 × Mark 82 LDGP (227-kg-/500-lb-Freifallbombe) [https://de.wikipedia.org/wiki/Lockheed_F-104]",
+  "Mk 82": "Mark 82 500-pound (230 kg) bombs [https://mikesresearch.com/2024/05/05/f-104-starfighter-in-vietnam/]",
   "SNEB 68 mm": "Matra F4 (Matra 155) für je 18 × ungelenkte SNEB-Luft-Boden-Raketen, Kaliber 68 mm [https://de.wikipedia.org/wiki/Lockheed_F-104]"
  },
- "F-104S Starfighter Italien": {
+ "F-104S Starfighter": {
   "500 lb GP": "could carry up to seven 227 kg or 340 kg bombs [https://en.wikipedia.org/wiki/Aeritalia_F-104S_Starfighter]",
   "AIM-7 Sparrow": "AIM-7 Sparrow III radar-guided missiles",
   "AIM-9 Sidewinder": "4x AIM-9L Sidewinder",
@@ -1128,17 +1102,10 @@
   "GBU-12 Paveway II": "dropped the laser-guided GBU-12 Paveway bombs [https://www.military.com/dodbuzz/2016/03/01/air-force-combat-units-drop-bombs-from-f-35a]",
   "GBU-31 JDAM": "F-35A (GBU31/32) [https://www.airandspaceforces.com/weapons-platforms/gbu-31-32-38-jdam/]",
   "GBU-39 SDB": "GBU-39 Small Diameter Bomb",
-  "GBU-53/B StormBreaker": "GBU-53/B StormBreaker"
- },
- "F-35 Lightning II Italien": {
-  "AIM-120 AMRAAM": "AIM-120 AMRAAM",
-  "AIM-9 Sidewinder": "AIM-9X Sidewinder",
-  "GAU-22/A 25 mm": "1 × 25 mm GAU-22/A 4-barrel rotary cannon",
-  "GBU-12 Paveway II": "the Italian Air Force F-35A and F-35B carried out a simultaneous drop of GBU-12 LGBs [https://theaviationist.com/2021/01/29/italian-f-35a-and-b-carry-out-first-simultaneous-drop-of-gbu-12-laser-guided-bombs/]",
-  "GBU-39 SDB": "GBU-39 Small Diameter Bomb",
+  "GBU-53/B StormBreaker": "GBU-53/B StormBreaker",
   "JDAM": "Joint Direct Attack Munition"
  },
- "F-35B Lightning II Anglais": {
+ "F-35B Lightning II": {
   "AIM-120 AMRAAM": "AIM-120 AMRAAM",
   "AIM-9 Sidewinder": "AIM-9X Sidewinder",
   "ASRAAM": "AIM-132 ASRAAM",
@@ -1160,6 +1127,7 @@
   "AGM-65 Maverick": "leurs premiers missiles Maverick",
   "AGM-78 Standard ARM": "4× AGM-45 Shrike, AGM-88 HARM, AGM-78 Standard ARM [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
   "AGM-88 HARM": "4× AGM-45 Shrike, AGM-88 HARM, AGM-78 Standard ARM [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "AIM-120 AMRAAM": "four AIM-120 AMRAAM missiles under the fuselage [https://aerospaceweb.org/question/planes/q0056a.shtml]",
   "AIM-4 Falcon": "He ordered his entire fighter wing to rewire the F-4Ds to carry more reliable AIM-9 Sidewinders. [https://en.wikipedia.org/wiki/AIM-4_Falcon]",
   "AIM-7 Sparrow": "quatre missiles **Sparrow III**",
   "AIM-9 Sidewinder": "Four AIM-7 Sparrow and four AIM-9M Sidewinder missiles [https://man.fas.org/dod-101/sys/ac/f-4.htm]",
@@ -1167,6 +1135,7 @@
   "B43": "Nuclear weapons, including the B28EX, B61, B43 and B57 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
   "B57": "Nuclear weapons, including the B28EX, B61, B43 and B57 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
   "B61": "Nuclear weapons, including the B28EX, B61, B43 and B57 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
+  "BL755": "Weapons used on the F-4F included the Mk 82 unguided bomb, BL755 cluster bomb unit and AIM-9 Sidewinders. [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]",
   "CBU-87": "18× CBU-87, CBU-89, CBU-58 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
   "GBU-10 Paveway II": "5× Mk.84, GBU-10 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
   "GBU-12 Paveway II": "18× Mk.82, GBU-12 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
@@ -1175,14 +1144,6 @@
   "Mk 20 Rockeye II": "12x MK-20 Rockeye [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
   "Mk 82": "18× Mk.82, GBU-12 [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II]",
   "Mk 84": "loaded with Mark 84 2000lb bombs on the outboard wing stations [https://www.awm.gov.au/collection/C286821]"
- },
- "F-4 Phantom II Allemand": {
-  "AGM-65 Maverick": "Later on, the capability to use the AGM-65 Maverick was added [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]",
-  "AIM-120 AMRAAM": "four AIM-120 AMRAAM missiles under the fuselage [https://aerospaceweb.org/question/planes/q0056a.shtml]",
-  "AIM-9 Sidewinder": "Weapons used on the F-4F included the Mk 82 unguided bomb, BL755 cluster bomb unit and AIM-9 Sidewinders. [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]",
-  "BL755": "Weapons used on the F-4F included the Mk 82 unguided bomb, BL755 cluster bomb unit and AIM-9 Sidewinders. [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]",
-  "M61 Vulcan": "incorporated an internal M61 Vulcan",
-  "Mk 82": "Weapons used on the F-4F included the Mk 82 unguided bomb [https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators]"
  },
  "F-4E Kurnass": {
   "AGM-45 Shrike": "antiradar AGM-78 et AGM-45",
@@ -1996,17 +1957,6 @@
   "S-24": "4 × S-24",
   "S-5": "UB-16-57 rocket pods"
  },
- "MiG-21 Allemand": {
-  "FAB-250": "2 × 250 kg bombs",
-  "FAB-500": "2 × 500 kg (1,100 lb)",
-  "GSh-23": "GSh-23L autocannon with 200 rounds",
-  "R-13M": "R-13M IR guided air-to-air missile APU-13MT ... SM, MF, SMT, bis [https://mig-21.de/english/technicaldataarmament.htm]",
-  "R-3S": "::** K-13",
-  "R-55": "::** R-55",
-  "R-60": "compatibility with the R-60 air-to-air missile",
-  "S-24": "4 × S-24",
-  "S-5": "UB-16-57 rocket pods"
- },
  "MiG-21 Bison": {
   "FAB-250": "2 × 250 kg bombs",
   "FAB-500": "2 × 500 kg (1,100 lb)",
@@ -2039,21 +1989,6 @@
   "S-5": "two to four UB-16 rocket pods with S-5 rockets",
   "S-8": "pods firing S-8 rockets",
   "ZAB-500": "ZAB-500 napalm bombs"
- },
- "MiG-23 Allemand": {
-  "FAB-250": "four FAB-250 250 kg",
-  "FAB-500": "four FAB-500 500 kg",
-  "GSh-23": "Gryazev-Shipunov GSh-23L autocannon",
-  "Kh-23": "Kh-23 Grom",
-  "R-13M": "2 × R-13M or R-13M1",
-  "R-23R": "an R-23R on the starboard wing pylon",
-  "R-23T": "an R-23T on the port wing pylon",
-  "R-24R": "the improved Vympel R-24R/T missiles",
-  "R-24T": "the improved Vympel R-24R/T missiles",
-  "R-3S": "4 × R-3S",
-  "R-60": "8 × R-60",
-  "S-24": "S-24 rockets",
-  "S-5": "two to four UB-16 rocket pods with S-5 rockets"
  },
  "MiG-25": {
   "FAB-500": "a 500 kg bomb would have a range",
@@ -2105,16 +2040,6 @@
   "Rampage": "Rampage (Indian Air Force)",
   "S-24": "*** S-24",
   "S-5": "*** S-5",
-  "S-8": "*** S-8"
- },
- "MiG-29 Allemand": {
-  "FAB-250": "4 × FAB-250-M62",
-  "FAB-500": "4 × FAB-500-M62",
-  "GSh-30-1": "GSh-30-1 30 mm cannon",
-  "R-27R": "2-4 × R-27R/ER/T/ET/P/EP",
-  "R-27T": "2-4 × R-27R/ER/T/ET/P/EP",
-  "R-60": "6 × R-60/R-60M AAMs",
-  "R-73": "6 × R-73 AAMs",
   "S-8": "*** S-8"
  },
  "MiG-29K": {
@@ -2458,44 +2383,25 @@
   "AIM-120 AMRAAM": "Skyflash and AIM-120 AMRAAM",
   "AIM-9 Sidewinder": "2 × AIM-9 Sidewinder",
   "ALARM": "9 × ALARM anti-radiation missile",
+  "AS.34 Kormoran": "missile antinavire **Kormoran**",
   "ASRAAM": "AIM-132 ASRAAM air-to-air missiles",
   "B61": "Up to 4 × B61 or WE.177",
   "BL755": "BL755 cluster bombs",
   "Brimstone": "12 × Brimstone",
   "GBU-16 Paveway II": "GBU-16 [https://it.wikipedia.org/wiki/Panavia_Tornado]",
   "GBU-24 Paveway III": "2000 lb Paveway III (GBU-24)",
+  "IRIS-T": "AIM-9L Sidewinder, IRIS-T [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
   "JDAM": "Joint Direct Attack Munition bombs",
   "JP233": "Up to 2 × JP233 or MW-1",
   "MW-1": "JP233 or MW-1 or Skyshark",
   "Mauser BK-27": "27 mm Mauser BK-27 revolver cannon",
+  "Mk 82": "Ballistische Bomben (gebremst und ungebremst) MK-82 [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
+  "Mk 83": "(ECR) Ballistische Bomben ... MK-82, MK-83, MK-84 [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
   "Paveway IV": "500 lb Paveway IV",
   "Skyflash": "Skyflash and AIM-120 AMRAAM",
   "Storm Shadow": "2 × Storm Shadow cruise missile",
   "Taurus KEPD 350": "Taurus and Storm Shadow missiles",
   "WE.177": "B61 or WE.177 tactical nuclear weapons"
- },
- "Panavia Tornado Allemand": {
-  "AGM-88 HARM": "au missile **HARM**",
-  "AIM-9 Sidewinder": "Strike variants have a limited air-to-air capability with AIM-9 Sidewinder",
-  "AS.34 Kormoran": "missile antinavire **Kormoran**",
-  "B61": "la bombe américaine **B61**",
-  "GBU-24 Paveway III": "Laser-Zielbeleuchter LITENING III GBU-24 [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
-  "IRIS-T": "AIM-9L Sidewinder, IRIS-T [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
-  "MW-1": "JP233 or MW-1 or Skyshark",
-  "Mauser BK-27": "27 mm Mauser BK-27 revolver cannon",
-  "Mk 82": "Ballistische Bomben (gebremst und ungebremst) MK-82 [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
-  "Mk 83": "(ECR) Ballistische Bomben ... MK-82, MK-83, MK-84 [https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/pa-200-tornado]",
-  "Taurus KEPD 350": "le missile de croisière **Taurus**"
- },
- "Panavia Tornado Italien": {
-  "AGM-88 HARM": "115 missiles HARM",
-  "AIM-9 Sidewinder": "Strike variants have a limited air-to-air capability with AIM-9 Sidewinder",
-  "B61": "des bombes américaines B61",
-  "GBU-16 Paveway II": "GBU-16 [https://it.wikipedia.org/wiki/Panavia_Tornado]",
-  "Mauser BK-27": "27 mm Mauser BK-27 revolver cannon",
-  "Mk 82": "bombe Mk-83 e Mk-82 [https://it.wikipedia.org/wiki/Panavia_Tornado]",
-  "Mk 83": "bombe Mk-83 e Mk-82 [https://it.wikipedia.org/wiki/Panavia_Tornado]",
-  "Storm Shadow": "le missile de croisière **Storm Shadow**"
  },
  "Paramount Mwari": {
   "GI-2 20 mm": "GI-2 20 mm cannon",

@@ -1,0 +1,28 @@
+{
+ "avion": "General Dynamics RB-57F Canberra",
+ "article": "https://en.wikipedia.org/wiki/Martin/General_Dynamics_RB-57F_Canberra",
+ "pays": {
+  "PAK": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1973,
+   "note": null,
+   "preuve": "Pakistan,United States,1964,,1,?,RB-57F Canberra,reconnaissance aircraft,1,?,1965,New,Second-hand B-57/RB-57 rebuilt to RB-57F",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1974,
+   "note": null,
+   "preuve": "reconnaissance missions over the [[Baltic Sea]]. They returned to the United States in February 1964 and were assigned to the [[58th Weather Reconnaissance Squadron]] at [[Kirtland Air Force Base]],",
+   "source": "https://en.wikipedia.org/wiki/Martin/General_Dynamics_RB-57F_Canberra",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Taïwan": "Canberra RB-57A et RB-57D, pas de RB-57F attesté"
+ },
+ "remarques": ""
+}

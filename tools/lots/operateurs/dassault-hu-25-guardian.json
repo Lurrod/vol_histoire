@@ -1,0 +1,22 @@
+{
+ "avion": "Dassault HU-25 Guardian",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Falcon_20",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2014,
+   "note": {
+    "fr": "Garde côtière",
+    "en": "Coast Guard"
+   },
+   "preuve": "With its last flight completed on September 23rd, 2014, the HU-25 was retired at USCGs Corpus Christi after 32 years of impeccable service.",
+   "source": "https://jalopnik.com/the-coast-guard-bids-a-sad-farewell-to-their-last-hu-25-1639419271",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "France": "Falcon 20 d'autres versions, pas des HU-25"
+ },
+ "remarques": "HU-25 « Retiré » au catalogue mais deux « HU-25 » à l’annuaire 2020"
+}

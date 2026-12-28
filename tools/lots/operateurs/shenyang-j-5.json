@@ -1,0 +1,97 @@
+{
+ "avion": "Shenyang J-5",
+ "article": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+ "pays": {
+  "ALB": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Albanian Air Force]] — Twelve F-5s and eight FT-5s were delivered, with an additional 58 F-5s subsequently acquired.<ref>{{cite book | url=https://books.google.com/books?id=vy5lEAAAQBAJ |",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1992,
+   "note": null,
+   "preuve": "production of the radar-equipped Mig-17PF. The total production figure for this variant was over 300. J-5As were still in service with the PLAAF when J-6A & J-6B were phased out.<ref name =",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1970,
+   "note": null,
+   "preuve": "* [[Indonesian Air Force]] — 12 J-5s were delivered in 1959, retired in 1970.<ref>{{cite magazine |author= Beny Adrian |title= Era 1960-an: Ditakuti dan Masa Kejayaan |trans-title=The 1960s Era:",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 2012,
+   "note": null,
+   "preuve": "2012. The PAF's No. 1 Fighter Conversion Unit (FCU) operated more than 25 FT-5 trainers from 1975 to 2012, replaced in service by Pakistani-built [[Hongdu JL-8|K-8P Karakorums]].<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Korean People's Army Air Force|North Korean Air Force]] — 106 Shenyang F-5s and 135 Shenyang FT-5s are in service.<ref name=\"World Air Forces 2021\">{{cite",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Sudanese Air Force]] — 16 F-5s and FT-5s were delivered in 1969.<ref name=\"auto\">{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|p=116}}</ref> Another FT-5 was received around",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Tanzanian Air Force]] — Up to 22 FT-5 trainers delivered, starting in 1973.<ref>{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|p=161}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Zambia Air Force]] - 12 F-5s and FT-5s delivered, probably between 1976 and 1978.<ref>{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|p=200}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  },
+  "ZWE": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": {
+    "fr": "Deux FT-5 loués par la Chine",
+    "en": "Two FT-5s leased from China"
+   },
+   "preuve": "of Zimbabwe]] — Two FT-5s leased by China as trainers for [[Chengdu J-7|Chengdu F-7s]] around 1986. They were later replaced by two twin-seat FT-7BZs, and returned to China by the",
+   "source": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Bangladesh": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Cambodge": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Sri Lanka": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Vietnam": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

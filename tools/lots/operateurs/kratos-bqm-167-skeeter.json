@@ -1,0 +1,35 @@
+{
+ "avion": "Kratos BQM-167 Skeeter",
+ "article": "https://en.wikipedia.org/wiki/Composite_Engineering_BQM-167_Skeeter",
+ "pays": {
+  "SGP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Singapore Air Force]]<ref>{{Cite web |website=The Global Herald |title=Government of Singapore Purchases High Speed Aerial Target Drones |date=4 August 2011",
+   "source": "https://en.wikipedia.org/wiki/Composite_Engineering_BQM-167_Skeeter",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Swedish Defence Materiel Administration]]<ref>{{cite web | url=https://naringsliv.se/legacy/sammansvetsat-team-i-fmvs-malrobotverkstad-2/ | title=Sammansvetsat team i FMV:s målrobotverkstad",
+   "source": "https://en.wikipedia.org/wiki/Composite_Engineering_BQM-167_Skeeter",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "- June 2007. The first BQM-167 air-to-air missile live-fire mission took place 7 February 2007. Initial Operational Capability was achieved in 2008. Each target cost US$570,000.<ref name=\"USAF\"",
+   "source": "https://en.wikipedia.org/wiki/Composite_Engineering_BQM-167_Skeeter",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

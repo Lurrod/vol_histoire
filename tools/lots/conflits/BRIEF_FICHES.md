@@ -46,7 +46,7 @@ Un fichier JSON (UTF-8) `lotN.fix.json` dans le même dossier : une liste, **une
 - Une phrase (deux au plus) par conflit, dans le ton de la fiche : français soigné, phrases complètes, nom du conflit en gras Markdown comme dans les fiches (`**guerre du Golfe**`, `**Gulf War**`), opérations en italique (`*Desert Storm*`). Pas de liste à puces.
 - Si un rôle dit qu'un fait est contesté ou attribué (« selon X »), garde la prudence.
 - L'anglais dit la même chose que le français, en anglais naturel.
-- Une fiche nationale (« F-16I Soufa », « Eurofighter Typhoon Anglais »…) raconte l'usage de CE pays.
+- Une fiche nationale (« F-16I Sufa », « Mitsubishi F-104J »…) raconte l'usage de CE pays.
 
 ## Vérification
 

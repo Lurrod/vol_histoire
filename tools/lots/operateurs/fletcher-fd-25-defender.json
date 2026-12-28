@@ -1,0 +1,38 @@
+{
+ "avion": "Fletcher FD-25 Defender",
+ "article": "https://en.wikipedia.org/wiki/Fletcher_FD-25",
+ "pays": {
+  "KHM": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,Japan,1954,,7,,FD-25 Defender,ground-attack aircraft,7,,1954,New,Incl 3 FD-25B trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": {
+    "fr": "Un exemplaire dans la police",
+    "en": "One aircraft with the police"
+   },
+   "preuve": "(1953) Toyo-Fletcher FD-25B 401 JA3051 (regd 13Apr53) 1 Canx to Thailand 25Jun53",
+   "source": "https://www.thai-aviation.net/_files/ugd/3b4903_b95b0543428844ea931f9e7262019c04.pdf",
+   "appui": "autre"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "South Vietnam,Japan,1953,?,4,,FD-25 Defender,ground-attack aircraft,4,,1954,New,$0.1 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

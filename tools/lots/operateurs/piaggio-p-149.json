@@ -1,0 +1,73 @@
+{
+ "avion": "Piaggio P.149",
+ "article": "https://en.wikipedia.org/wiki/Piaggio_P.149",
+ "pays": {
+  "AUT": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,Italy,1958,?,1,,P-149D,light aircraft,1,,1958,New,From FRG production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Germany,Italy,1956,,247,?,P-149D,light aircraft,247,?,1957; 1958,New,Some 75 assembled from kits and some 190 produced in FRG",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,Uganda,1968,,4,,P-149D,light aircraft,4,,1968,Second hand,Ex-Ugandan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1955,
+   "note": null,
+   "preuve": "*[[Italian Air Force]] operated two Piaggio P.149Ds from 1953 until 1955<ref>{{cite web|url = http://www.aeroflight.co.uk/waf/italy/af/ital-af2-all-time.htm | title = Italian Air Force | publisher =",
+   "source": "https://en.wikipedia.org/wiki/Piaggio_P.149",
+   "appui": "ref"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Germany,1963,?,14,,P-149D,light aircraft,14,,1963,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,Germany,1964,,8,,P-149D,light aircraft,8,,1965,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UGA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Uganda,Germany,1962,?,10,?,P-149D,light aircraft,10,?,1964,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Suisse": "école de Swissair, civile"
+ },
+ "remarques": ""
+}

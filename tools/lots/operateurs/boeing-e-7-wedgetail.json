@@ -1,0 +1,46 @@
+{
+ "avion": "Boeing E-7 Wedgetail",
+ "article": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail",
+ "pays": {
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "In November 2009, Boeing delivered the first two 737 AEW&Cs to the RAAF.<ref>[http://boeing.mediaroom.com/index.php?s=43&item=960 \"Boeing Delivers 2 Wedgetail AEW&C Aircraft to Royal Australian Air",
+   "source": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "Wedgetail capability doubled as VIII Squadron receives its second ISTAR aircraft|website=forcesnews.com|date=12 October 2026|accessdate=15 November",
+   "source": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "In October 2019, the South Korean newspaper Munwha reported that the four E-7 aircraft had suffered from frequent breakdowns from 2013 to 2019, incurring costs of 350 billion Korean won, comparable",
+   "source": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "|date=12 March 2013}} spacedaily.com</ref> On 21 February 2014, the first Peace Eagle, named ''Kuzey'' (meaning North), was formally accepted by the Turkish Air Force.<ref>{{Cite web",
+   "source": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "exemplaires commandés, non livrés"
+ },
+ "remarques": ""
+}

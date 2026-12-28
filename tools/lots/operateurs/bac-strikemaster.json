@@ -1,0 +1,107 @@
+{
+ "avion": "BAC Strikemaster",
+ "article": "https://en.wikipedia.org/wiki/BAC_Strikemaster",
+ "pays": {
+  "BWA": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": 1997,
+   "note": null,
+   "preuve": "Nine ex Kuwaiti Strikemasters were delivered to Botswana in 1988 after re-work by BAe.",
+   "source": "https://www.airhistory.net/registration/OJ3",
+   "appui": "autre"
+  },
+  "CIV": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "[[Ivorian Air Force]] purchased 2 former Botswanan Strikemasters. One was destroyed during the [[2004 French–Ivorian clashes]].",
+   "source": "https://en.wikipedia.org/wiki/BAC_Strikemaster",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Strikemaster ble også eksportert til Ecuador, Kenya, Kuwait, New Zealand, Oman, Saudi-Arabia, Singapore og Sudan.",
+   "source": "https://snl.no/Strikemaster_-_flytype",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Formation of the strike squadron was announced in 1970, and it was soon equipped with six BAC-167 Strikemaster jets operating in a training and ground attack role.",
+   "source": "https://www.globalsecurity.org/military/world/kenya/air-force-modernization.htm",
+   "appui": "autre"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Strikemaster ble også eksportert til Ecuador, Kenya, Kuwait, New Zealand, Oman, Saudi-Arabia, Singapore og Sudan.",
+   "source": "https://snl.no/Strikemaster_-_flytype",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": 1992,
+   "note": null,
+   "preuve": "Strikemaster aircraft were withdrawn from service in 1992 when they were replaced by the Aermacchi MB339s.",
+   "source": "https://web.archive.org/web/20061008144338/http://www.airforcemuseum.co.nz/main/BAE167Strikemaster/",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,United Kingdom,1967,,12,,Strikemaster,trainer/combat aircraft,12,,1969,New,Strikemaster-82 version; mainly for use against PLFO rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "[[Royal Saudi Air Force]] received 25 Strikemaster Mk 80 and 22 Mk 80A aircraft.",
+   "source": "https://en.wikipedia.org/wiki/BAC_Strikemaster",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "[[Sudanese Air Force]] received 4 Strikemaster Mk 90s in 1983.",
+   "source": "https://en.wikipedia.org/wiki/BAC_Strikemaster",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 1984,
+   "note": null,
+   "preuve": "16 Strikemaster jets arrived at Tengah, forming 130 Squadron to train SADC’s first fighter pilots.",
+   "source": "https://www.rsaf.gov.sg/about-us/history/history-of-the-rsaf/1969-oct-first-jet-trainer/",
+   "appui": "autre"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "received 4 Strikemaster Mk 81s in 1970.",
+   "source": "https://en.wikipedia.org/wiki/BAC_Strikemaster",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Botswana : l'article dit 1977 ; 1988 et 1997 viennent de la légende d'airhistory.net (avions ex-koweïtiens), acig.org confirme le remplacement à partir de 1996. Équateur : encore en vol au milieu des années 2000, retrait vers 2009 à 2011, aucune année sûre. Kenya, Koweït et Côte d'Ivoire : aucune année donnée par une page ouverte. Arabie saoudite : premier avion livré en août 1968 (article général, hors de l'extrait). Singapour : fin 1984 selon l'article, le site de la RSAF situe en novembre 1984 le début du retrait. Exploitants privés (Strikemaster Ltd, Blue Air Training) non comptés."
+}

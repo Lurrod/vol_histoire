@@ -1,0 +1,121 @@
+{
+ "avion": "Mirage III",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Mirage_III",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": 2015,
+   "note": null,
+   "preuve": "Argentina,France,1970,,12,,Mirage-3E,fighter/ground-attack aircraft,12,?,1972; 1973,New,Mirage-3EA version (incl 2 Mirage-3DA trainer/combat version)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 1988,
+   "note": null,
+   "preuve": "Australia,France,1961,,110,,Mirage-3E,fighter/ground-attack aircraft,110,?,1963; 1964; 1965; 1966; 1967; 1968,New,Incl 49 Mirage-3OF; 51 Mirage-3OA and 10 Mirage-3OD versions; incl 108 assembled/produ",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,France,1970,,16,,Mirage-3E,fighter/ground-attack aircraft,16,?,1972; 1973,New,Mirage-3EBR version (incl 4 Mirage-3DBR trainer/combat version); Brazilian designation F-103E/D; planned production",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 2003,
+   "note": null,
+   "preuve": "Switzerland,France,1961,,56,,Mirage-3E,fighter/ground-attack aircraft,49,?,1963; 1964; 1966; 1967; 1968; 1969,New,$274 m deal; incl 18 Mirage-3RS reconnaissance and 2 Mirage-3BS version; 51 produced i",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,France,1970,?,30,,Mirage-3E,fighter/ground-attack aircraft,30,?,1971; 1972,New,Including production of components in Spain; incl 24 Mirage-3EE and 6 Mirage-3DE versions; Spanish designation C-11",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1994,
+   "note": null,
+   "preuve": "* {{FRA}}: 348<ref name=\"Mirage III\"/>",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_III",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1982,
+   "note": null,
+   "preuve": "Israel,France,1961,,77,,Mirage-3C,fighter aircraft,77,?,1962; 1963; 1964; 1965; 1966,New,Mirage-3CJ version; incl 5 Mirage-3BJ trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 2000,
+   "note": null,
+   "preuve": "Lebanon,France,1965,,12,,Mirage-3E,fighter/ground-attack aircraft,12,?,1966; 1967,New,Mirage-3EL version; incl 2 Mirage-3BL",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{PAK}}: 49<ref name=\"trade\" /><ref>{{cite web|last=|first=|title=World Air Forces 2021|url=https://www.flightglobal.com/defence/world-air-forces-2021|access-date=2021-09-02|website=Flight",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_III",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": {
+    "fr": "Appareils ensuite portés au standard Mirage 50",
+    "en": "Later upgraded to Mirage 50"
+   },
+   "preuve": "Venezuela,France,1971,,9,,Mirage-3E,fighter/ground-attack aircraft,9,?,1973; 1974,New,Mirage-3EV version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1990,
+   "note": null,
+   "preuve": "South Africa,France,1962,?,23,,Mirage-3C,fighter aircraft,23,?,1962; 1963; 1964; 1966; 1967,New,Mirage-3CZ version; incl 3 Mirage-3RZ reconnaissance and Mirage-3BZ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Belgique": "Mirage 5 seulement, autre fiche",
+  "Chili": "Mirage 50 et 5 ; le seul Mirage IIIB du registre a été modernisé avant livraison",
+  "Colombie": "Mirage 5 seulement",
+  "Égypte": "Mirage 5 ; Mirage IIIDE achetés pour pièces",
+  "Équateur": "Mirage 50 seulement",
+  "Gabon": "Mirage 5 seulement",
+  "Libye": "Mirage 5 seulement",
+  "Pérou": "Mirage 5 seulement",
+  "Émirats arabes unis": "Mirage 5 seulement",
+  "République démocratique du Congo": "Mirage 5 seulement"
+ },
+ "remarques": "Mirage 5 et 50 exclus (autre désignation) : à revoir si la fiche Mirage III doit couvrir toute la famille"
+}

@@ -47,7 +47,7 @@
  },
  {
   "name": "Breda-SAFAT 12,7 mm",
-  "name_en": null,
+  "name_en": "Breda-SAFAT 12.7 mm",
   "country": "ITA",
   "maker": "Breda",
   "service_year": null,
@@ -139,7 +139,7 @@
  },
  {
   "name": "M2 Browning 12,7 mm",
-  "name_en": null,
+  "name_en": "M2 Browning 12.7 mm",
   "country": "USA",
   "maker": "Colt",
   "service_year": 1933,
@@ -162,7 +162,7 @@
  },
  {
   "name": "M240 7,62 mm",
-  "name_en": null,
+  "name_en": "M240 7.62 mm",
   "country": "BEL",
   "maker": "FN Herstal",
   "service_year": 1977,
@@ -185,7 +185,7 @@
  },
  {
   "name": "M3 Browning 12,7 mm",
-  "name_en": null,
+  "name_en": "M3 Browning 12.7 mm",
   "country": "USA",
   "maker": null,
   "service_year": null,
@@ -208,7 +208,7 @@
  },
  {
   "name": "M60C 7,62 mm",
-  "name_en": null,
+  "name_en": "M60C 7.62 mm",
   "country": "USA",
   "maker": "Saco Defense",
   "service_year": null,
@@ -277,7 +277,7 @@
  },
  {
   "name": "MG 15 7,92 mm",
-  "name_en": null,
+  "name_en": "MG 15 7.92 mm",
   "country": "DEU",
   "maker": "Rheinmetall",
   "service_year": 1933,
@@ -390,7 +390,7 @@
  },
  {
   "name": "ShKAS 7,62 mm",
-  "name_en": null,
+  "name_en": "ShKAS 7.62 mm",
   "country": "RUS",
   "maker": null,
   "service_year": 1934,

@@ -1,0 +1,26 @@
+{
+ "avion": "Su-34",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-34",
+ "pays": {
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "** The first Su-34ME aircraft were reportedly delivered in 2025.<ref>{{Cite web |date=21 December 2025 |title=Algeria to Receive First Su-34 Fighter Bomber From russia After Six-Year Wait",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-34",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "tracks large-scale Russian air activity in Europe|date=29 October 2014|access-date=24 November 2015 |archive-url=https://web.archive.org/web/20150910221737/http://www.nato.int/cps/en/natohq/news_11427",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-34",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

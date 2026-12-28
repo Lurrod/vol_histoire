@@ -56,6 +56,8 @@ test('bouton posé sur la photo, nommé ; masqué tant que la photo n\'est pas r
   expect(ctl).not.toBeNull();
   expect(btn().hidden).toBe(true);
   expect(btn().getAttribute('aria-label')).toBe('Agrandir la photo');
+  // Posé avant le chargement de la langue : applyToDOM doit pouvoir le reprendre.
+  expect(btn().getAttribute('data-i18n-aria')).toBe('details.photo_zoom');
   // La vraie photo arrive : le bouton apparaît.
   img.setAttribute('src', '/assets/airplanes/rafale.avif');
   img.dispatchEvent(new window.Event('load'));

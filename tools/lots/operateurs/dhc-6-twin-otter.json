@@ -1,0 +1,304 @@
+{
+ "avion": "DHC-6 Twin Otter",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-6_Twin_Otter",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,unknown supplier(s),2004,?,1,,DHC-6 Twin Otter,transport aircraft,1,,2004,Second hand,Second-hand; DHC-6-300 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "en_service",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,Canada,1968,,9,,DHC-6 Twin Otter,transport aircraft,9,?,1968; 1969,New,$5 m deal; DHC-6-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Appareils loués par l'armée de terre",
+    "en": "Leased by the Australian Army"
+   },
+   "preuve": "* 3 [[Australian Army]] - former operator, leased aircraft with civil registration<ref>{{cite web|url=http://www.adf-serials.com.au/twinotter.htm|title=ARMY De Havilland Canada DHC-6 Twin",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Canada_DHC-6_Twin_Otter_operators",
+   "appui": "ref"
+  },
+  "BEN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Benin : DHC-6, 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada : DHC-6, 3",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": {
+    "fr": "Un avion pour l'office de topographie",
+    "en": "One aircraft for the topography office"
+   },
+   "preuve": "bekam 2003 ihr heutiges militärisches Kennzeichen T-741",
+   "source": "https://www.aerotelegraph.com/eine-45-jaehrige-twin-otter-vermisst-die-schweiz",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Canada,1966,,8,,DHC-6 Twin Otter,transport aircraft,8,?,1967,New,DHC-6-100 version; incl for aerial survey and training",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Police nationale",
+    "en": "National police"
+   },
+   "preuve": "* [[Colombian National Police]]<ref name=\"turbo\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Canada_DHC-6_Twin_Otter_operators",
+   "appui": "ref"
+  },
+  "DNK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Garde nationale",
+    "en": "Home Guard"
+   },
+   "preuve": "* 2 [[Home Guard (Denmark)]] A third aircraft is planned to be delivered by summer 2026.<ref>{{Cite web |title=Twin Otter-flyene har haft ét år på vingerne",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Canada_DHC-6_Twin_Otter_operators",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador : DHC-6, 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Canada,1976,?,3,,DHC-6 Twin Otter,transport aircraft,3,,1976,New,DHC-6-300 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "France,Canada,1976,?,1,,DHC-6 Twin Otter,transport aircraft,1,,1978,New,DHC-6-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GTM": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Guatemala,Canada,2018,?,1,,DHC-6 Twin Otter,transport aircraft,1,,2019,New,DHC-6-400 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HTI": {
+   "statut": null,
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Haiti,Canada,1982,?,1,,DHC-6 Twin Otter,transport aircraft,1,,1983,New,DHC-6-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Pour la police, mis en œuvre par l'Air Corps",
+    "en": "Flown by the Air Corps for police"
+   },
+   "preuve": "* 1 Viking Guardian 400 variant operated by [[Irish Air Corps]] for the [[Garda Air Support Unit]].<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Canada_DHC-6_Twin_Otter_operators",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq : DHC-6 (Recce), 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "JAM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Jamaica,Canada,1966,?,1,,DHC-6 Twin Otter,transport aircraft,1,,1967,New,DHC-6-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,Canada,1966,?,5,,DHC-6 Twin Otter,transport aircraft,5,,1967,New,DHC-6-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NPL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* ? (retired) [[Nepalese Army Air Service]]<ref>Wheeler ''Flight International'' 4 August 1979, p. 367</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Canada_DHC-6_Twin_Otter_operators",
+   "appui": "ref"
+  },
+  "PAN": {
+   "statut": "en_service",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Panama,Canada,1969,?,1,,DHC-6 Twin Otter,transport aircraft,1,,1970,New,DHC-6-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Canada,1965,?,3,,DHC-6 Twin Otter,transport aircraft,3,,1966,New,DHC-6-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Paraguayan Air Force]] (retired)<ref name=\"turbo\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Canada_DHC-6_Twin_Otter_operators",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Qatar,Canada,2018,,2,?,DHC-6 Twin Otter,transport aircraft,2,,2019,New,DHC-6-400 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Un avion de relevé exploité par Sudan Airways",
+    "en": "Survey aircraft run for the air force"
+   },
+   "preuve": "* [[Sudanese Air Force]] - one photo survey aircraft operated by Sudan Airways for the air force.<ref name=\"turbo\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Canada_DHC-6_Twin_Otter_operators",
+   "appui": "ref"
+  },
+  "SEN": {
+   "statut": null,
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Senegal,Canada,1981,,1,,DHC-6,maritime patrol aircraft,1,,1982,New,DHC-6-300 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SYC": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Seychelles : DHC-6 (MPA), 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Police royale",
+    "en": "Royal Thai Police"
+   },
+   "preuve": "* [[Royal Thai Police]]<ref>{{cite web|url=https://twinotterarchive.com/DHC-6_964.html|title=DHC-6 964|publisher=Twin Otter Archive|accessdate=2022-08-17}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_de_Havilland_Canada_DHC-6_Twin_Otter_operators",
+   "appui": "ref"
+  },
+  "UGA": {
+   "statut": null,
+   "debut": 1970,
+   "fin": null,
+   "note": {
+    "fr": "Police",
+    "en": "Police"
+   },
+   "preuve": "Uganda,Canada,1969,?,1,,DHC-6 Twin Otter,transport aircraft,1,,1970,New,For police; DHC-6-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "United States : DHC-6, 1",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Canada,2010,,3,,DHC-6 Twin Otter,transport aircraft,3,?,2012; 2013,New,DHC-6-400 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Royaume-Uni": "British Antarctic Survey, organisme civil"
+ },
+ "remarques": "Les lignes SIPRI Twin Bonanza, Twin Pioneer et annuaire « Twin Commander » concernent d'autres avions"
+}

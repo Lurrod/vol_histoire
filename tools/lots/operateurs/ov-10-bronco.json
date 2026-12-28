@@ -1,0 +1,80 @@
+{
+ "avion": "OV-10 Bronco",
+ "article": "https://en.wikipedia.org/wiki/North_American_Rockwell_OV-10_Bronco",
+ "pays": {
+  "COL": {
+   "statut": "retire",
+   "debut": 1991,
+   "fin": 2015,
+   "note": null,
+   "preuve": "Colombia,United States,1991,,16,,OV-10 Bronco,ground-attack aircraft,16,?,1991; 1993,Second hand,Second-hand; aid; for anti-narcotics operations mainly against ELN; EPL and FARC rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DEU": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": 1990,
+   "note": null,
+   "preuve": "Germany,United States,1968,?,18,,OV-10 Bronco,ground-attack aircraft,18,?,1970; 1971,New,Unarmed OV-10B version for target-towing; incl 12 OV-10BZ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,United States,1975,,16,,OV-10 Bronco,ground-attack aircraft,16,,1976; 1977,New,$19 m deal; OV-10F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": null,
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,United States,1980,?,6,,OV-10 Bronco,ground-attack aircraft,6,,1981,Second hand but modernized,Second-hand; $17.5 m deal incl $3.1 m for modernization before delivery; original request for 24",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,United States,1991,,24,,OV-10 Bronco,ground-attack aircraft,24,,1991; 1992,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1969,,16,,OV-10 Bronco,ground-attack aircraft,16,,1971,New,OV-10C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 1995,
+   "note": null,
+   "preuve": "The first production OV-10A was delivered in June 1967 and was introduced to service in October 1969. It could carry up to 3,200&nbsp;lb (1,450&nbsp;kg) of external [[munitions]] and internal loads",
+   "source": "https://en.wikipedia.org/wiki/North_American_Rockwell_OV-10_Bronco",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": null,
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United States,1971,,16,,OV-10 Bronco,ground-attack aircraft,16,,1973,New,$4.2 m deal; OV-10E version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

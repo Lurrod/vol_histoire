@@ -1,0 +1,250 @@
+{
+ "avion": "Cessna O-1 Bird Dog",
+ "article": "https://en.wikipedia.org/wiki/Cessna_O-1_Bird_Dog",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Deux avions prêtés au Vietnam",
+    "en": "Two aircraft lent in Vietnam"
+   },
+   "preuve": "Two O-1 Bird Dogs were lent to the [[Australian Army]]'s [[161st Independent Reconnaissance Flight (Australia)|161 Reconnaissance Flight]] operating out of [[Nui Dat]] in [[Phuoc Tuy Province]]. One",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-1_Bird_Dog",
+   "appui": "ref"
+  },
+  "AUT": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,United States,1957,?,30,,O-1/L-19 Bird Dog,light aircraft,30,,1957; 1958,New,Incl second-hand (but maximum few years old); 'MDAP' aid; L-19A (O-1A) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United States,1956,?,8,,O-1/L-19 Bird Dog,light aircraft,8,,1957,Second hand,Second-hand; L-19A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada,United States,1954,?,16,,O-1/L-19 Bird Dog,light aircraft,16,,1954,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United States,1953,?,6,,O-1/L-19 Bird Dog,light aircraft,6,,1953,New,'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,United States,1958,?,13,,O-1/L-19 Bird Dog,light aircraft,13,,1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1952,?,22,,O-1/L-19 Bird Dog,light aircraft,22,?,1952; 1953; 1955,New,Second-hand (but maximum few years old); O-1A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,United States,1960,?,2,,O-1/L-19 Bird Dog,light aircraft,2,,1961,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Iraqi Air Force]]<ref>{{cite book |last1=Sipos |first1=Milos |last2=Cooper |first2=Tom |title=Wings of Iraq, Volume 1: The Iraqi Air Force, 1931-1970 |date=2020 |publisher=Helion & Company",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-1_Bird_Dog",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,1962,?,44,,O-1/L-19 Bird Dog,light aircraft,44,?,1963,Second hand,Second-hand; Italian dsignation AL-1",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1957,?,10,,O-1/L-19 Bird Dog,light aircraft,10,?,1957; 1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,United States,1955,?,8,?,O-1/L-19 Bird Dog,light aircraft,8,?,1957,New,Possible second-hand; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Laos,United States,1955,?,20,?,O-1/L-19 Bird Dog,light aircraft,20,?,1956; 1957,New,Second-hand (but maximum few years old); 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,Italy,1970,?,3,?,O-1/L-19 Bird Dog,light aircraft,3,?,1971,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLT": {
+   "statut": "retire",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Malta,Italy,1991,,5,,O-1/L-19 Bird Dog,light aircraft,5,,1992,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,United States,1960,?,27,,O-1/L-19 Bird Dog,light aircraft,27,,1960; 1961; 1965; 1966; 1967,Second hand,Second-hand; incl 17 'MAP' aid; O-1E version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,United States,1957,?,60,,O-1/L-19 Bird Dog,light aircraft,60,?,1957; 1958,New,Probably second-hand (but maximum few years old); 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,United States,1960,?,2,,O-1/L-19 Bird Dog,light aircraft,2,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[North Korean Air Force]]<ref name=\":0\">{{Cite news|url=http://www.aeroflight.co.uk/user/fleet/north-korea-af-cessna-l-19-bird-dog.htm|title=Cessna L-19 Bird Dog|date=9 April",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-1_Bird_Dog",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,1951,,6,?,O-1/L-19 Bird Dog,light aircraft,6,?,1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1954,?,6,,O-1/L-19 Bird Dog,light aircraft,6,,1955,New,O-1A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Army]]{{sfn|Darling|1993|p=564}}",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-1_Bird_Dog",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1966,?,15,,O-1/L-19 Bird Dog,light aircraft,15,,1966; 1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1974,
+   "note": null,
+   "preuve": "Around 1950, [[U.S. Air Force]] (USAF) orders for 60 L-19A aircraft were diverted to the [[United States Marine Corps]] (USMC), which designated it '''OE-1''' under the [[1922 United States Navy",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-1_Bird_Dog",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Appareils sud-vietnamiens capturés",
+    "en": "Captured South Vietnamese aircraft"
+   },
+   "preuve": "* [[Vietnam People's Air Force]] (captured South Vietnamese aircraft){{sfn|Darling|1993|p=563}}",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-1_Bird_Dog",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "South Vietnam,United States,1955,,60,,O-1/L-19 Bird Dog,light aircraft,60,,1955,Second hand,Second-hand; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Arabie saoudite": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Les lignes « RT-33A » du registre sont un faux rapprochement, ignorées"
+}

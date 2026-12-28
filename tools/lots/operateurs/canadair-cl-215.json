@@ -1,0 +1,63 @@
+{
+ "avion": "Canadair CL-215",
+ "article": "https://en.wikipedia.org/wiki/Canadair_CL-215",
+ "pays": {
+  "ESP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Spanish Air and Space Force]], 43 Grupo<ref>[http://www.ejercitodelaire.mde.es/ea/pag?idDoc=8D6397FEE6BBF256C12574480029ADE6 \"Canadair CL-215 T (UD.13T).\"] {{Webarchive",
+   "source": "https://en.wikipedia.org/wiki/Canadair_CL-215",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Hellenic Air Force]]: 10 CL-215s as of July 2023.<ref name=\"fiwaf16 p36\">Hoyle ''Flight International'' 6–12 December 2016, p. 36.</ref> 7 are CL-215GR and 3 ex-Yugoslav AF",
+   "source": "https://en.wikipedia.org/wiki/Canadair_CL-215",
+   "appui": "ref"
+  },
+  "HRV": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": 2003,
+   "note": null,
+   "preuve": "* 885th Firefighting Squadron of the [[Croatian Air Force and Air Defence]] operated 2 CL-215s from 1995 to 2003.<ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/Canadair_CL-215",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": null,
+   "debut": 1978,
+   "fin": null,
+   "note": {
+    "fr": "Marine royale",
+    "en": "Royal Thai Navy"
+   },
+   "preuve": "Thailand,Canada,1977,,2,,CL-215,transport aircraft,2,,1978,New,For search and rescue",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 1992,
+   "note": null,
+   "preuve": "(5th was lost in 1984 crash) and entered service with the 676th Fire Fighting Squadron from 1981 to 1992, sold by successor [[Air Force of Serbia and Montenegro]] to Greece in 1995.<ref",
+   "source": "https://en.wikipedia.org/wiki/Canadair_CL-215",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "exploitants civils et provinciaux seulement",
+  "France": "Sécurité civile",
+  "Italie": "société privée pour la protection civile",
+  "Turquie": "société de l’Association aéronautique turque",
+  "Venezuela": "entreprise minière",
+  "États-Unis": "services forestiers et sociétés privées"
+ },
+ "remarques": ""
+}

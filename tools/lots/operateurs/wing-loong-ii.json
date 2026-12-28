@@ -1,0 +1,101 @@
+{
+ "avion": "Wing Loong II",
+ "article": "https://en.wikipedia.org/wiki/Chengdu_Wing_Loong_II",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,China,2017,,15,?,Wing Loong-2,armed drone,15,?,2017; 2018,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "by the lack of [[Wingtip device|winglets]]. Officially entered service with the PLAAF in November 2018.<ref>{{Cite web |title=Airshow China 2018: Wing Loong II armed reconnaissance UAV enters PLAAF",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_Wing_Loong_II",
+   "appui": "ref"
+  },
+  "CIV": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Armed Forces of Côte d'Ivoire (FACI) has confirmed it now has Chinese-made Wing Loong II",
+   "source": "https://www.janes.com/defence-intelligence-insights/defence-news/air/cote-divoire-unveils-wing-loong-ii-uavs",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,China,2021,?,24,?,Wing Loong-2,armed drone,2,?,2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{flag|Egypt}}<ref name=\":0\">{{Cite web|date=2021-02-24|title=IDEX-2021: China Displays Its High-Tech Military Hardware At Abu Dhabi Expo:",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_Wing_Loong_II",
+   "appui": "ref"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,China,2022,?,2,?,Wing Loong-2,armed drone,2,?,2022; 2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,China,2020,,5,?,Wing Loong-2,armed drone,5,?,2020; 2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,China,2018,?,48,?,Wing Loong-2,armed drone,23,?,2021; 2022; 2023; 2024; 2025,New,Possibly assembles or produced under licenec in Pakistan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,China,2017,,50,?,Wing Loong-2,armed drone,50,?,2017; 2018; 2019; 2020; 2021; 2022,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{flag|Somalia}} - Used in operations against [[Al-Shabaab (militant group)|Al-Shabaab]].<ref>{{cite web | title=Military Drone Proliferation Marks Destabilizing Shift in Africa's Armed Conflicts |",
+   "source": "https://en.wikipedia.org/wiki/Chengdu_Wing_Loong_II",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Bangladesh": "commandés, livraison non signalée",
+  "Libye": "drones émiratis au service des forces de Haftar"
+ },
+ "remarques": "EGY : le SIPRI ne donne que des Wing Loong-1 ; SOM : opérateur réel des drones douteux"
+}

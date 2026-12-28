@@ -1,0 +1,17 @@
+{
+ "avion": "A-5 Vigilante",
+ "article": "https://en.wikipedia.org/wiki/North_American_A-5_Vigilante",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1979,
+   "note": null,
+   "preuve": "the Vigilante first entered service with [[RVAH-3|Heavy Attack Squadron Three]] (VAH-3) in June 1961 at [[Naval Air Station Sanford]], Florida, replacing the [[Douglas A-3 Skywarrior]] in the heavy",
+   "source": "https://en.wikipedia.org/wiki/North_American_A-5_Vigilante",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Les lignes « A-5C » du registre désignent le Nanchang A-5, pas le Vigilante"
+}

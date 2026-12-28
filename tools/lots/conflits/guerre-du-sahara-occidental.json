@@ -239,6 +239,19 @@
         "https://history.state.gov/historicaldocuments/frus1981-88v24/d387"
       ],
       "note": "Livraisons : premier F1CH reçu en décembre 1977 (Wikipédia EN Royal Moroccan Air Force) ; « à partir de 1980 » (Wikipédia FR Mirage F1). Guelta Zemmour : selon la lettre marocaine citée par le Département d'État (télégramme du 27 octobre 1981), un C-130 et deux Mirage F1 perdus ; Wikipédia EN (bataille) donne trois à cinq avions sans préciser les types. Wikipédia FR cite aussi des pertes à Mahbès, Boujdour (février 1980) et Amgala, sans chiffre."
+    },
+    {
+      "name": "Alpha Jet",
+      "side": "maroc",
+      "attested": true,
+      "role": {
+        "fr": "Livrés de 1979 à 1981, les 24 Alpha Jet marocains équipent à Meknès un escadron d'entraînement et un escadron de lutte antiguérilla. Ils frappent le Polisario ; l'un d'eux est abattu en décembre 1985.",
+        "en": "Delivered between 1979 and 1981, Morocco's 24 Alpha Jets equipped a training squadron and a counter-insurgency squadron at Meknes. They struck the Polisario Front; one was shot down in December 1985."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dassault/Dornier_Alpha_Jet"
+      ],
+      "note": ""
     }
   ],
   "sources": [

@@ -1,0 +1,44 @@
+{
+ "avion": "IAI Scout",
+ "article": "https://en.wikipedia.org/wiki/IAI_Scout",
+ "pays": {
+  "ISR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel famously used a fleet of Scouts to search out Syrian missile sites",
+   "source": "https://www.pbs.org/wgbh/nova/wartech/uavs_13.html",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": null,
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,Israel,1995,?,6,?,Scout,reconnaissance drone,6,?,1998,Second hand but modernized,Second-hand but modernized before delivery; for use against LTTE rebels; $4.3 m deal; Super Scout version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Singapore,Israel,1988,?,40,?,Scout,reconnaissance drone,13,?,1989,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,Israel,1980,,12,?,Scout,reconnaissance drone,12,?,1981; 1982; 1984,New,Incl Scout-800 version; South African designations RV-1B; RV-1C and RV-2B; delivered while South Africa under UN arm",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

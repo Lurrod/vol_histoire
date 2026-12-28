@@ -1,0 +1,17 @@
+{
+ "avion": "ZALA Kub-BLA",
+ "article": "https://en.wikipedia.org/wiki/ZALA_Kub-BLA",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Russian army is reported to have used the KYB-UAV drone system",
+   "source": "https://www.army-technology.com/projects/zala-kyb-strike-drone-russia/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

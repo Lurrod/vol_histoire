@@ -1,0 +1,20 @@
+{
+ "avion": "Tu-128",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-128",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1990,
+   "note": {
+    "fr": "Union soviétique",
+    "en": "Soviet Union"
+   },
+   "preuve": "* [[Soviet Air Defence Forces]]<ref name=t/>",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-128",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Boeing E-6 Mercury",
+ "article": "https://en.wikipedia.org/wiki/Boeing_E-6_Mercury",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "In August 1989, the E-6A, initially named [[Hermes]], entered service with squadron [[Fleet Air Reconnaissance Squadron 3 (United States Navy)|VQ-3]]. In January 1991, a second squadron, [[Fleet Air",
+   "source": "https://en.wikipedia.org/wiki/Boeing_E-6_Mercury",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

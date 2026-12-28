@@ -1,0 +1,66 @@
+{
+ "avion": "de Havilland Venom",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Venom",
+ "pays": {
+  "CHE": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1983,
+   "note": null,
+   "preuve": "Switzerland,United Kingdom,1951,,250,,Venom,fighter aircraft,250,?,1952; 1953; 1954; 1955; 1956; 1957; 1958,New,Venom FB-50 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1962,
+   "note": null,
+   "preuve": "In 1962, all of the remaining Venoms in RAF service were withdrawn from first-line duties. The very last Venoms to leave active service were those aircraft in service with the Swiss Air Force, the",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Venom",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,United Kingdom,1954,?,30,?,Venom,fighter aircraft,30,?,1954; 1955; 1956,New,Venom FB-50 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "New Zealand,United Kingdom,1955,?,16,?,Venom,fighter aircraft,16,?,1955,Second hand,Second-hand; lease; for use in Singapore; Venom FB-1 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1960,
+   "note": null,
+   "preuve": "Sweden,United Kingdom,1952,,60,?,Venom NF-2,fighter aircraft,60,?,1953; 1954,New,Venom NF-51 version; incl production under licence in Sweden; Swedish designation J-33",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United Kingdom,1955,,22,,Venom,fighter aircraft,22,,1956,New,Venom FB-54 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Italie": "deux FB.50 reçus en vue d'une production sous licence abandonnée",
+  "Australie": "Sea Venom, fiche distincte",
+  "France": "Aquilon, dérivé du Sea Venom, fiche distincte"
+ },
+ "remarques": ""
+}

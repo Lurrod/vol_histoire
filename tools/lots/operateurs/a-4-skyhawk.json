@@ -1,0 +1,105 @@
+{
+ "avion": "A-4 Skyhawk",
+ "article": "https://en.wikipedia.org/wiki/Douglas_A-4_Skyhawk",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 2026,
+   "note": null,
+   "preuve": "Argentina,United States,1965,,50,,A-4B Skyhawk,fighter/ground-attack aircraft,25,,1966; 1967,Second hand but modernized,Second-hand but modernized to A-4P before delivery; $8.7 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1984,
+   "note": null,
+   "preuve": "Australia,United States,1966,,10,,A-4E Skyhawk,fighter/ground-attack aircraft,10,,1967; 1968,New,Part of  AUD46 m deal; A-4G version; incl 2 TA-4G; for use on aircraft carrier",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": {
+    "fr": "Marine brésilienne",
+    "en": "Brazilian Navy"
+   },
+   "preuve": "Brazil,Kuwait,1998,,23,,A-4M Skyhawk-2,fighter/ground-attack aircraft,23,,1998,Second hand,Second-hand; $72-83 m deal  (incl weapons); A-4KU version; incl 3 TA-4KU version; Brazilian designation AF-1",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2004,
+   "note": null,
+   "preuve": "Indonesia,Israel,1979,,16,,A-4E Skyhawk,fighter/ground-attack aircraft,16,?,1979; 1980,Second hand,Second-hand; $26 m deal; sold via USA; incl 2 TA-4F",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 2015,
+   "note": null,
+   "preuve": "Israel,United States,1966,?,48,,A-4E Skyhawk,fighter/ground-attack aircraft,48,?,1967; 1968,New,A-4H version; Israeli designation Ahit",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 1998,
+   "note": null,
+   "preuve": "Kuwait,United States,1974,,36,,A-4M Skyhawk-2,fighter/ground-attack aircraft,36,,1977; 1978,New,$250 m deal; A-4KU version (incl 6 TA-4KU)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": 1999,
+   "note": null,
+   "preuve": "Malaysia,United States,1982,,40,,A-4C Skyhawk,fighter/ground-attack aircraft,40,?,1985; 1986,Second hand but modernized,Second-hand A-4C and A-4L versions but modernized to 34 A-4PTM and 6 TA-4PTM bef",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": 2001,
+   "note": null,
+   "preuve": "New Zealand,United States,1969,,14,,A-4E Skyhawk,fighter/ground-attack aircraft,14,,1970,New,NZD25 m deal  (incl AIM-9H missiles); A-4K version; incl 4 TA-4K",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2012,
+   "note": null,
+   "preuve": "Singapore,United States,1972,,47,,A-4S Super Skyhawk,fighter/ground-attack aircraft,47,?,1974; 1975; 1976; 1977,New,Second-hand A-4B and TA-4B rebuilt to 40 A-4S and 7 TA-4S versions; incl 36 assemble",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 2003,
+   "note": null,
+   "preuve": "The Skyhawk saw combat in several conflicts. The Navy operated the type as its principal light-attack aircraft during the [[Vietnam War]], carrying out some of the [[Operation Pierce Arrow|first U.S.",
+   "source": "https://en.wikipedia.org/wiki/Douglas_A-4_Skyhawk",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "France": "A-4 de remorquage de cibles exploités par une société civile",
+  "Allemagne": "A-4 de remorquage de cibles exploités par des sociétés civiles",
+  "Canada": "appareils détenus et exploités par une société civile"
+ },
+ "remarques": ""
+}

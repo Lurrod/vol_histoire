@@ -7,7 +7,8 @@
 /** Favoris d'un utilisateur, du plus récent au plus ancien, avec la fiche. */
 async function listForUser(db, userId) {
   return (await db.query(
-    `SELECT a.id, a.name, a.complete_name, a.little_description, a.image_url,
+    `SELECT a.id, a.name, a.name_en, a.complete_name, a.complete_name_en,
+            a.little_description, a.little_description_en, a.image_url,
             a.max_speed, a.date_operationel,
             c.name AS country_name, c.name_en AS country_name_en, c.code AS country_code,
             g.generation, t.name AS type_name, t.name_en AS type_name_en,

@@ -5,18 +5,19 @@
 
   /* Sans mise en service (prototype, projet annulé : 123 fiches), l'année du
    * hero restait un squelette de chargement. On donne l'année du premier vol,
-   * ou l'on retire l'élément s'il n'y a aucune date. Une année déjà écrite
-   * (rendu serveur) est conservée. */
+   * ou l'on retire l'élément s'il n'y a aucune date. Le texte du serveur est
+   * repris dans la langue du visiteur (une adresse sans ?lang= est rendue en
+   * français) ; il est gardé si les traductions ne sont pas chargées. */
   function renderHeroFirstFlight(a) {
     const year = document.getElementById('hero-year');
     if (!year) return;
     const pending = year.querySelector('.skeleton-inline-meta') || ['', '-'].includes(year.textContent.trim());
-    if (!pending) return;
     if (a.date_first_fly) {
       const y = window.VH.calendarDate.year(a.date_first_fly);
       const label = i18n.t('details.hero_first_flight', { year: y });
-      year.textContent = label === 'details.hero_first_flight' ? `1er vol en ${y}` : label;
-    } else {
+      const translated = label !== 'details.hero_first_flight';
+      if (translated || pending) year.textContent = translated ? label : `1er vol en ${y}`;
+    } else if (pending) {
       const item = year.closest('.meta-item');
       if (item) item.hidden = true;
     }
@@ -46,9 +47,7 @@
     if (!item || !text) return;
     const g = Number(a.generation);
     if (!g) { item.hidden = true; return; }
-    text.textContent = i18n.currentLang === 'en'
-      ? `${g}${['st', 'nd', 'rd'][g - 1] || 'th'} generation`
-      : `${g}e génération`;
+    text.textContent = VH.generation.text(g);
     item.hidden = false;
   }
 
@@ -338,7 +337,7 @@
       ['details.prod_years', prodYears],
       ['details.prod_units_built', a.units_built != null ? fmtNumber(a.units_built, 0) : null],
       ['details.prod_unit_cost', costStr],
-      ['details.prod_operators', a.operators_count],
+      ['details.prod_operators', a.operators_listed ?? a.operators_count],
       ['details.prod_stealth', a.stealth_level ? stealthLabel(a.stealth_level) : null],
       ['details.prod_nickname', a.nickname],
     ];

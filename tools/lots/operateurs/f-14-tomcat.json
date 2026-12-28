@@ -1,0 +1,29 @@
+{
+ "avion": "F-14 Tomcat",
+ "article": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+ "pays": {
+  "IRN": {
+   "statut": null,
+   "debut": 1976,
+   "fin": null,
+   "note": {
+    "fr": "Sort incertain après les frappes de 2026",
+    "en": "Fate unclear after the 2026 strikes"
+   },
+   "preuve": "Iran,United States,1974,,79,,F-14A Tomcat,fighter aircraft,79,?,1976; 1977; 1978,New,Originally 80 ordered but 1 embargoed after Iranian 1979 revolution and taken over by US in 1986",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2006,
+   "note": null,
+   "preuve": "The official final flight retirement ceremony was on 22 September 2006 at Naval Air Station Oceana and was flown by Lt. Cmdr. Chris Richard and Lt. Mike Petronis as RIO in a backup F-14 after the",
+   "source": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,341 @@
+{
+ "avion": "F-5 Freedom Fighter",
+ "article": "https://en.wikipedia.org/wiki/Northrop_F-5",
+ "pays": {
+  "AUT": {
+   "statut": "retire",
+   "debut": 2004,
+   "fin": null,
+   "note": {
+    "fr": "Loués à la Suisse",
+    "en": "Leased from Switzerland"
+   },
+   "preuve": "Austria,Switzerland,2004,,12,,F-5E Tiger-2,fighter/ground-attack aircraft,12,?,2004; 2005,Second hand,Second-hand; EUR52 m 4-year lease (interim until Typhoon combat aircraft delivered from Germany)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BHR": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bahrain Air Force]] received eight F-5Es and two F-5Fs in between 1985 and 1987.<ref name=\"WAPJ 25 p90\">{{harvnb|Lake|Hewson|1996|p=90}}</ref> As of 2024 they operate 12 F-5E/Fs for conversion",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Brazilian Air Force]] purchased 79 F-5s of different variants from 1973.<ref>{{cite web|url=https://www2.fab.mil.br/afa/index.php/aeronaves/337-f-5em-northrop-f-5em-fab-4883|website=fab.mil.br",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "BWA": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Botswana Air Force]] purchased 10 upgraded CF-5As and 3 CF-5Ds from Canada in 1996.<ref>[http://www.flightglobal.com/pdfarchive/view/1996/1996%20-%201518.html \"Botswana buys CF-5s\".]",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": {
+    "fr": "Version CF-5 construite au Canada",
+    "en": "Canadian-built CF-5 version"
+   },
+   "preuve": "Canada,United States,1965,?,115,,F-5A Freedom Fighter,fighter/ground-attack aircraft,64,?,1968; 1969,New,CAD296 m deal (originally CAD215 m but increased); CF-5A version (incl 26 CF-5B version); produ",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Swiss Air Force]]: Operating 42 F-5E and 12 F-5F Tiger II.<ref name=afmonthly>de Ridder, Dirk Jan. ''Alpine Tigers face extinction'', ''[[AirForces Monthly]]'' magazine, February 2011 issue, pp.",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Chilean Air Force]]: Chile purchased 15 F-5Es and 3 F-5Fs in the 1970s, these being upgraded to Tiger III standard in 1993.<ref name=\"WAPJ 25 p92-3\">{{harvnb|Lake|Hewson|1996|pp=92–93}}</ref><ref",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,United States,1966,,70,,F-5A Freedom Fighter,fighter/ground-attack aircraft,27,?,1968; 1969,New,Incl 62 assembled/produced under licence in Spain; incl 17 RF-5A reconnaissance and 15 F-5B traine",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,United States,1965,,12,,F-5A Freedom Fighter,fighter/ground-attack aircraft,12,,1966; 1967; 1968,New,'MAP' aid; incl 2 F-5B trainer versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 2002,
+   "note": null,
+   "preuve": "*[[Hellenic Air Force]] received the first 55 F-5As in 1965. In 1975, 10 aircraft were bought from Iran and later, another 10 followed from Jordan. In 1986, nine aircraft were donated by Norway and",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "HND": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Honduran Air Force]]: The United States delivered 10 F-5E and 2 F-5Fs starting in 1987,<ref name=\"WAPJ 25 p94\">{{harvnb|Lake|Hewson|1996|p=94}}</ref> as replacements for Dassault Super Mystére,",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2016,
+   "note": null,
+   "preuve": "*[[Indonesian Air Force]]: Received in 1980, upgraded in [[Belgium]] in the middle to late 1990s. All 16 F-5E/Fs have been retired since 3 May 2016 per directive from Chief of Indonesian Air Force",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Islamic Republic of Iran Air Force]]: 35 F-5E and 15 F-5F estimated operational as of 2024;{{sfn|Hoyle|2024|p=21}} Iran originally had received a total of 127 F-5A/B by 1972 which soon began to be",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2015,
+   "note": null,
+   "preuve": "*[[Royal Jordanian Air Force]] – retired in 2015. Replaced by F-16A/B and [[BAE Systems Hawk|Hawk Mk 63]]. Sold 11 to Brazil for $21 million in 2009.<ref>{{cite web |url=",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Kenya Air Force]]: In July 2008, it was reported that Kenya will spend [[Kenyan shilling|KSh.]]1.5&nbsp;billion to buy 15 former Jordanian Air Force F-5s, 13 F-5E and two F-5F upgraded with",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 1969,
+   "note": null,
+   "preuve": "Libya,United States,1968,?,10,?,F-5A Freedom Fighter,fighter/ground-attack aircraft,10,?,1968; 1969,New,Incl 2 F-5B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Moroccan Air Force]] operates 12 F-5A/Bs upgraded with Tiger II avionics and 24 upgraded F-5 Tiger III.<ref>[http://home.eblcom.ch/f5enthusiast/AirForces/MoroccoAF.html Elbcom \"F-5\".]",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Mexican Air Force]] received 12 F-5s in 1982.<ref>{{Cite web|title=Whither the Mexican Air Force Combat Fleet? {{!}} Manohar Parrikar Institute for Defence Studies and",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Malaysian Air Force]] used 4 F-5F as trainer aircraft while another 16 of its Northrop F-5E Tiger IIs were upgraded for reconnaissance purposes.<ref>{{cite book |last=Taylor |first=John",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 1991,
+   "note": null,
+   "preuve": "NF-5A (single-seat fighter version) and 30 NF-5B (two-seat training version) between 7 October 1969 and 20 March 1972.<ref name=\"WAPJ 25 p98\">{{harvnb|Lake|Hewson|1996|p=98}}</ref> After the aircraft",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 2000,
+   "note": null,
+   "preuve": "Norway,United States,1965,?,92,,F-5A Freedom Fighter,fighter/ground-attack aircraft,92,?,1966; 1967; 1968,New,Incl 23 or 64 'MAP' aid; incl 14 F-5B versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 2005,
+   "note": null,
+   "preuve": "*[[Philippine Air Force]] received 19 F-5A (single seat) and three F-5B (two seat) aircraft in 1965–1967. In 1989, the PAF received three ex-Taiwanese F-5A and one",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,1964,?,45,,F-5A Freedom Fighter,fighter/ground-attack aircraft,45,,1965; 1966,New,'MAP' aid; incl 5 F-5B trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Saudi Air Force]]: From 1974 to 1985 received a total of 20 F-5Bs, 109 F-5E/Fs and 10 RF-5Es.<ref>{{Cite web",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,United States,1980,,4,?,F-5E Tiger-2,fighter/ground-attack aircraft,4,,1982; 1984,New,Original order for 12 reduced to 4 for financial reasons; incl 2 F-5F trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": 2015,
+   "note": null,
+   "preuve": "10 July 2018|url-status= dead}}</ref> before retiring all in 2015.<ref>{{Cite web |url=https://www.mindef.gov.sg/web/portal/rsaf/rsaf-forces/assets |title=RSAF – Assets |access-date=10 July 2018",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1964,,18,,F-5A Freedom Fighter,fighter/ground-attack aircraft,10,,1965; 1967; 1968,New,'MAP' aid; incl 4 RF-5A reconnaissance and 2 F-5B trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUN": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Tunisian Air Force]]: Eight F-5E and four F-5F Tiger II were delivered in 1984–1985.<ref>{{Cite news |last1=Gwertzman |first1=Bernard |date=1985-08-27 |title=U.S. AFFIRMS SUPPORT FOR TUNISIA AS",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Turkish Air Force]]: More than 200 F-5A/Bs and NF-5A/Bs were bought from various countries. 48 of them were upgraded to F-5/2000 standard. They were withdrawn from the active service in 2013.",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Republic of China Air Force]]: Received 115 F-5A and B from 1965, 48 were transferred to South Vietnam before 1975. From 1973 to 1986, Taiwan produced 308 F-5E/Fs under license.<ref name=\"WAPJ 25",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1964,
+   "fin": null,
+   "note": {
+    "fr": "Surtout comme avion agresseur",
+    "en": "Mainly as an aggressor aircraft"
+   },
+   "preuve": "the role of training pilots and ground crew for customer nations, including Norway, on 30 April 1964. At that point, it was still not intended that the aircraft be used in significant numbers by the",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": 2010,
+   "note": null,
+   "preuve": "Venezuela,Canada,1971,,18,,F-5A Freedom Fighter,fighter/ground-attack aircraft,18,,1972,Second hand,Second-hand; CF-5A version (incl 2 CF-5D trainer/combat version); Venezuelan designation VF-5A and V",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": {
+    "fr": "Avions pris au Sud-Vietnam",
+    "en": "Aircraft captured from South Vietnam"
+   },
+   "preuve": "*[[Vietnam People's Air Force]] (several captured ex-[[Republic of Vietnam Air Force|RVNAF]] aircraft). One F-5E (s/n 73-00867) was transferred to the Soviet Union for evaluation flights, i.e.",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1975,
+   "note": null,
+   "preuve": "South Vietnam,United States,1966,?,20,?,F-5A Freedom Fighter,fighter/ground-attack aircraft,20,?,1967,Second hand,Second-hand; incl some F-5B trainer version; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "*[[Yemeni Air Force]]: inherited [[Yemen Arab Republic|North Yemen]]'s F-5 fleet in 1994. Only half a dozen F-5s were still operational as of the early 2010s.<ref>{{harvnb|Cooper|2018|p=29}}</ref> 11",
+   "source": "https://en.wikipedia.org/wiki/Northrop_F-5",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Russie": "F-5E reçus par l'URSS pour essais et combats d'évaluation",
+  "Yémen": "l'unique F-5 pris par les Houthis n'ajoute pas de ligne (groupe armé)"
+ },
+ "remarques": "Soudan : l'article date la livraison de 1978, le SIPRI de 1982 et 1984 Taïwan : des F-5F encore en ligne fin 2019 (F1899), classé retiré d'après l'article"
+}

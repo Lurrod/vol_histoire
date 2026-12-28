@@ -1,0 +1,17 @@
+{
+ "avion": "Sea Vixen",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Sea_Vixen",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1972,
+   "note": null,
+   "preuve": "radar and air-to-air missiles for its primary role. When it entered service, it was the first British aircraft to be solely armed with missiles, rockets and bombs; this made it the first fighter",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Sea_Vixen",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

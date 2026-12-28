@@ -12,8 +12,8 @@
  *     (« <i …></i> Texte » → icône, espace, traduction) ;
  *   - data-i18n-html : le contenu est remplacé par la traduction, qui vient
  *     des fichiers de langue du dépôt ;
- *   - data-i18n-placeholder / data-i18n-aria : attributs placeholder et
- *     aria-label.
+ *   - data-i18n-placeholder / data-i18n-aria / data-i18n-title /
+ *     data-i18n-alt : attributs placeholder, aria-label, title et alt.
  * Une clé absente du dictionnaire laisse le texte français, comme le
  * navigateur. Un élément au contenu plus riche (balises imbriquées) est
  * laissé au navigateur, comme une traduction qui attend une variable que
@@ -82,15 +82,15 @@ function localizeBody(html, dict) {
     const translated = translate(dict, key);
     return translated === null ? m : `${open}${translated}${close}`;
   });
-  out = out.replace(/<[a-zA-Z][^>]*\sdata-i18n-placeholder="([^"]+)"[^>]*>/g, (tag, key) => {
+  const localizeAttr = (attr) => (tag, key) => {
     const translated = translate(dict, key);
-    return translated === null ? tag : setAttr(tag, 'placeholder', translated);
-  });
-  out = out.replace(/<[a-zA-Z][^>]*\sdata-i18n-aria="([^"]+)"[^>]*>/g, (tag, key) => {
-    const translated = translate(dict, key);
-    return translated === null ? tag : setAttr(tag, 'aria-label', translated);
-  });
-  return out;
+    return translated === null ? tag : setAttr(tag, attr, translated);
+  };
+  return out
+    .replace(/<[a-zA-Z][^>]*\sdata-i18n-placeholder="([^"]+)"[^>]*>/g, localizeAttr('placeholder'))
+    .replace(/<[a-zA-Z][^>]*\sdata-i18n-aria="([^"]+)"[^>]*>/g, localizeAttr('aria-label'))
+    .replace(/<[a-zA-Z][^>]*\sdata-i18n-title="([^"]+)"[^>]*>/g, localizeAttr('title'))
+    .replace(/<[a-zA-Z][^>]*\sdata-i18n-alt="([^"]+)"[^>]*>/g, localizeAttr('alt'));
 }
 
 module.exports = { localizeBody, lookup };

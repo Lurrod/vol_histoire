@@ -1,0 +1,30 @@
+{
+ "avion": "Su-57",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-57",
+ "pays": {
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Algerian Air Force]] – 2 delivered.<ref>{{Cite web |last=Dmitry |first=Kornev |date=2025-11-22 |title=Небесные дела: что представил Рособоронэкспорт на авиасалоне в Дубае",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-57",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Russian Aerospace Forces]] – 10 prototypes and 21 production aircraft in service {{as of|2023|12|lc=on}} out of a total order of 76 production aircraft.{{sfn|Butowski|2021| pp=45-50}}<ref",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-57",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Inde": "programme FGFA abandonné, aucun appareil livré",
+  "Viêt Nam": "client potentiel seulement",
+  "Irak": "simple intérêt exprimé"
+ },
+ "remarques": ""
+}

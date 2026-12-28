@@ -1,0 +1,164 @@
+{
+ "avion": "Alenia C-27J Spartan",
+ "article": "https://en.wikipedia.org/wiki/Alenia_C-27J_Spartan",
+ "pays": {
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,Italy,2012,,10,,C-27J Spartan,transport aircraft,10,?,2015; 2016; 2017; 2018,New,AUD1.4 b ($1.4 b) 'Project Air-8000 Phase-2'",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "|access-date=2023-06-14 |website=Global Defense Insight}}</ref> The first Spartan arrived in Azerbaijan in June",
+   "source": "https://en.wikipedia.org/wiki/Alenia_C-27J_Spartan",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria,Italy,2006,,3,,C-27J Spartan,transport aircraft,3,,2007; 2008; 2011,New,EUR79 m deal (originally 5 ordered for EUR91 m but changed to 3 for financial reasons)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,Italy,2003,,8,,C-27J Spartan,transport aircraft,4,,2004; 2005; 2006,New,Originally 12 ordered but 4 cancelled for financial reasons (offsets 360% incl production of components in Greece)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "In October 2006, Italy accepted delivery of the first C-27J of an initial batch of 12 aircraft.<ref>Wastnage, Justin.",
+   "source": "https://en.wikipedia.org/wiki/Alenia_C-27J_Spartan",
+   "appui": "ref"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": ":[[Kenya Air Force]] operates three C-27Js. Two were delivered in January 2019,<ref>{{Cite web|last=Perry|first=Dominic|date=6 February 2020|title=Kenya takes C-27J",
+   "source": "https://en.wikipedia.org/wiki/Alenia_C-27J_Spartan",
+   "appui": "ref"
+  },
+  "LTU": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Lithuania,Italy,2006,,3,,C-27J Spartan,transport aircraft,1,,2006,New,EUR75 m ($94 m) deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,Italy,2008,,4,,C-27J Spartan,transport aircraft,4,?,2010; 2011,New,EUR130 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Italy,2011,,4,,C-27J Spartan,transport aircraft,4,?,2011; 2012,New,$163-200 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Italy,2013,,2,,C-27J Spartan,transport aircraft,2,,2015,New,EUR100 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Italy,2007,,7,,C-27J Spartan,transport aircraft,7,,2010; 2011; 2012; 2013; 2015,New,EUR220 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SVK": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Slovakia,Italy,2014,,2,,C-27J Spartan,transport aircraft,2,,2017; 2018,New,Selected 2008 but order delayed until 2014 after budget cuts",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SVN": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Slovenia,Italy,2021,,1,,C-27J Spartan,transport aircraft,1,,2023,New,EUR72 m deal (incl EUR13 m for support and spare parts)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": ":[[Chadian Air Force]] operates two C-27Js, originally received in 2013 and 2014.<ref>{{cite web|first=Antonio|last=Mazzeo|title=Italia in Ciad per grande esercitazione militare US",
+   "source": "https://en.wikipedia.org/wiki/Alenia_C-27J_Spartan",
+   "appui": "ref"
+  },
+  "TKM": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkmenistan,Italy,2019,?,2,,C-27J Spartan,transport aircraft,2,,2021,New,C-27J-NG version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Italy,2007,,21,,C-27J Spartan,transport aircraft,21,?,2008; 2009; 2010; 2011; 2012; 2013; 2014,New,'JCA' (formerly 'FCA' or 'C-XX') programme; original plan for over 100 reduced to 78; t",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Italy,2015,,2,,C-27J Spartan,transport aircraft,2,,2019,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Arabie saoudite": "marine : livraisons prévues en 2029 ; Aramco est une société",
+  "Tanzanie": "commandés, livraison non attestée"
+ },
+ "remarques": ""
+}

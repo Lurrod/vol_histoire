@@ -1,0 +1,26 @@
+{
+ "avion": "Martin RB-57D Canberra",
+ "article": "https://en.wikipedia.org/wiki/Martin_RB-57D_Canberra",
+ "pays": {
+  "TWN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1958,,3,,Canberra RB-57D,reconnaissance aircraft,3,,1958,Second hand,Second-hand; aid; RB-57D version; for reconnaissance operations (partly under US control) over China",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1979,
+   "note": null,
+   "preuve": "United States,United Kingdom,1954,?,20,,Canberra RB-57D,reconnaissance aircraft,20,,1956,New,Produced in USA; US designation RB-57D",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Kawasaki C-2",
+ "article": "https://en.wikipedia.org/wiki/Kawasaki_C-2",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": ":As of March 2022, the JASDF operated 14 C-2s.<ref name=\"doj2022\">[https://web.archive.org/web/20221206231056/https://www.mod.go.jp/j/publication/wp/wp2022/pdf/R04shiryo.pdf Defence of Japan 2022",
+   "source": "https://en.wikipedia.org/wiki/Kawasaki_C-2",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

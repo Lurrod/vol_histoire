@@ -1,0 +1,361 @@
+{
+ "avion": "CASA C-212 Aviocar",
+ "article": "https://en.wikipedia.org/wiki/CASA_C-212_Aviocar",
+ "pays": {
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Spain,1985,,8,,C-212,transport aircraft,8,,1985; 1986,New,C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARE": {
+   "statut": null,
+   "debut": 1982,
+   "fin": null,
+   "note": {
+    "fr": "Armée de l'air d'Abou Dabi",
+    "en": "Abu Dhabi Air Force"
+   },
+   "preuve": "United Arab Emirates,Spain,1981,,4,,C-212,transport aircraft,4,,1982,New,For Abu Dhabi; C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Argentine Naval Prefecture|Argentine Coast Guard]] – five delivered 1988–1990<ref name=\"eastwood\" />",
+   "source": "https://en.wikipedia.org/wiki/CASA_C-212_Aviocar",
+   "appui": "ref"
+  },
+  "BOL": {
+   "statut": null,
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,Nicaragua,1989,,1,,C-212,transport aircraft,1,,1989,Second hand,Second-hand; C-212-100 version; payment for Nicaraguan debt to Bolivia",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BWA": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "Botswana,Spain,1992,,2,,C-212,transport aircraft,2,,1993,New,C-212-300 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Spain,1978,,10,,C-212,transport aircraft,10,,1978,New,C-212-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": null,
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,unknown supplier(s),1990,?,1,,C-212,transport aircraft,1,?,1992,Second hand,Probably second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Spain,1990,,2,,C-212,transport aircraft,2,?,1991,New,C-212-300 version; possibly for SATENA (military) airline",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CPV": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Cabo Verde,Spain,2008,,1,,C-212,transport aircraft,1,,2009,Second hand,Second-hand; aid; for SAR",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DJI": {
+   "statut": null,
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Djibouti,Spain,1985,,2,,C-212,transport aircraft,2,,1986,New,Financed by France; C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DOM": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Dominican Republic,Spain,1999,,2,,C-212,transport aircraft,2,,2000,New,C-212-400 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Spain,2004,,2,,C-212,transport aircraft,2,,2005,New,Part of $30 m deal; C-212-400 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Spanish Air and Space Force]] – 80 delivered between 1974 and 1984,<ref name=\"eastwood\" /> with eleven still operational as of December 2021<ref>{{harvnb|Hoyle ''Flight International'' 2021|",
+   "source": "https://en.wikipedia.org/wiki/CASA_C-212_Aviocar",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": null,
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "France,Spain,1987,,5,,C-212,transport aircraft,5,,1988; 1989,New,$25 m deal (offsets include Spanish order for 18 AS-332 helicopters); C-212-300 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": null,
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,United States,1987,?,1,,C-212,transport aircraft,1,,1987,Second hand,Second-hand; C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GNQ": {
+   "statut": null,
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Equatorial Guinea,Spain,1980,?,3,,C-212,transport aircraft,3,?,1982,Second hand,Second-hand; loan as part of aid; C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Spain,1976,,2,,C-212,transport aircraft,2,,1980,New,NC-212-100 version; assembled from kits in Indonesia",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": null,
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Spain,1974,,4,,C-212,transport aircraft,4,,1975; 1976,New,C-212-100 version; incl 1 for VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LSO": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Lesotho,Spain,1988,?,2,,C-212,transport aircraft,2,,1989,New,C-212-300 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Spain,1985,,10,,C-212MP,maritime patrol aircraft,10,?,1986; 1987,New,Incl 1 for VIP transport; C-212-S5 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLT": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Un seul exemplaire, en 2009",
+    "en": "A single aircraft, in 2009"
+   },
+   "preuve": "* [[Air Wing of the Armed Forces of Malta]] – The Air Wing operated a single example in 2009.<ref name=\"fiwaf10 p42\">Hoyle 2010, p. 42.</ref>",
+   "source": "https://en.wikipedia.org/wiki/CASA_C-212_Aviocar",
+   "appui": "ref"
+  },
+  "MRT": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,Spain,2010,,1,,C-212MP,maritime patrol aircraft,1,,2011,Second hand,Second-hand; aid; for SAR",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NIC": {
+   "statut": null,
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,Spain,1975,?,5,,C-212,transport aircraft,5,,1977,New,C-212-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAN": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Panama,Spain,1981,,3,?,C-212,transport aircraft,3,?,1981; 1982,New,C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,Indonesia,2014,,2,,C-212,transport aircraft,2,,2018,New,PHP814 m ($18 m) deal; NC-212i version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": 2011,
+   "note": null,
+   "preuve": "Portugal,Spain,1973,,24,?,C-212,transport aircraft,24,?,1974; 1975; 1976,New,C-212-100 version; incl 4 C-212B aerial survey and 1 C-212E navigation training version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Paraguayan Air Force]] – four C.212-200 delivered 1984 and one C.212–400 delivered in 2003.<ref name=\"eastwood\" /><ref name=\"fiwaf12 p57\">Hoyle 2012, p. 57.</ref> 3 aircraft operational as of",
+   "source": "https://en.wikipedia.org/wiki/CASA_C-212_Aviocar",
+   "appui": "ref"
+  },
+  "SEN": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Senegal,Spain,2008,,1,,C-212,transport aircraft,1,,2009,Second hand,Second-hand; aid; for SAR",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SUR": {
+   "statut": "retire",
+   "debut": 1999,
+   "fin": 2014,
+   "note": null,
+   "preuve": "Suriname,Spain,1997,,1,,C-212MP,maritime patrol aircraft,1,,1999,New,C-212-400 Patrullero version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": null,
+   "debut": 1986,
+   "fin": null,
+   "note": {
+    "fr": "Marine et garde côtière",
+    "en": "Navy and coast guard"
+   },
+   "preuve": "Sweden,Spain,1985,,3,,C-212MP,maritime patrol aircraft,3,,1986,New,Incl 2 for coast guard; C-212-200 version; Swedish designation Tp-89",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": null,
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,Spain,1983,,1,?,C-212,transport aircraft,1,,1983,New,Financed by France; C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Indonesia,1978,?,1,,C-212,transport aircraft,1,,1980,New,C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Uruguayan Air Force]] – five delivered 1981–1982;<ref name=\"eastwood\" /> all of them are still operational as of December 2021.<ref name=\"WAF22 p34\">{{harvnb|Hoyle ''Flight International'' 2021|",
+   "source": "https://en.wikipedia.org/wiki/CASA_C-212_Aviocar",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Spain,1986,?,11,?,C-212,transport aircraft,9,,1986; 1987; 1988; 1989,New,For police (DEA); modified in USA for special anti-narcotics operations outside USA; C-212-200 and C-212-300 vers",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,Spain,1981,,4,,C-212,transport aircraft,4,,1981; 1982,New,C-212-200 version; incl for VIP transport and MP",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Indonesia,2010,?,2,,C-212,transport aircraft,2,,2018,New,NC-212I version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,Spain,1984,?,3,?,C-212,transport aircraft,3,?,1985; 1986; 1987,New,Incl 'homeland' Bophuthatswana and Transkei; C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Zimbabwe,Spain,1982,,6,,C-212,transport aircraft,6,,1983,New,C-212-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Australie": "C-212 loués à une société privée pour l'école de parachutisme"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,46 @@
+{
+ "avion": "Scottish Aviation Pioneer",
+ "article": "https://en.wikipedia.org/wiki/Scottish_Aviation_Pioneer",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1969,
+   "note": null,
+   "preuve": "take off in as little as 225&nbsp;ft. The Pioneer remained operational in small numbers until 1969.<ref>{{Cite web |date= |title=Scottish Aviation Pioneer CCI airplane pictures & aircraft photos",
+   "source": "https://en.wikipedia.org/wiki/Scottish_Aviation_Pioneer",
+   "appui": "ref"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,United Kingdom,1957,?,6,,Pioneer,light aircraft,6,?,1957; 1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,United Kingdom,1958,,5,?,Pioneer,light aircraft,5,?,1959,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1962,
+   "note": null,
+   "preuve": "Oman,United Kingdom,1958,?,4,?,Pioneer,light aircraft,4,?,1959; 1960,New,Possibly second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Iran": "deux avions des douanes, service civil"
+ },
+ "remarques": ""
+}

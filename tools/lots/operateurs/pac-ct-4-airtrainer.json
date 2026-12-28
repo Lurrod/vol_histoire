@@ -1,0 +1,50 @@
+{
+ "avion": "PAC CT/4 Airtrainer",
+ "article": "https://en.wikipedia.org/wiki/PAC_CT/4_Airtrainer",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,New Zealand,1972,,37,,CT-4 Airtrainer,(armed) trainer aircraft,37,?,1974; 1975,New,AUD2.8 m ($3.3 m) deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": {
+    "fr": "Utilisés à Hong Kong",
+    "en": "Used in Hong Kong"
+   },
+   "preuve": "United Kingdom,New Zealand,1974,,3,,CT-4 Airtrainer,(armed) trainer aircraft,3,,1974,New,For use in Hong Kong",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Wearing the distinctive yellow and black RNZAF colour-scheme of the era plus the serial number NZ1935",
+   "source": "https://www.classicflyersnz.com/museum/Aircraft+Exhibits.html",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 2020,
+   "note": null,
+   "preuve": "Thailand,New Zealand,1972,,24,,CT-4 Airtrainer,(armed) trainer aircraft,24,,1973; 1974,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Singapour": "aéroclub de jeunes, usage civil",
+  "Zimbabwe": "commande rhodésienne sous embargo, non livrée"
+ },
+ "remarques": "NZL, constructeur et premier utilisateur, sans preuve référencée : à confirmer"
+}

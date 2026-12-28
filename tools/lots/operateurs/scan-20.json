@@ -1,0 +1,17 @@
+{
+ "avion": "SCAN 20",
+ "article": "https://en.wikipedia.org/wiki/SCAN_20",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "with delivery of 23 to French Navy under way in 1951",
+   "source": "https://all-aero.com/2025/04/04/scan-20/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

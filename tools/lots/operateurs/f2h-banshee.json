@@ -1,0 +1,26 @@
+{
+ "avion": "F2H Banshee",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_F2H_Banshee",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1962,
+   "note": null,
+   "preuve": "the RCN acquired 39 second-hand US Navy F2H-3s for $25 million which were delivered between 1955 and 1958. They would be flown from {{HMCS|Bonaventure|CVL 22|6}} or as [[NORAD]] interceptors from",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_F2H_Banshee",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": 1961,
+   "note": null,
+   "preuve": "24''') is a single-seat [[carrier-based]] jet [[fighter aircraft]] designed and produced by the American aircraft manufacturer [[McDonnell Aircraft]]. It was an early jet fighter operated by [[United",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_F2H_Banshee",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

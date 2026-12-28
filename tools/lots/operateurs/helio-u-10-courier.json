@@ -1,0 +1,65 @@
+{
+ "avion": "Helio U-10 Courier",
+ "article": "https://en.wikipedia.org/wiki/Helio_Courier",
+ "pays": {
+  "GUY": {
+   "statut": null,
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Guyana,United States,1966,?,3,?,Courier,light aircraft,3,?,1968,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1982,
+   "note": null,
+   "preuve": "*[[Italian Air Force]] operated 1 Helio Courier aircraft from 1961 to 1982<ref>[http://www.aeroflight.co.uk/waf/italy/af/ital-af2-all-time.htm aeroflight]</ref>",
+   "source": "https://en.wikipedia.org/wiki/Helio_Courier",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1956,?,5,,Courier,light aircraft,5,,1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RWA": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Rwanda,United States,1963,,1,,Courier,light aircraft,1,,1965,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1963,?,5,,Courier,light aircraft,5,,1964,New,U-10A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "the Air Force formed the 5th Air Commando Squadron to fly the U-10B in Vietnam",
+   "source": "https://defensemedianetwork.com/stories/u-10-helio-courier-was-unsung-hero-in-vietnam",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Bophuthatswana": "État non reconnu (deux exemplaires à partir de 1982)",
+  "Turquie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,30 @@
+{
+ "avion": "Saab GlobalEye",
+ "article": "https://en.wikipedia.org/wiki/Saab_GlobalEye",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": ": The [[United Arab Emirates Air Force]] operates 5 GlobalEye aircraft which were delivered between 2020-2024 at a total cost of <small>SEK</small> 23 billion.<ref>{{Cite web |date=2021-02-22",
+   "source": "https://en.wikipedia.org/wiki/Saab_GlobalEye",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": ": In October 2026 one aircraft was handed over to the [[Swedish Air Force]] and designated S 106. The aircraft will undergo testing before joining the service.<ref>{{Cite web |date=2026-10-15",
+   "source": "https://en.wikipedia.org/wiki/Saab_GlobalEye",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "France": "deux appareils commandés, livraisons prévues à partir de 2029",
+  "Canada": "lettre d'intention, aucune livraison",
+  "Pays-Bas": "lettre d'intention, aucune livraison"
+ },
+ "remarques": ""
+}

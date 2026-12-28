@@ -1,0 +1,20 @@
+{
+ "avion": "de Havilland Hornet",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Hornet",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1956,
+   "note": null,
+   "preuve": "In mid-1946, the Hornet entered squadron service with [[No. 64 Squadron RAF|64 Squadron]], based at [[RAF Horsham St Faith]].<ref name = \"birtles 4\"/> Next to convert to the Hornet was [[No. 19",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Hornet",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Australie": "un Sea Hornet pour évaluation et essais tropicaux (1948-1950)",
+  "Canada": "un Sea Hornet pour essais (1948)"
+ },
+ "remarques": "Les lignes SIPRI du dossier concernent le F/A-18 Hornet"
+}

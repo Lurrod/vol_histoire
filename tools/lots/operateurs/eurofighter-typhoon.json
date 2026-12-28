@@ -1,0 +1,93 @@
+{
+ "avion": "Eurofighter Typhoon",
+ "article": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+ "pays": {
+  "AUT": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Austrian Air Force]] – 15 delivered.<ref name=\"Reuters\" />",
+   "source": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[German Air Force]] – 143 ordered, and all delivered.<ref name=\"L143\" />",
+   "source": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "Entrada en servicio en España: 2003",
+   "source": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/oceansky/participantes/ala11.html",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Air Force]] – 160 ordered, all of which had been delivered by September 2019.<ref name=\"RAFLAST\" />",
+   "source": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Italian Air Force]] – 96 ordered with 96 delivered and 93 in operation",
+   "source": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+   "appui": "ref"
+  },
+  "KWT": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "The first Eurofighter Typhoons for the Kuwait Air Force landed in country today, which are part of a wider order for a total of 28 aircraft.",
+   "source": "https://www.adsgroup.org.uk/knowledge/industry-member-news/kuwait-receives-its-first-two-eurofighter-typhoons/",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Air Force of Oman]] – 12 ordered in December 2012<ref name=\"OMANORDER\" /> with all delivered by June 2018.<ref>",
+   "source": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "|title=First Batch Of Eurofighter Typhoon Aircraft Delivered to Qatar |website=The Aviationist |date=27 August 2022",
+   "source": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Saudi Air Force]] – 71 aircraft in operation {{As of|2018|6|lc=y}} from 72 delivered.<ref name=\"Saudi0617\" />",
+   "source": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Turquie": "commande non livrée : 0 actif et 20 commandés (World Air Forces 2027) ; contrat avec le Qatar encore attendu le 22 octobre 2026 (Jerusalem Post)",
+  "Bangladesh": "intention d'achat",
+  "Égypte": "acheteur potentiel"
+ },
+ "remarques": "Statuts confirmés par World Air Forces 2027 (novembre 2026). Années tirées des sections « Operational history » du même article (premier avion remis, ou mise en service pour l'Italie) ; Arabie saoudite 2009 : Aviation Week, 15 juin 2009. Espagne : la même page officielle donne 2003 comme entrée en service et mai 2004 pour les premiers avions livrés à l'Ala 11."
+}

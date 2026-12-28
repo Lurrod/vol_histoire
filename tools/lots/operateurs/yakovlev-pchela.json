@@ -1,0 +1,29 @@
+{
+ "avion": "Yakovlev Pchela",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Pchela",
+ "pays": {
+  "PRK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{Flag|North Korea}}<ref>The Military Balance 2016, p. 266</ref><ref>{{Cite web |url=http://todaysmilitary.ru/2016/01/21/vnutri-tajnoj-programmy-bpla-severnoj-korei/ |title=Внутри тайной программы",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Pchela",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* {{Flag|Russia}}<ref>The Military Balance 2016, p. 190</ref>",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Pchela",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

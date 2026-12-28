@@ -1,0 +1,83 @@
+{
+ "avion": "Shaanxi Y-8",
+ "article": "https://en.wikipedia.org/wiki/Shaanxi_Y-8",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Air Force]]<ref name=\"World Air Forces 2022\">{{cite web |last = |first = |url= https://www.flightglobal.com/reports/world-air-forces-directory-2022/146695.article|title =",
+   "source": "https://en.wikipedia.org/wiki/Shaanxi_Y-8",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": {
+    "fr": "Garde nationale",
+    "en": "National Guard"
+   },
+   "preuve": "|website=IHS Jane's 360 |access-date=6 October 2018 |archive-url=https://archive.today/20181006143401/https://www.janes.com/article/83301/china-hands-over-y-8f200w-transport-aircraft-to-kazakhstan",
+   "source": "https://en.wikipedia.org/wiki/Shaanxi_Y-8",
+   "appui": "ref"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,China,1987,?,2,,Y-8,transport aircraft,2,,1987,New,Incl for use as combat aircraft against LTTE rebels; possibly aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,China,1991,?,4,,Y-8,transport aircraft,4,,1994,New,Y-8D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan : Y-8 (AEW), 4",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,China,1991,,2,,Y-8,transport aircraft,2,,1991,New,Y-8D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,China,2002,?,2,,Y-8,transport aircraft,2,,2003,New,Y-8F-200 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,China,2011,,8,,Y-8,transport aircraft,8,,2012; 2013; 2014,New,Y-8F-200W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

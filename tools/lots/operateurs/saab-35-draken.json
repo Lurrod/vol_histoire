@@ -1,0 +1,46 @@
+{
+ "avion": "Saab 35 Draken",
+ "article": "https://en.wikipedia.org/wiki/Saab_35_Draken",
+ "pays": {
+  "AUT": {
+   "statut": "retire",
+   "debut": 1987,
+   "fin": 2005,
+   "note": null,
+   "preuve": "Die Flugzeuge / The aircraft 24+1 Stück, 1987-2005",
+   "source": "https://www.doppeladler.com/oebh/luftfahrzeuge/draken.htm",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": 1993,
+   "note": null,
+   "preuve": "Flyvevåbnet anvendte det svenskbyggede SAAB J 35 Draken kampfly fra september 1970 til januar 1993.",
+   "source": "https://flyvere.dk/saab-35xd-draken/",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": 2000,
+   "note": null,
+   "preuve": "The Drakens flew in Finland for a year longer than than those in Sweden, up to 2000 when the last aircraft was retired at the Rovaniemi air base.",
+   "source": "https://aeroseum.se/en/exhibitions-objects/draken-j-35-flying-overseas/",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1998,
+   "note": null,
+   "preuve": "More than 500 Draken aircraft of different versions have served in the Swedish Air Force between 1960 and 1998.",
+   "source": "https://www.saab.com/newsroom/press-releases/2005/draken--50-years-in-the-air",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "école privée de pilotes d'essai (National Test Pilot School), six ex-danois"
+ },
+ "remarques": "Suède : fin en 1998 selon Saab, décembre 1999 dans le corps de l'article Wikipédia (sans référence directe)."
+}

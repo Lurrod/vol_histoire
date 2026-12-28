@@ -1,0 +1,30 @@
+{
+ "avion": "UTVA Lasta 95",
+ "article": "https://en.wikipedia.org/wiki/Utva_Lasta",
+ "pays": {
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Serbia,2007,,20,,Lasta-95,trainer aircraft,20,?,2010; 2011,New,Part of $235 m deal; option on 15 more not used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{SRB}}: [[Serbian Air Force]] – 14 Lasta 95V-54<ref name=\"Galović\">{{cite web|last1=Galović|first1=M.|title=Stigle prve",
+   "source": "https://en.wikipedia.org/wiki/Utva_Lasta",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Algérie": "simple intérêt",
+  "Angola": "simple intérêt",
+  "Libye": "simple intérêt"
+ },
+ "remarques": ""
+}

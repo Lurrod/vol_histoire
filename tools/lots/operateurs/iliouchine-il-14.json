@@ -1,0 +1,275 @@
+{
+ "avion": "Iliouchine Il-14",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{AFG}}: [[Afghan Air Force]]. 26 were supplied to the Afghan Air Force from 1955 onwards.<ref name=\"waf_listing\">[http://www.worldairforces.com/Countries/countriesindex.html World Air Forces –",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "ALB": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{ALB}}: [[Albanian Air Force]]. In 1957, one Il-14M was delivered, and the interior became splendid, and it became a presidential aircraft. The aircraft operated in Lapraka or Laprakë, once known",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1956,?,8,?,Il-14,transport aircraft,8,?,1956; 1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1953,?,50,?,Il-14,transport aircraft,50,?,1954; 1955; 1956,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1997,
+   "note": null,
+   "preuve": "*{{COG}}: [[Congolese Air Force]]. 5 were delivered from 1960 and remained in service until 1997.<ref name=\"waf_listing\"/> All were reported on strength in 1979.<ref name=\"chant_waf\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1954,?,49,,Il-14,transport aircraft,49,?,1956; 1957; 1958; 1959; 1960,New,Assembled/produced in Czechoslavakia as Avia-14",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1992,
+   "note": null,
+   "preuve": "*{{CUB}}: [[Cuban Air Force]].20 Il-14Ts were introduced in 1961 and used until 1992.<ref name=\"waf_listing\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1990,
+   "note": null,
+   "preuve": "Army|East German Air Force]]. 30 were delivered, beginning with 11 Ilyushin built aircraft from 1956 and deliveries of East Germany built aircraft commencing the following year and totaling 19",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1997,
+   "note": null,
+   "preuve": "*{{DZA}}: [[Algerian Air Force]]. 12 were delivered to them from 1962, with the last phased out in 1997.<ref name=\"waf_listing\"/> Only four were operational by 1979.<ref name=\"chant_waf\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1994,
+   "note": null,
+   "preuve": "*{{EGY}}: [[Egyptian Air Force]]. 70 were operated by the [[Egyptian Air Force]] from 1955. Most were Soviet built models, but at least one East Germany built Il-14P was delivered in 1957. A number",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 1994,
+   "note": null,
+   "preuve": "*{{ETH}}: [[Ethiopian Air Force]]. 2 were acquired in 1965, with one remaining in service by 1979<ref name=\"chant_waf\"/> and finally retired by 1994.<ref name=\"waf_listing\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "GIN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea,Soviet Union,1960,?,4,,Il-14,transport aircraft,4,,1960,New,Avia-14 version from Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GNB": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{GNB}}: 4 were in operation in 1979.<ref name=\"chant_waf\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1976,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1958,,10,?,Il-14,transport aircraft,10,?,1959; 1960; 1961,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1975,
+   "note": null,
+   "preuve": "*{{IDN}}: [[Indonesian Air Force]]. 22 were delivered from 1957 and withdrawn by 1975.<ref name=\"waf_listing\"/><ref name=\"chant_waf\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1979,
+   "note": null,
+   "preuve": "*{{IND}}: [[Indian Air Force]]. 26 were delivered from 1955<ref name=\"waf_listing\"/> but were withdrawn by 1979.<ref name=\"chant_waf\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{IRQ}}: [[Iraqi Air Force]]. 13 Il-14M were delivered in 1958, with 3 remaining by 1979.<ref name=\"chant_waf\"/> The last aircraft were withdrawn after the first [[Gulf War]].<ref",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": ":The [[Cambodian Air Force]] operated 2 Il-14s in 1968.<ref>Forsgren, Jan. \"[http://www.aeroflight.co.uk/waf/aa-eastasia/cambodia/cam-af_hist_orbat20.htm Cambodia Aviation Royale Khmere:Order of",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1962,?,2,?,Il-14,transport aircraft,2,?,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1974,
+   "note": null,
+   "preuve": "*{{MGL}}: [[Mongolian People's Air Force]]. 7 were delivered from 1956, with 6 remaining in service by until 1974.<ref name=SIPRI>[http://www.armstrade.sipri.org/armstrade/page/trade_register.phpThe",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{POL}}: [[Polish Air Force]]. 12 or more served from 1955, including Soviet built Il-14P, Il-14S, and Il-14T, as well as East Germany built Il-14P and Il-14T models. These served until the",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "PRK": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1998,
+   "note": null,
+   "preuve": "*{{PRK}}: [[North Korean Air Force]]. About 15 have been operated from 1958 with fewer than 10 in service by 1979<ref name=\"chant_waf\"/> and the last withdrawn by 1998.<ref name=\"waf_listing\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1983,
+   "note": null,
+   "preuve": "*{{flag|Romania|1952}}: [[Romanian Air Force]]. 33 were delivered from 1955, including 30 East Germany built Il-14P models as well as 3 Il-14M aircraft delivered in 1961. Only 4 remained in service",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "*{{USSR}}: [[Soviet Air Force]] and [[Soviet Naval Aviation]]. Serving from 1954, 235 were in service in 1979.<ref name=\"chant_waf\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1998,
+   "note": null,
+   "preuve": "*{{SYR}}: [[Syrian Air Force]]. 16 were delivered from 1957, with 8 remaining in service by 1979.<ref name=\"chant_waf\"/> Final examples were in service as late as 1998.<ref name=\"waf_listing\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1998,
+   "note": null,
+   "preuve": "*{{VIE}}: [[Vietnam People's Air Force]]. 45 were delivered from 1958, with 12 remaining in service by 1979.<ref name=\"chant_waf\"/> None remained in service by 1998.<ref name=\"waf_listing\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "*{{flag|North Yemen}}: North Yemen Air Force. 6 or more were delivered from 1958, with a single example flying in 1979.<ref name=\"chant_waf\"/> This was passed on to the unified Yemen.",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1988,
+   "note": null,
+   "preuve": "*{{flag|South Yemen}}: South Yemen Air Force. 4 were delivered from 1966, serving as late as 1988.<ref name=\"waf_listing\"/>",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-14",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "the Il-14 was assigned to the transport unit of the Yugoslav Air Force.",
+   "source": "https://muzejvazduhoplovstva.mod.gov.rs/eng/281/iljusin-il-14p-281",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

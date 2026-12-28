@@ -1,0 +1,64 @@
+{
+ "avion": "Saab 91 Safir",
+ "article": "https://en.wikipedia.org/wiki/Saab_91_Safir",
+ "pays": {
+  "AUT": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1992,
+   "note": null,
+   "preuve": "Austria,Sweden,1963,?,24,,Saab-91 Safir,trainer aircraft,24,?,1964; 1965,New,Saab-91D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ethiopian Air Force]] - received 16 Saab 91As from 1947, 8 91Bs and 16 91Cs. Some still remained in service in the early 1980s.<ref name=\"ae56p48\"/>",
+   "source": "https://en.wikipedia.org/wiki/Saab_91_Safir",
+   "appui": "ref"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Finland,Sweden,1957,?,20,,Saab-91 Safir,trainer aircraft,20,,1958,New,Saab-91D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,Sweden,1956,?,25,,Saab-91 Safir,trainer aircraft,25,?,1956; 1957,New,Saab-91B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Swedish Air Force]] - received 20 91As, 76 91Bs and 14 91Cs.<ref name=\"ae56p48\"/>",
+   "source": "https://en.wikipedia.org/wiki/Saab_91_Safir",
+   "appui": "ref"
+  },
+  "TUN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Tunisia,Sweden,1959,?,14,?,Saab-91 Safir,trainer aircraft,14,?,1960,New,Deal incl Swedish aid in establishing Tunesian air force",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Japon": "un seul exemplaire servant de banc d'essai à décollage court"
+ },
+ "remarques": ""
+}

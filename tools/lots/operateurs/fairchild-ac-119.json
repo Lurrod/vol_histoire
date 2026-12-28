@@ -1,0 +1,26 @@
+{
+ "avion": "Fairchild AC-119",
+ "article": "https://en.wikipedia.org/wiki/Fairchild_AC-119",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": 1972,
+   "note": null,
+   "preuve": "[[18th Special Operations Squadron]]. With the addition of the two types, the 14 SOW for a time in 1968 was flying eight different aircraft from ten different bases in South Vietnam. The 14 SOW was",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_AC-119",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 1975,
+   "note": null,
+   "preuve": "South Vietnam,United States,1970,?,24,?,AC-119G,ground-attack aircraft,24,?,1971,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

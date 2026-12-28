@@ -1,0 +1,38 @@
+{
+ "avion": "Hawker Siddeley Andover",
+ "article": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Andover",
+ "pays": {
+  "COD": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Un exemplaire employé par les mercenaires de Mobutu",
+    "en": "One flown by Mobutu's mercenaries"
+   },
+   "preuve": "**[[White Legion (Zaire)|White Legion]] used one to transport men and supplies to various French mercenary bases between [[Kinshasa]] and Kisangani in the First Congo",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Andover",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "C.1 was flown for the first time on 9 July 1965 and the first four examples were flown to [[RAF Boscombe Down]] for acceptance trials that year. The full contract of 31 aircraft were delivered to",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Andover",
+   "appui": "ref"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": 1998,
+   "note": null,
+   "preuve": "Both former RAF and RNZAF<ref>[http://www.adf-serials.com/nz-serials/nz7620.shtml New Zealand Military Aircraft Serial Numbers Hawker Siddeley HS.748MF Andover C.1]</ref> aircraft were later sold to",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Andover",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

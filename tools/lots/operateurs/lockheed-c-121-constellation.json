@@ -1,0 +1,19 @@
+{
+ "avion": "Lockheed C-121 Constellation",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_C-121_Constellation",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": null,
+   "preuve": "after the [[Federal Aviation Administration]] (FAA) banned these operators from flying into the United States due to safety concerns. One former C-121C flies today with the Historical Aircraft",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_C-121_Constellation",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Haïti": "un L-1049 civil utilisé par des rebelles"
+ },
+ "remarques": ""
+}

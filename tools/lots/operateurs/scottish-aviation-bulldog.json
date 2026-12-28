@@ -1,0 +1,98 @@
+{
+ "avion": "Scottish Aviation Bulldog",
+ "article": "https://en.wikipedia.org/wiki/Scottish_Aviation_Bulldog",
+ "pays": {
+  "BWA": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Botswana,United Kingdom,1980,,6,,Bulldog,trainer aircraft,6,,1980,New,Bulldog-130 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2001,
+   "note": null,
+   "preuve": "Following the withdrawal of the type from its RAF Basic Training, University Air Squadron and Air Experience roles in 2001",
+   "source": "https://www.baesystems.com/heritage/page/scottish-aviation-bulldog",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,United Kingdom,1971,?,13,,Bulldog,trainer aircraft,13,,1973; 1975,New,Bulldog-122 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,United Kingdom,1974,,5,,Bulldog,trainer aircraft,5,,1974,New,Bulldog-125 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Kenya,United Kingdom,1969,,5,,Bulldog,trainer aircraft,5,,1972,New,Bulldog-103 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Lebanon,United Kingdom,1975,,6,,Bulldog,trainer aircraft,6,,1975,New,Bulldog-126 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLT": {
+   "statut": "retire",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Malta,United Kingdom,1999,?,4,,Bulldog,trainer aircraft,4,,2000,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,United Kingdom,1971,,15,,Bulldog,trainer aircraft,15,,1972,New,Bulldog-102 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,United Kingdom,1971,?,20,,Bulldog,trainer aircraft,20,,1973,New,Bulldog-123 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Sweden,United Kingdom,1970,?,78,,Bulldog,trainer aircraft,78,?,1971; 1972; 1973,New,Bulldog-101 version; Swedish designations SK-61 and FPL-61",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Royal Hong Kong Auxiliary Air Force : rattachée au Royaume-Uni, pas de ligne propre"
+}

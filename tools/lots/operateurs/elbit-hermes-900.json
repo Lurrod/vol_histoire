@@ -1,0 +1,114 @@
+{
+ "avion": "Elbit Hermes 900",
+ "article": "https://en.wikipedia.org/wiki/Elbit_Hermes_900",
+ "pays": {
+  "AZE": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Azerbaijan,Israel,2017,?,2,?,Hermes-900,reconnaissance drone,2,?,2017; 2018,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,Israel,2014,,1,,Hermes-900,reconnaissance drone,1,,2014,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Switzerland,Israel,2015,,6,,Hermes-900,reconnaissance drone,6,?,2023,New,CHF250 m ($260-280 m) 'ADS-15' ('UAS-15') programme; Hermes-900 StarLiner version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Israel,2011,,3,,Hermes-900,reconnaissance drone,3,?,2013,New,$40 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Israel,2012,,1,,Hermes-900,reconnaissance drone,1,,2014,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Israel,2018,?,,,Hermes-900,reconnaissance drone,15,?,2022; 2023; 2024,New,Produced under licence in India as Drishti-10 Starliner",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "900 stars for Israel|date=25 March 2014}}</ref> The UAV made its first operational flight during \"Protective Edge\" operation in Gaza in July 2014.<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Elbit_Hermes_900",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Police fédérale",
+    "en": "Federal Police"
+   },
+   "preuve": "|bot=InternetArchiveBot |fix-attempted=yes }}</ref> later revealed to be the [[Federal Police (Mexico)|Mexican Federal Police]].<ref>{{cite news | first = Paul | last = McLeary | title = Elbit's",
+   "source": "https://en.wikipedia.org/wiki/Elbit_Hermes_900",
+   "appui": "ref"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,Israel,2019,,9,,Hermes-900,reconnaissance drone,9,?,2019; 2020,New,Part of 3 Hermes-900 systems",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": ": In November 2025, the [[Republic of Singapore Air Force]] announced that it will progressively take delivery of an undisclosed number of Hermes 900 to replace the in-service Hermes 450, with",
+   "source": "https://en.wikipedia.org/wiki/Elbit_Hermes_900",
+   "appui": "ref"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": ": First unveiled to the public in September 2025.<ref name=\"serbia\">{{cite web |last1=Binnie |first1=Jeremy |title=Serbian parade highlights military modernisation",
+   "source": "https://en.wikipedia.org/wiki/Elbit_Hermes_900",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "contrat de 2022, livraison non confirmée dans le dossier",
+  "Thaïlande": "contrat de 2022, livraison non confirmée",
+  "Islande": "service de surveillance loué à l'agence maritime européenne"
+ },
+ "remarques": "Canada et Thaïlande à revérifier, probablement livrés depuis"
+}

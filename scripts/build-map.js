@@ -15,8 +15,9 @@
  *   - un tracé par nation de conception, portant data-code="<ISO alpha-3>",
  *     que le JS colore selon le nombre de fiches.
  *
- * La liste des nations est lue dans backend/db_backup/db.sql : ajouter un pays
- * au référentiel et relancer ce script suffit à le faire apparaître.
+ * Nations dessinées : les pays de db.sql qui ont au moins une fiche. Les pays
+ * seulement utilisateurs (Maroc, Tchéquie…) restent dans le fond : la carte dit
+ * qui construit, et leurs tracés recouvriraient les entités disparues.
  *
  * Projection : Robinson — compromis habituel des planisphères. Mercator
  * gonflerait la Russie et le Canada au point de fausser la lecture d'une carte
@@ -30,7 +31,8 @@ const https = require('https');
 const ROOT = path.join(__dirname, '..');
 const SRC_URL = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson';
 const OUT_FILE = path.join(ROOT, 'frontend', 'assets', 'map', 'world-nations.svg');
-const DB_SQL = path.join(ROOT, 'backend', 'db_backup', 'db.sql');
+const BACKUP = path.join(ROOT, 'backend', 'db_backup');
+const DB_SQL = path.join(BACKUP, 'db.sql');
 
 // Largeur du repère SVG ; la hauteur en découle par la projection.
 const WIDTH = 1000;
@@ -183,7 +185,10 @@ function readCountryCodes() {
   if (start === -1) throw new Error('Bloc INSERT INTO countries introuvable dans db.sql');
   const block = sql.slice(start, sql.indexOf(';', start));
   const codes = [...block.matchAll(/'([A-Z]{3})'\s*\)/g)].map((m) => m[1]);
-  return [...new Set(codes)];
+  const builders = new Set(fs.readdirSync(BACKUP)
+    .filter((f) => f.endsWith('.sql') && !/^(db|timeline_events|zz_.*)\.sql$/.test(f))
+    .map((f) => /FROM countries WHERE code = '(\w+)'/.exec(fs.readFileSync(path.join(BACKUP, f), 'utf8'))?.[1]));
+  return [...new Set(codes)].filter((code) => builders.has(code));
 }
 
 // ── Source ─────────────────────────────────────────────────────────────

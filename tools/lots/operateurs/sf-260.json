@@ -1,0 +1,293 @@
+{
+ "avion": "SF.260",
+ "article": "https://en.wikipedia.org/wiki/SIAI-Marchetti_SF.260",
+ "pays": {
+  "ARE": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,Italy,1973,?,1,,SF-260,(armed) trainer aircraft,1,,1974,New,For Dubai; SF-260W armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BDI": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Burundi,Italy,1981,?,3,,SF-260,(armed) trainer aircraft,3,,1981,New,Possibly SF-260W armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": "en_service",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,Italy,1969,,36,,SF-260,(armed) trainer aircraft,10,?,1969,New,SF-260MB version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BFA": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Burkina Faso,Italy,1986,?,4,,SF-260,(armed) trainer aircraft,4,,1986,New,SF-260W armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BOL": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 1987,
+   "note": null,
+   "preuve": "Bolivia,Italy,1978,,6,,SF-260,(armed) trainer aircraft,6,?,1981,New,Incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRN": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": 1998,
+   "note": null,
+   "preuve": "Brunei,Italy,1981,?,2,,SF-260,(armed) trainer aircraft,2,,1982,New,SF-260W armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": null,
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,Italy,1969,,12,,SF-260,(armed) trainer aircraft,12,,1971,New,SF-260MZ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Italy,1984,,10,?,SF-260TP,(armed) trainer aircraft,10,?,1988,New,No. delivered could be up to 20",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HTI": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Haiti,Italy,1982,,6,,SF-260TP,(armed) trainer aircraft,6,,1982,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Singapore,2001,?,19,,SF-260,(armed) trainer aircraft,19,,2002,Second hand,Second-hand; incl SF-260WS armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRL": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": 2003,
+   "note": null,
+   "preuve": "Ireland,Italy,1976,,10,,SF-260,(armed) trainer aircraft,10,,1977,New,SF-260WE armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Italian Air Force]]<ref name=\"fiwaf13 p53\">{{harvnb|Hoyle ''Flight International'' 11–17 December 2012|p=53}}</ref><ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/SIAI-Marchetti_SF.260",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,Italy,1977,,110,?,SF-260,(armed) trainer aircraft,110,?,1978; 1979,New,SF-260W armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": 2001,
+   "note": null,
+   "preuve": "Sri Lanka,Italy,1985,,6,,SF-260TP,(armed) trainer aircraft,6,,1985,New,Mainly for use against LTTE rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Italy,1998,,30,,SF-260,(armed) trainer aircraft,30,?,2000; 2001,New,Originally 13 ordered but increased to 30; SF-260E version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Libya,2010,,2,,SF-260,(armed) trainer aircraft,2,,2011,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": 1990,
+   "note": null,
+   "preuve": "Myanmar,Italy,1975,,20,,SF-260,(armed) trainer aircraft,20,?,1976,New,SF-260MB version; incl 17 SF-260WB armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,Italy,1999,?,5,,SF-260,(armed) trainer aircraft,5,,2000,New,SF-260EU Warrior armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NIC": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,Libya,1982,,6,?,SF-260,(armed) trainer aircraft,6,?,1982,Second hand,Second-hand; aid; SF-260W armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,Italy,1972,?,30,?,SF-260,(armed) trainer aircraft,30,?,1973; 1974,New,SF-260MP version; no. could be up to 36",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Singapore,Italy,1969,?,16,,SF-260,(armed) trainer aircraft,16,,1971,New,SF-260MS version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,Italy,1978,,6,?,SF-260,(armed) trainer aircraft,6,,1979,New,SF-260W armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "''Flight International'' 11–17 December 2012| p=48}}</ref> Two were donated by Libya in 2006.<ref>{{cite web |last1=Delalande |first1=Arnaud |title=Tough times for Chadian Air Force",
+   "source": "https://en.wikipedia.org/wiki/SIAI-Marchetti_SF.260",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1999,
+   "note": null,
+   "preuve": "Thailand,Italy,1972,?,12,?,SF-260,(armed) trainer aircraft,12,?,1973; 1974,New,SF-260MT version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUN": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Tunisia,Italy,1974,,12,,SF-260,(armed) trainer aircraft,12,,1975,New,$2.4 m deal; SF-260WT armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,Italy,1990,,41,?,SF-260,(armed) trainer aircraft,41,?,1990; 1991; 1992; 1993,New,SF-260D version; incl some 30 assembled from kits in Turkiye",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UGA": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Uganda,Libya,1987,,2,?,SF-260,(armed) trainer aircraft,2,,1987,Second hand,Second-hand; aid; SF-260W armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Uruguay,Italy,1999,,13,,SF-260,(armed) trainer aircraft,13,?,1999; 2000,New,SF-260EU version; Uruguyan designation T-260",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,Italy,1998,,12,,SF-260,(armed) trainer aircraft,12,?,2000; 2001; 2002,New,$12 m deal; SF-260EU version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "en_service",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Italy,1969,?,8,?,SF-260,(armed) trainer aircraft,8,,1971,New,SF-260MZ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "Zimbabwe,unknown supplier(s),1977,,14,,SF-260,(armed) trainer aircraft,14,,1977,Second hand,Probably second-hand; SF-260W armed version; for combat role; Zimbabwan designation Genet",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Comores": "avions réacheminés vers la Rhodésie, dernière commande sans doute non livrée",
+  "États-Unis": "sept appareils livrés en 1990 au registre, emploi militaire non établi"
+ },
+ "remarques": "États-Unis (S5579) et GUNT tchadien (S2977, groupe armé) à relire"
+}

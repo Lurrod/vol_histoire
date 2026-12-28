@@ -1,0 +1,29 @@
+{
+ "avion": "Mitsubishi F-104J",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": 1986,
+   "note": null,
+   "preuve": "Japan,United States,1960,,200,,F-104J Starfighter,fighter aircraft,200,?,1962; 1964; 1965,New,Incl 48 assembled from kits and 148 produced under licence in Japan; incl 20 F-104DJ version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": 1997,
+   "note": {
+    "fr": "F-104J et DJ japonais d'occasion",
+    "en": "Second-hand Japanese F-104J and DJ"
+   },
+   "preuve": "Taiwan,Japan,1985,?,17,?,F-104J Starfighter,fighter aircraft,17,?,1986,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

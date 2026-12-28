@@ -1,0 +1,49 @@
+{
+ "avion": "Soko J-21 Jastreb",
+ "article": "https://en.wikipedia.org/wiki/Soko_J-21_Jastreb",
+ "pays": {
+  "COD": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": null,
+   "note": {
+    "fr": "Pilotes mercenaires serbes",
+    "en": "Flown by Serbian mercenaries"
+   },
+   "preuve": "DR Congo,Serbia,1996,?,3,,J-21 Jastreb,ground-attack aircraft,3,?,1997,Second hand,Second-hand; operated by mercenaries",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Libya,Yugoslavia,1975,?,32,?,J-21 Jastreb,ground-attack aircraft,32,?,1976; 1977,New,J-21E or J-1L version; incl some RJ-21E or RJ-1L reconnaissance version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The first Yugoslav Air Force attack on Croatian troops took place on July 9, 1991 near Ilok, when two J-21 Jastreb attacked the base of the [[1st Guards Brigade (Croatia)|1st Brigade of the Croatian",
+   "source": "https://en.wikipedia.org/wiki/Soko_J-21_Jastreb",
+   "appui": "ref"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Yugoslavia,1970,,4,,J-21 Jastreb,ground-attack aircraft,4,,1971,New,NJ-21E version; possibly incl 2 RJ-21E reconnaissance version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Republika Srpska": "entité non reconnue, pas de ligne"
+ },
+ "remarques": ""
+}

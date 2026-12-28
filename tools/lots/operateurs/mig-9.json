@@ -1,0 +1,29 @@
+{
+ "avion": "MiG-9",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-9",
+ "pays": {
+  "CHN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1950,?,372,?,MiG-9,fighter aircraft,372,?,1950,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "the type entered service with the Soviet Air Forces in 1948.",
+   "source": "https://aerocorner.com/aircraft/mikoyan-mig-9/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

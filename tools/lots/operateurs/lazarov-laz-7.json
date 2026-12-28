@@ -1,0 +1,17 @@
+{
+ "avion": "Lazarov Laz-7",
+ "article": "https://en.wikipedia.org/wiki/Lazarov_Laz-7",
+ "pays": {
+  "BGR": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Air School of the Bulgarian Air Force in 1949, and the type entered full service as a trainer in 1950. The type was also used as a light [[attack aircraft]], equipping the Bulgarian Air Force's night",
+   "source": "https://en.wikipedia.org/wiki/Lazarov_Laz-7",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Avro Athena",
+ "article": "https://en.wikipedia.org/wiki/Avro_Athena",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Replaced the Harvard at RAF Manby.",
+   "source": "https://www.avroheritagemuseum.co.uk/aircraft-types/avro-701-athena",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

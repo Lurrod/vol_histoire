@@ -1,0 +1,22 @@
+{
+ "avion": "Antonov An-22 Antei",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-22",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 2025,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "thus were adopted by the [[Russian Aerospace Forces]], which continued to operate the type until 2025. A few aircraft were in Ukraine at the time of the dissolution, and were operated for a time by",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-22",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Ukraine": "An-22 exploités par la compagnie civile Antonov Airlines"
+ },
+ "remarques": ""
+}

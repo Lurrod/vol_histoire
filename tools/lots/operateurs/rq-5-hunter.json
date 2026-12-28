@@ -1,0 +1,44 @@
+{
+ "avion": "RQ-5 Hunter",
+ "article": "https://en.wikipedia.org/wiki/IAI_RQ-5_Hunter",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 2001,
+   "fin": 2020,
+   "note": null,
+   "preuve": "}}</ref> Operational from 2004 in the 80 UAV Squadron, 13 aircraft were in service in 2020.<ref>{{Cite web |url=https://m.mil.be/fr/node/4881?mobile_domain_switch=0 |title=B-HUNTER UAV &#124; Belgian",
+   "source": "https://en.wikipedia.org/wiki/IAI_RQ-5_Hunter",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "France,Israel,1995,?,6,?,Hunter,reconnaissance drone,6,?,1997,New,$50 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": null,
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,United States,2009,?,2,,Hunter,reconnaissance drone,2,,2009,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 2015,
+   "note": null,
+   "preuve": "United States,Israel,1992,,62,?,Hunter,reconnaissance drone,62,?,1993; 1994; 1995; 1996,New,Deal incl 7 ground-control systems; ordered via US company; possibly assembled in USA; US designation RQ-5A",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

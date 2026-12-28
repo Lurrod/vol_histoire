@@ -154,6 +154,8 @@ describe('renderAircraftDetails — en-tête et statistiques', () => {
     expect(text('hero-generation')).toBe('4e génération');
     expect($('#hero-generation-item').hidden).toBe(false);
     expect($('#hero-badge')).toBeNull();
+    render.renderAircraftDetails({ aircraftId: '30', aircraftData: { ...RAFALE, generation: 1 } });
+    expect(text('hero-generation')).toBe('1re génération');
   });
 
   test.each([[1, '1st'], [2, '2nd'], [3, '3rd'], [5, '5th']])('génération en anglais : %i → %s', (gen, suffix) => {
@@ -196,6 +198,13 @@ describe('renderAircraftDetails — en-tête et statistiques', () => {
     document.getElementById('hero-year').innerHTML = '<span class="skeleton-inline-meta"></span>';
     render.renderAircraftDetails({ aircraftId: '30', aircraftData: { ...RAFALE, date_operationel: null, date_first_fly: '1976-08-09' } });
     expect(text('hero-year')).toMatch(/1976/);
+  });
+
+  test('premier vol écrit en français par le serveur, visiteur en anglais : traduit', () => {
+    boot('en', { 'details.hero_first_flight': 'First flight 1976' });
+    document.getElementById('hero-year').textContent = '1er vol en 1976';
+    render.renderAircraftDetails({ aircraftId: '30', aircraftData: { ...RAFALE, date_operationel: null, date_first_fly: '1976-08-09' } });
+    expect(text('hero-year')).toBe('First flight 1976');
   });
 
   test('sans aucune date : l\'élément de l\'année est retiré', () => {
@@ -457,6 +466,14 @@ describe('renderProduction (strate 3)', () => {
       'details.prod_stealth': 'details.stealth_reduced',
       'details.prod_nickname': 'Omnirôle',
     });
+  });
+
+  test('la liste des pays, quand elle existe, donne le nombre d’opérateurs', () => {
+    boot();
+    render.renderAircraftDetails({
+      aircraftId: '30', aircraftData: { ...RAFALE, operators_count: 6, operators_listed: 7 },
+    });
+    expect(values()['details.prod_operators']).toBe('7');
   });
 
   test('production terminée et coût en milliards', () => {

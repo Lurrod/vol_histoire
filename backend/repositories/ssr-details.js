@@ -44,4 +44,13 @@ async function findAircraftForSsr(pool, id) {
   return rows[0] || null;
 }
 
-module.exports = { findAircraftForSsr };
+/**
+ * Appareil portant exactement ce nom français (redirection d'une fiche réunie).
+ * @returns {Promise<{id: number, name: string}|null>}
+ */
+async function findAircraftByName(pool, name) {
+  const { rows } = await pool.query('SELECT id, name FROM airplanes WHERE name = $1 ORDER BY id LIMIT 1', [name]);
+  return rows[0] || null;
+}
+
+module.exports = { findAircraftForSsr, findAircraftByName };

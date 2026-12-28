@@ -11,17 +11,19 @@
     dlg.id = 'filter-sheet';
     dlg.className = 'filter-sheet';
     dlg.innerHTML =
-      '<div class="filter-sheet-header"><h3>Filtres</h3><button class="filter-sheet-close" aria-label="Fermer"><i class="fas fa-times"></i></button></div>' +
-      '<div class="filter-sheet-tabs" role="tablist" aria-label="Catégorie de filtres">' +
-        '<button class="fs-tab active" data-tab="country" role="tab" aria-selected="true" aria-controls="fs-panel-country" id="fs-tab-country" tabindex="0">Pays</button>' +
-        '<button class="fs-tab" data-tab="generation" role="tab" aria-selected="false" aria-controls="fs-panel-generation" id="fs-tab-generation" tabindex="-1">Génération</button>' +
-        '<button class="fs-tab" data-tab="type" role="tab" aria-selected="false" aria-controls="fs-panel-type" id="fs-tab-type" tabindex="-1">Type</button>' +
-        '<button class="fs-tab" data-tab="war" role="tab" aria-selected="false" aria-controls="fs-panel-war" id="fs-tab-war" tabindex="-1">Conflit</button>' +
-        '<button class="fs-tab" data-tab="mission" role="tab" aria-selected="false" aria-controls="fs-panel-mission" id="fs-tab-mission" tabindex="-1">Mission</button>' +
+      '<div class="filter-sheet-header"><h3 data-i18n="hangar.filters_landmark">Filtres</h3><button class="filter-sheet-close" aria-label="Fermer" data-i18n-aria="common.close"><i class="fas fa-times"></i></button></div>' +
+      '<div class="filter-sheet-tabs" role="tablist" aria-label="Catégorie de filtres" data-i18n-aria="hangar.filter_tabs">' +
+        '<button class="fs-tab active" data-tab="country" role="tab" aria-selected="true" aria-controls="fs-panel-country" id="fs-tab-country" tabindex="0" data-i18n="hangar.filter_country">Pays</button>' +
+        '<button class="fs-tab" data-tab="generation" role="tab" aria-selected="false" aria-controls="fs-panel-generation" id="fs-tab-generation" tabindex="-1" data-i18n="hangar.filter_gen">Génération</button>' +
+        '<button class="fs-tab" data-tab="type" role="tab" aria-selected="false" aria-controls="fs-panel-type" id="fs-tab-type" tabindex="-1" data-i18n="hangar.filter_type">Type</button>' +
+        '<button class="fs-tab" data-tab="war" role="tab" aria-selected="false" aria-controls="fs-panel-war" id="fs-tab-war" tabindex="-1" data-i18n="hangar.filter_war">Conflit</button>' +
+        '<button class="fs-tab" data-tab="mission" role="tab" aria-selected="false" aria-controls="fs-panel-mission" id="fs-tab-mission" tabindex="-1" data-i18n="hangar.filter_mission">Mission</button>' +
       '</div>' +
       '<div class="filter-sheet-body" role="tabpanel" id="fs-panel-country" aria-labelledby="fs-tab-country" tabindex="0"></div>' +
-      '<div class="filter-sheet-footer"><button class="btn btn-primary" id="fs-apply">Appliquer</button></div>';
+      '<div class="filter-sheet-footer"><button class="btn btn-primary" id="fs-apply" data-i18n="hangar.filter_apply">Appliquer</button></div>';
     document.body.appendChild(dlg);
+    // Langue déjà chargée ; sinon i18n.js traduit ces libellés à son arrivée.
+    window.i18n?.applyToDOM?.(dlg);
 
     let currentTab = 'country';
 
@@ -37,7 +39,7 @@
       body.setAttribute('aria-labelledby', `fs-tab-${currentTab}`);
       let items = [];
       if (currentTab === 'country')    items = state.countries.map(c => ({ k: c.name_fr || c.name, l: c.name }));
-      if (currentTab === 'generation') items = state.generations.map(g => ({ k: g, l: g + 'e Génération' }));
+      if (currentTab === 'generation') items = state.generations.map(g => ({ k: g, l: VH.generation.label(g) }));
       if (currentTab === 'type')       items = state.types.map(t => ({ k: t.name_fr || t.name, l: t.name }));
       if (currentTab === 'war')        items = (state.wars || []).map(w => ({ k: w.name_fr || w.name, l: w.name }));
       if (currentTab === 'mission')    items = (state.missions || []).map(m => ({ k: m.name_fr || m.name, l: m.name }));

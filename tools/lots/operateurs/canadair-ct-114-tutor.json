@@ -1,0 +1,26 @@
+{
+ "avion": "Canadair CT-114 Tutor",
+ "article": "https://en.wikipedia.org/wiki/Canadair_CT-114_Tutor",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 2026,
+   "note": null,
+   "preuve": "[[Snowbirds (aerobatic team)|431 Air Demonstration Squadron]] (\"Snowbirds\" display team) 1971–Nov 2026 <ref>{{Cite web | title=Canadian Forces Snowbirds whooshes over Lake Ontario |",
+   "source": "https://en.wikipedia.org/wiki/Canadair_CT-114_Tutor",
+   "appui": "ref"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1986,
+   "note": null,
+   "preuve": "Malaysia,Canada,1966,,20,,CL-41G Tutor,trainer/combat aircraft,20,?,1967; 1968; 1969,New,Incl for combat role; Malaysian designation Tebuan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

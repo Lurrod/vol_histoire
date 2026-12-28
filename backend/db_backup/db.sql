@@ -248,21 +248,40 @@ CREATE INDEX IF NOT EXISTS idx_airplanes_name             ON airplanes (name ASC
 -- Index pour le JOIN manufacturer → countries (page /manufacturers)
 CREATE INDEX IF NOT EXISTS idx_manufacturer_country_id  ON manufacturer (country_id);
 
--- Full-text search : colonne générée + GIN index
--- (voir aussi migrations/001_airplanes_search_vector.sql pour les bases existantes)
+-- Forme indexée d'un texte, commune à la fiche et à la saisie du visiteur :
+-- minuscules sans accent, ponctuation remplacée par une espace, chiffres séparés
+-- des lettres. « F-16 », « F16 » et « f 16 » donnent « f 16 », « Algérie » donne
+-- « algerie », « F/A-18 » donne « f 18 ». Copie exacte de foldText()
+-- (backend/utils/search.js) : les deux se modifient ensemble.
+CREATE OR REPLACE FUNCTION search_fold(t text) RETURNS text
+LANGUAGE sql IMMUTABLE PARALLEL SAFE AS $$
+  SELECT btrim(
+    regexp_replace(regexp_replace(regexp_replace(regexp_replace(
+      lower(replace(replace(replace(replace(replace(translate(
+        regexp_replace(normalize(t, NFD), '[\u0300-\u036f]', '', 'g'),
+        'ıŁłØøĐđÐð', 'iLlOoDdDd'),
+        'Œ', 'oe'), 'œ', 'oe'), 'Æ', 'ae'), 'æ', 'ae'), 'ß', 'ss')),
+      '[\u0001-\u002f\u003a-\u0060\u007b-\u00bf\u00d7\u00f7\u2000-\u206f]+', ' ', 'g'),
+      '\mf ?a ?(?=[0-9]{2})', 'f ', 'g'),
+      '([a-z])([0-9])', '\1 \2', 'g'),
+      '([0-9])([a-z])', '\1 \2', 'g'))
+$$;
+
+-- Recherche plein texte : colonne générée + index GIN (migration 009 pour les
+-- bases déjà installées)
 ALTER TABLE airplanes
-  ADD COLUMN IF NOT EXISTS search_vector tsvector
+  ADD COLUMN IF NOT EXISTS search_index tsvector
   GENERATED ALWAYS AS (
-    setweight(to_tsvector('simple', coalesce(name, '')),                'A') ||
-    setweight(to_tsvector('simple', coalesce(name_en, '')),             'A') ||
-    setweight(to_tsvector('simple', coalesce(complete_name, '')),       'B') ||
-    setweight(to_tsvector('simple', coalesce(complete_name_en, '')),    'B') ||
-    setweight(to_tsvector('simple', coalesce(little_description, '')),  'C') ||
-    setweight(to_tsvector('simple', coalesce(little_description_en, '')),'C') ||
-    setweight(to_tsvector('simple', coalesce(description, '')),         'D') ||
-    setweight(to_tsvector('simple', coalesce(description_en, '')),      'D')
+    setweight(to_tsvector('simple', search_fold(coalesce(name, ''))), 'A') ||
+    setweight(to_tsvector('simple', search_fold(coalesce(name_en, ''))), 'A') ||
+    setweight(to_tsvector('simple', search_fold(coalesce(complete_name, ''))), 'B') ||
+    setweight(to_tsvector('simple', search_fold(coalesce(complete_name_en, ''))), 'B') ||
+    setweight(to_tsvector('simple', search_fold(coalesce(little_description, ''))), 'C') ||
+    setweight(to_tsvector('simple', search_fold(coalesce(little_description_en, ''))), 'C') ||
+    setweight(to_tsvector('simple', search_fold(coalesce(description, ''))), 'D') ||
+    setweight(to_tsvector('simple', search_fold(coalesce(description_en, ''))), 'D')
   ) STORED;
-CREATE INDEX IF NOT EXISTS idx_airplanes_search_vector  ON airplanes USING GIN (search_vector);
+CREATE INDEX IF NOT EXISTS idx_airplanes_search_index   ON airplanes USING GIN (search_index);
 
 CREATE TABLE favorites (
   user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
@@ -344,6 +363,21 @@ CREATE TABLE airplane_armement (
     PRIMARY KEY (id_airplane, id_armement)
 );
 
+-- Pays utilisateurs d'un appareil. Contenu : db_backup/zz_operateurs.sql (source
+-- unique) ; une fiche sans ligne ici n'a que airplanes.operators_count.
+CREATE TABLE airplane_operators (
+    id_airplane INTEGER NOT NULL REFERENCES airplanes(id) ON DELETE CASCADE,
+    id_country INTEGER NOT NULL REFERENCES countries(id) ON DELETE CASCADE,
+    status VARCHAR(10) CHECK (status IN ('active', 'retired')),  -- NULL : non établi
+    year_start SMALLINT,        -- entrée en service dans ce pays (NULL : inconnue)
+    year_end SMALLINT,          -- retrait
+    note VARCHAR(120),
+    note_en VARCHAR(120),
+    source TEXT NOT NULL,       -- page qui atteste la ligne
+    PRIMARY KEY (id_airplane, id_country),
+    CONSTRAINT chk_airplane_operators_annees CHECK (year_end IS NULL OR year_start IS NULL OR year_end >= year_start)
+);
+
 CREATE TABLE airplane_wars (
     id_airplane INTEGER REFERENCES airplanes(id) ON DELETE CASCADE,
     id_wars INTEGER REFERENCES wars(id) ON DELETE CASCADE,
@@ -377,6 +411,7 @@ CREATE INDEX IF NOT EXISTS idx_users_role_id                ON users (role_id);
 CREATE INDEX IF NOT EXISTS idx_favorites_airplane_id        ON favorites (airplane_id);
 CREATE INDEX IF NOT EXISTS idx_wars_country_id              ON wars (country_id);
 CREATE INDEX IF NOT EXISTS idx_airplane_armement_armement   ON airplane_armement (id_armement);
+CREATE INDEX IF NOT EXISTS idx_airplane_operators_country   ON airplane_operators (id_country);
 CREATE INDEX IF NOT EXISTS idx_airplane_wars_wars           ON airplane_wars (id_wars);
 CREATE INDEX IF NOT EXISTS idx_airplane_missions_mission    ON airplane_missions (id_mission);
 CREATE INDEX IF NOT EXISTS idx_airplane_tech_tech           ON airplane_tech (id_tech);
@@ -447,7 +482,135 @@ INSERT INTO countries (name, name_en, code) VALUES
 ('Bulgarie', 'Bulgaria', 'BGR'),
 ('Danemark', 'Denmark', 'DNK'),
 ('Thaïlande', 'Thailand', 'THA'),
-('Belgique', 'Belgium', 'BEL');
+('Belgique', 'Belgium', 'BEL'),
+('Angola', 'Angola', 'AGO'),
+('Albanie', 'Albania', 'ALB'),
+('Autriche', 'Austria', 'AUT'),
+('Azerbaïdjan', 'Azerbaijan', 'AZE'),
+('Burkina Faso', 'Burkina Faso', 'BFA'),
+('Bangladesh', 'Bangladesh', 'BGD'),
+('Bahreïn', 'Bahrain', 'BHR'),
+('Biélorussie', 'Belarus', 'BLR'),
+('Bolivie', 'Bolivia', 'BOL'),
+('Bhoutan', 'Bhutan', 'BTN'),
+('Botswana', 'Botswana', 'BWA'),
+('République centrafricaine', 'Central African Republic', 'CAF'),
+('Côte d''Ivoire', 'Ivory Coast', 'CIV'),
+('Cameroun', 'Cameroon', 'CMR'),
+('République démocratique du Congo', 'DR Congo', 'COD'),
+('Congo', 'Republic of the Congo', 'COG'),
+('Colombie', 'Colombia', 'COL'),
+('Cap-Vert', 'Cape Verde', 'CPV'),
+('Cuba', 'Cuba', 'CUB'),
+('Tchéquie', 'Czechia', 'CZE'),
+('Allemagne de l''Est', 'East Germany', 'DDR'),
+('Djibouti', 'Djibouti', 'DJI'),
+('République dominicaine', 'Dominican Republic', 'DOM'),
+('Équateur', 'Ecuador', 'ECU'),
+('Érythrée', 'Eritrea', 'ERI'),
+('Éthiopie', 'Ethiopia', 'ETH'),
+('Gabon', 'Gabon', 'GAB'),
+('Ghana', 'Ghana', 'GHA'),
+('Guinée', 'Guinea', 'GIN'),
+('Guinée-Bissau', 'Guinea-Bissau', 'GNB'),
+('Grèce', 'Greece', 'GRC'),
+('Guatemala', 'Guatemala', 'GTM'),
+('Guyana', 'Guyana', 'GUY'),
+('Honduras', 'Honduras', 'HND'),
+('Croatie', 'Croatia', 'HRV'),
+('Haïti', 'Haiti', 'HTI'),
+('Hongrie', 'Hungary', 'HUN'),
+('Irlande', 'Ireland', 'IRL'),
+('Jordanie', 'Jordan', 'JOR'),
+('Kazakhstan', 'Kazakhstan', 'KAZ'),
+('Kenya', 'Kenya', 'KEN'),
+('Kirghizistan', 'Kyrgyzstan', 'KGZ'),
+('Cambodge', 'Cambodia', 'KHM'),
+('Koweït', 'Kuwait', 'KWT'),
+('Laos', 'Laos', 'LAO'),
+('Sri Lanka', 'Sri Lanka', 'LKA'),
+('Maroc', 'Morocco', 'MAR'),
+('Moldavie', 'Moldova', 'MDA'),
+('Madagascar', 'Madagascar', 'MDG'),
+('Maldives', 'Maldives', 'MDV'),
+('Mexique', 'Mexico', 'MEX'),
+('Mali', 'Mali', 'MLI'),
+('Birmanie', 'Myanmar', 'MMR'),
+('Mongolie', 'Mongolia', 'MNG'),
+('Mozambique', 'Mozambique', 'MOZ'),
+('Maurice', 'Mauritius', 'MUS'),
+('Malawi', 'Malawi', 'MWI'),
+('Malaisie', 'Malaysia', 'MYS'),
+('Niger', 'Niger', 'NER'),
+('Nigeria', 'Nigeria', 'NGA'),
+('Norvège', 'Norway', 'NOR'),
+('Oman', 'Oman', 'OMN'),
+('Panama', 'Panama', 'PAN'),
+('Pérou', 'Peru', 'PER'),
+('Philippines', 'Philippines', 'PHL'),
+('Corée du Nord', 'North Korea', 'PRK'),
+('Portugal', 'Portugal', 'PRT'),
+('Qatar', 'Qatar', 'QAT'),
+('Rwanda', 'Rwanda', 'RWA'),
+('Arabie saoudite', 'Saudi Arabia', 'SAU'),
+('Soudan', 'Sudan', 'SDN'),
+('Sénégal', 'Senegal', 'SEN'),
+('Singapour', 'Singapore', 'SGP'),
+('Salvador', 'El Salvador', 'SLV'),
+('Somalie', 'Somalia', 'SOM'),
+('Slovaquie', 'Slovakia', 'SVK'),
+('Seychelles', 'Seychelles', 'SYC'),
+('Tchad', 'Chad', 'TCD'),
+('Togo', 'Togo', 'TGO'),
+('Turkménistan', 'Turkmenistan', 'TKM'),
+('Tunisie', 'Tunisia', 'TUN'),
+('Tanzanie', 'Tanzania', 'TZA'),
+('Ouganda', 'Uganda', 'UGA'),
+('Uruguay', 'Uruguay', 'URY'),
+('Ouzbékistan', 'Uzbekistan', 'UZB'),
+('Venezuela', 'Venezuela', 'VEN'),
+('Sud-Vietnam', 'South Vietnam', 'VNS'),
+('Kosovo', 'Kosovo', 'XKX'),
+('Yémen', 'Yemen', 'YEM'),
+('Yémen du Sud', 'South Yemen', 'YMD'),
+('Zambie', 'Zambia', 'ZMB'),
+('Zimbabwe', 'Zimbabwe', 'ZWE'),
+('Arménie', 'Armenia', 'ARM'),
+('Antigua-et-Barbuda', 'Antigua and Barbuda', 'ATG'),
+('Burundi', 'Burundi', 'BDI'),
+('Bénin', 'Benin', 'BEN'),
+('Bosnie-Herzégovine', 'Bosnia and Herzegovina', 'BIH'),
+('Belize', 'Belize', 'BLZ'),
+('Brunei', 'Brunei', 'BRN'),
+('Comores', 'Comoros', 'COM'),
+('Costa Rica', 'Costa Rica', 'CRI'),
+('Chypre', 'Cyprus', 'CYP'),
+('Estonie', 'Estonia', 'EST'),
+('Géorgie', 'Georgia', 'GEO'),
+('Gambie', 'Gambia', 'GMB'),
+('Guinée équatoriale', 'Equatorial Guinea', 'GNQ'),
+('Jamaïque', 'Jamaica', 'JAM'),
+('Liberia', 'Liberia', 'LBR'),
+('Lesotho', 'Lesotho', 'LSO'),
+('Lituanie', 'Lithuania', 'LTU'),
+('Luxembourg', 'Luxembourg', 'LUX'),
+('Lettonie', 'Latvia', 'LVA'),
+('Macédoine du Nord', 'North Macedonia', 'MKD'),
+('Malte', 'Malta', 'MLT'),
+('Monténégro', 'Montenegro', 'MNE'),
+('Mauritanie', 'Mauritania', 'MRT'),
+('Namibie', 'Namibia', 'NAM'),
+('Nicaragua', 'Nicaragua', 'NIC'),
+('Népal', 'Nepal', 'NPL'),
+('Papouasie-Nouvelle-Guinée', 'Papua New Guinea', 'PNG'),
+('Paraguay', 'Paraguay', 'PRY'),
+('Îles Salomon', 'Solomon Islands', 'SLB'),
+('Sierra Leone', 'Sierra Leone', 'SLE'),
+('Soudan du Sud', 'South Sudan', 'SSD'),
+('Suriname', 'Suriname', 'SUR'),
+('Slovénie', 'Slovenia', 'SVN'),
+('Eswatini', 'Eswatini', 'SWZ'),
+('Tadjikistan', 'Tajikistan', 'TJK');
 
 INSERT INTO wars (name, name_en, date_start, date_end, country_id, description, description_en) VALUES
 ('Guerre du Vietnam', 'Vietnam War', '1955-11-01', '1975-04-30', (SELECT id FROM countries WHERE code = 'VNM'), 'Conflit prolongé entre le Nord-Vietnam communiste et le Sud-Vietnam soutenu par les États-Unis.', 'Prolonged conflict between communist North Vietnam and US-backed South Vietnam.'),
@@ -1173,6 +1336,7 @@ INSERT INTO tech (name, name_en, description, description_en) VALUES
 
 -- Mêmes causes que pour l'armement ci-dessus : références mortes depuis les fiches.
 INSERT INTO tech (name, name_en, description, description_en) VALUES
+('Radar AN/APQ-104', 'AN/APQ-104 radar', 'Version de l''AN/APQ-94 propre aux Crusader français, adaptée au guidage du missile Matra R530', 'Version of the AN/APQ-94 specific to the French Crusaders, adapted to guide the Matra R530 missile'),
 ('Radar AN/APQ-94', 'AN/APQ-94 radar', 'Radar de conduite de tir monopulse pour l''interception tout temps', 'Monopulse fire-control radar for all-weather interception'),
 ('Système de ravitaillement en vol', 'Aerial refuelling system', 'Perche ou réceptacle permettant l''extension du rayon d''action en vol', 'Probe or receptacle extending combat radius in flight'),
 -- Remonté de a1_skyraider puis lots 25-28
@@ -1277,7 +1441,7 @@ CREATE INDEX IF NOT EXISTS idx_war_events_war       ON war_events (war_id, event
 CREATE INDEX IF NOT EXISTS idx_war_events_airplane  ON war_events (airplane_id) WHERE airplane_id IS NOT NULL;
 CREATE INDEX IF NOT EXISTS idx_airplane_wars_side   ON airplane_wars (side_id) WHERE side_id IS NOT NULL;
 
-GRANT SELECT, INSERT, UPDATE, DELETE ON war_sides, war_events TO vol_user;
+GRANT SELECT, INSERT, UPDATE, DELETE ON war_sides, war_events, airplane_operators TO vol_user;
 GRANT USAGE, SELECT ON SEQUENCE war_sides_id_seq, war_events_id_seq TO vol_user;
 
 -- Suivi des migrations (DEVOPS-003) : une installation neuve est à jour de
@@ -1295,5 +1459,8 @@ INSERT INTO schema_migrations (name) VALUES
   ('005_suivi_migrations'),
   ('006_pages_constructeurs'),
   ('007_pages_armement'),
-  ('008_photos_armes')
+  ('008_photos_armes'),
+  ('009_recherche'),
+  ('010_pays_utilisateurs'),
+  ('011_fiches_nationales')
 ON CONFLICT (name) DO NOTHING;

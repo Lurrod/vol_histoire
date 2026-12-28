@@ -1,0 +1,29 @@
+{
+ "avion": "Pilatus P-3",
+ "article": "https://en.wikipedia.org/wiki/Pilatus_P-3",
+ "pays": {
+  "BRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Aéronavale",
+    "en": "Navy"
+   },
+   "preuve": ":Six built with and flown in civilian markings. Later acquired by the Brazilian Navy and designated '''L-3''', '''O-3''', and later '''U-3'''.<ref name=\":1\" /><ref>{{Cite web |title=Brazilian",
+   "source": "https://en.wikipedia.org/wiki/Pilatus_P-3",
+   "appui": "ref"
+  },
+  "CHE": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "The Pilatus P-3 entered service with the [[Swiss Air Force]] in 1956.<ref>{{cite book |url=https://www.google.co.uk/books/edition/Die_schweizerische_Flugzeugindustrie_von/uCwTAQAAIAAJ |page=65",
+   "source": "https://en.wikipedia.org/wiki/Pilatus_P-3",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

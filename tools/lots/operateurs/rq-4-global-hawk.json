@@ -1,0 +1,42 @@
+{
+ "avion": "RQ-4 Global Hawk",
+ "article": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,2017,,3,,RQ-4A Global Hawk,reconnaissance drone,3,,2022,New,RQ-4 Block-30 (RQ-4B) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,2014,,4,,RQ-4A Global Hawk,reconnaissance drone,4,,2019; 2020,New,$657 m deal (incl production of components in South Korea); RQ-4B Block-30 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "The Global Hawk is operated by the [[United States Air Force]] (USAF). It is used as a [[High-Altitude Long Endurance|high-altitude long endurance]] (HALE) platform<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "EuroHawk acquis pour essais, jamais mis en service",
+  "Australie": "achat envisagé, abandonné",
+  "Canada": "achat envisagé seulement",
+  "Espagne": "besoin exprimé, pas d'achat",
+  "Nouvelle-Zélande": "manifestation d'intérêt seulement",
+  "Inde": "intérêt pour le MQ-4C seulement"
+ },
+ "remarques": "Flotte commune AGS de l'OTAN (5 RQ-4D livrés 2019-2020) : pas de code pays"
+}

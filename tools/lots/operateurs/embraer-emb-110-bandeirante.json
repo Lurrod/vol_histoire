@@ -1,0 +1,107 @@
+{
+ "avion": "Embraer EMB-110 Bandeirante",
+ "article": "https://en.wikipedia.org/wiki/Embraer_EMB_110_Bandeirante",
+ "pays": {
+  "AGO": {
+   "statut": null,
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Brazil,1986,,2,,EMB-111,maritime patrol aircraft,2,?,1988,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,Brazil,1982,,3,,EMB-111,maritime patrol aircraft,3,,1982,Second hand,Second-hand; loan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazilian [[Type certificate|airworthiness certificate]].<ref name=\"Pioneer p165\"/> On 9 February 1973, the first delivery was made to FAB.<ref name=\"Pioneer p165\">''Air International'' April 1978,",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_110_Bandeirante",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Brazil,1976,,3,,EMB-110 Bandeirante,light transport aircraft,3,,1976,New,$3.9 m deal; EMB-110C(N) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Brazil,1992,,2,,EMB-110 Bandeirante,light transport aircraft,2,,1992,New,Incl for military VIP transport; EMB-110P1A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CPV": {
+   "statut": null,
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Cabo Verde,Brazil,1998,?,1,,EMB-110 Bandeirante,light transport aircraft,1,,1998,New,For coast guard; incl for MP",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GAB": {
+   "statut": null,
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,Brazil,1980,,3,,EMB-110 Bandeirante,light transport aircraft,3,,1980,New,Incl 1 for Presidential Guard",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GUY": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Guyana,Brazil,1983,?,1,,EMB-110 Bandeirante,light transport aircraft,1,,1983,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": null,
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Brazil,1993,,3,,EMB-110 Bandeirante,light transport aircraft,3,,1993,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SEN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "; {{SEN}}: [[Senegalese Air Force]]<ref name=\"waf_listing\">World Air Forces – Countries {{Cite web |url=http://www.worldairforces.com/Countries/countriesindex.html |title=World Air Forces Countries",
+   "source": "https://en.wikipedia.org/wiki/List_of_Embraer_EMB_110_Bandeirante_operators",
+   "appui": "ref"
+  },
+  "URY": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Uruguay,Brazil,1975,,5,,EMB-110 Bandeirante,light transport aircraft,5,,1976,New,EMB-110C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Fiche générale : les utilisateurs de l'EMB-111 sont compris"
+}

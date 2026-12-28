@@ -1,0 +1,22 @@
+{
+ "avion": "Vickers VC10",
+ "article": "https://en.wikipedia.org/wiki/Vickers_VC10",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 2013,
+   "note": null,
+   "preuve": "1968, p. 26.</ref> deliveries to [[No. 10 Squadron RAF|No. 10 Squadron]] began in December 1966 and ended in August 1968. The VC10s were named after [[Victoria Cross]] (VC) medal holders, the names",
+   "source": "https://en.wikipedia.org/wiki/Vickers_VC10",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Oman": "vol royal, pas une force armée",
+  "Qatar": "vol gouvernemental, pas une force armée",
+  "Émirats arabes unis": "avion du gouvernement",
+  "Japon": "lignes du registre et de l'annuaire sur d'autres avions (Kfir, Kawasaki C-1)"
+ },
+ "remarques": "Oman, Qatar et EAU : vols royaux ou gouvernementaux écartés, à trancher s'ils relèvent des forces armées"
+}

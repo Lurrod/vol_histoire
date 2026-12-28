@@ -1,0 +1,17 @@
+{
+ "avion": "KJ-2000",
+ "article": "https://en.wikipedia.org/wiki/Shaanxi_KJ-2000",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Air Force]] – 5 were estimated in service {{as of|2008|lc=on}}.<ref name=\"plaaf_saic\"/>",
+   "source": "https://en.wikipedia.org/wiki/Shaanxi_KJ-2000",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Supermarine Swift",
+ "article": "https://en.wikipedia.org/wiki/Supermarine_Swift",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1967,
+   "note": null,
+   "preuve": "In February 1954, the Swift F 1 entered service with the RAF, [[No. 56 Squadron RAF|No. 56 Squadron]] becoming the first RAF squadron to operate the type. With its introduction, the Swift became the",
+   "source": "https://en.wikipedia.org/wiki/Supermarine_Swift",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

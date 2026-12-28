@@ -33,6 +33,7 @@ module.exports = function createAirplanesRouter(getPool, { onAirplaneChange } = 
   router.get('/airplanes/:id/tech', run(sheet.getTech));
   router.get('/airplanes/:id/missions', run(sheet.getMissions));
   router.get('/airplanes/:id/wars', run(sheet.getWars));
+  router.get('/airplanes/:id/operators', run(sheet.getOperators));
   router.get('/airplanes/:id/related', run(sheet.getRelated));
   router.get('/airplanes/:id/lineage', run(sheet.getLineage));
   router.get('/airplanes/:id/favorite', authorize([1, 2, 3]), run(sheet.getFavorite));

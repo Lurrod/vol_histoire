@@ -1,0 +1,23 @@
+{
+ "avion": "Hawker P.1127 Kestrel",
+ "article": "https://en.wikipedia.org/wiki/Hawker_Siddeley_P.1127",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": {
+    "fr": "Escadron tripartite d'évaluation du Kestrel",
+    "en": "Tripartite Kestrel evaluation squadron"
+   },
+   "preuve": "known as the Tripartite Evaluation Squadron), nine Kestrel aircraft allocated for evaluation in 1965. One aircraft was lost in an accident, six aircraft later passed to the United States Army, one to",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_P.1127",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "trois Kestrel attribués mais non livrés",
+  "États-Unis": "XV-6A employés pour évaluation"
+ },
+ "remarques": "GBR retenu au titre de l'escadron d'évaluation opérationnelle de 1965 : à confirmer"
+}

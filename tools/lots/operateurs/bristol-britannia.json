@@ -1,0 +1,19 @@
+{
+ "avion": "Bristol Britannia",
+ "article": "https://en.wikipedia.org/wiki/Bristol_Britannia",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1975,
+   "note": null,
+   "preuve": "series of three Model 252 and 20 Model 253 aircraft were purchased by RAF Transport Command in 1959, assigned the designation ''Britannia C.2'' (first Model 252 series) and ''C.1'' (Model 253",
+   "source": "https://en.wikipedia.org/wiki/Bristol_Britannia",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Cuba": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "CUB : seule la liste sans référence le cite (W91 parle de Britannia civils de Cubana) ; à confirmer"
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "Lockheed Martin Stalker",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_Martin_Stalker",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "for an unspecified customer, presumably [[United States Special Operations Command]].<ref>{{cite web|title=Lockheed Martin Unveils the Stalker Mini-UAV for Special Forces",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_Martin_Stalker",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

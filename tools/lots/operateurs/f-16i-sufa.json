@@ -1,0 +1,19 @@
+{
+ "avion": "F-16I Sufa",
+ "article": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon#F-16I",
+ "pays": {
+  "ISR": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,United States,1999,,50,,F-16I,fighter/ground-attack aircraft,50,,2004; 2005; 2006,New,$2.5 b 'Peace Marble-5 Phase-1' deal (financed by US 'FMF' aid; offsets 25% incl production of components i",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "utilise d'autres versions du F-16, pas le F-16I"
+ },
+ "remarques": ""
+}

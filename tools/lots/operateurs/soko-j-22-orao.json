@@ -1,0 +1,38 @@
+{
+ "avion": "Soko J-22 Orao",
+ "article": "https://en.wikipedia.org/wiki/Soko_J-22_Orao",
+ "pays": {
+  "BIH": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Air Force and Anti-Aircraft Defence of Bosnia and Herzegovina]] – inherited 7 aircraft from the [[Republika Srpska Air Force]].<ref name = \"2008 surplus\">{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Soko_J-22_Orao",
+   "appui": "ref"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Serbian Air Force and Air Defence]] – 17 in service of which 4 are modernized (version J-22 M1A).<ref>{{Cite web |last=Banković |first=Živojin |date=2023-10-04 |title=[PARTNER 2023] Miloradović",
+   "source": "https://en.wikipedia.org/wiki/Soko_J-22_Orao",
+   "appui": "ref"
+  },
+  "YUG": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "As a result of the conflicts of the 1990s, the majority of the former Yugoslav Air Force's aircraft were relocated to the [[Serbia and Montenegro|Union of Serbia and Montenegro]], with smaller",
+   "source": "https://en.wikipedia.org/wiki/Soko_J-22_Orao",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Roumanie": "a fait voler l'IAR-93, désignation distincte",
+  "Republika Srpska": "entité non reconnue, pas de ligne"
+ },
+ "remarques": ""
+}

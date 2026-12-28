@@ -1,0 +1,55 @@
+{
+ "avion": "GAF Nomad",
+ "article": "https://en.wikipedia.org/wiki/GAF_Nomad",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 1995,
+   "note": null,
+   "preuve": "The [[Australian Army]] leased the second prototype N22 in 1973. It acquired 11 N22B between 1975 and 1977 for the [[173rd Aviation Squadron (Australia)|173rd Aviation Squadron]]. In 1987 it acquired",
+   "source": "https://en.wikipedia.org/wiki/GAF_Nomad",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Indonesian Navy]] – 42 N22B and N24A Nomad, former operator (currently replaced by [[C-212]] and [[CN-235]] )<ref name = \"indo stor\">{{cite web |title=Navy to ground 27 old war machines",
+   "source": "https://en.wikipedia.org/wiki/GAF_Nomad",
+   "appui": "ref"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,Australia,1974,?,11,?,Nomad,light transport aircraft,11,,1975; 1976,New,N-22B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PNG": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Papua New Guinea Defence Force]] Air Operations Element – former operator of civilian variant N22B.<ref>{{Cite web|url=http://www.adf-serials.com/PNGDF.htm|title=ADF Serials - PNGDF}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/GAF_Nomad",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": 2015,
+   "note": null,
+   "preuve": "* [[Royal Thai Air Force]] (N22B) 22 aircraft delivered from 1982, retired in December 2015<ref name=ThaiNomadRet/>",
+   "source": "https://en.wikipedia.org/wiki/GAF_Nomad",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "service des douanes, pas une force armée"
+ },
+ "remarques": ""
+}

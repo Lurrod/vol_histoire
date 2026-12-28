@@ -1,0 +1,47 @@
+{
+ "avion": "IAI Kfir",
+ "article": "https://en.wikipedia.org/wiki/IAI_Kfir",
+ "pays": {
+  "COL": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Colombian Aerospace Force]]<ref>[https://www.flightglobal.com/download?ac=106507] {{dead link|date=May 2026}}</ref> - Phasing out in favour of [[Saab JAS 39 Gripen|Saab Jas-39 Gripen]] fighter",
+   "source": "https://en.wikipedia.org/wiki/IAI_Kfir",
+   "appui": "ref"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Ecuadorian Air Force]]<ref>{{Cite web|url=https://www.flightglobal.com/kfirs-bound-for-sri-lanka-as-iai-seals-ecuadorian-sale/11215.article|title = Kfirs bound for Sri Lanka as IAI seals",
+   "source": "https://en.wikipedia.org/wiki/IAI_Kfir",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1981, [[Ecuador]] and Israel signed a sales agreement for ten refurbished and new ex-IAF Kfir C.2s and two TC.2s, which were delivered to the [[Ecuadorian Air Force]] (''FAE'') in 1982–1983. The",
+   "source": "https://en.wikipedia.org/wiki/IAI_Kfir",
+   "appui": "ref"
+  },
+  "LKA": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Sri Lanka Air Force]]<ref>{{Cite web|url=https://www.flightglobal.com/sri-lanka-close-to-kfir-purchase/12051.article|title=Sri Lanka close to Kfir purchase|website=Flightglobal.com}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/IAI_Kfir",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "F-21A loués pour le rôle d'adversaire",
+  "Afrique du Sud": "cellules transformées en Cheetah"
+ },
+ "remarques": ""
+}

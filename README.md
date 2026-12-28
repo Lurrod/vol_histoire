@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/version-4.42.0-C8A96E?style=for-the-badge&labelColor=0D0D0D" alt="Version">
+  <img src="https://img.shields.io/badge/version-4.43.0-C8A96E?style=for-the-badge&labelColor=0D0D0D" alt="Version">
   <img src="https://img.shields.io/badge/node-24-339933?style=for-the-badge&logo=node.js&labelColor=0D0D0D" alt="Node.js">
   <img src="https://img.shields.io/badge/PostgreSQL-%3E%3D14-4169E1?style=for-the-badge&logo=postgresql&labelColor=0D0D0D&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/licence-All%20Rights%20Reserved-C0392B?style=for-the-badge&labelColor=0D0D0D" alt="Licence">
@@ -9,7 +9,7 @@
 
 <p align="center">
   <strong>Encyclopedie interactive de l'aviation militaire depuis 1945</strong><br>
-  <em>983 appareils &middot; 40 nations &middot; 61 conflits &middot; 200+ systemes d'armes</em>
+  <em>972 appareils &middot; 40 nations &middot; 61 conflits &middot; 200+ systemes d'armes</em>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 ## Fonctionnalites
 
-**Visiteurs** — Hangar avec filtres (nation, generation, type, conflit, mission, tri), recherche full-text PostgreSQL avec saisie partielle (« mira » trouve les Mirage), page par conflit (`/conflits/<slug>`) listant les appareils engages, page par constructeur (`/constructeurs/<slug>`) avec son histoire et la frise de ses modeles, page par arme (`/armement/<slug>`) avec ses chiffres et les avions qui l'ont portee, fiches detaillees enrichies (specs dimensionnelles, motorisation, production, appareils lies, chaine de filiation complete, liens externes Wikipedia / YouTube), éphéméride « Ce jour-là » et appareil du jour sur l'accueil, carte des nations de conception sur l'accueil et comme filtre du hangar, comparateur de trois appareils partageable par lien, glossaire des termes techniques dans les recits, frise chronologique interactive, statistiques globales, export PDF.
+**Visiteurs** — Hangar avec filtres (nation, generation, type, conflit, mission, tri), recherche full-text PostgreSQL avec saisie partielle (« mira » trouve les Mirage), sans tiret ni accent (« F16 » trouve le F-16), page par conflit (`/conflits/<slug>`) listant les appareils engages, page par constructeur (`/constructeurs/<slug>`) avec son histoire et la frise de ses modeles, page par arme (`/armement/<slug>`) avec ses chiffres et les avions qui l'ont portee, fiches detaillees enrichies (specs dimensionnelles, motorisation, production, pays utilisateurs avec leurs annees de service et leurs sources, appareils lies, chaine de filiation complete, liens externes Wikipedia / YouTube), éphéméride « Ce jour-là » et appareil du jour sur l'accueil, carte des nations de conception sur l'accueil et comme filtre du hangar, comparateur de trois appareils partageable par lien, glossaire des termes techniques dans les recits, frise chronologique interactive, statistiques globales, export PDF.
 
 **Membres** — Favoris personnels, preferences cookies, parametres de compte (nom, email, mot de passe, suppression).
 
@@ -89,12 +89,12 @@ vol_histoire/
 │   │   ├── mailer / logger / cache Tests des gabarits d'email, du logger, du cache
 │   │   └── load.test.js           Tests de charge (autocannon)
 │   └── db_backup/
-│       ├── db.sql                 Schema complet (22 tables + triggers)
-│       └── *.sql                  983 fichiers avions (INSERT + enrichissement complet)
+│       ├── db.sql                 Schema complet (23 tables + triggers)
+│       └── *.sql                  972 fichiers avions (INSERT + enrichissement complet)
 │
 ├── frontend/                      Vanilla HTML / CSS / JS (pas de framework)
 │   ├── assets/
-│   │   └── airplanes/             983 appareils en tri-format (AVIF + WebP + JPG)
+│   │   └── airplanes/             972 appareils en tri-format (AVIF + WebP + JPG)
 │   ├── css/
 │   │   ├── tokens.css             Design tokens (source unique de verite)
 │   │   ├── base.css               Reset, container, typographie
@@ -168,7 +168,7 @@ vol_histoire/
 
 ## Base de donnees
 
-**22 tables** PostgreSQL avec relations many-to-many, audit trail (`created_at`, `updated_at`), triggers automatiques, colonne `tsvector` generee pour la recherche full-text :
+**23 tables** PostgreSQL avec relations many-to-many, audit trail (`created_at`, `updated_at`), triggers automatiques, colonne `tsvector` generee pour la recherche full-text :
 
 ```
 roles ──────────┐
@@ -178,8 +178,8 @@ users ─── favorites ───┐
   │  countries ── airplanes ──┬── airplane_armement ── armement
   │      │            │       ├── airplane_tech ────── tech
   │      │            │       ├── airplane_wars ────── wars
-  │  manufacturer ────┘       └── airplane_missions ── missions
-  │                   │
+  │  manufacturer ────┘       ├── airplane_missions ── missions
+  │                   │       └── airplane_operators ─ countries (pays utilisateurs)
   │  generation ──────┘
   │  type ────────────┘
   │
@@ -227,12 +227,12 @@ Le schema et les donnees (y compris l'enrichissement complet) sont distribues da
 ```bash
 createdb vol_histoire
 
-# 1. Schema complet (22 tables, triggers, index, FTS)
+# 1. Schema complet (23 tables, triggers, index, FTS)
 psql -U vol_user -d vol_histoire -f backend/db_backup/db.sql
 
-# 2. Importer les 983 avions (chaque fichier contient INSERT + enrichissement)
+# 2. Importer les 972 avions (chaque fichier contient INSERT + enrichissement)
 #    L'ordre alphabetique compte : zz_backfill_relations.sql passe en dernier et
-#    pose les liens predecesseur / successeur / rival, qui exigent que les 983
+#    pose les liens predecesseur / successeur / rival, qui exigent que les 972
 #    fiches soient deja inserees.
 for f in backend/db_backup/*.sql; do
   [ "$f" != "backend/db_backup/db.sql" ] && psql -U vol_user -d vol_histoire -f "$f"
@@ -335,7 +335,7 @@ Seuils de couverture bloquants : backend 80 % ; frontend, sur tout `js/**`, 95/8
 
 | Job | Contenu |
 |---|---|
-| `quality` | `npm run lint` (ESLint), `html-validate` sur `frontend/*.html`, `npm run check:release` (version et CHANGELOG cohérents, voir plus bas), `npm run build` puis échec si un fichier généré diffère du dépôt (`frontend/js/dist`, `frontend/js/vendor`, `frontend/css/*.min.css`, `app-version.js`, `shared/airplane-fields.js`) |
+| `quality` | `npm run lint` (ESLint), `html-validate` sur `frontend/*.html`, SQL générés conformes à leurs sources (conflits, constructeurs, armement, pays utilisateurs), `npm run check:release` (version et CHANGELOG cohérents, voir plus bas), `npm run build` puis échec si un fichier généré diffère du dépôt (`frontend/js/dist`, `frontend/js/vendor`, `frontend/css/*.min.css`, `app-version.js`, `shared/airplane-fields.js`) |
 | `test` | `npm audit` (backend : dépendances de production au seuil `high`, arbre complet au seuil `critical` ; frontend : `high`), Jest backend avec couverture et suite d'intégration sur PostgreSQL, Jest frontend avec couverture (seuils de `frontend/jest.config.json`) |
 | `e2e` | Playwright sur une base seedée |
 | `load` | tests de charge autocannon |
@@ -426,7 +426,7 @@ Puis faire un revert sur `main`, sinon le prochain push redéploie la version fa
 | Auth | register, login, refresh, logout, check-code, verify-email, resend-verification, forgot-password, reset-password, confirm-email-change |
 | Users | list (admin), get, update (revocation sessions), delete, admin update |
 | Airplanes | list (filtres + tri + recherche FTS), get (+ predecessor/successor/rival), create, update, delete |
-| Airplanes related | armament, tech, missions, wars |
+| Airplanes related | armament, tech, missions, wars, operators, related, lineage |
 | Referentials | countries, generations, types, manufacturers, nations, wars (liste + detail par slug) |
 | Facets | comptes par facette pour filtres dynamiques |
 | Favorites | list, add, remove, check |
@@ -442,24 +442,24 @@ Puis faire un revert sur `main`, sinon le prochain push redéploie la version fa
 |---|---|
 | **Frontend** | HTML5, CSS3 (design tokens, responsive mobile-first), JavaScript ES6+ vanilla (pas de framework) |
 | **Backend** | Node.js 24, Express 5.3 (CommonJS) |
-| **Base de donnees** | PostgreSQL 14+ (pg 8.20) avec `tsvector` + GIN pour la recherche full-text |
+| **Base de donnees** | PostgreSQL 14+ (pg 8.23) avec `tsvector` + GIN pour la recherche full-text |
 | **Cache** | Redis (optionnel, fallback memoire) |
 | **Auth** | JWT (jsonwebtoken 9.0) + refresh tokens + bcryptjs (cost 12) |
 | **Email** | Nodemailer (SMTP OVH) |
 | **Captcha** | hCaptcha (invisible) |
-| **Tests** | Jest 30, Supertest 7, Playwright 1, autocannon 8 |
+| **Tests** | Jest 30, Supertest 7, Playwright 1, autocannon 9 |
 | **Documentation** | OpenAPI 3.0 + Swagger UI |
-| **Sanitization** | DOMPurify 3.2.x (SRI sur vendor), parser Markdown safe maison |
+| **Sanitization** | DOMPurify 3.5.x (SRI sur vendor), parser Markdown safe maison |
 | **CI/CD** | GitHub Actions |
 | **Typographie** | DM Sans + Barlow Condensed (woff2 self-hosted) |
 | **Icones** | 162 icones Font Awesome self-hosted (script `build-icons.py`) |
-| **Images** | 983 appareils en tri-format AVIF + WebP + JPG, servis via `<picture>` (pas de CDN tiers) |
+| **Images** | 972 appareils en tri-format AVIF + WebP + JPG, servis via `<picture>` (pas de CDN tiers) |
 
 ---
 
 ## Nations couvertes
 
-France (9) &middot; Etats-Unis (13) &middot; Russie (17) &middot; Chine (13) &middot; Royaume-Uni (8) &middot; Allemagne (8) &middot; Italie (13) &middot; Suede (3) &middot; Inde (11) &middot; Japon (6) &middot; Bresil (5) &middot; Israel (8)
+40 nations de conception. Les plus representees : Etats-Unis, Russie, Royaume-Uni, France, Chine, Israel, Japon, Italie, Canada, Inde. Les totaux a jour sont servis par `/api/stats`.
 
 ---
 

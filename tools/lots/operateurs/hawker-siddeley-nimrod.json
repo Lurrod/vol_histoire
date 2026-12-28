@@ -1,0 +1,17 @@
+{
+ "avion": "Hawker Siddeley Nimrod",
+ "article": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Nimrod",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 2011,
+   "note": null,
+   "preuve": "The Nimrod first entered squadron service with the RAF at [[RAF St Mawgan]] in Cornwall in October 1969. These initial aircraft, designated as Nimrod MR1, were intended as a stop-gap measure, and",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Nimrod",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

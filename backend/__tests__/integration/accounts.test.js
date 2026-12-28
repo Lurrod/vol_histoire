@@ -685,6 +685,10 @@ describeIt('Intégration SQL — comptes et sessions', () => {
       expect(list.status).toBe(200);
       expect(list.body.map((a) => a.name).sort()).toEqual(['Mirage 2000', 'Rafale']);
       expect(list.body[0]).toEqual(expect.objectContaining({ country_code: 'FRA', favorited_at: expect.any(String) }));
+      const english = await api().get('/api/favorites?lang=en').set(auth);
+      const { rows: [fr] } = await ctx.pool.query('SELECT little_description, little_description_en FROM airplanes WHERE id = $1', [rafale]);
+      expect(english.body.find((a) => a.id === rafale).little_description).toBe(fr.little_description_en);
+      expect(list.body.find((a) => a.id === rafale).little_description).toBe(fr.little_description);
 
       const flag = await api().get(`/api/airplanes/${rafale}/favorite`).set(auth);
       expect(flag.body.isFavorite).toBe(true);

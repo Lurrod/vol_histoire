@@ -1,0 +1,67 @@
+{
+ "avion": "F-15E Strike Eagle",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle",
+ "pays": {
+  "ISR": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": {
+    "fr": "Version F-15I",
+    "en": "F-15I version"
+   },
+   "preuve": "Israel,United States,1994,,21,,F-15E Strike Eagle,fighter/ground-attack aircraft,21,,1998; 1999,New,$1.76-2 b deal (financed by US 'FMF' aid; offsets $1 b); F-15I version; Israeli designation Ra'am",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": {
+    "fr": "Version F-15K",
+    "en": "F-15K version"
+   },
+   "preuve": "South Korea,United States,2002,,40,,F-15E Strike Eagle,fighter/ground-attack aircraft,18,?,2005; 2006,New,$4.2 b 'F-X' programme (offsets 65-83% incl production of components for 32 F-15K and all prod",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": {
+    "fr": "Version F-15S",
+    "en": "F-15S version"
+   },
+   "preuve": "Saudi Arabia,United States,1992,,72,,F-15E Strike Eagle,fighter/ground-attack aircraft,72,,1995; 1996; 1997; 1998; 1999,New,Part of $9 b deal; F-15S version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": {
+    "fr": "Version F-15SG",
+    "en": "F-15SG version"
+   },
+   "preuve": "Singapore,United States,2005,,12,,F-15E Strike Eagle,fighter/ground-attack aircraft,12,?,2009; 2010,New,$1 b 'NFRP' or 'Peace Carvin 5' programme; F-15SG version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "The F-15E was first delivered to the U.S. Air Force operational units in 1988.<ref name=\"88service\">Russian Air Power, Airlife Pub Ltd (1 July 2002), p. 37</ref> The F-15E reached [[initial",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Qatar": "F-15QA de la famille Advanced Eagle, autre désignation"
+ },
+ "remarques": ""
+}

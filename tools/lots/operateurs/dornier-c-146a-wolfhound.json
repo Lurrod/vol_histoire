@@ -1,0 +1,19 @@
+{
+ "avion": "Dornier C-146A Wolfhound",
+ "article": "https://en.wikipedia.org/wiki/Dornier_328",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Delivered: 2011-2017.",
+   "source": "https://www.airandspaceforces.com/weapons/c-146/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Botswana": "Dornier 328 militaire, pas la version C-146A"
+ },
+ "remarques": ""
+}

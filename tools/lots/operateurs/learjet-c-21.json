@@ -1,0 +1,117 @@
+{
+ "avion": "Learjet C-21",
+ "article": "https://en.wikipedia.org/wiki/Learjet_35",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,United Kingdom,2000,?,1,,Learjet-35/36,light transport aircraft,1,,2001,Second hand,Second-hand; for target-towing; Learjet-35A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,United States,1976,?,4,,Learjet-35/36,light transport aircraft,4,?,1977; 1978,New,For navigation systems control; survey and reconnaissance; Learjet-35A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United States,1987,,3,,Learjet-35/36,light transport aircraft,3,,1987,New,For survey; Learjet-35A version; Brazilian designation R-35A",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United States,1974,?,2,,Learjet-35/36,light transport aircraft,2,,1976,New,Learjet-35C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Finland,United States,1980,,3,,Learjet-35/36,light transport aircraft,3,,1982,New,$18 m deal; for photo-survey; training; target-towing and VIP transport; Learjet-35A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": 2025,
+   "note": null,
+   "preuve": "* [[Japan Maritime Self Defense Force]] - 6 units overhauled from March 1986 to December 1993. 2 destroyed. Withdrawal on March 10, 2025.<ref name=\"scramble\"/>",
+   "source": "https://en.wikipedia.org/wiki/Learjet_35",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1983,?,2,,Learjet-35/36,light transport aircraft,2,,1983,New,For reconnaissance and survey; Learjet-36A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United States,1980,?,3,?,Learjet-35/36,light transport aircraft,3,?,1981,New,Learjet-35A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1987,,3,,Learjet-35/36,light transport aircraft,3,,1988,New,Learjet-35A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": 1988,
+   "note": null,
+   "preuve": "* [[Uruguayan Air Force]] - Operated one L-35A from 1981 to 1988.<ref>{{Cite book |last=Maruri |first=Juan |title=Historia de la Fuerza Aérea Uruguaya (1953 – 2004) |isbn=978-9974-96-255-2",
+   "source": "https://en.wikipedia.org/wiki/Learjet_35",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Air Force]] - 19 C-21A in service {{as of|2019|June|lc=y}}.<ref name=\"CAISEPT19-11\">{{cite book|title=Combat Aircraft|date=September 2019|publisher=[[Key Publishing|Key Publishing",
+   "source": "https://en.wikipedia.org/wiki/Learjet_35",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "Learjet exploités par une société civile pour le remorquage de cibles",
+  "Suède": "Learjet exploités par une société civile",
+  "Pays-Bas": "Learjet d'une société civile",
+  "Inde": "Learjet 29 pour un service de renseignement, autre version",
+  "Équateur": "Learjet 25, autre modèle",
+  "Bolivie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Mexique": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Namibie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Suisse": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "Fiche comprise comme la famille militaire Learjet 35/36 (C-21A compris)"
+}

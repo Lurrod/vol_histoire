@@ -1,0 +1,11 @@
+{
+ "avion": "Super Étendard",
+ "article": "https://en.wikipedia.org/wiki/Dassault-Breguet_Super_%C3%89tendard",
+ "pays": {
+  "ARG": {"statut": "retire", "debut": 1981, "fin": 2023, "note": null, "preuve": "On 17 May 2023, the final withdrawal from service of all the Super Étendards of the Aviación Naval Argentina was announced.", "source": "https://en.wikipedia.org/wiki/Dassault-Breguet_Super_%C3%89tendard", "appui": "ref"},
+  "FRA": {"statut": "retire", "debut": 1978, "fin": 2016, "note": null, "preuve": "June 28, 1978: First delivery to the French Navy", "source": "https://armyrecognition.com/focus-analysis-conflicts/navy/naval-technology/video-last-flight-of-the-french-navy-super-etendard-modernise-strike-fighter", "appui": "autre"},
+  "IRQ": {"statut": "retire", "debut": 1983, "fin": 1985, "note": {"fr": "Cinq avions prêtés par la France", "en": "Five aircraft on loan from France"}, "preuve": "The [[Iraqi Air Force]] was loaned five French aircraft between 1983 and 1985;", "source": "https://en.wikipedia.org/wiki/Dassault-Breguet_Super_%C3%89tendard", "appui": "ref"}
+ },
+ "ecartes": {},
+ "remarques": "France : la même page donne le retrait officiel le 12 juillet 2016."
+}

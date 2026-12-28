@@ -279,6 +279,7 @@ describe('loadAircraftDetails / loadRelatedData', () => {
   const RELATED = {
     armament: [{ name: 'MICA' }], tech: [{ name: 'RBE2' }],
     missions: [{ name: 'Supériorité aérienne' }], wars: [{ name: 'Libye' }],
+    operators: [{ code: 'FRA', name: 'France' }],
   };
   let render;
   let consoleSpy;
@@ -295,6 +296,7 @@ describe('loadAircraftDetails / loadRelatedData', () => {
       radar: { render: jest.fn() },
       lineage: { load: jest.fn() },
       favorites: { checkFavoriteStatus: jest.fn() },
+      operators: { render: jest.fn() },
     });
     global.auth = { fetchWithTimeout: jest.fn(fetchImpl) };
   }
@@ -478,6 +480,7 @@ describe('loadAircraftDetails / loadRelatedData', () => {
     expect(render.renderMissions).toHaveBeenCalledWith(RELATED.missions);
     expect(render.finalizeCapabilities).toHaveBeenCalled();
     expect(render.renderWars).toHaveBeenCalledWith(RELATED.wars);
+    expect(window.VH.details.operators.render).toHaveBeenCalledWith(RELATED.operators);
     expect(window.VH.details.radar.render).toHaveBeenCalledWith(st, RELATED.armament, RELATED.tech, RELATED.missions);
   });
 

@@ -1,6 +1,6 @@
 'use strict';
 
-const { pickLangMany } = require('../../i18n');
+const { localizeSummaries } = require('../../utils/airplane-summary');
 const airplanesRepo = require('../../repositories/airplanes');
 const { cleanSearch, isValidDecade, parsePage } = require('../../middleware/input-guards');
 
@@ -63,23 +63,7 @@ async function listAirplanes(ctx, req, res) {
   const offset = (page - 1) * limit;
 
   const { total, rows } = await airplanesRepo.findPage(ctx.getPool(), { ...filters, limit, offset });
-  // i18n : noms propres (name, complete_name, country_name) fallback FR ;
-  // little_description → "Translation needed" si name_en NULL
-  // On capture les noms FR canoniques AVANT pickLang pour les exposer
-  // comme clés stables côté client (type_name_fr, country_name_fr).
-  const typeFr = rows.map(r => r.type_name);
-  const countryFr = rows.map(r => r.country_name);
-  const data = pickLangMany(
-    rows,
-    req.lang,
-    ['name', 'complete_name', 'little_description', 'country_name', 'type_name'],
-    ['name', 'complete_name', 'country_name'] // noms propres → fallback FR
-  ).map((row, i) => ({
-    ...row,
-    type_name_fr: typeFr[i],
-    country_name_fr: countryFr[i],
-  }));
-  res.json({ data, total, page, limit });
+  res.json({ data: localizeSummaries(rows, req.lang), total, page, limit });
 }
 
 module.exports = { listAirplanes };

@@ -1,0 +1,17 @@
+{
+ "avion": "Aermacchi M-345",
+ "article": "https://en.wikipedia.org/wiki/Aermacchi_M-345",
+ "pays": {
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "In December 2020 the first of 2 M-345 were accepted into service with the Italian Air Force, the first of the total order.<ref name=\":1\" /> At least 18 are on order, although the Air Force",
+   "source": "https://en.wikipedia.org/wiki/Aermacchi_M-345",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

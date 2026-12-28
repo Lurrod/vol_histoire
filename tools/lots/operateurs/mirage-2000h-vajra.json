@@ -1,0 +1,17 @@
+{
+ "avion": "Mirage 2000H Vajra",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000#Indian_variants",
+ "pays": {
+  "IND": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "India,France,1982,,40,,Mirage-2000,fighter/ground-attack aircraft,40,?,1985; 1986,New,Mirage-2000H version (incl 4 Mirage-2000TH trainer/combat version); designated Vajra in India; option on 70 more p",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

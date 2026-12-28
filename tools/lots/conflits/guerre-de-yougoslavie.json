@@ -496,46 +496,18 @@
       "side": "otan",
       "attested": true,
       "role": {
-        "fr": "Des Tornado F3 de la RAF patrouillent la zone d'exclusion de *Deny Flight*. En 1999, les Tornado GR1, partis de RAF Brüggen puis de Solenzara, frappent la Serbie avec l'appui des ravitailleurs VC10 ; la pénurie de nacelles TIALD limite leurs frappes guidées.",
-        "en": "RAF Tornado F3s patrolled the *Deny Flight* no-fly zone. In 1999 Tornado GR1s, flying from RAF Brüggen and later Solenzara, struck Serbia with VC10 tanker support; a shortage of TIALD pods limited their precision strikes."
+        "fr": "Des Tornado F3 de la RAF patrouillent la zone d'exclusion de *Deny Flight* et quatorze Tornado allemands photographient la Bosnie en 1995. En 1999, les GR1 britanniques et les IDS italiens bombardent, tandis que les Tornado ECR s'en prennent aux radars : les allemands tirent 236 missiles HARM en 446 sorties, première mission offensive de la Luftwaffe depuis 1945, et les italiens 115.",
+        "en": "RAF Tornado F3s patrolled the *Deny Flight* no-fly zone and fourteen German Tornados photographed Bosnia in 1995. In 1999 British GR1s and Italian IDSs dropped bombs while Tornado ECRs went after the radars: the German ones fired 236 HARM missiles in 446 sorties, the Luftwaffe's first offensive mission since 1945, and the Italian ones 115."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Operation_Deny_Flight",
         "https://en.wikipedia.org/wiki/Panavia_Tornado",
         "https://en.wikipedia.org/wiki/Vickers_VC10",
-        "https://theaviationist.com/2026/01/06/operation-allied-force/"
-      ],
-      "note": "Fiche générique (Royaume-Uni) : décrit ici l'emploi par la RAF, les Tornado allemands et italiens ayant leur propre fiche."
-    },
-    {
-      "name": "Panavia Tornado Allemand",
-      "side": "otan",
-      "attested": true,
-      "role": {
-        "fr": "Quatorze Tornado allemands, basés à Piacenza, mènent des reconnaissances au-dessus de la Bosnie en 1995. En 1999, première mission offensive de la Luftwaffe depuis 1945 : les Tornado ECR escortent les raids et tirent 236 missiles HARM en 446 sorties.",
-        "en": "Fourteen German Tornados based at Piacenza flew reconnaissance over Bosnia in 1995. In 1999, in the Luftwaffe's first offensive mission since 1945, Tornado ECRs escorted the strikes and fired 236 HARM missiles in 446 sorties."
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Panavia_Tornado",
+        "https://theaviationist.com/2026/01/06/operation-allied-force/",
         "https://en.wikipedia.org/wiki/Operation_Deliberate_Force",
-        "https://theaviationist.com/2026/01/06/operation-allied-force/"
+        "https://en.wikipedia.org/wiki/NATO_bombing_of_Yugoslavia"
       ],
-      "note": "Wikipédia donne 446 sorties de Tornado allemands en 1999 ; The Aviationist, 636 sorties pour l'ensemble de la Luftwaffe."
-    },
-    {
-      "name": "Panavia Tornado Italien",
-      "side": "otan",
-      "attested": true,
-      "role": {
-        "fr": "En 1999, l'Aeronautica Militare engage des Tornado IDS en bombardement et des Tornado ECR en suppression des défenses, qui tirent 115 missiles HARM pendant *Allied Force*.",
-        "en": "In 1999 the Italian Air Force committed Tornado IDSs as bombers and Tornado ECRs for defence suppression; the ECRs fired 115 HARM missiles during *Allied Force*."
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Panavia_Tornado",
-        "https://en.wikipedia.org/wiki/NATO_bombing_of_Yugoslavia",
-        "https://theaviationist.com/2026/01/06/operation-allied-force/"
-      ],
-      "note": "Effectif divergent : 22 Tornado selon l'article Tornado et The Aviationist (18 IDS et 4 ECR), 34 selon l'article sur les bombardements de l'OTAN."
+      "note": "Emplois britannique, allemand et italien réunis. Wikipédia donne 446 sorties de Tornado allemands en 1999 ; The Aviationist, 636 pour l'ensemble de la Luftwaffe. Effectif italien divergent : 22 (18 IDS et 4 ECR) ou 34 selon les sources."
     },
     {
       "name": "Super Étendard",

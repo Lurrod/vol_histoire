@@ -1,0 +1,185 @@
+{
+ "avion": "DHC-3 Otter",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-3_Otter",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,Canada,1965,?,7,,DHC-3 Otter,light transport aircraft,7,,1965; 1966,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1967,
+   "note": null,
+   "preuve": "Australia,Canada,1953,?,2,,DHC-3 Otter,light transport aircraft,2,?,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,India,1971,?,4,,DHC-3 Otter,light transport aircraft,4,,1971,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "carried 4 Otters from [[Halifax, Nova Scotia|Halifax]] to [[Port Said]] in [[Egypt]] early in 1957, with all four flying off unassisted while the ship was at anchor.<ref name=Maggie>{{cite news",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-3_Otter",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Canada,1955,?,5,,DHC-3 Otter,light transport aircraft,5,,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Canada,1964,?,4,,DHC-3 Otter,light transport aircraft,4,?,1964,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CRI": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Costa Rica,United States,1974,,3,,DHC-3 Otter,light transport aircraft,3,,1975,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,United States,1974,,4,,DHC-3 Otter,light transport aircraft,4,,1974,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": 1973,
+   "note": null,
+   "preuve": "Ghana,Canada,1960,,12,,DHC-3 Otter,light transport aircraft,12,,1961,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Canada,1956,,2,,DHC-3 Otter,light transport aircraft,2,,1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Canada,1956,,26,,DHC-3 Otter,light transport aircraft,26,?,1956; 1957; 1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,United States,1971,?,20,?,DHC-3 Otter,light transport aircraft,20,?,1971; 1972,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,Canada,1958,?,9,,DHC-3 Otter,light transport aircraft,9,,1959; 1960; 1961,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NIC": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,United States,1976,?,6,,DHC-3 Otter,light transport aircraft,6,?,1976,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NOR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Norway,Canada,1954,?,10,,DHC-3 Otter,light transport aircraft,10,,1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAN": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Panama,United States,1971,,6,?,DHC-3 Otter,light transport aircraft,6,?,1972,Second hand,Second-hand; no. could be 7",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,Argentina,1970,?,1,,DHC-3 Otter,light transport aircraft,1,,1972,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,Canada,1965,?,8,,DHC-3 Otter,light transport aircraft,8,,1966,New,Possibly second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Canada,1955,?,50,?,DHC-3 Otter,light transport aircraft,50,?,1956; 1957; 1958; 1959; 1960,New,US designation U-1A",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "ONU": "appareils de l'opération au Congo",
+  "Nouvelle-Zélande": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Nigeria": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Philippines": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Royaume-Uni": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

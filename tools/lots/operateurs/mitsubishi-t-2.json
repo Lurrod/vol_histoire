@@ -1,0 +1,17 @@
+{
+ "avion": "Mitsubishi T-2",
+ "article": "https://en.wikipedia.org/wiki/Mitsubishi_T-2",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 2006,
+   "note": null,
+   "preuve": "T-2 on 29 August 1973,<ref name=\"Lake p145\"/> and entered service with the JASDF during 1975.<ref name = \"vintage 2025\"/> The first unit to receive the type, the 21st ''[[Hikōtai]]'', became fully",
+   "source": "https://en.wikipedia.org/wiki/Mitsubishi_T-2",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,59 @@
+{
+ "avion": "Hawker Siddeley Harrier",
+ "article": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier",
+ "pays": {
+  "ESP": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": 1998,
+   "note": null,
+   "preuve": "* [[Spanish Navy]]<ref>{{cite web|url=https://www.flightglobal.com/pdfarchive/view/1987/1987%20-%202540.html|title= World Air Forces 1987 pg. 90 |publisher= flightglobal.com |access-date=12 May",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 2006,
+   "note": null,
+   "preuve": "* [[Royal Air Force]]<ref>{{cite web|url=https://www.flightglobal.com/pdfarchive/view/1981/1981%20-%202515.html|title= World Air Forces 1981 pg. 343 |publisher= flightglobal.com |access-date=12 May",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": null,
+   "note": {
+    "fr": "Biplaces d'entraînement seulement",
+    "en": "Two-seat trainers only"
+   },
+   "preuve": ":::Operated the Harrier T.60 for Sea Harrier training, with two T4(I) as replacements.<ref name=\"FAA\" />",
+   "source": "https://en.wikipedia.org/wiki/List_of_Harrier_operators",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": 2006,
+   "note": null,
+   "preuve": "* [[Royal Thai Navy]]<ref>{{cite web|url=https://www.flightglobal.com/pdfarchive/view/2000/2000-1%20-%201999.html|title= World Air Forces 2000 pg. 91 |publisher= flightglobal.com |access-date=12 May",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 1987,
+   "note": null,
+   "preuve": "* [[United States Marine Corps]]<ref>{{cite web|url=https://www.flightglobal.com/pdfarchive/view/1981/1981%20-%202554.html |title= World Air Forces 1981 pg. 382 |publisher= flightglobal.com",
+   "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Italie": "AV-8B seulement, fiche distincte",
+  "Allemagne": "Kestrel non livrés"
+ },
+ "remarques": "IND : seuls les biplaces T.60/T4 comptent, les Sea Harrier ont leur fiche"
+}

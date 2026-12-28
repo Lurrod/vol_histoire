@@ -50,6 +50,7 @@
       const response = await auth.fetchWithTimeout(`/api/airplanes?${params}`);
       if (!response.ok) throw new Error('Erreur serveur');
       const data = await response.json();
+      if (i18n.isLoaded === false) await i18n.ready();
       if (seq !== requestSeq) return;
       state.aircraft = Array.isArray(data.data) ? data.data : [];
       state.total = Number.isFinite(data.total) ? data.total : state.aircraft.length;

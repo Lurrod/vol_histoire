@@ -54,6 +54,8 @@
     btn.type = 'button';
     btn.className = 'det-zoom-btn';
     btn.hidden = true;
+    // Bouton posé avant le chargement de la langue : applyToDOM le reprend.
+    btn.setAttribute('data-i18n-aria', 'details.photo_zoom');
     // Quatre coins qui s'écartent au survol (details.css).
     btn.innerHTML = '<span class="det-zoom-hint"><svg class="det-zoom-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
       '<path class="dz-c dz-tl" d="M4 9V4h5"/><path class="dz-c dz-tr" d="M15 4h5v5"/>' +

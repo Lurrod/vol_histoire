@@ -29,7 +29,7 @@
 
   /**
    * @param {HTMLElement} root conteneur vide
-   * @param {{ length?: number, label?: string, describedBy?: string,
+   * @param {{ length?: number, label?: string, labelKey?: string, describedBy?: string,
    *   onChange?: (v: string) => void, onComplete?: (v: string) => void }} [opts]
    */
   function create(root, opts) {
@@ -51,6 +51,8 @@
     input.spellcheck = false;
     input.setAttribute('pattern', '[0-9]*');
     input.setAttribute('aria-label', options.label || 'Code');
+    // Clé de traduction : i18n.js reprend l'étiquette si la langue arrive après.
+    if (options.labelKey) input.setAttribute('data-i18n-aria', options.labelKey);
     if (options.describedBy) input.setAttribute('aria-describedby', options.describedBy);
 
     var row = document.createElement('div');

@@ -1,0 +1,363 @@
+{
+ "avion": "MiG-17",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Afghan Air Force (1978-1992)|Afghan Air Force]] – Received 100 MiG-17s in 1957–1959.<ref name=\"SIPRI\">{{cite web |title=Sipri Arms transfer database",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+   "appui": "ref"
+  },
+  "AGO": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,unknown supplier(s),1975,,8,?,MiG-17,fighter aircraft,8,?,1975,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ALB": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Albania,China,1962,?,12,?,MiG-17,fighter aircraft,12,,1962,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BFA": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Burkina Faso,unknown supplier(s),1985,?,1,?,MiG-17,fighter aircraft,1,?,1985,Second hand,Second-hand; MiG-17F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1954,?,72,?,MiG-17,fighter aircraft,72,?,1955; 1956,New,Including 60 MiG-17F",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1953,?,1250,?,MiG-17,fighter aircraft,1250,?,1953; 1954; 1955; 1956; 1957; 1958; 1959; 1960,New,Incl 767 assembled/produced in China; Chinese designation J-4 (F-4) and J-5 (F-5)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Congo,Cuba,1978,?,20,?,MiG-17,fighter aircraft,20,?,1978; 1979; 1980,Second hand,Second-hand; flown by Cuban pilots",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1953,?,100,?,MiG-17,fighter aircraft,100,?,1954; 1955,New,Czechoslovak designation S-104",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1960,?,80,?,MiG-17,fighter aircraft,80,?,1961; 1962; 1963,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1957,?,174,,MiG-17,fighter aircraft,174,?,1957; 1958,New,Incl from Polish production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Soviet Union,1961,?,20,?,MiG-17,fighter aircraft,20,?,1963; 1964,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Soviet Union,1955,,100,,MiG-17,fighter aircraft,100,?,1956; 1957,New,From Polish production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Soviet Union,1977,?,20,?,MiG-17,fighter aircraft,20,?,1977,Second hand,Second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GIN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea,Soviet Union,1959,,10,?,MiG-17,fighter aircraft,10,?,1960,Second hand,Probably second-hand; MiG-17F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GNB": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea-Bissau,East Germany (GDR),1974,?,8,?,MiG-17,fighter aircraft,8,?,1974,Second hand,Second-hand; aid; Lim-5 (MiG-17F) version; no. could be 10; possibly incl some from Soviet Union",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1957,,40,,MiG-17,fighter aircraft,40,,1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1970,
+   "note": null,
+   "preuve": "Indonesia,Soviet Union,1958,,30,?,MiG-17,fighter aircraft,30,?,1958,New,S-104 version from Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1958,?,17,?,MiG-17,fighter aircraft,17,?,1958; 1959,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,Soviet Union,1964,?,10,?,MiG-17,fighter aircraft,10,,1964; 1967,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,Soviet Union,1971,,5,,MiG-17,fighter aircraft,5,,1971,Second hand,Second-hand; aid against JVP rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,Soviet Union,1960,,12,,MiG-17,fighter aircraft,12,,1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MDG": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Malagasy Air Force]] – 4 delivered in 1975 from North Korea.<ref name=\"SIPRI\" /><ref>{{cite web|title=African Aerospace – Aircraft boost for",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1966,?,5,?,MiG-17,fighter aircraft,5,?,1967,Second hand,Second-hand; flown by Soviet pilots",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Mongolia,Soviet Union,1969,?,12,?,MiG-17,fighter aircraft,12,?,1969,Second hand,Second-hand; probably aid; MiG-17F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,Soviet Union,1980,,11,?,MiG-17,fighter aircraft,11,?,1980,Second hand,Second-hand; MiG-17F version; no. could be around 24",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Soviet Union,1965,?,6,?,MiG-17,fighter aircraft,6,?,1967,Second hand,Second-hand; MiG-17F version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,China,1974,?,2,?,MiG-17PF,fighter aircraft,2,?,1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1952,?,100,?,MiG-17,fighter aircraft,100,?,1954; 1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1956,
+   "fin": null,
+   "note": {
+    "fr": "En partie des J-5 chinois",
+    "en": "Partly Chinese-built J-5s"
+   },
+   "preuve": "* [[Korean People's Army Air Force]] – 106 [[Shenyang J-5|Shenyang F-5s]] and 135 [[Shenyang J-5|Shenyang FT-5s]] are in service.<ref name=\"World Air Forces 2021\">{{cite",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1955,?,12,,MiG-17,fighter aircraft,12,?,1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique puis Russie",
+    "en": "Soviet Union, then Russia"
+   },
+   "preuve": "Deliveries to the Soviet Air Force began in 1952.",
+   "source": "https://nuke.fas.org/guide/russia/airdef/mig-17.htm",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,China,1969,?,16,?,MiG-17PF,fighter aircraft,16,?,1970,New,Probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1991,
+   "note": null,
+   "preuve": "* [[Somali Air Force|Somali Aeronautical Corps]] – In 1967, 30 MiG-17 and MiG-17F were delivered by the Soviet Union.<ref name=\"SIPRI\" /><ref>{{cite web |author=Manuele Serventi Merlo",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Soviet Union,1956,,40,?,MiG-17,fighter aircraft,40,?,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UGA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Uganda,Czechoslovakia,1965,,5,,MiG-17,fighter aircraft,5,,1966,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Soviet Union,1963,?,70,?,MiG-17,fighter aircraft,70,?,1963; 1964; 1965; 1966; 1967,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "* [[Yemeni Air Force|Yemen Arab Republic Air Force]] – 13 MiG-17s donated by the USSR in November 1967.<ref>{{harvnb|Cooper|2017|page=27}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+   "appui": "ref"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Democratic Republic of Yemen Air Force]] – First ten MiG-17Fs delivered from the USSR in January 1969. Eight additional aircraft were delivered in",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Tanzanie": "J-5 chinois (S4171), copie sous une autre désignation",
+  "Afrique du Sud": "évaluation seulement",
+  "États-Unis": "évaluation et rôle d'adversaire"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,68 @@
+{
+ "avion": "Yak-23",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-23",
+ "pays": {
+  "ALB": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Albanian Air Force]] - The first aircraft was received in 1951.<ref name=\"samolotypolskie.pl\">{{Cite web|url=http://www.samolotypolskie.pl/samoloty/1362/126/Jakowlew-Jak-23|title =",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-23",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1958,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1949,?,50,?,Yak-23,fighter aircraft,50,?,1950,New,Second-hand (but not more than 1-2 years old); probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": null,
+   "note": null,
+   "preuve": "Small numbers of Yak-23s were exported to [[Czechoslovakia]] (20 from 1949, named '''S-101'''), [[Bulgaria]] (from 1949), [[Poland]] (about 100, from 1950), [[Romania]] (62, from 1951). Poland and",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-23",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1956,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1950,?,100,?,Yak-23,fighter aircraft,100,?,1950; 1951,New,Second-hand (but not more than 1-2 years old); probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1960,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1950,?,62,,Yak-23,fighter aircraft,62,?,1951,Second hand,Probably second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Yak-23 entered operational service in aviation units of the North Caucasian and Volga Military District.",
+   "source": "https://afterburner.com.pl/yakovlev-yak-23-%D1%8F%D0%BA-23/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "un exemplaire obtenu pour essais",
+  "Corée du Nord": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

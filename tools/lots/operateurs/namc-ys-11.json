@@ -1,0 +1,41 @@
+{
+ "avion": "NAMC YS-11",
+ "article": "https://en.wikipedia.org/wiki/NAMC_YS-11",
+ "pays": {
+  "GAB": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": {
+    "fr": "Usage en partie civil",
+    "en": "Partly civil use"
+   },
+   "preuve": "Gabon,Japan,1968,?,2,,YS-11,transport aircraft,2,,1971,New,Incl for civilian use",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Greek Air Force]] – 6 ex-Olympic Airways YS-11A aircraft were supplied in 1981.<ref>[https://www.haf.gr/en/history/historical-aircraft/ys-11a/ \"Historical Aircraft – NAMC YS-11A.\"] ''haf.gr'',",
+   "source": "https://en.wikipedia.org/wiki/NAMC_YS-11",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Japan Air Self-Defense Force]] YS-11EB<ref>[https://mainichi.jp/english/articles/20250710/p2g/00m/0na/050000c \"Chinese fighter jet flies close to Japan SDF plane: sources\"] ''The Mainichi'',",
+   "source": "https://en.wikipedia.org/wiki/NAMC_YS-11",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Mexique": "exploitants civils dans l'article ; mention militaire non précisée",
+  "Philippines": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

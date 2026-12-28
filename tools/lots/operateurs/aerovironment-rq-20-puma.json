@@ -1,0 +1,230 @@
+{
+ "avion": "AeroVironment RQ-20 Puma",
+ "article": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+ "pays": {
+  "ALB": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "[[Foreign Military Sales]] (FMS) in 2020. The first batch was handed over in early September 2021.<ref>{{Cite web|date=31 July 2020|title=Foreign Military Sales (FMS) Albania Puma",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Australian Army]]<ref> {{Cite web|last1=Felton|first1=Ben|url=https://www.australiandefence.com.au/news/news/defence-seeks-approval-for-renewed-navy-drone-program#:~:text=Through%20Def%20129%2C%20D",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "BEL": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": {
+    "fr": "Loués à l'US Army",
+    "en": "Leased from the US Army"
+   },
+   "preuve": "*[[Belgian Army]] - Leased from the US Army in 2017<ref>{{Cite web |url=http://www.air-cosmos.com/la-belgique-recourt-aux-mini-drones-puma-pour-l-irak-93589 |title=La Belgique recourt aux mini-drones",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Canadian Army]] - An unknown number of RQ-20A Puma are operated by the Canadian Armed Forces.<ref>{{cite news",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "CRI": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Air Vigilance Service]] - Costa Rica received a systems with total of 6 Puma AE drones as part of US Military Assistance grant<ref>{{cite news",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "CZE": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Army of the Czech Republic]] - One system RQ-20A Puma was purchased in 2018. In 2022 was purchased four systems Puma 3 AE.<ref name=\":1\"/><ref name=\":0\">{{Cite",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "DEU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*German Navy - 3 RQ-20B Puma AE II systems in service.<ref>{{cite web |url=https://www.flugrevue.de/militaer/unbemanntes-fluggeraet-von-aerovironment-puma-ae-fuer-die-marine/ |title=Puma AE für die",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "DNK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Danish Army]] - Bought Puma AE in 2012.<ref>{{Cite web|title=Danish Armed Forces Select AeroVironment's Puma AE Small Unmanned Aircraft",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Egyptian Army]] - RQ-20B Puma AE II UAVs, delivery to be completed by 2020.<ref>{{Cite web |url=https://www.defense.gov/Newsroom/Contracts/Contract/Article/1468905/ |title=Contracts: Press",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Spanish Army]] - Operates an unknown number of Puma AE.<ref name=\":0\" />",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "EST": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Estonian Army]] - Unknown number of RQ20B Puma AE II UAVs purchased in September 2018. Delivery to be expected by March 2019.<ref>{{cite web |title=Estonia and Portugal procure AeroVironment small",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "by an additional purchase in 2020.<ref>{{Cite web|last=Gain|first=Nathan|date=2021-02-03|title=French Naval Special Forces Order Additional PUMA UAVs from",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Fleet Air Arm]]<ref name=\"AFMJAN20-8\">{{cite book|title=[[AirForces Monthly]]|date=January 2020|publisher=[[Key Publishing|Key Publishing Ltd]]|location=[[Stamford, Lincolnshire|Stamford]],",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Hellenic Army]] - Unknown number of RQ20B Puma AE II UAVs purchased in June 2017. Delivered by September of the same year to special operations units.<ref>{{cite web |title=Που βρίσκονται τα",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "LVA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Latvian Army]] - 3 RQ-20A Puma systems<ref>{{Cite web|url=https://eng.lsm.lv/article/society/defense/latvia-to-receive-three-unmanned-aircraft-with-us-support.a275105/|title = Latvia to receive",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "November 2020 |date=7 September 2020 |url-status=live}}</ref><ref>{{cite web |title=The Netherlands Ministry of Defence Awards AeroVironment Contract for Small Unmanned Aircraft Systems and Upgrades",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "NOR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Norwegian Army]] - Bought Puma AE in 2018–2019.<ref>{{Cite web|title=AeroVironment awarded contract for drone data links for",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "NZL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[New Zealand Army]] - Operates a single top-end AeroVironment Puma drone.<ref>{{Cite web|date=2021-05-23|title=Defence Force seeks more drones for",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "PRT": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Portuguese Navy]] - Bought Puma 3 AE in 2024.<ref>{{Cite web |title=NRP \"Viana do Castelo\" em Maputo |url=https://www.emgfa.pt/pt/comunicacao/noticias/Paginas/NRP-Viana-do-Castelo-em-Maputo.aspx",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Swedish Army]]- Bought Puma AE in 2012.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Turkish Army]]- Puma 3 AE variant in use. 30 Purchased in 2016.<ref>{{Cite web|url=https://www.bagimsizhavacilar.com/ozel-kuvvetler-puma-kullanmaya-basladi/|title=Özel Kuvvetler Puma Kullanmaya",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Armed Forces of Ukraine]]<ref>[https://mezha.media/2022/04/02/rozviduvalni-bpla-rq-20-puma/] - Mezha.Media</ref>",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[United States Army]] – 325 systems, one per infantry company and 18 per brigade<ref>[http://www.strategypage.com/htmw/htairfo/articles/20130219.aspx Puma numbers]",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  },
+  "XKX": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Kosovo Security Forces]] - Operate 4 Puma Drones<ref>{{Cite web|url=https://kossev.info/how-did-four-uas-turn-into-forty/|title=How did four UAS turn into forty?|website=kossev.info|date=26",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_RQ-20_Puma",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Palaos": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Philippines": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

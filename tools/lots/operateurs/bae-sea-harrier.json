@@ -1,0 +1,29 @@
+{
+ "avion": "BAE Sea Harrier",
+ "article": "https://en.wikipedia.org/wiki/British_Aerospace_Sea_Harrier",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2006,
+   "note": null,
+   "preuve": "The Sea Harrier was withdrawn from service in 2006 and the last remaining aircraft from [[801 Naval Air Squadron]] were decommissioned on 29 March 2006.<ref>{{cite web |url=",
+   "source": "https://en.wikipedia.org/wiki/British_Aerospace_Sea_Harrier",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": 2016,
+   "note": null,
+   "preuve": "India,United Kingdom,1979,,8,,Sea Harrier FRS-1,fighter aircraft,8,,1983; 1984,New,Sea Harrier FRS-51 version ( incl 2 Harrier T-60 trainer/combat version); for use on aircraft carrier",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Argentine": "tentative de vente sans suite",
+  "Australie": "tentative de vente sans suite"
+ },
+ "remarques": ""
+}

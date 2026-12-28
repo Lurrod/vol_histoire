@@ -1,0 +1,72 @@
+{
+ "avion": "Tu-143 Reys",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-143",
+ "pays": {
+  "CSK": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1984,?,10,?,Tu-143 Reys,reconnaissance drone,10,?,1985,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{PRK}}{{sfn|Chun|2016|pages=46−47}}",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-143",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1985,?,5,?,Tu-143 Reys,reconnaissance drone,5,?,1985; 1986; 1987,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* {{RUS}}: In service as of 2016 as targets.<ref>{{cite web|url=http://www.arms-expo.ru/049057054048124050053054049052.html|title=Воздушные мишени – вторая жизнь зенитных ракет — ОРУЖИЕ РОССИИ,",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-143",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": null,
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Soviet Union,1980,?,5,?,Tu-143 Reys,reconnaissance drone,5,?,1981; 1982; 1983,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{UKR}}<ref>{{cite news |last1=Axe |first1=David |title=Ukraine’s Seven-Ton Strike Drones Are Back In Action",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-143",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Hezbollah": "groupe armé",
+  "Biélorussie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Bulgarie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Irak": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Tchéquie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Slovaquie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

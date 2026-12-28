@@ -1,0 +1,17 @@
+{
+ "avion": "Boeing VC-25",
+ "article": "https://en.wikipedia.org/wiki/Boeing_VC-25",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Problems with interior wiring for communication systems delayed delivery of the two aircraft until 1990,<ref name=\"Jenkins_2000_p55-6\"/> during the administration of [[George H. W.",
+   "source": "https://en.wikipedia.org/wiki/Boeing_VC-25",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

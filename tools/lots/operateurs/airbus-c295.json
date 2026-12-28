@@ -1,0 +1,346 @@
+{
+ "avion": "Airbus C295",
+ "article": "https://en.wikipedia.org/wiki/Airbus_C295",
+ "pays": {
+  "AGO": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Spain,2022,,1,,C-295,transport aircraft,1,,2024,New,C-295MW version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,Spain,2017,,5,,C-295,transport aircraft,5,?,2019,New,C-295W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BFA": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Burkina Faso,Spain,2019,,1,,C-295,transport aircraft,1,,2021,New,C-295W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,Spain,2016,,1,,C-295,transport aircraft,1,,2017,New,C-295W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,Spain,2005,,12,,C-295,transport aircraft,4,?,2006,New,EUR238 m (incl offsets) 'CL-X2' programme (part of 'Phoenix' programme); incl 2 for SAR; Brazilian designation C-105A and SC-105A",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRN": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Brunei,Spain,2022,,4,,C-295,transport aircraft,2,,2024,New,C-295MW version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada,Spain,2016,,16,,C-295MPA,maritime patrol aircraft,15,,2019; 2020; 2021; 2022,New,CAD2.4 b 'FWSAR' programme ($1.8 b; incl support until 2027); C-295SAR (C-295MPA-W) version for search & rescue;",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Spain,2007,,1,,C-295MPA,maritime patrol aircraft,1,,2010,New,Part of $150 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CIV": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "Cote d'Ivoire,Spain,2018,?,1,,C-295,transport aircraft,1,,2019,New,C-295W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Spain,2007,,4,,C-295,transport aircraft,4,,2008; 2009,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CZE": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "ordered four C-295 to replace their fleet of [[Antonov An-26]]s, all having been delivered in 2010. They are based at Kbely Air Force Base.<ref>{{cite web |url=",
+   "source": "https://en.wikipedia.org/wiki/Airbus_C295",
+   "appui": "ref"
+  },
+  "DZA": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Spain,2004,,6,,C-295,transport aircraft,6,?,2005; 2006,New,EUR130 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Spain,2012,?,3,,C-295,transport aircraft,3,,2014,New,C-295M version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Spain,2010,,3,,C-295,transport aircraft,3,,2011,New,Possibly incl 1 for government VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "* The [[Spanish Air and Space Force]] operates 13 C-295s (designated internally T.21).{{citation needed|date=October 2020}} In June 2023, a further 16 units, 6 in MPA configuration and 10 in MSA",
+   "source": "https://en.wikipedia.org/wiki/Airbus_C295",
+   "appui": "ref"
+  },
+  "FIN": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Finland,Spain,2006,,2,,C-295,transport aircraft,2,,2007,New,$114 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GAB": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Gabon,Spain,2023,,1,,C-295,transport aircraft,1,,2023,New,EUR48 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,Spain,2011,,2,,C-295,transport aircraft,2,,2011; 2012,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Spain,2012,,9,,C-295,transport aircraft,9,?,2012; 2013; 2014; 2015,New,$325 m deal; produced under licence in Indonesia as CN-295",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Spain,2021,,56,,C-295,transport aircraft,16,,2023; 2024; 2025,New,INR130 b 'Light Tactical Transport Procurement' (LTTP) programme (incl 40 assembled or produced under licence in India); C-295MW",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRL": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Ireland,Spain,2019,,2,,C-295MPA,maritime patrol aircraft,2,,2023,New,EUR222 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Spain,2003,,2,,C-295,transport aircraft,2,,2003; 2004,New,$45 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Kazakhstan,Spain,2012,,2,,C-295,transport aircraft,2,,2013,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Spain,2008,,2,,C-295,transport aircraft,2,,2009,New,Part of $212 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Spain,2016,,1,,C-295,transport aircraft,1,,2016,New,C-295W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,Spain,2023,?,1,,C-295,transport aircraft,1,,2025,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,Spain,2012,,4,,C-295,transport aircraft,4,?,2013; 2014,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,Spain,2014,,3,,C-295,transport aircraft,3,,2015; 2016,New,PHP5.3 b ($120 m) deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,Spain,2001,,8,,C-295,transport aircraft,8,,2003; 2004; 2005,New,$212 m deal (offsets 100% incl production of components in Poland)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,Spain,2006,,9,,C-295,transport aircraft,9,?,2008; 2009; 2010; 2011,New,Part of EUR275 m deal (incl 170% offsets)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": {
+    "fr": "Ministère de l'Intérieur",
+    "en": "Interior Ministry"
+   },
+   "preuve": "Saudi Arabia,Spain,2015,,2,,C-295,transport aircraft,2,,2015; 2017,New,For Ministry of Interior",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SEN": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Senegal,Spain,2021,,2,,C-295,transport aircraft,2,,2022; 2023,New,C-295W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SRB": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Serbia,Spain,2022,,2,,C-295,transport aircraft,2,,2023,New,C-295W version; Serbian designation T-75",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "en_service",
+   "debut": 2016,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,Spain,2015,,2,,C-295,transport aircraft,2,,2016; 2019,New,C-295W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Spain,2018,?,3,?,C-295,transport aircraft,3,?,2021,New,C-295W version; possibly for conversion to ISR aircraft",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Uzbekistan,Spain,2014,?,4,?,C-295,transport aircraft,4,,2015; 2016,New,C-295W version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Spain,2014,,3,,C-295,transport aircraft,3,,2014; 2015,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Guinée équatoriale": "deux commandés, livraison non attestée"
+ },
+ "remarques": ""
+}

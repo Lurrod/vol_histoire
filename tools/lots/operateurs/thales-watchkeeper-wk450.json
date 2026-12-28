@@ -1,0 +1,17 @@
+{
+ "avion": "Thales Watchkeeper WK450",
+ "article": "https://en.wikipedia.org/wiki/Thales_Watchkeeper_WK450",
+ "pays": {
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "to build UAVs based on Elbit Systems' Hermes 180 and Hermes 450, which will be delivered to the British Army between 2006 and 2009.<ref>{{cite news |last1=Frisch |first1=Felix |date=20 July 2004",
+   "source": "https://en.wikipedia.org/wiki/Thales_Watchkeeper_WK450",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

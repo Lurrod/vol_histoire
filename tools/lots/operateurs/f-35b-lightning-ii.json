@@ -1,0 +1,48 @@
+{
+ "avion": "F-35B Lightning II",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+ "pays": {
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "United Kingdom,United States,2006,?,126,?,F-35B Lightning-2,fighter/ground-attack aircraft,41,?,2012; 2013; 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; 2025,New,'FCJA' or 'JCA' programme; in",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,2006,?,40,,F-35B Lightning-2,fighter/ground-attack aircraft,10,?,2018; 2019; 2020; 2021; 2022; 2023; 2024; 2025,New,Produced under licence in Italy; incl for use on aircraft carrie",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,2021,,42,?,F-35B Lightning-2,fighter/ground-attack aircraft,4,?,2025,New,Produced under licence in Japan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Marine Corps]] – 280 planned.<ref name=\"AVPLAN\">{{cite web |title=2025 Marine Aviation Plan",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II_operators",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Singapour": "premier F-35B présenté le 19 décembre 2026, remise officielle non annoncée",
+  "Turquie": "F-35B prévus, exclue du programme avant livraison",
+  "Taïwan": "intérêt exprimé, jamais commandé"
+ },
+ "remarques": "Singapour : avion à cocardes singapouriennes sorti d'usine le 19/12/2026 (mindef.gov.sg/news-and-events/latest-releases/19dec26-nr/), à ajouter si cela vaut remise"
+}

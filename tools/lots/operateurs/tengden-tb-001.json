@@ -1,0 +1,17 @@
+{
+ "avion": "Tengden TB-001",
+ "article": "https://en.wikipedia.org/wiki/Tengden_TB-001",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "It is clear that the PLA uses the TW328, albeit details are still unknown",
+   "source": "https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary239e.pdf",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

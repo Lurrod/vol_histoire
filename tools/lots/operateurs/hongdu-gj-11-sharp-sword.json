@@ -1,0 +1,17 @@
+{
+ "avion": "Hongdu GJ-11 Sharp Sword",
+ "article": "https://en.wikipedia.org/wiki/Hongdu_GJ-11",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "In November 2026, the PLAAF released footage of the drone conducting live-fire training since it entered service.<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Hongdu_GJ-11",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

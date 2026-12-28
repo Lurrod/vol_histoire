@@ -6,6 +6,11 @@
 
   const SEARCH_FIELDS = ['name', 'complete_name', 'country_name', 'little_description'];
 
+  /* Clés des filtres et de l'adresse : noms français, les mêmes dans les deux
+   * langues (comme au hangar) ; country_name et type_name sont affichés. */
+  const countryKey = (a) => a.country_name_fr || a.country_name;
+  const typeKey = (a) => a.type_name_fr || a.type_name;
+
   // `search` est déjà en minuscules (voir url.js et la saisie).
   function matchesSearch(a, search) {
     if (!search) return true;
@@ -16,9 +21,9 @@
    * (null : toutes). La génération se compare en chaîne : nombre dans
    * l'état, nombre ou chaîne dans les données. */
   function matchesFilters(a, filters, except = null) {
-    if (except !== 'country' && filters.country && a.country_name !== filters.country) return false;
+    if (except !== 'country' && filters.country && countryKey(a) !== filters.country) return false;
     if (except !== 'generation' && filters.generation && String(a.generation) !== String(filters.generation)) return false;
-    if (except !== 'type' && filters.type && a.type_name !== filters.type) return false;
+    if (except !== 'type' && filters.type && typeKey(a) !== filters.type) return false;
     return true;
   }
 
@@ -51,20 +56,23 @@
     state.favorites
       .filter(a => matchesSearch(a, state.search))
       .forEach(a => {
-        if (matchesFilters(a, state.filters, 'country') && a.country_name) bump(facets.countries, a.country_name);
+        if (matchesFilters(a, state.filters, 'country') && a.country_name) bump(facets.countries, countryKey(a));
         if (matchesFilters(a, state.filters, 'generation') && a.generation != null) bump(facets.generations, a.generation);
-        if (matchesFilters(a, state.filters, 'type') && a.type_name) bump(facets.types, a.type_name);
+        if (matchesFilters(a, state.filters, 'type') && a.type_name) bump(facets.types, typeKey(a));
       });
     return facets;
   }
 
-  /* Valeurs distinctes proposées dans les listes de filtres. */
+  /* Valeurs distinctes proposées dans les listes de filtres. Pays et types :
+   * { value: clé française, label: nom affiché }, par ordre alphabétique. */
   function filterValues(favorites) {
-    const distinct = (key) => [...new Set(favorites.map(a => a[key]).filter(Boolean))];
+    const named = (keyOf, field) => [...new Map(favorites.filter(a => a[field]).map(a => [keyOf(a), a[field]]))]
+      .map(([value, label]) => ({ value, label }))
+      .sort((a, b) => a.label.localeCompare(b.label));
     return {
-      countries: distinct('country_name').sort(),
-      generations: distinct('generation').sort((a, b) => a - b),
-      types: distinct('type_name').sort(),
+      countries: named(countryKey, 'country_name'),
+      generations: [...new Set(favorites.map(a => a.generation).filter(Boolean))].sort((a, b) => a - b),
+      types: named(typeKey, 'type_name'),
     };
   }
 

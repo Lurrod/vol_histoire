@@ -1,0 +1,20 @@
+{
+ "avion": "Lockheed D-21",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_D-21",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 1971,
+   "note": {
+    "fr": "Missions au-dessus de la Chine, pour la CIA",
+    "en": "Missions over China, for the CIA"
+   },
+   "preuve": "took place under the code name ''Senior Bowl''. These were conducted over China from 9 November 1969 to 20 March 1971 to spy on the [[Lop Nur#Nuclear_weapons_test_base|Lop Nor nuclear test site]].",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_D-21",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

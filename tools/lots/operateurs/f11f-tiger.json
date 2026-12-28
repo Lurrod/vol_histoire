@@ -1,0 +1,17 @@
+{
+ "avion": "F11F Tiger",
+ "article": "https://en.wikipedia.org/wiki/Grumman_F-11_Tiger",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1969,
+   "note": null,
+   "preuve": "Seven U.S. Navy squadrons flew the Tiger, these included [[VF-21]] and [[VF-33]] in the Atlantic Fleet and VA-156 (redesignated VF-111 in January 1959), VF-24 (redesignated VF-211 in March 1959),",
+   "source": "https://en.wikipedia.org/wiki/Grumman_F-11_Tiger",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

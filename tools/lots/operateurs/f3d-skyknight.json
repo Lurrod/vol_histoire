@@ -1,0 +1,17 @@
+{
+ "avion": "F3D Skyknight",
+ "article": "https://en.wikipedia.org/wiki/Douglas_F3D_Skyknight",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1970,
+   "note": null,
+   "preuve": "The F3D saw service with the [[United States Navy]] and [[United States Marine Corps]]. Its primary mission was to locate and destroy enemy aircraft at night.<ref>''Standard Aircraft Characteristics",
+   "source": "https://en.wikipedia.org/wiki/Douglas_F3D_Skyknight",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

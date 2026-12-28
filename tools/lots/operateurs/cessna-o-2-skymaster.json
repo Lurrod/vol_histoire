@@ -1,0 +1,206 @@
+{
+ "avion": "Cessna O-2 Skymaster",
+ "article": "https://en.wikipedia.org/wiki/Cessna_O-2_Skymaster",
+ "pays": {
+  "BWA": {
+   "statut": null,
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "Botswana,United States,1993,,9,,Cessna-337/O-2,light aircraft,9,?,1993,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": null,
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,United States,1996,?,15,,Cessna-337/O-2,light aircraft,15,?,1997; 1998; 1999; 2000,Second hand,Second-hand; 4 more delivered for spares only and 5 for storage for possible future use",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CIV": {
+   "statut": null,
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Cote d'Ivoire,United States,1992,?,2,,Cessna-337/O-2,light aircraft,2,,1992,Second hand,Second-hand; O-2A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CRI": {
+   "statut": null,
+   "debut": 1986,
+   "fin": null,
+   "note": {
+    "fr": "Garde civile",
+    "en": "Civil Guard"
+   },
+   "preuve": "Costa Rica,United States,1986,,3,,Cessna-337/O-2,light aircraft,3,,1986,Second hand,Second-hand; for coast guard; incl for maritime patrol",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DOM": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Dominican Republic,United States,1988,?,5,,Cessna-337/O-2,light aircraft,5,,1988,Second hand,Second-hand Air Force; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HTI": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Haiti,United States,1973,,8,,Cessna-337/O-2,light aircraft,8,,1974,New,Armed O-2A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": null,
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Iran,United States,1969,?,12,,Cessna-337/O-2,light aircraft,12,,1970,New,O-2A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": null,
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,United States,1993,?,3,?,Cessna-337/O-2,light aircraft,3,?,1994,Second hand,Second-hand; aid; O-2A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NAM": {
+   "statut": null,
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Namibia,United States,1992,,6,?,Cessna-337/O-2,light aircraft,6,?,1994,Second hand,Second-hand; possibly incl for MP; no. could be up to 13 including some for spare parts only",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NIC": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,United States,1975,,10,,Cessna-337/O-2,light aircraft,10,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,1974,,14,,Cessna-337/O-2,light aircraft,14,,1974,New,O-2A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SLB": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Appareils du gouvernement",
+    "en": "Government aircraft"
+   },
+   "preuve": "*[[Solomon Islands Government]] – Two O-2As<ref name=\"UK\"/>",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-2_Skymaster",
+   "appui": "ref"
+  },
+  "SLV": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Salvadoran Air Force]] – 18 O-2As and two O-2Bs, delivered starting in 1981<ref name=\"UK\"/> Eight O-2A and one O-2B remain in service.",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-2_Skymaster",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": null,
+   "debut": 1981,
+   "fin": null,
+   "note": {
+    "fr": "Version O2-337 de la marine",
+    "en": "Navy O2-337 version"
+   },
+   "preuve": "Thailand,United States,1980,,6,,Cessna-337/O-2,light aircraft,6,,1981,Second hand but modernized,Second-hand but modernized before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Uruguay,Chile,2017,,3,?,Cessna-337/O-2,light aircraft,3,?,2018,Second hand,Second-hand; aid; possibly 1 for spare parts; for maritime patrol",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 2010,
+   "note": null,
+   "preuve": "The USAF took delivery of the O-2 Skymaster in March 1967, and the O-2A also entered the U.S. Army's inventory during 1967, from USAF stock. By June 1970, when production stopped, a total of 532 O-2s",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-2_Skymaster",
+   "appui": "ref"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Republic of Vietnam Air Force]] – at least 35<ref name=\"UK\"/>",
+   "source": "https://en.wikipedia.org/wiki/Cessna_O-2_Skymaster",
+   "appui": "ref"
+  },
+  "ZWE": {
+   "statut": null,
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "Zimbabwe,United States,1993,?,2,,Cessna-337/O-2,light aircraft,2,,1993,Second hand,Second-hand; for anti-poaching operations",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Burkina Faso": "Cessna 337, aucune mention d'O-2",
+  "Gabon": "Cessna 337, aucune mention d'O-2",
+  "Maurice": "Cessna 337, aucune mention d'O-2",
+  "Niger": "Cessna 337, aucune mention d'O-2",
+  "Togo": "Cessna 337, aucune mention d'O-2",
+  "Trinité-et-Tobago": "Cessna 337 de garde côtière, pas un O-2",
+  "Paraguay": "Cessna 337, aucune mention d'O-2",
+  "Équateur": "Cessna 337F/G, pas des O-2",
+  "Bangladesh": "Cessna 337 d'occasion, version non précisée",
+  "Bénin": "Cessna 337D, pas un O-2",
+  "Tchad": "Cessna 337, aucune mention d'O-2",
+  "RD Congo": "FTB-337G Milirole, désignation distincte",
+  "Portugal": "FTB-337G, désignation distincte",
+  "Mauritanie": "FTB-337 Milirole, désignation distincte",
+  "Guinée-Bissau": "FTB-337E, désignation distincte",
+  "Colombie": "Cessna 337 d'occasion, version non précisée",
+  "Éthiopie": "Cessna 337, version non précisée",
+  "Honduras": "Cessna 337 d'occasion, version non précisée",
+  "Liberia": "Cessna 337, aucune mention d'O-2",
+  "Madagascar": "Cessna 337E, pas un O-2",
+  "Sénégal": "Cessna 337, aucune mention d'O-2",
+  "Sri Lanka": "Cessna 337, version non précisée",
+  "Mozambique": "Cessna 337 d'occasion, version non précisée",
+  "Sierra Leone": "appareil d'une société de mercenaires",
+  "Macédoine du Nord": "appareil loué et exploité par une société civile américaine",
+  "Turquie": "Cessna 337 d'occasion, version non précisée"
+ },
+ "remarques": "Seuls les O-2 sont retenus, pas les Cessna 337 génériques du registre : choix à confirmer"
+}

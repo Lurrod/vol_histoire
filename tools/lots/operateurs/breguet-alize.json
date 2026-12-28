@@ -1,0 +1,26 @@
+{
+ "avion": "Breguet Alizé",
+ "article": "https://en.wikipedia.org/wiki/Breguet_Alizé",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2000,
+   "note": null,
+   "preuve": "The Alizé remained in service with the French Aéronavale until September 2000.",
+   "source": "https://aatlse.org/en/appareils/breguet-br-1050-alize/",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Navy had bought fourteen units for Patrol duties, with the first being delivered on 7 January 1961 and commissioned on 24th March that year.<ref name=\":0\">{{Cite web |title=INAS 310 “Cobras” – Indian",
+   "source": "https://en.wikipedia.org/wiki/Breguet_Alizé",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

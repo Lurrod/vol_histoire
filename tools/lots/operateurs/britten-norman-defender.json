@@ -1,0 +1,446 @@
+{
+ "avion": "Britten-Norman Defender",
+ "article": "https://en.wikipedia.org/wiki/Britten-Norman_Defender",
+ "pays": {
+  "AGO": {
+   "statut": null,
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Romania,1977,?,20,?,BN-2 Islander,light transport aircraft,20,?,1977; 1978; 1981,New,BN-2A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARE": {
+   "statut": null,
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,United Kingdom,1967,?,4,,BN-2 Islander,light transport aircraft,3,?,1968; 1969,New,For Abu Dhabi",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ATG": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Antigua and Barbuda,Dominican Republic,2021,,1,,BN-2 Islander,light transport aircraft,1,,2022,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BEL": {
+   "statut": null,
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,United Kingdom,1975,,12,,BN-2 Islander,light transport aircraft,12,,1976; 1977,New,Produced under licence in Belgium",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BLZ": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Belize,United Kingdom,1982,?,2,,BN-2 Islander,light transport aircraft,2,,1984,Second hand,Second-hand; BN-2B-21 Defender armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BWA": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Botswana,United Kingdom,1977,?,3,,BN-2 Islander,light transport aircraft,3,,1977; 1978,New,Armed BN-2 Defender version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAF": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Central African Republic,United Kingdom,1992,,1,?,BN-2 Islander,light transport aircraft,1,,1992,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CYP": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Cyprus,United Kingdom,1982,?,1,,BN-2 Maritime,maritime patrol aircraft,1,,1982,New,BN-2 Maritime Defender version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "|archive-date=5 March 2016 |language=da |date=8 June 2015|trans-title=The Air Force can work from the",
+   "source": "https://en.wikipedia.org/wiki/Britten-Norman_Defender",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Air Force]] – 8 x R2, 1 x T3 (transferred in 2019 from [[British Army|Army]] [[Army Air Corps (United Kingdom)|Army Air Corps]])<ref>{{cite book |author=Ministry of Defence|title=UK Armed",
+   "source": "https://en.wikipedia.org/wiki/Britten-Norman_Defender",
+   "appui": "ref"
+  },
+  "GHA": {
+   "statut": null,
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,United Kingdom,1971,,8,,BN-2 Islander,light transport aircraft,8,,1973,New,GBP0.75 m ($1.8 m) deal; incl 2 photographic survey and 2 ambulance versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GMB": {
+   "statut": null,
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Gambia,Switzerland,1980,?,1,,BN-2 Islander,light transport aircraft,1,,1981,New,BN-2 Defender armed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GRC": {
+   "statut": null,
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,United Kingdom,1977,,2,,BN-2 Islander,light transport aircraft,2,,1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GUY": {
+   "statut": "en_service",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Guyana,United Kingdom,1971,,7,?,BN-2 Islander,light transport aircraft,7,?,1971; 1974; 1976; 1978,New,No. delivered could be 8",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HTI": {
+   "statut": null,
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Haiti,United Kingdom,1983,?,1,,BN-2 Islander,light transport aircraft,1,,1983,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,United Kingdom,1974,?,1,,BN-2 Islander,light transport aircraft,1,?,1975,New,Probably for VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United Kingdom,1975,?,5,,BN-2 Maritime,maritime patrol aircraft,5,,1976,New,For training",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRL": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": 2023,
+   "note": null,
+   "preuve": "* [[Garda Air Support Unit]] (operated by [[Irish Air Corps]]) – 1 × Defender 4000 1997-2023.<ref>{{cite magazine|last=Warner|first=Guy|title=Policing Ireland|journal=[[Air",
+   "source": "https://en.wikipedia.org/wiki/Britten-Norman_Defender",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": null,
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,United Kingdom,1970,?,3,,BN-2 Islander,light transport aircraft,3,,1971,New,For photographic survey",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Israel,United Kingdom,1973,?,4,,BN-2 Islander,light transport aircraft,4,,1974,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JAM": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Jamaica,United Kingdom,1973,,1,,BN-2 Islander,light transport aircraft,1,,1974,New,BN-2A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KHM": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Cambodia,Oman,1994,?,2,,BN-2 Islander,light transport aircraft,2,,1994,Second hand,Second-hand; armed BN-2 Defender version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Moroccan Gendarmerie]] 13 x BN-2T<ref>{{cite web |url= http://www.aviationfanatic.com/ent_list.php?ent=5&AT_ID=BN2T |title = Aviation Fanatic |website=aviationfanatic.com |publisher=",
+   "source": "https://en.wikipedia.org/wiki/Britten-Norman_Defender",
+   "appui": "ref"
+  },
+  "MDG": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Madagascar,United Kingdom,1974,?,1,,BN-2 Islander,light transport aircraft,1,,1974,New,Probably armed BN-2A-21 Defender version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": null,
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,United Kingdom,1970,?,6,,BN-2 Islander,light transport aircraft,6,,1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,United Kingdom,1987,?,1,,BN-2 Islander,light transport aircraft,1,,1988,New,BN-2B-21 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLT": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Malta,Malaysia,1994,,1,,BN-2 Islander,light transport aircraft,1,,1995,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,India,2005,,2,?,BN-2 Islander,light transport aircraft,2,,2006,Second hand,Second-hand; aid; delivered despite UK warning delivery may affect UK arms sales to India",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,United Kingdom,1975,,9,,BN-2 Islander,light transport aircraft,9,?,1976; 1978,New,Armed BN-2 Defender version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MUS": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Mauritius Police Force|National Coast Guard]] – 1 x BN-2T<ref>{{cite web |title=National Coast Guard |url=http://police.govmu.org/English/Organisation/Branches/Pages/National-Coast-Guard.aspx",
+   "source": "https://en.wikipedia.org/wiki/Britten-Norman_Defender",
+   "appui": "ref"
+  },
+  "MWI": {
+   "statut": null,
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Malawi,United Kingdom,1985,?,3,?,BN-2 Islander,light transport aircraft,3,?,1986; 1987,New,Armed BN-2T Defender version; for police border patrol",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NPL": {
+   "statut": "en_service",
+   "debut": 2004,
+   "fin": null,
+   "note": null,
+   "preuve": "Nepal,United Kingdom,2003,,2,,BN-2 Islander,light transport aircraft,2,,2004,Second hand,Second-hand; aid on condition not to be used in offensive or armed role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": null,
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,United Kingdom,1973,?,8,,BN-2 Islander,light transport aircraft,8,?,1974; 1975,New,Armed BN-2A-21 Defender version; incl for use against PFLOAG/PLFO rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,United Kingdom,1992,?,1,,BN-2 Maritime,maritime patrol aircraft,1,,1993,New,For coast guard",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAN": {
+   "statut": null,
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Panama,United Kingdom,1974,?,2,,BN-2 Islander,light transport aircraft,2,,1975,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": null,
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United Kingdom,1987,?,1,,BN-2 Islander,light transport aircraft,1,,1987,New,For police",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,United Kingdom,1974,,31,,BN-2 Islander,light transport aircraft,31,?,1975; 1976; 1978; 1979; 1980; 1981; 1982,New,Incl 26 assembled/produced under licence in Philippines and some from prod",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "QAT": {
+   "statut": null,
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Qatar,United Kingdom,1975,,1,,BN-2 Islander,light transport aircraft,1,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": null,
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,United Kingdom,1968,,4,?,BN-2 Islander,light transport aircraft,4,?,1976; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RWA": {
+   "statut": null,
+   "debut": 1975,
+   "fin": null,
+   "note": null,
+   "preuve": "Rwanda,United Kingdom,1974,?,1,,BN-2 Islander,light transport aircraft,1,,1975,New,Possibly from Romanian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SEN": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "Senegal,Luxembourg,2005,,1,,BN-2 Islander,light transport aircraft,1,?,2007,Second hand,Second-hand; BN-2T version; modified for martime patrol after delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SOM": {
+   "statut": null,
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,United Arab Emirates,1983,?,4,,BN-2 Islander,light transport aircraft,4,,1983,Second hand,Second-hand; possibly incl some from Oman",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SUR": {
+   "statut": null,
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Suriname,United Kingdom,1981,?,4,,BN-2 Islander,light transport aircraft,4,,1982,New,Armed BN-2B Defender version; incl for combat role and MP",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SYC": {
+   "statut": null,
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Seychelles,United Kingdom,1979,?,1,,BN-2 Maritime,maritime patrol aircraft,1,,1980,New,For coast guard; BN-2A-21 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": null,
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United Kingdom,1974,?,1,,BN-2 Islander,light transport aircraft,1,,1976,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": null,
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,United Kingdom,1971,?,2,,BN-2 Islander,light transport aircraft,2,,1972,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": null,
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United Kingdom,1978,?,2,,BN-2 Islander,light transport aircraft,2,,1979,New,BN-2A-9 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "en_service",
+   "debut": 1977,
+   "fin": null,
+   "note": {
+    "fr": "Rhodésie jusqu'en 1980",
+    "en": "Rhodesia until 1980"
+   },
+   "preuve": "Zimbabwe,Mozambique,1976,?,5,,BN-2 Islander,light transport aircraft,5,?,1977,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Afrique du Sud": "achat pour le bantoustan du Ciskei, entité non reconnue",
+  "Viêt Nam": "registre FD-25 Defender (Fletcher), un autre avion"
+ },
+ "remarques": ""
+}

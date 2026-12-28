@@ -1,0 +1,260 @@
+{
+ "avion": "Douglas C-54 Skymaster",
+ "article": "https://en.wikipedia.org/wiki/Douglas_C-54_Skymaster",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Belgium,United States,1949,?,2,,C-54 Skymaster,transport aircraft,2,,1950,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United States,1960,?,11,,C-54 Skymaster,transport aircraft,11,?,1960; 1961,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAF": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Central African Republic,France,1968,,1,,C-54 Skymaster,transport aircraft,1,,1968,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,United Kingdom,1962,?,1,,C-54 Skymaster,transport aircraft,1,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,United States,1953,?,2,,C-54 Skymaster,transport aircraft,2,,1954,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,United States,1957,?,1,,C-54 Skymaster,transport aircraft,1,,1957,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Denmark,United States,1958,?,3,,C-54 Skymaster,transport aircraft,3,?,1959,Second hand,Second-hand; 'MDAP' aid; C-54D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ESP": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,United States,1958,?,6,,C-54 Skymaster,transport aircraft,6,,1959,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,unknown supplier(s),1961,?,2,,C-54 Skymaster,transport aircraft,2,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "the Skymaster.<ref>Lavery 2007 {{page needed|date=May 2015}}</ref> The C-54 was also used by the [[Royal Air Force]], the [[French Air Force]], and the [[armed forces]] of at least 12 other",
+   "source": "https://en.wikipedia.org/wiki/Douglas_C-54_Skymaster",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "the Skymaster.<ref>Lavery 2007 {{page needed|date=May 2015}}</ref> The C-54 was also used by the [[Royal Air Force]], the [[French Air Force]], and the [[armed forces]] of at least 12 other",
+   "source": "https://en.wikipedia.org/wiki/Douglas_C-54_Skymaster",
+   "appui": "ref"
+  },
+  "GTM": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Guatemala,United States,1964,?,1,,C-54 Skymaster,transport aircraft,1,,1964,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,United States,1957,?,2,,C-54 Skymaster,transport aircraft,2,?,1958,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,United States,1965,,5,,C-54 Skymaster,transport aircraft,5,,1966,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,unknown supplier(s),1974,?,2,,C-54 Skymaster,transport aircraft,2,,1974,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NER": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Niger,France,1974,,1,,C-54 Skymaster,transport aircraft,1,,1974,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,France,1965,?,1,,C-54 Skymaster,transport aircraft,1,,1965,Second hand,Second-hand Navy",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,United States,1958,?,4,,C-54 Skymaster,transport aircraft,4,,1959,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,United States,1953,,5,,C-54 Skymaster,transport aircraft,5,?,1953,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,United States,1960,?,2,,C-54 Skymaster,transport aircraft,2,,1962,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United States,1966,?,6,,C-54 Skymaster,transport aircraft,3,,1966; 1969,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,France,1972,?,4,?,C-54 Skymaster,transport aircraft,4,?,1973; 1974; 1975,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United States,1949,?,8,?,C-54 Skymaster,transport aircraft,8,?,1950; 1951; 1952; 1953,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Turkiye,United States,1955,?,3,,C-54 Skymaster,transport aircraft,3,,1956,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1972,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1972,?,5,,C-54 Skymaster,transport aircraft,5,?,1972; 1973; 1974,Second hand,Second-hand; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1942,
+   "fin": 1975,
+   "note": null,
+   "preuve": "The first, a C-54, flew from [[Clover Field]] in [[Santa Monica, California]] on 14 February 1942.<ref name=Tinker>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Douglas_C-54_Skymaster",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United States,1956,?,3,?,C-54 Skymaster,transport aircraft,3,?,1956,Second hand,Second-hand; 'MDAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,Comoros,1980,?,2,,C-54 Skymaster,transport aircraft,2,?,1981,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "France : début laissé vide, l'armée de l'air l'a reçu bien avant la livraison SIPRI de 1962"
+}

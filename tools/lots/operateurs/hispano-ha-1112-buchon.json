@@ -1,0 +1,17 @@
+{
+ "avion": "Hispano HA-1112 Buchón",
+ "article": "https://en.wikipedia.org/wiki/Hispano_Aviación_HA-1112",
+ "pays": {
+  "ESP": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1965,
+   "note": null,
+   "preuve": "two 20&nbsp;mm Hispano-Suiza 404/408 cannons and two [[Oerlikon Contraves|Oerlikon]] or [[Pilatus Aircraft|Pilatus]] eight-packs of 80&nbsp;mm rockets and remained in service until 27 December",
+   "source": "https://en.wikipedia.org/wiki/Hispano_Aviación_HA-1112",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

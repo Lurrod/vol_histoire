@@ -1,0 +1,26 @@
+{
+ "avion": "PZL TS-8 Bies",
+ "article": "https://en.wikipedia.org/wiki/PZL_TS-8_Bies",
+ "pays": {
+  "IDN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Poland,1960,?,2,,TS-8 Bies,trainer aircraft,2,?,1960,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1975,
+   "note": null,
+   "preuve": "In military aviation, the Bies was used until 1975.",
+   "source": "https://muzeumlotnictwa.pl/en/exhibits/wsk-ts-8-bies-2/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

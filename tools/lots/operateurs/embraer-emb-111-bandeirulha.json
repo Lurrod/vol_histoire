@@ -1,0 +1,58 @@
+{
+ "avion": "Embraer EMB 111 Bandeirulha",
+ "article": "https://en.wikipedia.org/wiki/Embraer_EMB_110_Bandeirante",
+ "pays": {
+  "AGO": {
+   "statut": null,
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Brazil,1986,,2,,EMB-111,maritime patrol aircraft,2,?,1988,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": {
+    "fr": "Loués pendant la guerre des Malouines",
+    "en": "Leased during the Falklands War"
+   },
+   "preuve": "Argentina,Brazil,1982,,3,,EMB-111,maritime patrol aircraft,3,,1982,Second hand,Second-hand; loan",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil : EMB-110 (MPA), 13",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Brazil,1977,,6,,EMB-111,maritime patrol aircraft,6,,1978; 1979,New,EMB-111A(N) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SEN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "; {{SEN}}: [[Senegalese Air Force]]<ref name=\"waf_listing\">World Air Forces – Countries {{Cite web |url=http://www.worldairforces.com/Countries/countriesindex.html |title=World Air Forces Countries",
+   "source": "https://en.wikipedia.org/wiki/List_of_Embraer_EMB_110_Bandeirante_operators",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Gabon": "EMB-110P1K de transport selon le registre, pas un patrouilleur"
+ },
+ "remarques": ""
+}

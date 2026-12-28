@@ -74,6 +74,15 @@ describe('updateFavoriteButton', () => {
     expect(btn().getAttribute('aria-pressed')).toBe('true');
   });
 
+  test('clés de traduction tenues à jour avec l\'état (langue chargée après coup)', () => {
+    boot();
+    fav.updateFavoriteButton({ isFavorite: true });
+    expect(btn().getAttribute('data-i18n-aria')).toBe('details.remove_favorite');
+    expect(btn().getAttribute('data-i18n-title')).toBe('details.remove_favorite');
+    fav.updateFavoriteButton({ isFavorite: false });
+    expect(btn().getAttribute('data-i18n-aria')).toBe('details.add_favorite');
+  });
+
   test('bascules successives : les icônes ne sont pas reconstruites (transition préservée)', () => {
     boot();
     fav.updateFavoriteButton({ isFavorite: false });

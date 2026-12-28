@@ -1,0 +1,17 @@
+{
+ "avion": "HAL Tejas Mk1",
+ "article": "https://en.wikipedia.org/wiki/HAL_Tejas",
+ "pays": {
+  "IND": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "**** [[No. 45 Squadron IAF|No. 45 Squadron]] (''Flying Daggers'')<ref>{{cite news |last=Sathish |first=Deepak |date=27 May 2020 |title=Second squadron of Tejas fighter jets inducted into Indian Air",
+   "source": "https://en.wikipedia.org/wiki/HAL_Tejas",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

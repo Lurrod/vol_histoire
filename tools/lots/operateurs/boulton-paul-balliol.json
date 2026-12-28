@@ -1,0 +1,26 @@
+{
+ "avion": "Boulton Paul Balliol",
+ "article": "https://en.wikipedia.org/wiki/Boulton_Paul_Balliol",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1963,
+   "note": null,
+   "preuve": "During 1950, several pre-production Balliols were delivered to the RAF's [[Central Flying School]] for evaluation purposes. However, due to the change in air training policy, the Balliol was only",
+   "source": "https://en.wikipedia.org/wiki/Boulton_Paul_Balliol",
+   "appui": "ref"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,United Kingdom,1952,?,12,,Balliol,trainer aircraft,12,,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,42 @@
+{
+ "avion": "U-2 Dragon Lady",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_U-2",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1960,
+   "note": {
+    "fr": "Équipages de la RAF au sein d'un détachement de la CIA",
+    "en": "RAF crews in a CIA unit"
+   },
+   "preuve": "name=\"lashmar19970126\"/> The British direct involvement in overflights ended after the May 1960 U-2 downing incident; although four pilots remained stationed in California until 1974, the CIA's",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_U-2",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1974,
+   "note": null,
+   "preuve": "Taiwan,United States,1960,,18,?,U-2,reconnaissance aircraft,18,?,1960; 1961; 1962; 1963; 1964; 1965; 1966; 1967,Second hand,Probably Second-hand; delivered in return for share in intelligence gathered",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "The '''Lockheed U-2''', nicknamed the \"'''Dragon Lady'''\", is an American single-engine, high–altitude [[reconnaissance aircraft]] operated by the [[United States Air Force]] (USAF) and the [[Central",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_U-2",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Allemagne": "détachement de la CIA, force étrangère de passage",
+  "Japon": "détachement de la CIA, force étrangère de passage",
+  "Turquie": "détachement de la CIA, force étrangère de passage"
+ },
+ "remarques": ""
+}

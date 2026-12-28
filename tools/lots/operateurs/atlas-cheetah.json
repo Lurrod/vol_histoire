@@ -1,0 +1,29 @@
+{
+ "avion": "Atlas Cheetah",
+ "article": "https://en.wikipedia.org/wiki/Atlas_Cheetah",
+ "pays": {
+  "ECU": {
+   "statut": "retire",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,South Africa,2010,,12,,Cheetah-C,fighter/ground-attack aircraft,12,?,2011; 2012,Second hand,Second-hand; $78 m deal (incl $43 m for aircraft and $35 m for 5 or 10 years support)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": 2008,
+   "note": null,
+   "preuve": "On 16 July 1986, the first Cheetah D was publicly unveiled although a number of Cheetah Ds had already entered service with [[89 Combat Flying School]] at AFB Pietersburg. During 1987, the Cheetah D",
+   "source": "https://en.wikipedia.org/wiki/Atlas_Cheetah",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Chili": "achetés comme source de pièces détachées, jamais remis en vol",
+  "États-Unis": "Draken International, société privée"
+ },
+ "remarques": ""
+}

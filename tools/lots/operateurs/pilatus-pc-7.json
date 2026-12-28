@@ -1,0 +1,209 @@
+{
+ "avion": "Pilatus PC-7",
+ "article": "https://en.wikipedia.org/wiki/Pilatus_PC-7",
+ "pays": {
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Switzerland,1981,,12,,PC-7 Turbo Trainer,(armed) trainer aircraft,12,,1982,New,Incl for use in combat role (against UNITA rebels)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARE": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,Switzerland,1981,?,14,,PC-7 Turbo Trainer,(armed) trainer aircraft,14,,1982,New,For Abu Dhabi",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUT": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,Switzerland,1981,,6,,PC-7 Turbo Trainer,(armed) trainer aircraft,6,?,1983; 1984,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BOL": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,Switzerland,1979,,12,,PC-7 Turbo Trainer,(armed) trainer aircraft,12,,1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRN": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Brunei,Switzerland,1996,?,4,,PC-7 Turbo Trainer,(armed) trainer aircraft,4,,1997,New,PC-7 Mk-2 version; incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BWA": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Botswana,Switzerland,1989,,7,,PC-7 Turbo Trainer,(armed) trainer aircraft,7,,1990,New,Incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHE": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Swiss Air Force]]: 40 PC-7 aircraft delivered from 1979 that remained in service as of October 2008<ref name=\"MilitaryAviation.eu16\">{{Cite web |date=3 October 2008 |title=Pilatus PC-7 (inc. list",
+   "source": "https://en.wikipedia.org/wiki/Pilatus_PC-7",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Switzerland,1979,,10,,PC-7 Turbo Trainer,(armed) trainer aircraft,10,,1980,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "France,Switzerland,1990,,5,,PC-7 Turbo Trainer,(armed) trainer aircraft,5,,1991,New,$5.5 m deal; unarmed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GTM": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Guatemala,Switzerland,1978,,12,,PC-7 Turbo Trainer,(armed) trainer aircraft,12,?,1979; 1980; 1981,New,Incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Switzerland,2012,,75,,PC-7 Turbo Trainer,(armed) trainer aircraft,75,?,2013; 2014; 2015,New,Unarmed PC-7 Mk-2 version; incl assembly from kits in India",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Iran,Switzerland,1983,?,35,?,PC-7 Turbo Trainer,(armed) trainer aircraft,35,?,1984,New,Originally 80 ordered but last 45 cancelled",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Switzerland,1979,?,52,,PC-7 Turbo Trainer,(armed) trainer aircraft,52,?,1980; 1981; 1982; 1983,New,Incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Switzerland,1978,,38,,PC-7 Turbo Trainer,(armed) trainer aircraft,38,?,1979; 1980; 1981,New,Incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,Switzerland,1977,,8,,PC-7 Turbo Trainer,(armed) trainer aircraft,8,,1979,New,Incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,Switzerland,1981,,44,,PC-7 Turbo Trainer,(armed) trainer aircraft,44,?,1982; 1983; 1984,New,$53 m deal; incl some for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Netherlands,Switzerland,1988,,10,,PC-7 Turbo Trainer,(armed) trainer aircraft,10,,1989,New,Unarmed version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SUR": {
+   "statut": "retire",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Suriname,Switzerland,1985,?,3,,PC-7 Turbo Trainer,(armed) trainer aircraft,3,,1986,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,France,1984,?,2,,PC-7 Turbo Trainer,(armed) trainer aircraft,2,,1985,Second hand,Second-hand; incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "URY": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Uruguay,Switzerland,1992,,6,,PC-7 Turbo Trainer,(armed) trainer aircraft,6,,1992,New,$11 m deal; PC-7U version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": null,
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Switzerland,1978,?,2,,PC-7 Turbo Trainer,(armed) trainer aircraft,2,,1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,Switzerland,1993,,60,,PC-7 Turbo Trainer,(armed) trainer aircraft,60,?,1994; 1995; 1996,New,Deal worth $130 m (offsets 55%); South African designation Astra",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Belgique": "PC-7 MKX sélectionnés, non livrés",
+  "Nigeria": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "USA : deux PC-7 au registre SIPRI (1979) sans usage précisé, à vérifier (essais possibles)"
+}

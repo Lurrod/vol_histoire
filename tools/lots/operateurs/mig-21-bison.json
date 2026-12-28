@@ -1,0 +1,17 @@
+{
+ "avion": "MiG-21 Bison",
+ "article": "https://en.wikipedia.org/wiki/MiG-21_Bison",
+ "pays": {
+  "IND": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2025,
+   "note": null,
+   "preuve": "** [[Indian Air Force]] – retired from operational service on 26 September 2025<ref>{{Cite web |first1=James |last1=Gray |first2=Parth |last2=Satam |date=2025-09-26 |title=Indian Air Force MiG-21",
+   "source": "https://en.wikipedia.org/wiki/MiG-21_Bison",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Seul l'Inde a exploité la modernisation Bison ; le dossier couvre tout le MiG-21"
+}

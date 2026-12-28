@@ -1,0 +1,17 @@
+{
+ "avion": "AIDC AT-3 Tzu Chung",
+ "article": "https://en.wikipedia.org/wiki/AIDC_AT-3",
+ "pays": {
+  "TWN": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": 2026,
+   "note": null,
+   "preuve": "The final flight-training missions were completed in late July, with the AT-3 officially replaced by the Brave Eagle, the source said.",
+   "source": "https://focustaiwan.tw/politics/202608240020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

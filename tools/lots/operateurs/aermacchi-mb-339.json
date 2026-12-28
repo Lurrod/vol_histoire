@@ -1,0 +1,95 @@
+{
+ "avion": "Aermacchi MB-339",
+ "article": "https://en.wikipedia.org/wiki/Aermacchi_MB-339",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,Italy,1984,,2,,MB-339A,trainer/combat aircraft,2,,1984,New,For Dubai",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ARG": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": {
+    "fr": "Aéronavale",
+    "en": "Naval aviation"
+   },
+   "preuve": "Argentina,Italy,1980,,10,,MB-339A,trainer/combat aircraft,10,,1980,New,MB-339AA version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ERI": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Eritrea,Italy,1996,,6,,MB-339C,trainer/combat aircraft,6,,1997,New,$45 m deal; MB-339CE version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,Italy,1987,,4,,MB-339A,trainer/combat aircraft,2,,1987,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "aircraft made its first flight; during the following year, deliveries of the ''MB-339A'' to the [[Aeronautica Militare|Italian Air Force]] commenced.<ref name=\"Janes 80 p119\">Taylor 1980, p.",
+   "source": "https://en.wikipedia.org/wiki/Aermacchi_MB-339",
+   "appui": "ref"
+  },
+  "MYS": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,Italy,1982,,12,,MB-339A,trainer/combat aircraft,12,?,1983; 1984,New,MB-339AM version; option on 14 more not used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": null,
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Italy,1983,,12,,MB-339A,trainer/combat aircraft,12,,1984; 1985,New,$82 m deal; MB-339AN version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1991,
+   "fin": 2002,
+   "note": null,
+   "preuve": "New Zealand,Italy,1990,,18,,MB-339C,trainer/combat aircraft,18,,1991; 1992; 1993,New,Part of $157 m deal (incl trade-in of 7 New Zealand BAC-167 trainer aircraft); MB-339CB version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Italy,1980,,16,,MB-339A,trainer/combat aircraft,16,?,1981; 1982,New,$65 m deal; planned production in Peru abandoned; MB-339AP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "France": "MB-339 exploités par une société privée (SDTS)",
+  "États-Unis": "appareils achetés par la société privée Draken"
+ },
+ "remarques": ""
+}

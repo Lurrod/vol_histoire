@@ -1,0 +1,17 @@
+{
+ "avion": "Bombardier E-11A",
+ "article": "https://en.wikipedia.org/wiki/Bombardier_Global_Express",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Canada,2012,,1,,Global Express,transport aircraft,1,,2012,New,$45 m deal; for modification in USA to E-11A BACN communications support aircraft; Global-6000 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

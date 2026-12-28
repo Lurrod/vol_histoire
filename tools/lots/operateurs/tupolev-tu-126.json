@@ -1,0 +1,22 @@
+{
+ "avion": "Tupolev Tu-126",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-126",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 1984,
+   "note": {
+    "fr": "Union soviétique",
+    "en": "Soviet Union"
+   },
+   "preuve": "The Tu-126 entered service in 1965, although it was only identified by Western intelligence in 1968 after appearing in a Soviet documentary film.<ref name=\"Duffy p136\"/> Eight production aircraft",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-126",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Égypte": "mention isolée et invraisemblable, appareil jamais exporté d'après le reste du dossier"
+ },
+ "remarques": "Tu-126 : W38 (réf. Al Moqatel) cite l'armée de l'air égyptienne, écartée ; à trancher"
+}

@@ -1,0 +1,107 @@
+{
+ "avion": "P-2 Neptune",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1982,
+   "note": null,
+   "preuve": "The [[Argentine Naval Aviation]] had received at least 16 Neptunes of different variants since 1958, including eight former [[Royal Air Force|RAF]] examples for use in the ''Escuadrilla Aeronaval de",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1978,
+   "note": null,
+   "preuve": "Australia,United States,1951,,12,,P-2E Neptune,anti-submarine aircraft,12,?,1951; 1952,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,United States,1957,?,14,,P-2E Neptune,anti-submarine aircraft,14,,1958,Second hand,Second-hand (UK aircraft returned to USA and transferred to Brazil); Brazilian designation P-15",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Maritime Air Command replaced its aging [[Avro Lancaster]] maritime patrol aircraft beginning in 1955 with P2V-7 Neptunes in the antisubmarine, anti-shipping, and maritime-reconnaissance roles, as a",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "France,United States,1954,?,31,?,P-2E Neptune,anti-submarine aircraft,31,,1955,New,P2V-6 (P-2F) version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1957,
+   "note": null,
+   "preuve": "1 p284\">Howard ''Air Pictorial'' August 1972, p. 284.</ref> The Neptunes were used between 1952<ref name=\"Howard 1 p285\">Howard ''Air Pictorial'' August 1972, p. 285.</ref> and March 1957,<ref",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1954,?,16,,P-2H Neptune,anti-submarine aircraft,16,?,1956; 1957; 1958,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1982,
+   "note": null,
+   "preuve": "2013}} The 320 Squadron of the Royal Dutch Navy retired its last seven Neptunes in March 1982, as they were being replaced by the Lockheed Orion.<ref>{{cite web |",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune",
+   "appui": "ref"
+  },
+  "PRT": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "its first Neptunes in 1953–54, when it acquired 12 P2V-5s. These remained in service until 1960, when they were transferred to Portugal. The P2V-5s were initially not replaced, with the antisubmarine",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1966,
+   "note": null,
+   "preuve": "The P2V-7U/RB-69A flew with ROCAF Black Bat Squadron over China from 1957 to November 1966. All five original aircraft were lost with all hands on board; two crashed in South Korea and three were",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": null,
+   "preuve": "and in its traditional role as a maritime patrol aircraft. The Neptune was also used by the US Army's 1st Radio Research Company (Aviation), call sign \"Crazy Cat\", based at [[Cam Ranh Base|Cam Ranh",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

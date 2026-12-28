@@ -1,0 +1,26 @@
+{
+ "avion": "MQ-4C Triton",
+ "article": "https://en.wikipedia.org/wiki/Northrop_Grumman_MQ-4C_Triton",
+ "pays": {
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,United States,2020,?,4,,MQ-4C Triton,reconnaissance drone,3,,2024; 2025,New,Part of AUD3-4 b 'Project JP-2062' or 'Air-7000 Phase-1B'; MQ-4CN version; delivery planned 2024-2028",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Navy]] (30 delivered{{cn|date=April 2026}} of 68 ordered)<ref>{{cite web | url=https://news.northropgrumman.com/news/releases/northrop-grumman-delivers-first-operational-mq-4c-triton",
+   "source": "https://en.wikipedia.org/wiki/Northrop_Grumman_MQ-4C_Triton",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

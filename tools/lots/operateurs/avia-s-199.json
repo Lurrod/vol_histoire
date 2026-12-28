@@ -1,0 +1,26 @@
+{
+ "avion": "Avia S-199",
+ "article": "https://en.wikipedia.org/wiki/Avia_S-199",
+ "pays": {
+  "CSK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1957,
+   "note": null,
+   "preuve": "The last examples were withdrawn from Czechoslovak service (with their National Security Guard) in 1957.<ref>{{cite web | url=https://www.armedconflicts.com/Avia-S-199-t6996 | title=Avia S-199 : Avia",
+   "source": "https://en.wikipedia.org/wiki/Avia_S-199",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": null,
+   "preuve": "''The Origin of the Arab-Israeli Arms Race. Arms, Embargo, Military Power and Decision in the 1948 Palestine War'', New York University Press, p. 169</ref> The first four examples arrived on 20 May",
+   "source": "https://en.wikipedia.org/wiki/Avia_S-199",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

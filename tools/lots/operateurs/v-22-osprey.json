@@ -1,0 +1,30 @@
+{
+ "avion": "V-22 Osprey",
+ "article": "https://en.wikipedia.org/wiki/Bell–Boeing_V-22_Osprey",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,2015,,17,,V-22 Osprey,transport aircraft/helicopter,17,?,2018; 2019; 2021; 2022; 2023; 2024,New,$3 b deal; V-22B Block-C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Marine Corps]]<ref name=\"ReferenceA\"/>",
+   "source": "https://en.wikipedia.org/wiki/Bell–Boeing_V-22_Osprey",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Israël": "accord de vente signé, aucune commande",
+  "Indonésie": "vente approuvée seulement",
+  "France": "essais d'appontage avec des appareils américains"
+ },
+ "remarques": ""
+}

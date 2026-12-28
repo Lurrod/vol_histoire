@@ -1,0 +1,17 @@
+{
+ "avion": "Jaguar IS",
+ "article": "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+ "pays": {
+  "IND": {
+   "statut": "en_service",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Indian Air Force]]<ref>{{cite news |last1=Pandit |first1=Rajat |title=IAF 'harvesting organs' of globally retired jets",
+   "source": "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Fiche de la version indienne : les autres pays ont utilisé d'autres versions du Jaguar"
+}

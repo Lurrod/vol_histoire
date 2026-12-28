@@ -1,0 +1,101 @@
+{
+ "avion": "Orlan-10",
+ "article": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+ "pays": {
+  "ARM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Armenia}}<ref>{{cite web|author1=Shaan Shaikh|author2=Wes Rumbaugh|date=December 8, 2020|title=The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "BLR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Belarus}}<ref name=\"National Interest\">{{Cite web|author=Mark Episkopos|date=February 8, 2022|title=Belarus alleges Ukrainian drone crossed illegally over border|website=The National",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Emploi signalé, non confirmé",
+    "en": "Reported use, unconfirmed"
+   },
+   "preuve": "* {{flag|China}} (reportedly)<ref name=\"RUSI2025\">{{Cite web |title=How Russia is Helping China Prepare to Seize Taiwan",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Kazakhstan}}: Used by the [[Armed Forces of Kazakhstan]].<ref>{{Cite web |url=https://tass.com/defense/1357001 |work=Taß |title=Russia delivers combat aircraft, missile systems to Kazakhstan",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "KGZ": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Kyrgyzstan}}: Used by the [[State Committee for National Security (Kyrgyzstan)|State Committee for National Security]]<ref>{{Cite web",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Myanmar}}: Used by the Tatmadaw.<ref>{{Cite web |url=https://www.defenseworld.net/news/28818/First_Export_of_Russian_Orlan_E_Drones_to_Myanmar#.YA6wvIuP7IU |title=First Export of Russian",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "| primary_user = [[Russian Ground Forces]]<ref>http://cast.ru/products/articles/russian-uavs-in-syria.html</ref>",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Syria}}: Formerly used by the Syrian Army. One Orlan-10 captured by Free Syrian Army (FSA) fighters in",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Uzbekistan}}<ref>https://militaryleak.com/2023/11/22/uzbekistan-unveils-cutting-edge-drone-arsenal-during-presidents-visit/</ref>",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Venezuela}}<ref>{{cite news|author=Antonio María Delgado|date=August 29, 2025|title=Venezuela prepares for potential U.S. attack with armed drones designed by Iran|newspaper=Miami",
+   "source": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

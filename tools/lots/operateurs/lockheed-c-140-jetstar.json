@@ -1,0 +1,76 @@
+{
+ "avion": "Lockheed C-140 JetStar",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_JetStar",
+ "pays": {
+  "DEU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[German Air Force]]<ref name=\"prod\" /> former operator",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_JetStar",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Indonesian Air Force]]<ref name=\"prod\" /> former operator",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_JetStar",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Aircraft Photo of 1003 - Lockheed L-1329 JetStar II - Iran - Air Force",
+   "source": "https://www.airhistory.net/photo/737601/1003",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* Libyan Arab Air Force<ref name=\"prod\" />",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_JetStar",
+   "appui": "ref"
+  },
+  "MEX": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Aircraft Photo of 3908 - Lockheed L-1329 JetStar 8 - Mexico - Air Force",
+   "source": "https://www.airhistory.net/photo/754026/3908",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Saudi Air Force]]<ref name=\"prod\">Francillon 1982, pp. 518–521.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_JetStar",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Air Force]] (USAF)<ref name=\"prod\" />",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_JetStar",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "Transport Canada, administration civile",
+  "Irak": "avion du gouvernement, pas d'une force armée attestée",
+  "Koweït": "avion du gouvernement, pas d'une force armée attestée",
+  "Lituanie": "avion gouvernemental exploité par une compagnie aérienne"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,43 @@
+{
+ "avion": "Vickers Varsity",
+ "article": "https://en.wikipedia.org/wiki/Vickers_Varsity",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1976,
+   "note": null,
+   "preuve": "deliveries to trials units the first production aircraft were delivered for operational use in 1951 to No. 201 Advanced Flying School at [[RAF Swinderby]], where they were used to train pilots to fly",
+   "source": "https://en.wikipedia.org/wiki/Vickers_Varsity",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": {
+    "fr": "Un seul avion de transport officiel",
+    "en": "A single VIP transport aircraft"
+   },
+   "preuve": "Saudi Arabia,Jordan,1959,?,1,,Varsity,transport/trainer aircraft,1,,1959,Second hand,Second-hand; aid; for VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": {
+    "fr": "Renseignement électronique (Tp 82)",
+    "en": "Signals intelligence (Tp 82)"
+   },
+   "preuve": "Sweden,United Kingdom,1953,?,1,,Varsity,transport/trainer aircraft,1,,1953,New,Incl for SIGINT role; Swedish designation Tp-82",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Jordanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

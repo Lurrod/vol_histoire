@@ -1,0 +1,17 @@
+{
+ "avion": "F-94 Starfire",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_F-94_Starfire",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1959,
+   "note": null,
+   "preuve": "FIG was inactivated replaced by the [[10th Air Division]]. There, the 10th AD received new [[North American F-86D Sabre]] interceptors. The 449th at Ladd sent their F-94As back to the CONUS and [[Air",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_F-94_Starfire",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

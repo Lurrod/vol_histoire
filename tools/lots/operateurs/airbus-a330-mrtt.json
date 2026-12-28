@@ -1,0 +1,109 @@
+{
+ "avion": "Airbus A330 MRTT",
+ "article": "https://en.wikipedia.org/wiki/Airbus_A330_MRTT",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,France,2008,,3,,A-330 MRTT,tanker/transport aircraft,3,,2013,New,EUR730 m deal; delivered via Spain",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,France,2004,,5,,A-330 MRTT,tanker/transport aircraft,5,?,2011; 2012,New,AUD1.4 b ($1.1 b) 'Project Air-5402'; delivered via Spain; incl 4 assembled in Australia; Australian designation KC-30",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": {
+    "fr": "Premiers avions livrés non convertis en ravitailleurs",
+    "en": "First ones unconverted"
+   },
+   "preuve": "|access-date=25 July 2023 |website=Global News |language=en-US}}</ref><ref>{{Cite web |date=25 July 2023 |title=The Government of Canada orders 4 new Airbus A330 MRTTs",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A330_MRTT",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Spanish Air and Space Force]] – 3 operational<ref name=SpainMRTT/><ref>{{Cite web |last=Villarejo |first=Esteban |date=2026-10-20 |title=El Ejército del Aire recibe su tercer MRTT de Airbus, la",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A330_MRTT",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[French Air and Space Force]] – 15 aircraft ordered, 13 delivered.<ref>{{Cite web|url=https://www.opex360.com/2025/06/30/lavion-ravitailleur-kc-135rg-fait-ses-adieux-a-larmee-de-lair-et-de-lespace/",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A330_MRTT",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Royal Air Force]] – 14 delivered (seven KC2s, five KC3s, and two [[For but not with|fitted out as]] KC3s).<ref name=\"RAF14\"/>",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A330_MRTT",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": {
+    "fr": "Flotte commune de l'OTAN immatriculée aux Pays-Bas",
+    "en": "Shared NATO fleet"
+   },
+   "preuve": ": [[Royal Netherlands Air and Space Force]] – 12 aircraft ordered, 10 delivered as of September 2026 for the {{Tooltip|MMF|[[NATO]] Multinational Multi-Role Tanker Transport Fleet}}.<ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A330_MRTT",
+   "appui": "ref"
+  },
+  "ROK": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Republic of Korea Air Force]] – 4 operational.<ref name=\"militaryaircraft-airbusds.com\"/>",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A330_MRTT",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,France,2008,,3,,A-330 MRTT,tanker/transport aircraft,3,,2011; 2012; 2013,New,Delivered via Spain",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Singapore,France,2014,,6,,A-330 MRTT,tanker/transport aircraft,6,,2018; 2019; 2020,New,Delivered via Spain",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Brésil": "A330 reçus mais pas encore convertis en MRTT",
+  "Italie": "commandés, non livrés",
+  "Pologne": "commandés, non livrés",
+  "Thaïlande": "commandé, non livré"
+ },
+ "remarques": "Flotte OTAN (MMF) : seuls les Pays-Bas sont retenus ; Allemagne (avions à Cologne) et autres participants à trancher"
+}

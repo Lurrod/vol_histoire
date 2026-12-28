@@ -1,0 +1,21 @@
+{
+ "avion": "Mitsubishi LR-1",
+ "article": "https://en.wikipedia.org/wiki/Mitsubishi_MU-2",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2016,
+   "note": null,
+   "preuve": "used as [[Liaison aircraft|liaison]] and photo-[[reconnaissance aircraft]]. They were retired in 2016.<ref>[http://www.jiji.com/jc/article?k=2016022900493&g=jfn 最後の連絡偵察機が廃止に{{=}}千葉 March 1, 2016]",
+   "source": "https://en.wikipedia.org/wiki/Mitsubishi_MU-2",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "République dominicaine": "MU-2 civil, pas un LR-1",
+  "Mexique": "MU-2 de transport officiel, pas un LR-1",
+  "Suède": "MU-2 exploités par une société civile, pas des LR-1"
+ },
+ "remarques": ""
+}

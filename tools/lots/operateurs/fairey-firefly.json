@@ -1,0 +1,82 @@
+{
+ "avion": "Fairey Firefly",
+ "article": "https://en.wikipedia.org/wiki/Fairey_Firefly",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "During 1947, the Australian government approved of formation of the [[Fleet Air Arm (RAN)|Royal Australian Fleet Air Arm]] and the acquisition of a pair of {{sclass|Majestic|aircraft carrier|1}}s",
+   "source": "https://en.wikipedia.org/wiki/Fairey_Firefly",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1945,
+   "fin": null,
+   "note": null,
+   "preuve": "During May 1945, in anticipation of a major naval offensive against the Japanese mainland, the Canadian government accepted a British offer to loan a pair of [[1942 Design Light Fleet",
+   "source": "https://en.wikipedia.org/wiki/Fairey_Firefly",
+   "appui": "ref"
+  },
+  "DNK": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Denmark,United Kingdom,1950,?,2,,Firefly TT-1,target tow aircraft,2,,1951,New,Second-hand Firefly-4 rebuild to TT-1",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Canada,1953,?,9,,Firefly,fighter/ground-attack aircraft,9,,1954,Second hand,Second-hand; Firefly FR-1 version (incl 1 Firefly TF-1 trainer version)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1943,
+   "fin": 1956,
+   "note": null,
+   "preuve": "During the [[Korean War]] of the 1950s, both British and Australian Fireflies carried out anti-shipping patrols and ground strikes from various aircraft carriers positioned offshore.<ref>Smith 2008,",
+   "source": "https://en.wikipedia.org/wiki/Fairey_Firefly",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United Kingdom,1954,?,5,,Firefly TT-1,target tow aircraft,5,,1955,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": null,
+   "preuve": "Indies, as part of the forces countering Indonesian nationalists. When talks broke down in July 1947, the Dutch launched multiple air strikes. Three Fireflies were shot down by ground",
+   "source": "https://en.wikipedia.org/wiki/Fairey_Firefly",
+   "appui": "ref"
+  },
+  "THA": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Thailand,United Kingdom,1950,,12,,Firefly,fighter/ground-attack aircraft,12,,1950,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Suède": "Firefly remorqueurs de cibles exploités par une société civile"
+ },
+ "remarques": "Les T-67 Firefly du registre sont un autre avion (Slingsby)"
+}

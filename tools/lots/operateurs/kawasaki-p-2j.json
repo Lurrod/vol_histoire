@@ -1,0 +1,17 @@
+{
+ "avion": "Kawasaki P-2J",
+ "article": "https://en.wikipedia.org/wiki/Kawasaki_P-2J",
+ "pays": {
+  "JPN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "All of the P-2J aircraft were decommissioned without a single report of an accident.",
+   "source": "https://global.kawasaki.com/en/mobility/air/aircrafts/p_3c.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

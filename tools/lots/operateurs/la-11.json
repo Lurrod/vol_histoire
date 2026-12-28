@@ -1,0 +1,47 @@
+{
+ "avion": "La-11",
+ "article": "https://en.wikipedia.org/wiki/Lavochkin_La-11",
+ "pays": {
+  "CHN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": 1966,
+   "note": null,
+   "preuve": "China,Soviet Union,1949,?,200,?,La-11,fighter aircraft,200,?,1950; 1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,China,1958,,24,,La-11,fighter aircraft,24,?,1958; 1959,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,Soviet Union,1952,?,70,?,La-11,fighter aircraft,70,?,1953,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "who only recently had converted from La-11 propeller-driven fighters to jet aircraft.",
+   "source": "https://www.airandspaceforces.com/article/0291russians/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

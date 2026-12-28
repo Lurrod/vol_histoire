@@ -1,0 +1,178 @@
+{
+ "avion": "DHC-5 Buffalo",
+ "article": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-5_Buffalo",
+ "pays": {
+  "ARE": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": {
+    "fr": "Abou Dabi puis Émirats arabes unis",
+    "en": "Abu Dhabi, then United Arab Emirates"
+   },
+   "preuve": "United Arab Emirates,Canada,1977,,4,,DHC-5 Buffalo,transport aircraft,4,?,1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,Canada,1965,?,18,,DHC-5 Buffalo,transport aircraft,12,,1968; 1969,New,DHC-5A version; Brazilian designation C-115",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2022,
+   "note": null,
+   "preuve": "No. 442 Transport and Rescue Squadron based in Comox, BC, until the type was finally retired in 2022 after 55 years of service.<ref>{{cite web |title=De Havilland Canada DHC-5 / CC-115 Buffalo",
+   "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-5_Buffalo",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Canada,1979,?,1,,DHC-5 Buffalo,transport aircraft,1,,1980,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CMR": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Cameroon,Canada,1981,,2,,DHC-5 Buffalo,transport aircraft,2,,1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COD": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "DR Congo,Canada,1974,,3,,DHC-5 Buffalo,transport aircraft,3,,1976,New,DHC-5D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Canada,1974,,2,,DHC-5 Buffalo,transport aircraft,2,,1976,New,DHC-5D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Canada,1981,,10,,DHC-5 Buffalo,transport aircraft,10,,1982,New,$101 m deal; DHC-5D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,United Arab Emirates,1995,?,5,,DHC-5 Buffalo,transport aircraft,5,,1995,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": null,
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Kenya,Canada,1976,,6,,DHC-5 Buffalo,transport aircraft,6,,1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Canada,1979,?,3,,DHC-5 Buffalo,transport aircraft,3,,1980,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,Canada,1977,,2,,DHC-5 Buffalo,transport aircraft,2,,1977; 1978,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": {
+    "fr": "Police royale",
+    "en": "Royal Oman Police"
+   },
+   "preuve": "Oman,Canada,1978,?,1,,DHC-5 Buffalo,transport aircraft,1,,1979,New,For police",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Canada,1970,,16,,DHC-5 Buffalo,transport aircraft,16,?,1971; 1972,New,DHC-5A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": null,
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,Canada,1977,,4,,DHC-5 Buffalo,transport aircraft,4,,1977; 1978,New,Incl 1 for VIP transport",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TGO": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Togo,Canada,1975,,2,,DHC-5 Buffalo,transport aircraft,2,,1976,New,Originally ordered by Zaire but cancelled and sold to Togo",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TZA": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Tanzania,Canada,1977,?,6,,DHC-5 Buffalo,transport aircraft,6,,1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZMB": {
+   "statut": "retire",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Zambia,Canada,1974,,7,,DHC-5 Buffalo,transport aircraft,7,,1976,New,DHC-5D version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "quatre appareils de l'US Army acquis pour évaluation, commande arrêtée"
+ },
+ "remarques": ""
+}

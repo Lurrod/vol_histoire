@@ -1,0 +1,193 @@
+{
+ "avion": "Antonov An-32",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-32",
+ "pays": {
+  "AFG": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1986,?,73,,An-32,transport aircraft,40,?,1987; 1988; 1989,New,An-32A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Russia,1997,?,1,,An-32,transport aircraft,1,,1997,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGD": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Bangladesh,Soviet Union,1989,?,2,,An-32,transport aircraft,2,?,1990,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CIV": {
+   "statut": "retire",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "Cote d'Ivoire,unknown supplier(s),2002,,1,,An-32,transport aircraft,1,,2002,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COG": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Republic of the Congo : An-32, 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia : An-32, 2",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "CUB": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Cuba,Soviet Union,1983,?,2,?,An-32,transport aircraft,2,?,1985,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Ethiopia,Soviet Union,1988,?,2,,An-32,transport aircraft,2,?,1989,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GNQ": {
+   "statut": "retire",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "of Equatorial Guinea|Air Force of Equatorial Guinea]]<ref name=\"fiwaf12 p50\">Hoyle ''Flight International'' 11–17 December 2012, p. 50.</ref> One An-32 lost in crash in 2008.{{cn|date=July",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-32",
+   "appui": "ref"
+  },
+  "HRV": {
+   "statut": "retire",
+   "debut": 1996,
+   "fin": 2014,
+   "note": null,
+   "preuve": "Operated two An-32B's.<ref name=\"fiwaf12 p49\"/> Modernized in 2004 and subsequently retired and put up for sale in 2014 after being declared redundant. Both were transferred to Ukraine in",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-32",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "India,Soviet Union,1980,,98,,An-32,transport aircraft,98,,1984; 1985; 1986; 1987; 1988,New,An-32B version; designated Sutlej in India",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Iraqi Air Force]]: Six An-32B delivered from [[Ukraine]] between November 2011 and October 2012, initially used by the [[23rd Squadron (Iraq)|23rd Squadron]] alongside [[C-130]]s. In May 2013,",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-32",
+   "appui": "ref"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Ukraine,2006,?,3,?,An-32,transport aircraft,3,?,2008,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,Ukraine,1995,,3,,An-32,transport aircraft,3,,1995,New,An-32B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MEX": {
+   "statut": null,
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Mexico,Ukraine,1996,?,4,?,An-32,transport aircraft,4,?,1997; 1998; 1999,New,Supplier uncertain; no. could be 5",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NIC": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Nicaragua,Soviet Union,1988,,2,?,An-32,transport aircraft,2,?,1988,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Soviet Union,1986,?,17,,An-32,transport aircraft,17,,1987; 1988,New,Incl part payment with 12 second-hand An-26 transport aircraft",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Sudan,Russia,1997,?,2,?,An-32,transport aircraft,2,?,1997,Second hand,Probably second-hand; An-32B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Ukraine,Croatia,2024,,2,,An-32,transport aircraft,2,,2024,Second hand,Second-hand; aid after 2022 Russian invasion of Ukraine; An-32B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": null,
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "United States,Peru,2001,?,1,?,An-32,transport aircraft,1,?,2001,Second hand,Second-hand; An-32B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Arménie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Libye": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Rwanda": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Russie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": "USA : un An-32B d'occasion au registre (S5576), emploi non précisé"
+}

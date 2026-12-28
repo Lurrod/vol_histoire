@@ -1,0 +1,20 @@
+{
+ "avion": "Yak-25",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-25",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "The 'M' was the basic production version of which 406 were built, with the first being delivered in 1955.",
+   "source": "https://vintageaviationnews.com/warbird-articles/today-in-aviation-history-first-flight-of-the-yakovlev-yak-25.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

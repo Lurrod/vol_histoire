@@ -1,0 +1,37 @@
+{
+ "avion": "Piaggio P.166",
+ "article": "https://en.wikipedia.org/wiki/Piaggio_P.166",
+ "pays": {
+  "ITA": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Italian Air Force]] received 49 P.166M between 1960 and 1968,<ref name=\"Nicolli p87-8\">Nicolli 2012, pp. 87–88.</ref> two P.166BL2/APH photo survey aircraft<ref name=\"Nicolli p88\"/> and six",
+   "source": "https://en.wikipedia.org/wiki/Piaggio_P.166",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Somali Air Force|Somalian Aeronautical Corps]] purchased two P.166-DL3 utility aircraft and two P.166-DL3/MAR maritime patrol aircraft in 1980.<ref name=\"Nicolli p89\"/>",
+   "source": "https://en.wikipedia.org/wiki/Piaggio_P.166",
+   "appui": "ref"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,Italy,1968,,9,,P-166,light transport aircraft,9,,1969,New,Incl for MP",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Australie": "compagnies et organismes civils"
+ },
+ "remarques": ""
+}

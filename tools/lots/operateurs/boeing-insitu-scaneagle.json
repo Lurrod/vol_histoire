@@ -1,0 +1,262 @@
+{
+ "avion": "Boeing Insitu ScanEagle",
+ "article": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+ "pays": {
+  "AFG": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Saisis par les talibans en 2021",
+    "en": "Seized by the Taliban in 2021"
+   },
+   "preuve": "* [[Afghan National Army]]<ref>[http://armyrecognition.com/april_2016_global_defense_security_news_industry/afghan_army_s_scaneagle_uav_made_inaugural_flight_22004164.html Afghan Army's ScanEagle UAV",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Royal Australian Navy]]<ref name=DID_ScanEagle>[http://www.defenseindustrydaily.com/from-dolphins-to-destroyers-the-scaneagle-uav-04933/ \"From Dolphins to Destroyers: The ScanEagle UAV\"]",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Bulgarian Land Forces]]<ref name=\":18\">{{Cite web |last=Unknown |title=От първо лице: Как протича техническото учение в Сухопътните войски?",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Brazilian Navy]]<ref>{{Cite web |url=https://www.uasvision.com/2019/12/30/brazilian-navy-details-scaneagle-acquisition/ |title=Brazilian Navy Details ScanEagle Acquisition – UAS VISION",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Canadian Army]]<ref name=DID_ScanEagle/>",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "CMR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Cameroonian Armed Forces#Army|Cameroonian Army]]<ref>{{Cite web |url=http://www.uasvision.com/2015/10/07/insitu-gets-9m-scaneagle-contract-for-cameroon/ |title=Insitu Gets $9M ScanEagle Contract",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Colombian Aerospace Force]]<ref>{{cite news |url=https://www.washingtonpost.com/world/wikileaks-colombia-began-using-us-drones-for-counterterrorism-in-2006/2011/03/23/AB0nTjLB_story.html",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "CZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Czech Army]]<ref name=DID_ScanEagle/>",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Spanish Navy]]<ref>{{Harvnb|Yanez|Rodriguez|2018|p=83}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2017,
+   "note": null,
+   "preuve": "* [[Royal Navy]]<ref>{{cite web |url=http://www.defensenews.com/article/20130618/SHOWSCOUT02/306180010/British-MoD-Inks-Deal-Boeing-ScanEagles",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Iraqi Armed Forces]]<ref>[http://www.janes.com/article/62865/iraq-to-receive-scaneagle-uass \"Iraq to receive ScanEagle UASs\"] {{Webarchive",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Italian Navy]]<ref>{{cite web|url=https://www.avionews.it/item/1155217-insitu-contract-with-the-italian-navy-for-scaneagle-uas-aircraft-delivery.html|accessdate=18 September 2013|title=Insitu:",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Japan Ground Self-Defense Force]]<ref>[http://www.janes.com/article/12519/insitu-delivers-first-scaneagle-for-japanese-armed-forces \"Insitu delivers first ScanEagle for Japanese armed forces\"].",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Kenya Defence Forces]]<ref>[http://nairobinews.nation.co.ke/news/drone-boost-war-terrorism/] {{Webarchive",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "LBN": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "December 2017 |date=13 December 2017}}</ref> all delivered in April 2019.<ref>{{cite web |last1=Binnie |first1=Jeremy |title=Lebanon receives ScanEagle UAVs",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "LTU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Lithuanian Armed Forces]]<ref>{{Cite web |url=https://govtribe.com/project/scan-eagle-uas-procurement-fms-lithuania |title=Scan Eagle UAS Procurement FMS Lithuania |access-date=2017-01-02",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Malaysian Armed Forces]]<ref name=DID_ScanEagle/><ref>Stevenson, Beth. [http://www.shephardmedia.com/news/uv-online/dsa12-insitu-signs-malaysian-scaneagle-deal/ \"DSA12: Insitu signs Malaysian",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 2012,
+   "fin": null,
+   "note": {
+    "fr": "Remplacé par l'Integrator",
+    "en": "Replaced by the Integrator"
+   },
+   "preuve": "The Netherlands has operated Insitu's ScanEagle since 2012.",
+   "source": "https://spacewar.com/netherlands-to-replace-scaneagle-uav-with-integrator-999/",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Pakistan Navy]]<ref>{{cite web |url=http://www.defenseworld.net/news/16955/Pakistan_Navy_Inducts_Boeing_Scaneagle_UAV__ATR_Transport_Plane |date=31 August 2016 |title=Pakistan Navy inducts Boeing",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Armed Forces of the Philippines]]<ref>{{cite web |url=http://www.janes.com/article/71203/us-solicitation-reveals-philippines-to-be-scaneagle-operator |title=US solicitation reveals Philippines to",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Polish Armed Forces]]<ref>{{cite web|url=http://www.aviationweek.com/aw/blogs/defense/index.jsp?plckController=Blog&plckBlogPage=BlogViewPost&newspaperUserId=27ec4a53-dcc8-42d0-bd3a-01329aef79a7&p",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Romanian Army]]<ref>{{cite web|url=https://www.fbo.gov/index?s=opportunity&mode=form&id=3897ef5b5dfba8336cf08ccb2dbe7813&tab=core&_cview=0|title=Scan Eagle Modifications and Repairs - FMS Romania",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Saudi Arabian Army]]<ref>{{cite web|url=https://www.ibtimes.com/scaneagle-drone-shot-down-yemeni-rebels-do-saudis-fly-them-2858390?amp=1|title=ScanEagle Drone Shot Down By Yemeni Rebels, But Do",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Republic of Singapore Navy]]<ref>{{Cite web |title=Fact Sheet: ScanEagle Unmanned Aerial Vehicle System",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "TUN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Tunisian Navy]]<ref>{{cite web |url=http://www.defenseindustrydaily.com/from-dolphins-to-destroyers-the-scaneagle-uav-04933/ |title=From Dolphins to Destroyers: The ScanEagle UAV |date=9 November",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Armed Forces of Ukraine]]<ref>{{Cite web |date=2022-08-19 |title=U.S. announces $800 million more military aid for Ukraine",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2005,
+   "fin": null,
+   "note": null,
+   "preuve": "The ScanEagle entered service with the U.S. Navy in 2005.<ref name=cw>{{cite web |url=http://www.boeing.com/news/releases/2008/q2/080606a_nr.html |title=Boeing Awarded Navy Contract for ScanEagle",
+   "source": "https://en.wikipedia.org/wiki/Boeing_Insitu_MQ-27_ScanEagle",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Iran": "exemplaires capturés et copiés (Yasir)",
+  "Yémen": "douze commandés, jamais livrés",
+  "Viêt Nam": "commande de 2019, livraison non confirmée",
+  "Indonésie": "commande annoncée, livraison non confirmée dans le dossier"
+ },
+ "remarques": "VNM et IDN sont sans doute livrés : à vérifier à part"
+}

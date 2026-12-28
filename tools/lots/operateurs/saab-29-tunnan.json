@@ -1,0 +1,26 @@
+{
+ "avion": "Saab 29 Tunnan",
+ "article": "https://en.wikipedia.org/wiki/Saab_29_Tunnan",
+ "pays": {
+  "AUT": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[1st Fighter Bomber Wing (Austrian Air Force)|1. Staffel/JaBo-Geschwader]] (''1. Sta/Jabogeschw''; \"Jagdbombergeschwader\"): A-O yellow tailcodes; 15 J-29F fighter bombers<ref",
+   "source": "https://en.wikipedia.org/wiki/Saab_29_Tunnan",
+   "appui": "ref"
+  },
+  "SWE": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1976,
+   "note": null,
+   "preuve": "During May 1951, [[Bråvalla Wing]] (F 13) received the first production aircraft.<ref name=\"boyne 547\" /> Five principal variants of the Tunnan were produced; the first model to enter service being",
+   "source": "https://en.wikipedia.org/wiki/Saab_29_Tunnan",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

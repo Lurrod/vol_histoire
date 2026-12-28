@@ -1,0 +1,53 @@
+{
+ "avion": "AeroVironment Switchblade",
+ "article": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade",
+ "pays": {
+  "GBR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[British Armed Forces]]<ref>{{Cite web |last=Reim |first=Garrett |date=19 March 2021 |title=U.K. To Buy Switchblade Loitering Munition",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade",
+   "appui": "ref"
+  },
+  "LTU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Lithuanian Armed Forces]]: In December 2022, Lithuania signed a contract to acquire Switchblade 600 loitering munitions. Lithuania will also receive Switchblade 300 loitering munitions as a",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "to [[Armed Forces of Ukraine|Ukraine]] by the United States as part of an arms package after the [[2022 Russian invasion of Ukraine]].<ref>{{Cite web |title= Fact Sheet on U.S. Security Assistance",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Introduced in 2011, the original Switchblade was rebranded the '''Switchblade{{nbsp}}300''' after the much larger and very different '''Switchblade{{nbsp}}600''' anti-armour variant was unveiled in",
+   "source": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Australie": "achat annoncé, livraison non attestée",
+  "Canada": "contrat, livraison non attestée",
+  "France": "contrat, livraison non attestée",
+  "Grèce": "achat annoncé, livraison non attestée",
+  "Roumanie": "achat annoncé, livraison non attestée",
+  "Suède": "contrat, livraison non attestée",
+  "Taïwan": "vente seulement autorisée",
+  "Nouvelle-Zélande": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

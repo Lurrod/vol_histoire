@@ -1,0 +1,17 @@
+{
+ "avion": "C-5 Galaxy",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_C-5_Galaxy",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "* United States Air Force – 52 C-5Ms in service as of April 2025<ref name=USAF_fact_sht>{{Cite web |date=April 2025 |title=C-5 A/B/C Galaxy and C-5M Super Galaxy",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_C-5_Galaxy",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,184 @@
+{
+ "avion": "BAE Hawk",
+ "article": "https://en.wikipedia.org/wiki/BAE_Systems_Hawk",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,United Kingdom,1982,?,8,,Hawk-60,trainer/combat aircraft,8,,1983,New,For Dubai; Hawk-61 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,United Kingdom,1997,,33,,Hawk-100,trainer/combat aircraft,33,?,2000; 2001,New,$494 m deal; Hawk-127 unarmed trainer version; incl 21 assembled in Australia",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BHR": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Bahrain,United Kingdom,2003,,6,,Hawk-100,trainer/combat aircraft,6,,2006,New,Hawk-129 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 2000,
+   "fin": 2024,
+   "note": {
+    "fr": "Flotte du programme NFTC, gérée avec un industriel",
+    "en": "NFTC fleet, run with a contractor"
+   },
+   "preuve": "Air Force]] (formerly [[Canadian Forces]] Air Command) – 17 Hawk 115s (CT-155), retired in March 2024<ref name=\"CF\">{{cite web |last=Royal Canadian Air Force |date=July 2019 |title=CT-155 Hawk",
+   "source": "https://en.wikipedia.org/wiki/BAE_Systems_Hawk",
+   "appui": "ref"
+  },
+  "CHE": {
+   "statut": "retire",
+   "debut": 1989,
+   "fin": 2002,
+   "note": null,
+   "preuve": "Switzerland,United Kingdom,1987,,20,,Hawk-60,trainer/combat aircraft,1,,1989,New,$150 m deal; Hawk-66 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Finland,United Kingdom,1977,,50,,Hawk-50,trainer/combat aircraft,50,?,1980; 1981; 1982; 1983; 1984; 1985,New,Incl production of components and assembly of 46 in Finland; Hawk Mk-51 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "United Kingdom : Hawk T1, 33",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,United Kingdom,1978,,8,,Hawk-50,trainer/combat aircraft,8,?,1980; 1981,New,GBP25 m ($46 m) deal; Hawk Mk-53 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "India,United Kingdom,2004,,66,,Hawk-100,trainer/combat aircraft,66,?,2007; 2008; 2009; 2010; 2011; 2012,New,GBP1.1 b ($2 b) 'Advanced Jet Trainer' (AJT) programme (incl $1.6 b for aircraft); incl 8 as",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,United Arab Emirates,2015,?,13,,Hawk-60,trainer/combat aircraft,13,?,2015,Second hand,Second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": 2012,
+   "note": null,
+   "preuve": "Kenya,United Kingdom,1979,,12,,Hawk-50,trainer/combat aircraft,12,?,1980; 1981; 1982,New,$40 m deal; Hawk T-52 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KWT": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Kuwait,United Kingdom,1983,,12,,Hawk-50,trainer/combat aircraft,12,?,1985; 1986; 1987,New,Deal worth $105 m; Hawk Mk-64 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MYS": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Malaysia,United Kingdom,1990,,10,,Hawk-100,trainer/combat aircraft,10,,1994,New,Part of $740 m deal (20% offsets incl production of components in Malaysia); Hawk-108 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "OMN": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,United Kingdom,1990,,4,,Hawk-100,trainer/combat aircraft,4,?,1993; 1994,New,Part of GBP150 m ($225 m) deal; Hawk-103 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Qatar,United Kingdom,2018,,9,,Hawk-100,trainer/combat aircraft,9,,2021; 2022,New,Hawk Mk-167 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROK": {
+   "statut": "retire",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "South Korea,United Kingdom,1990,,20,,Hawk-50,trainer/combat aircraft,20,,1992; 1993,New,Deal worth $430 m; Hawk Mk-67 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,United Kingdom,1985,,30,,Hawk-60,trainer/combat aircraft,30,?,1985; 1986; 1987; 1988,New,Part of $7 b 'Al Yamamah-1' deal; Hawk-65 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,United Kingdom,1999,,12,,Hawk-100,trainer/combat aircraft,12,?,2006,New,Part of $1.2 b deal (offsets $8.7 b incl $1.5 b for arms industry incl assembly from kits of 11 in South Africa); H",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZWE": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Zimbabwe,United Kingdom,1980,,8,,Hawk-60,trainer/combat aircraft,8,,1982,New,Hawk-60 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "T-45 Goshawk, désignation distincte"
+ },
+ "remarques": ""
+}

@@ -622,7 +622,7 @@
  },
  {
   "name": "Bombe nucléaire Mk 4",
-  "name_en": null,
+  "name_en": "Mk 4 nuclear bomb",
   "country": "USA",
   "maker": "Los Alamos",
   "service_year": 1949,
@@ -668,7 +668,7 @@
  },
  {
   "name": "Bombe nucléaire Mk 6",
-  "name_en": null,
+  "name_en": "Mk 6 nuclear bomb",
   "country": "USA",
   "maker": null,
   "service_year": 1951,

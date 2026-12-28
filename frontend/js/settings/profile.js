@@ -86,6 +86,7 @@
       const label = i18n.t('settings.email_code_label');
       emailOtp = VH.otpInput.create(mount, {
         label: label === 'settings.email_code_label' ? 'Code à 6 chiffres' : label,
+        labelKey: 'settings.email_code_label',
         describedBy: 'email-code-title',
         onComplete: confirmEmailCode,
         onChange: () => setEmailStatus(null),

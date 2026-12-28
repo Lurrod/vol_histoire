@@ -1,0 +1,48 @@
+{
+ "avion": "PZL-104 Wilga",
+ "article": "https://en.wikipedia.org/wiki/PZL-104_Wilga",
+ "pays": {
+  "EGY": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Poland,1969,?,10,?,PZL-104 Wilga,light aircraft,10,?,1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": null,
+   "preuve": "Mongolia,Poland,1978,?,3,,PZL-104 Wilga,light aircraft,3,,1979,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": 1971,
+   "fin": null,
+   "note": {
+    "fr": "Garde-frontières après le retrait de l'armée de l'air",
+    "en": "Border Guard use"
+   },
+   "preuve": "*[[Polish Air Force]] operated 27 aircraft between 1971 and 1993.<ref name=lotn>Wojciech Sankowski. ''Wilgi w wojsku''. „Lotnictwo z szachownicą”. Nr 55 (2/2015), p. 41-42 {{in lang|pl}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/PZL-104_Wilga",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Union soviétique": "DOSAAF, organisation paramilitaire civile",
+  "Bosnie-Herzégovine": "aviation de la Republika Srpska, entité non reconnue",
+  "Canada": "cadets de l'air, organisation civile de jeunesse",
+  "Estonie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Indonésie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Lettonie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Lituanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Moldavie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Paraguay": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

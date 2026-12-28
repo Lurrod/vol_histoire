@@ -1,0 +1,17 @@
+{
+ "avion": "T-45 Goshawk",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas_T-45_Goshawk",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "During early 2008, it was announced by the US Navy that several of its T-45C Goshawks would be outfitted with a synthetic radar capability to allow them to support rear crew training requirements,",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_T-45_Goshawk",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

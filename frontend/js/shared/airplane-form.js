@@ -254,7 +254,9 @@
       case 'manufacturer':
         return refs.manufacturers.map((m) => [m.id, m.country_name ? `${m.name} (${m.country_name})` : m.name]);
       case 'generation':
-        return refs.generations.map((g) => [g, t('details.admin_generation_option', { n: g })]);
+        return refs.generations.map((g) => [g, Number(g) === 1
+          ? t('details.admin_generation_first')
+          : t('details.admin_generation_option', { n: g })]);
       case 'type':
         return refs.types.map((ty) => [ty.id, ty.name]);
       default:

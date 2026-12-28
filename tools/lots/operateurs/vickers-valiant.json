@@ -1,0 +1,20 @@
+{
+ "avion": "Vickers Valiant",
+ "article": "https://en.wikipedia.org/wiki/Vickers_Valiant",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1965,
+   "note": null,
+   "preuve": "On 8 February 1955, this first production Valiant was delivered to the RAF.<ref name=\"Osprey p12\">Brookes 2012, p. 12.</ref><ref name = \"flint 131\">Flintham 2008, p. 131.</ref> Britain's \"V-bomber\"",
+   "source": "https://en.wikipedia.org/wiki/Vickers_Valiant",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "BT-13 Valiant de Vultee, autre avion",
+  "Paraguay": "BT-13 Valiant de Vultee, autre avion"
+ },
+ "remarques": ""
+}

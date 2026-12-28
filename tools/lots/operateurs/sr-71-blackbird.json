@@ -1,0 +1,17 @@
+{
+ "avion": "SR-71 Blackbird",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 1998,
+   "note": null,
+   "preuve": "* [[United States Air Force]]<ref>{{cite web |url=http://umcc.ais.org/~schnars/aero/ol-det.htm |title=U-2 and SR-71 Units, Bases and Detachments |website=Umcc.ais.org |access-date=29 October 2015",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,26 @@
+{
+ "avion": "Supermarine Attacker",
+ "article": "https://en.wikipedia.org/wiki/Supermarine_Attacker",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1957,
+   "note": null,
+   "preuve": "During August 1951, the Attacker entered operational service with the FAA; the first squadron to receive production aircraft was [[800 Naval Air Squadron]], based at [[RNAS Ford]].<ref name = \"bae",
+   "source": "https://en.wikipedia.org/wiki/Supermarine_Attacker",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,United Kingdom,1950,?,36,,Attacker,fighter aircraft,36,?,1951; 1952; 1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

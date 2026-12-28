@@ -1,0 +1,26 @@
+{
+ "avion": "F-111 Aardvark",
+ "article": "https://en.wikipedia.org/wiki/General_Dynamics_F-111_Aardvark",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": 2010,
+   "note": null,
+   "preuve": "Australia,United States,1963,,24,,F-111C,bomber aircraft,24,,1973; 1974,New,AUD112 m deal; delivery delayed until 1973 due to technical problems with aircraft",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 1998,
+   "note": null,
+   "preuve": "|date=28 November 2010}} ''orbat.com'', 11 February 2001. Retrieved: 3 December 2010.</ref> Officially retired its F-111s in 1996 and the EF-111A in",
+   "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-111_Aardvark",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

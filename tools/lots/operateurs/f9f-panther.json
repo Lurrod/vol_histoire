@@ -1,0 +1,26 @@
+{
+ "avion": "F9F Panther",
+ "article": "https://en.wikipedia.org/wiki/Grumman_F9F_Panther",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1969,
+   "note": null,
+   "preuve": "Argentina,United States,1957,?,20,,F9F Panther,fighter aircraft,20,?,1957; 1958,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": 1958,
+   "note": null,
+   "preuve": "| introduction = May 1949 <ref>{{cite web |title=F9F-2 Panther |url=https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/f/f9f-2-panther.html#:~:text=Grumman's%20firs",
+   "source": "https://en.wikipedia.org/wiki/Grumman_F9F_Panther",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

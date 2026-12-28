@@ -1,0 +1,122 @@
+{
+ "avion": "Bayraktar Akıncı",
+ "article": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "{{Flag|United Arab Emirates}}<ref>{{cite tweet |access-date=31 December 2024 |user=BaykarTech |number=1874538328093233258 |title=2️⃣0️⃣2️⃣4️⃣ #BAYKAR ✈️ 🗓️ ARALIK I DECEMBER}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "AZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "{{Flag|Azerbaijan}}<ref>{{cite web |date=26 May 2022 |title=Azerbaycan'a Bayraktar AKINCI TİHA İhracatı! |url=https://www.defenceturk.net/azerbaycana-bayraktar-akinci-tiha-ihracati}}</ref><ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "BFA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "{{Flag|Burkina Faso}}<ref>{{cite web |date=8 April 2024 |title=Azerbaycan'a Bayraktar AKINCI TİHA İhracatı!",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "{{Flag|Ethiopia}}<ref>{{cite web |date= 2023-11-15|access-date=2023-12-17|title=Akıncı UCAS for Ethiopia|url=https://www.scramble.nl/military-news/ak-nc-ucas-for-ethiopia}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "LBY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Libyan Air Force]] – At least 1 Akıncı delivered.<ref>{{Cite tweet|last=AlDabaiba|first=Abdulhamid|author-link=Abdul Hamid",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "MAR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Moroccan Armed Forces]]<ref>{{Cite web |date=2025-01-30 |title=Le Turc Baykar choisit le Maroc pour monter une usine de drones armés",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 2024,
+   "fin": 2025,
+   "note": {
+    "fr": "Deux drones, tous deux perdus en 2025",
+    "en": "Two drones, both lost in 2025"
+   },
+   "preuve": "* [[Malian Air Force]] – Mali received two Bayraktar Akıncı-A drones in November 2024 as part of a partnership with the Turkish manufacturer Baykar. One of the aircraft was lost during a training",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "PAK": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Pakistan Air Force]] – 6-7 Akıncı UAVs delivered during the first half of 2023.<ref>{{Cite web |date=2023-04-06 |title=Game of Drones: Pakistani pilots operating Turkish-made Akıncı UCAVs get",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "{{Flag|Saudi Arabia}}<ref>{{cite web |date=18 July 2023 |title=Suudi Arabistan ve BAYKAR'dan Tarihi İHA İhracat Anlaşması",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "SDN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "During the [[Sudanese civil war (2023–present)|Sudanese civil war]], [[Sudanese Armed Forces]]' Bayraktar Akıncıs have reportedly been used to engage air to air combat with other UAVs operated by",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "{{Flag|Somalia}}<ref>{{cite web|access-date=18 March 2025 |date=18 March 2025 |language=en |title=Breaking News: Türkiye Supplies Akinci Drones to Somalia Sparking US Concerns Over Military Alliance.",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Air Force]] – 6+ operational.<ref>{{Cite web |date=2022-09-01 |title=Bayraktar TB2 24 ülkeye ihraç ediliyor",
+   "source": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Indonésie": "accord de 2025, pas de livraison connue",
+  "Kirghizistan": "seulement annoncé comme futur utilisateur"
+ },
+ "remarques": ""
+}

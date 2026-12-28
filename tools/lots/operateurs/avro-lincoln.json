@@ -1,0 +1,37 @@
+{
+ "avion": "Avro Lincoln",
+ "article": "https://en.wikipedia.org/wiki/Avro_Lincoln",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1967,
+   "note": null,
+   "preuve": "From 1947, the Lincoln bomber served with the ''Fuerza Aerea Argentina''; Argentina had procured a total of 30 Lincolns, eighteen newly built and twelve ex-RAF aircraft, and 15 secondhand",
+   "source": "https://en.wikipedia.org/wiki/Avro_Lincoln",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1946,
+   "fin": 1961,
+   "note": null,
+   "preuve": "* [[Royal Australian Air Force]] – 54 Avro Lincolns were in service with the RAAF from 1946 to 1961.<ref name=\"Wilson\" />",
+   "source": "https://en.wikipedia.org/wiki/Avro_Lincoln",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1945,
+   "fin": 1963,
+   "note": null,
+   "preuve": "of Bomber Command were phased out from the mid-1950s and had been replaced by jet bombers by 1963. The last Lincolns in RAF service were five operated by 151 Squadron, Signals Command, at [[RAF",
+   "source": "https://en.wikipedia.org/wiki/Avro_Lincoln",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "trois avions seulement évalués après guerre (1946-1948)"
+ },
+ "remarques": ""
+}

@@ -161,7 +161,7 @@
         "fr": "Les Typhoon de la RAF, déployés à Gioia del Colle, sont employés pour la première fois en attaque au sol.",
         "en": "RAF Typhoons deployed to Gioia del Colle were used in the ground-attack role for the first time."
       },
-      "aircraft": "Eurofighter Typhoon Anglais",
+      "aircraft": "Eurofighter Typhoon",
       "source": "https://en.wikipedia.org/wiki/Operation_Ellamy"
     },
     {
@@ -189,7 +189,7 @@
         "fr": "Une paire de Tornado IDS du 6e Stormo, opérant depuis Trapani, frappe des objectifs près de Misrata : l’Italie passe de la surveillance aux bombardements.",
         "en": "A pair of 6° Stormo Tornado IDSs operating from Trapani struck targets near Misrata, as Italy moved from patrols to bombing."
       },
-      "aircraft": "Panavia Tornado Italien",
+      "aircraft": "Panavia Tornado",
       "source": "https://it.wikipedia.org/wiki/Intervento_militare_in_Libia_del_2011"
     },
     {
@@ -355,28 +355,16 @@
       "side": "coalition",
       "attested": true,
       "role": {
-        "fr": "Les Tornado GR4 de la RAF ouvrent *Ellamy* par des tirs de Storm Shadow depuis Marham, à 4 800 km aller-retour, puis opèrent depuis Gioia del Colle (jusqu’à 16 appareils), frappant blindés, dépôts et corvettes à Al Khums.",
-        "en": "RAF Tornado GR4s opened *Ellamy* with Storm Shadow strikes from Marham, a 4,800 km round trip, then flew from Gioia del Colle (up to 16 aircraft), striking armour, depots and corvettes at Al Khums."
+        "fr": "Les Tornado GR4 de la RAF ouvrent *Ellamy* par des tirs de Storm Shadow depuis Marham, à 4 800 km aller-retour, puis opèrent depuis Gioia del Colle (jusqu’à 16 appareils). Dès le 20 mars, des Tornado ECR italiens partis de Trapani guettent tout radar libyen allumé ; les IDS du 6e Stormo frappent près de Misrata à partir du 28 avril.",
+        "en": "RAF Tornado GR4s opened *Ellamy* with Storm Shadow strikes from Marham, a 4,800 km round trip, then flew from Gioia del Colle (up to 16 aircraft). From 20 March, Italian Tornado ECRs from Trapani watched for any active Libyan radar; 6° Stormo IDSs flew strikes near Misrata from 28 April."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Operation_Ellamy",
-        "https://theaviationist.com/2011/08/03/operation-unified-protector-was-odyssey-dawn-explained-day-105-137/"
-      ],
-      "note": "La fiche générique couvre ici la RAF, seul utilisateur sans fiche nationale ; les Tornado italiens ont leur propre fiche."
-    },
-    {
-      "name": "Panavia Tornado Italien",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "Dès le 20 mars, des Tornado ECR partis de Trapani patrouillent pour frapper tout radar libyen allumé, épaulés par des Tornado IDS ravitailleurs ; les IDS du 6e Stormo frappent à partir du 28 avril près de Misrata.",
-        "en": "From 20 March, Tornado ECRs from Trapani patrolled to strike any active Libyan radar, supported by Tornado IDS tankers; 6° Stormo IDSs flew strikes near Misrata from 28 April."
-      },
-      "sources": [
+        "https://theaviationist.com/2011/08/03/operation-unified-protector-was-odyssey-dawn-explained-day-105-137/",
         "https://it.wikipedia.org/wiki/Intervento_militare_in_Libia_del_2011",
         "https://en.wikipedia.org/wiki/2011_military_intervention_in_Libya"
       ],
-      "note": ""
+      "note": "Emplois britannique et italien réunis."
     },
     {
       "name": "Super Étendard",
@@ -568,33 +556,21 @@
       "note": ""
     },
     {
-      "name": "Eurofighter Typhoon Anglais",
+      "name": "Eurofighter Typhoon",
       "side": "coalition",
       "attested": true,
       "role": {
-        "fr": "Les Typhoon de la RAF, déployés à Gioia del Colle, y mènent leur première mission de combat dès le 21 mars, puis leur première attaque au sol le 12 avril ; 91 frappes sont recensées à la mi-juillet.",
-        "en": "RAF Typhoons deployed to Gioia del Colle flew their first ever combat mission there from 21 March, then their first ground attack on 12 April; 91 strikes were recorded by mid-July."
+        "fr": "Les Typhoon de la RAF, déployés à Gioia del Colle, y mènent leur première mission de combat dès le 21 mars, puis leur première attaque au sol le 12 avril ; 91 frappes sont recensées à la mi-juillet. Les Typhoon italiens, notamment ceux du 4e Stormo de Grosseto, patrouillent comme intercepteurs au-dessus de la zone d’exclusion aérienne.",
+        "en": "RAF Typhoons deployed to Gioia del Colle flew their first ever combat mission there from 21 March, then their first ground attack on 12 April; 91 strikes were recorded by mid-July. Italian Typhoons, notably from the 4° Stormo at Grosseto, patrolled the no-fly zone as interceptors."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Operation_Ellamy",
-        "https://www.defencetalk.com/eurofighter-typhoon-on-libya-operations-35821/"
-      ],
-      "note": "Première mission datée du 21 mars (trois Typhoon) ou du 22 mars (« premier vol de combat ») selon les passages de l’article Ellamy. Jusqu’à dix Typhoon déployés."
-    },
-    {
-      "name": "Eurofighter Typhoon Italien",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "Les Typhoon italiens, notamment ceux du 4e Stormo de Grosseto, servent d’intercepteurs et patrouillent au-dessus de la zone d’exclusion aérienne ; quatre figurent dans le dispositif italien mis à la disposition de l’opération.",
-        "en": "Italian Typhoons, notably from the 4° Stormo at Grosseto, served as interceptors and patrolled the no-fly zone; four were part of the Italian contingent committed to the operation."
-      },
-      "sources": [
+        "https://www.defencetalk.com/eurofighter-typhoon-on-libya-operations-35821/",
         "https://it.wikipedia.org/wiki/Intervento_militare_in_Libia_del_2011",
         "https://en.wikipedia.org/wiki/2011_military_intervention_in_Libya",
         "https://theaviationist.com/2011/08/03/operation-unified-protector-was-odyssey-dawn-explained-day-105-137/"
       ],
-      "note": "Base divergente : Gioia del Colle selon Wikipédia IT, Trapani selon d’autres comptes rendus. Rôle limité à la défense aérienne, sans frappe documentée ; The Aviationist estime qu’ils ont été remplacés par des AMX à l’été."
+      "note": "Emplois britannique et italien réunis. Première mission britannique datée du 21 ou du 22 mars selon les passages de l'article Ellamy ; base italienne divergente (Gioia del Colle ou Trapani)."
     },
     {
       "name": "MQ-1 Predator",

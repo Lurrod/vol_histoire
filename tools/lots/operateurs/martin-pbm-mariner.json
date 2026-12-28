@@ -1,0 +1,74 @@
+{
+ "avion": "Martin PBM Mariner",
+ "article": "https://en.wikipedia.org/wiki/Martin_PBM_Mariner",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1962,
+   "note": null,
+   "preuve": "Argentina,United States,1956,?,10,?,PBM-5A Mariner,(armed) maritime patrol aircraft,10,?,1956,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "name=\"March p172\">March 1998, p. 172.</ref> A further 12 PBM-3Rs were transferred to the [[Royal Australian Air Force]] for transporting [[troop]]s and [[cargo]].<ref>{{cite web |url =",
+   "source": "https://en.wikipedia.org/wiki/Martin_PBM_Mariner",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1943,
+   "fin": 1943,
+   "note": {
+    "fr": "Brève dotation en 1943",
+    "en": "Briefly in service in 1943"
+   },
+   "preuve": "** [[No. 524 Squadron RAF|524 Squadron]] operated 28 Mariner Is from October–December 1943<ref name=\"Jefford96\">Jefford 1988, p. 96.</ref> under command of No. 15 Group Coastal Command.",
+   "source": "https://en.wikipedia.org/wiki/Martin_PBM_Mariner",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1959,
+   "note": null,
+   "preuve": "Netherlands,United States,1955,?,17,,PBM-5A Mariner,(armed) maritime patrol aircraft,17,,1955; 1956,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** 5 PBM-5s <ref name=\"worldmilalmanacpan\">{{cite book| last = Blancard| first = Wendell| author-link = Wendell Blancard| title = The Almanac of World Military Power| publisher = Alexander Barker",
+   "source": "https://en.wikipedia.org/wiki/Martin_PBM_Mariner",
+   "appui": "ref"
+  },
+  "URY": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1964,
+   "note": null,
+   "preuve": "Uruguay,United States,1953,?,3,,PBM-5A Mariner,(armed) maritime patrol aircraft,3,,1956; 1957,Second hand,Second-hand; PBM-5S2 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1940,
+   "fin": 1958,
+   "note": null,
+   "preuve": "[[VP-40|Patrol Squadron Fifty-Five (VP-55)]] of the [[United States Navy]] on 1&nbsp;September 1940.<ref name=\"Green v5 p177\"/> Prior to the entry of the [[United States]] into [[World War II]] in",
+   "source": "https://en.wikipedia.org/wiki/Martin_PBM_Mariner",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

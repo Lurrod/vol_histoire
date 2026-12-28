@@ -1,0 +1,37 @@
+{
+ "avion": "GAF Jindivik",
+ "article": "https://en.wikipedia.org/wiki/GAF_Jindivik",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Since production began, the Jindivik has been used by the [[Royal Australian Air Force]], the [[Royal Australian Navy]]'s [[Fleet Air Arm (RAN)|Fleet Air Arm]], and the [[Royal Air Force]]. The last",
+   "source": "https://en.wikipedia.org/wiki/GAF_Jindivik",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Jindivik has been used by the [[Royal Australian Air Force]], the [[Royal Australian Navy]]'s [[Fleet Air Arm (RAN)|Fleet Air Arm]], and the [[Royal Air Force]]. The last Australian Jindiviks were",
+   "source": "https://en.wikipedia.org/wiki/GAF_Jindivik",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Beginning in 1964/65, 42 Mk.3As were delivered to the U.S. Navy.",
+   "source": "https://designation-systems.net/dusrm/app4/jindivik.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Suède": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

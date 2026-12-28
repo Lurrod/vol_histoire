@@ -1,0 +1,35 @@
+{
+ "avion": "T-2 Buckeye",
+ "article": "https://en.wikipedia.org/wiki/North_American_T-2_Buckeye",
+ "pays": {
+  "GRC": {
+   "statut": "en_service",
+   "debut": 1976,
+   "fin": null,
+   "note": null,
+   "preuve": "Greece,United States,1975,,40,,T-2D Buckeye,(armed) trainer aircraft,40,,1976; 1977,New,T-2E version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 2008,
+   "note": null,
+   "preuve": "|introduction= November 1959<ref name=dt>{{cite web |url=http://www.defensetech.org/archives/004362.html |access-date=13 August 2008 |title=Farewell, Buckeye! |work=defensetech.org",
+   "source": "https://en.wikipedia.org/wiki/North_American_T-2_Buckeye",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1973,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United States,1971,,12,,T-2D Buckeye,(armed) trainer aircraft,12,,1973,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

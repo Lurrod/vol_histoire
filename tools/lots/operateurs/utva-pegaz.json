@@ -1,0 +1,17 @@
+{
+ "avion": "UTVA Pegaz",
+ "article": "https://en.wikipedia.org/wiki/Pegaz",
+ "pays": {
+  "SRB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Vojska Srbije počela koristiti taktičke bespilotne letjelice srednjeg dometa tipa Pegaz",
+   "source": "https://www.tportal.hr/vijesti/clanak/vojska-srbije-pocela-koristiti-pegaze-evo-sto-sve-znamo-o-borbenom-dronu-nastalom-u-suradnji-s-kinezima-20230123",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

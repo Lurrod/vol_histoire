@@ -1,0 +1,17 @@
+{
+ "avion": "Harbin SH-5",
+ "article": "https://en.wikipedia.org/wiki/Harbin_SH-5",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Naval Air Force]] received 4 aircraft in 1986.<ref name=\"The Harbin SH-5\"/> All are operated by the [[People's Liberation Army Navy]] [[North Sea Fleet]] from an aircraft",
+   "source": "https://en.wikipedia.org/wiki/Harbin_SH-5",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

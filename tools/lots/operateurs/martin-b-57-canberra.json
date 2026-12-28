@@ -1,0 +1,46 @@
+{
+ "avion": "Martin B-57 Canberra",
+ "article": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+ "pays": {
+  "PAK": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1985,
+   "note": null,
+   "preuve": "Pakistan,United States,1958,?,26,,Canberra B-57B,bomber aircraft,26,,1959,New,Second-hand (but only few years old); 'MAP' aid; incl 2 B-57C trainer/combat version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Taiwan,United States,1957,?,1,,Canberra RB-57D,reconnaissance aircraft,1,,1957,Second hand,Second-hand; aid; RB-57A version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": 1983,
+   "note": null,
+   "preuve": "United States,United Kingdom,1951,,383,,Canberra B-57B,bomber aircraft,383,?,1953; 1954; 1955; 1956; 1957,New,Produced in USA as B-57; incl 8 B-57A and 202 B-57B bomber versions and 38 B-57C trainer;",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNS": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "South Vietnam,United States,1964,,9,?,Canberra B-57B,bomber aircraft,9,?,1966,Second hand,Second-hand; incl 4 for training based in the Philippines; 'MAP' aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Argentine": "Canberra britannique, pas le B-57 (idem Inde, Pérou, Venezuela et autres)"
+ },
+ "remarques": ""
+}

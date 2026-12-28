@@ -1,0 +1,20 @@
+{
+ "avion": "F-8E (FN) Crusader",
+ "article": "https://en.wikipedia.org/wiki/Vought_F-8_Crusader",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": 1999,
+   "note": null,
+   "preuve": "France,United States,1963,,42,,F-8 Crusader,fighter aircraft,42,?,1964; 1965,New,F-8E(FN) version; incl 6 TF-8E version; for use on aircraft carriers",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "n'a pas utilisé la version F-8E(FN), propre à la France",
+  "Philippines": "a reçu des F-8H, pas la version F-8E(FN)"
+ },
+ "remarques": ""
+}

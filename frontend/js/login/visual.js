@@ -73,6 +73,8 @@
       const body = await getJson(fetchImpl, `/api/airplanes/${encodeURIComponent(hit.id)}`);
       const a = body && (body.data || body);
       if (!a || !a.image_url) return;
+      // Crédit de la photo : la licence se dit dans la langue de la page.
+      if (typeof i18n !== 'undefined' && i18n.isLoaded === false) await i18n.ready();
       render(panel, a);
     } catch {
       /* décoratif : le fond seul suffit */

@@ -1,0 +1,197 @@
+{
+ "avion": "Yak-11",
+ "article": "https://en.wikipedia.org/wiki/Yakovlev_Yak-11",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1955,?,12,?,Yak-11,(armed) trainer aircraft,12,?,1956,New,Possibly second-hand or from Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ALB": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Albania,Soviet Union,1953,?,6,?,Yak-11,(armed) trainer aircraft,6,?,1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUT": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Austria,Soviet Union,1955,,4,,Yak-11,(armed) trainer aircraft,4,,1955,New,Aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1953,?,30,?,Yak-11,(armed) trainer aircraft,30,?,1954,New,From Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1949,?,50,?,Yak-11,(armed) trainer aircraft,50,?,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1953,?,120,?,Yak-11,(armed) trainer aircraft,120,?,1953; 1954; 1955; 1956,New,Produced under licence in Czechoslovakia as C-11 and Le-10",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1953,?,99,,Yak-11,(armed) trainer aircraft,99,?,1953; 1954; 1955,New,For V.d.A 'aero club'",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Egypt,1964,,12,?,Yak-11,(armed) trainer aircraft,12,?,1964,Second hand,Second-hand (but possibly modernized in Czechoslovakia before delivery)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Soviet Union,1955,,35,,Yak-11,(armed) trainer aircraft,35,?,1956,New,From Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1953,?,40,?,Yak-11,(armed) trainer aircraft,40,?,1954,New,From Czechoslovakian production line; Hungarian designation Parduc",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1958,,15,?,Yak-11,(armed) trainer aircraft,15,?,1958; 1959; 1960,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1966,?,4,?,Yak-11,(armed) trainer aircraft,4,?,1967,Second hand,Probably Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MNG": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Mongolia,Soviet Union,1953,?,10,?,Yak-11,(armed) trainer aircraft,10,?,1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1953,?,40,?,Yak-11,(armed) trainer aircraft,40,?,1954; 1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "North Korea,Soviet Union,1949,?,10,?,Yak-11,(armed) trainer aircraft,10,?,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1951,?,20,?,Yak-11,(armed) trainer aircraft,20,?,1952; 1953,New,Possibly from Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1962,
+   "note": {
+    "fr": "Union soviétique",
+    "en": "Soviet Union"
+   },
+   "preuve": "The Yak-11 entered service in 1947, serving as a standard advanced trainer with the [[Soviet Air Forces]] and [[DOSAAF]].<ref name=\"OKBYak p250\">Gordon Komissarov and Komissarov 2005, p. 250.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-11",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Somalia,Soviet Union,1963,?,20,,Yak-11,(armed) trainer aircraft,20,,1965,Second hand,Second-hand; probably aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Soviet Union,1955,?,20,?,Yak-11,(armed) trainer aircraft,20,?,1955,New,Possibly from Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "North Yemen,Soviet Union,1957,?,30,,Yak-11,(armed) trainer aircraft,30,,1957; 1958,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Angola": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Vietnam": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

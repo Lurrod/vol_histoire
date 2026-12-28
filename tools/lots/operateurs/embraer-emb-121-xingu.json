@@ -1,0 +1,26 @@
+{
+ "avion": "Embraer EMB 121 Xingu",
+ "article": "https://en.wikipedia.org/wiki/Embraer_EMB_121_Xingu",
+ "pays": {
+  "BRA": {
+   "statut": null,
+   "debut": 1978,
+   "fin": null,
+   "note": null,
+   "preuve": "both civil operators and the armed forces, with the [[Brazilian Air Force]] receiving six in 1978 for VIP transport.<ref name=\"ai983p114\"/> In September 1980, the Xingu was selected by the French",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_121_Xingu",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "France,Brazil,1981,,43,,EMB-121 Xingu,light transport aircraft,43,?,1982; 1983; 1984,New,Incl for training",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

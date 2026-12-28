@@ -1,0 +1,17 @@
+{
+ "avion": "F-106 Delta Dart",
+ "article": "https://en.wikipedia.org/wiki/Convair_F-106_Delta_Dart",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1988,
+   "note": null,
+   "preuve": ":'''[[United States Air Force]]'''<ref>Baugher, Joe. [http://www.joebaugher.com/usaf_fighters/f106_6.html \"F-106 Squadron Assignments.\"]",
+   "source": "https://en.wikipedia.org/wiki/Convair_F-106_Delta_Dart",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,101 @@
+{
+ "avion": "Jet Provost",
+ "article": "https://en.wikipedia.org/wiki/BAC_Jet_Provost",
+ "pays": {
+  "GBR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1993,
+   "note": null,
+   "preuve": "** [[No. 2 Flying Training School RAF]] (1955–70){{sfn|Sturtivant|Hamlin|2007|p=134}}",
+   "source": "https://en.wikipedia.org/wiki/BAC_Jet_Provost",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Iraqi Air Force]] received 20 T.52s, with deliveries starting in August 1964.<ref>{{cite book |last1=Sipos |first1=Milos |last2=Cooper |first2=Tom |title=Wings of Iraq, Volume 1: The Iraqi Air",
+   "source": "https://en.wikipedia.org/wiki/BAC_Jet_Provost",
+   "appui": "ref"
+  },
+  "KWT": {
+   "statut": "retire",
+   "debut": 1962,
+   "fin": null,
+   "note": null,
+   "preuve": "Kuwait,United Kingdom,1961,,6,,Jet Provost,(armed) trainer aircraft,6,,1962,New,Jet Provost T-51 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LKA": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Sri Lanka,United Kingdom,1957,?,12,,Jet Provost,(armed) trainer aircraft,12,?,1958; 1959,New,Jet Provost T-51 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Nigerian Air Force]] received two ex-Sudanese T.51s in 1967.<ref name=\"shadp78\">{{harvnb|Draper|1999|p=78}}</ref>",
+   "source": "https://en.wikipedia.org/wiki/BAC_Jet_Provost",
+   "appui": "ref"
+  },
+  "OMN": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "Oman,United Kingdom,1968,?,5,,Jet Provost,(armed) trainer aircraft,5,?,1969,New,Jet Provost T-55 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SDN": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Sudan Air Force]] received four T.51s and eight T.52s in 1962. Five T.55s were ordered in 1966.<ref>{{cite book |last1=Cooper |first1=Tom |last2=Weinert |first2=Peter |last3=Hinz |first3=Fabian",
+   "source": "https://en.wikipedia.org/wiki/BAC_Jet_Provost",
+   "appui": "ref"
+  },
+  "SGP": {
+   "statut": "retire",
+   "debut": 1975,
+   "fin": 1980,
+   "note": null,
+   "preuve": "*[[Republic of Singapore Air Force]] operated three (ex-South Yemen Air Force) T.52s from 1975 until 1980.<ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/BAC_Jet_Provost",
+   "appui": "ref"
+  },
+  "VEN": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,United Kingdom,1962,?,15,,Jet Provost,(armed) trainer aircraft,15,,1963,New,Jet Provost T-52 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Republic of Yemen Air Force]] (originally South Arabian Air Force) received four T.52As in 1967, and then four Strikemasters in 1970.<ref>{{cite book |last1=Cooper |first1=Tom |title=Hot Skies Over",
+   "source": "https://en.wikipedia.org/wiki/BAC_Jet_Provost",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Australie": "un exemplaire évalué six mois en 1959",
+  "Portugal": "évaluation en 1959, avion rendu en 1960"
+ },
+ "remarques": ""
+}

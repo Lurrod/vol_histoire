@@ -1,0 +1,17 @@
+{
+ "avion": "F7U Cutlass",
+ "article": "https://en.wikipedia.org/wiki/Vought_F7U_Cutlass",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1959,
+   "note": null,
+   "preuve": "The first production model of the Cutlass, ''F7U-1'', entered service during July 1951. It was promptly followed by ''F7U-2'' and ''F7U-3'', improved models that were equipped with more powerful",
+   "source": "https://en.wikipedia.org/wiki/Vought_F7U_Cutlass",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

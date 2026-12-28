@@ -1,0 +1,65 @@
+{
+ "avion": "Bristol Freighter",
+ "article": "https://en.wikipedia.org/wiki/Bristol_Freighter",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "In military service, Bristol Freighters were operated by the air forces of [[Argentina]], [[Australia]], [[Burma]], [[Canada]], [[Pakistan]] and New Zealand.<ref name=\"BAE Heritage\" /> After",
+   "source": "https://en.wikipedia.org/wiki/Bristol_Freighter",
+   "appui": "ref"
+  },
+  "AUS": {
+   "statut": "retire",
+   "debut": 1949,
+   "fin": 1967,
+   "note": null,
+   "preuve": "In military service, Bristol Freighters were operated by the air forces of [[Argentina]], [[Australia]], [[Burma]], [[Canada]], [[Pakistan]] and New Zealand.<ref name=\"BAE Heritage\" /> After",
+   "source": "https://en.wikipedia.org/wiki/Bristol_Freighter",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "Canada,United Kingdom,1950,?,6,,Bristol-170 Freighter,transport aircraft,6,,1951; 1952; 1953; 1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": null,
+   "note": null,
+   "preuve": "Myanmar,United Kingdom,1953,?,2,,Bristol-170 Freighter,transport aircraft,2,,1954,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NZL": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "New Zealand,United Kingdom,1949,?,9,?,Bristol-170 Freighter,transport aircraft,9,?,1950,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,United Kingdom,1949,?,75,?,Bristol-170 Freighter,transport aircraft,75,?,1950; 1951; 1952; 1953; 1954; 1955,New,Incl Mk-21P and Mk-31N1 versions",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "France": "un appareil civil d’Aigle Azur réquisitionné en Indochine, pas une mise en service",
+  "Irak": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

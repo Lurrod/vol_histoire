@@ -1,0 +1,26 @@
+{
+ "avion": "Boeing RC-135",
+ "article": "https://en.wikipedia.org/wiki/Boeing_RC-135",
+ "pays": {
+  "GBR": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "United Kingdom,United States,2010,,3,,RC-135 Rivet Joint,signals intelligence aircraft,3,,2013; 2015; 2017,New,GBP680 m ($1 b) 'Project Helix' or 'Airseeker' deal; second-hand KC-135R tanker aircraft",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "on the [[Boeing C-135 Stratolifter]] airframe, various types of RC-135s have been in service since 1961. Unlike the KC-135, which is recognized by Boeing as the [[Boeing C-135 Stratolifter|Model",
+   "source": "https://en.wikipedia.org/wiki/Boeing_RC-135",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,98 @@
+{
+ "avion": "Shield AI V-BAT",
+ "article": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+ "pays": {
+  "COL": {
+   "statut": "en_service",
+   "debut": 2024,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Colombian Navy]] – Three V-BAT systems received in 2024 and subsequently deployed for maritime surveillance operations.<ref>{{cite web |last=Lucero Heguy |first=Florencia |title=Estados Unidos",
+   "source": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Four V-BAT aircraft entered service with the Hellenic Armed Forces in May 2025. In November 2026, Greece ordered an unspecified number of additional systems which are intended for the Hellenic Army",
+   "source": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Kopassus]], [[Indonesian Army]] – Operated by Group 5.<ref>{{cite web |title=Grup 5 Kopassus Perkuat Lini Intai: Adopsi Drone VTOL V-Bat yang Bisa Diluncurkan dari Bak Truk",
+   "source": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+   "appui": "ref"
+  },
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Japan Maritime Self-Defense Force]] – First aircraft delivered in December 2025.<ref>{{cite web |last=Bechmann |first=Harald |title=Delivery of Shield AI drones for Japan’s new patrol ships",
+   "source": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "following testing aboard the HNLMS Johan de Witt, which was operating off the coast of northern Norway.",
+   "source": "https://shield.ai/royal-netherlands-navy-begins-v-bat-operations/",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "Naval Forces]] – One system (four aircraft) funded through a United States grant in service since 2026;<ref>{{cite",
+   "source": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+   "appui": "ref"
+  },
+  "TWN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Garde côtière",
+    "en": "Coast Guard"
+   },
+   "preuve": "** [[Coast Guard Administration (Taiwan)|Coast Guard Administration]] – One delivered<ref name=\"Website-1\" />. Eleven aircraft on order.<ref>{{cite news |title=Taiwan AIDC details drone business,",
+   "source": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "** [[Unmanned Systems Forces of Ukraine|Unmanned Systems Forces]] – Used for training and operational missions in electronic-warfare environments.<ref>{{cite web |title=Shield AI surpasses 130 V-BAT",
+   "source": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "organizations in the Americas, Europe, and Asia. Its maritime use includes operations from United States Navy and [[United States Coast Guard|Coast Guard]] vessels and a 2026 [[Frontex]] and Italian",
+   "source": "https://en.wikipedia.org/wiki/Shield_AI_MQ-35_V-BAT",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Argentine": "livraison prévue fin 2026, non confirmée",
+  "Arménie": "en commande",
+  "Inde": "en commande",
+  "Pologne": "en commande",
+  "Italie": "essai avec Frontex"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "MC-130 Combat Talon",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_MC-130",
+ "pays": {
+  "USA": {
+   "statut": "en_service",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "| introduction = MC-130E: 1966<ref name=\":1\">{{cite magazine|url=https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2008/May%202008/0508weapons.pdf|title=USAF Almanac 2008:",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_MC-130",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

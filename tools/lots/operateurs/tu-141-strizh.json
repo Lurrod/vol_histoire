@@ -1,0 +1,29 @@
+{
+ "avion": "Tu-141 Strizh",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-141",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1979,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "The '''Tupolev Tu-141 Strizh''' (\"Swift\"; {{langx|ru|Туполев Ту-141 Стриж}}) is a [[USSR|Soviet]] [[reconnaissance aircraft|reconnaissance]] [[Unmanned aerial vehicle|drone]] that served with the",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-141",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "*{{UKR}}<ref>{{cite journal |last1=International Institute for Strategic Studies |title=Russia and Eurasia |journal=The Military Balance 2024 |date=13 February 2024 |volume=124 |pages=210−215",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-141",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

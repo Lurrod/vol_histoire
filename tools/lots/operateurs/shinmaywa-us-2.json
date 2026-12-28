@@ -1,0 +1,19 @@
+{
+ "avion": "ShinMaywa US-2",
+ "article": "https://en.wikipedia.org/wiki/ShinMaywa_US-2",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2007,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Japan}}: [[Fleet Air Force (JMSDF)|Japan Maritime Self Defense Force]].<Ref name=\"spfa\">{{cite web|url=https://www.spf.org/oceans/analysis_en/c1404.html|title=US-2: The JMSDF Air-Sea Rescue",
+   "source": "https://en.wikipedia.org/wiki/ShinMaywa_US-2",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Inde": "contrat non conclu"
+ },
+ "remarques": ""
+}

@@ -119,7 +119,7 @@
         "fr": "Dès la première mission italienne, dans la nuit du 17 au 18 janvier, le Tornado de Gianmarco Bellini et Maurizio Cocciolone est abattu par la DCA ; les deux hommes restent 47 jours prisonniers.",
         "en": "On Italy's very first mission, on the night of 17-18 January, the Tornado of Gianmarco Bellini and Maurizio Cocciolone is shot down by anti-aircraft fire; both men spend 47 days as prisoners."
       },
-      "aircraft": "Panavia Tornado Italien",
+      "aircraft": "Panavia Tornado",
       "source": "https://it.wikipedia.org/wiki/Operazione_Locusta"
     },
     {
@@ -732,29 +732,16 @@
       "side": "coalition",
       "attested": true,
       "role": {
-        "fr": "Les Tornado GR1 de la RAF ouvrent la guerre par des attaques au ras du sol contre les aérodromes irakiens, à la JP233, puis passent à la moyenne altitude avec des bombes guidées désignées par des Buccaneer. Tornado F3 de défense aérienne et Tornado saoudiens IDS et ADV sont aussi engagés.",
-        "en": "RAF Tornado GR1s opened the war with very low-level JP233 attacks on Iraqi airfields, then switched to medium altitude with guided bombs designated by Buccaneers. Tornado F3 air defence fighters and Saudi IDS and ADV Tornados also took part."
+        "fr": "Les Tornado GR1 de la RAF ouvrent la guerre par des attaques au ras du sol contre les aérodromes irakiens, à la JP233, puis passent à la moyenne altitude avec des bombes guidées. Huit Tornado italiens volent depuis Al Dhafra (226 sorties) : dès leur première mission, l'équipage Bellini-Cocciolone est abattu et reste 47 jours prisonnier. Des Tornado F3 et des Tornado saoudiens sont aussi engagés.",
+        "en": "RAF Tornado GR1s opened the war with very low-level JP233 attacks on Iraqi airfields, then switched to medium altitude with guided bombs. Eight Italian Tornados flew from Al Dhafra (226 sorties): on their very first mission the Bellini-Cocciolone crew was shot down and held prisoner for 47 days. Tornado F3s and Saudi Tornados also took part."
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Panavia_Tornado",
         "https://en.wikipedia.org/wiki/Operation_Granby",
-        "https://en.wikipedia.org/wiki/Gulf_War_air_campaign"
+        "https://en.wikipedia.org/wiki/Gulf_War_air_campaign",
+        "https://it.wikipedia.org/wiki/Operazione_Locusta"
       ],
-      "note": "Pertes britanniques : six Tornado selon l'article Panavia Tornado, huit selon l'article Operation Granby ; 49 GR1 déployés selon le premier."
-    },
-    {
-      "name": "Panavia Tornado Italien",
-      "side": "coalition",
-      "attested": true,
-      "role": {
-        "fr": "Huit Tornado IDS de l'opération *Locusta*, basés à Al Dhafra (Abou Dhabi) depuis l'automne 1990, effectuent 226 sorties. Dès la première mission, dans la nuit du 17 au 18 janvier, l'équipage Bellini-Cocciolone est abattu par la DCA et reste 47 jours prisonnier.",
-        "en": "Eight Tornado IDS of Operation *Locusta*, based at Al Dhafra near Abu Dhabi since autumn 1990, flew 226 sorties. On the very first mission, on the night of 17-18 January, the Bellini-Cocciolone crew was shot down by anti-aircraft fire and held prisoner for 47 days."
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Operazione_Locusta",
-        "https://en.wikipedia.org/wiki/Panavia_Tornado"
-      ],
-      "note": ""
+      "note": "Emplois britannique et italien réunis. Pertes britanniques : six Tornado selon l'article Panavia Tornado, huit selon l'article Operation Granby."
     },
     {
       "name": "Su-25",

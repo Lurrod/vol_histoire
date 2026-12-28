@@ -1,0 +1,114 @@
+{
+ "avion": "Su-27",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+ "pays": {
+  "AGO": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "25 February 2026 |publisher=defenceweb.co.za}}</ref> One was reportedly shot down on 19 November 2000 by a 9K34 Strela-3 MANPADS during the [[Angolan Civil War]].<ref>{{cite web |url=",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "BLR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2012,
+   "note": null,
+   "preuve": "1998. Belarus had operated 17 Su-27P and 4 Su-27UBM1 aircraft before their retirement in December 2012.<ref name=\"Су-27 сняты с вооружения в Белоруссии\">{{cite web |url=",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "CHN": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[People's Liberation Army Air Force]] (PLAAF) – 78 Su-27 delivered between 1990 and 2010. 32 Su-27UBK are in service as of 2022.<ref name=\"IISS2022_p261\">[[International Institute for Strategic",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "ERI": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "|archive-date=10 February 2021 |access-date= 22 December 2020 |url-status=live}}</ref>- Bought 2 Su-27's from Ukraine in 2002-2003.<ref name=\":1\">AirForces Monthly April 2026, p.",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "ETH": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Su-27S, Su-27P, Su-27UB sourced second–hand from Russia in two different batches: 9 starting from 1998 and 8 starting from 2002.<ref>{{Cite web |url=",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Indonesian Air Force]] – Purchased two Su-27SKs in 2003, followed by three Su-27SKMs in 2010. In 2016, Indonesia's two Su-27SKs were upgraded to Su-27SKM.<ref>AirForces Monthly: April 2026, Pg",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Kazakh Air Defense Forces]] – Received 26 Su-27s from Russia in between 1996 and 2001.<ref name=\":1\" />",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": ": [[Russian Aerospace Forces]] – 101 Su-27s in service as of 2021.<ref name=\"IISS212\">{{Citation |publisher= International Institute for Strategic Studies (IISS) |date=2021 |title=The Military",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Ukrainian Air Force]] – 70 Su-27s in inventory.<ref>{{cite web |url=http://mil.in.ua/vynyschuvachi/su-27 |title=Су-27 |website= Ukrainian military portal |language=uk |date=13 October 2009",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "UZB": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Uzbekistan Air and Air Defence Forces]] – 34 Su-27s in use as of January 2013<ref name=2013_Aero>\"World Military Aircraft Inventory\". ''2013 Aerospace: Aviation Week and Space Technology'',",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "en_service",
+   "debut": 1995,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Vietnam Air Defence - Air Force|Vietnam Air Force]] – 5 Su-27SKs and 5 Su-27UBKs in use as of January 2013<ref name=\"2013_Aero\" />",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "deux Su-27P acquis en 1995 pour évaluation",
+  "Allemagne de l'Est": "commandés, jamais livrés",
+  "Corée du Nord": "transfert annoncé, livraison non confirmée"
+ },
+ "remarques": ""
+}

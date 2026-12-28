@@ -1,7 +1,7 @@
 /* Mise en place commune des tests (jest.config.json, setupFiles).
  *
  * En production, app.min.js charge VH.calendarDate (shared/calendar-date.js)
- * et VH.html (shared/html.js) sur toutes les pages, avant les modules qui les
+ * VH.html (shared/html.js) et VH.generation (shared/generation-label.js) sur toutes les pages, avant les modules qui les
  * utilisent. Beaucoup de tests remplacent window.VH par un objet neuf : on y
  * raccroche ces modules à chaque affectation, comme si app.min.js les avait
  * déjà posés. */
@@ -10,6 +10,7 @@ if (typeof window !== 'undefined') {
   const shared = {
     calendarDate: require('../../js/shared/calendar-date'),
     html: require('../../js/shared/html'),
+    generation: require('../../js/shared/generation-label'),
   };
   let vh = window.VH;
   Object.defineProperty(window, 'VH', {

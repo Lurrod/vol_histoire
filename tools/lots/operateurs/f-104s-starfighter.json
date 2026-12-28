@@ -1,0 +1,31 @@
+{
+ "avion": "F-104S Starfighter",
+ "article": "https://en.wikipedia.org/wiki/Aeritalia_F-104S_Starfighter",
+ "pays": {
+  "ITA": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": 2004,
+   "note": null,
+   "preuve": "The AMI bought 205 examples, all delivered from 1969 to 1979,<ref name=\"Janes Upgrades\">Michell 1994, p. 118.</ref> with the 100th aircraft delivered in January 1973, and the 200th in May 1976.<ref",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_F-104S_Starfighter",
+   "appui": "ref"
+  },
+  "TUR": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": {
+    "fr": "Retrait au milieu des années 1990",
+    "en": "Retired in the mid-1990s"
+   },
+   "preuve": "[[Turkey]] was the only other customer for the Aeritalia F-104S. The initial order was placed in 1974, with the first of 18 examples entering service by December 1974. These first aircraft were a",
+   "source": "https://en.wikipedia.org/wiki/Aeritalia_F-104S_Starfighter",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Libye": "aurait offert les premiers exemplaires turcs, sans les mettre en service"
+ },
+ "remarques": ""
+}

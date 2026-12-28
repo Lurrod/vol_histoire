@@ -1,0 +1,17 @@
+{
+ "avion": "Nord 3202",
+ "article": "https://en.wikipedia.org/wiki/Nord_3202",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": null,
+   "preuve": "(1959 à 1961) A la livraison, l'ensemble de la cellule est de couleur jaune",
+   "source": "https://www.alger-roi.fr/Alger/ain_beida/aviation/pdf/92_nord_3202_alat.pdf",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

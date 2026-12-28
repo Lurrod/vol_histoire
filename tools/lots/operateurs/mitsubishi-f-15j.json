@@ -1,0 +1,17 @@
+{
+ "avion": "Mitsubishi F-15J",
+ "article": "https://en.wikipedia.org/wiki/Mitsubishi_F-15J",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "Japan,United States,1978,,213,,F-15C Eagle,fighter/ground-attack aircraft,135,?,1980; 1981; 1982; 1983; 1984; 1985; 1986; 1987; 1988; 1989,New,Including 199 assembled/produced in Japan; F-15J version;",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,17 @@
+{
+ "avion": "C-141 Starlifter",
+ "article": "https://en.wikipedia.org/wiki/Lockheed_C-141_Starlifter",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": 2006,
+   "note": null,
+   "preuve": "name= \"foreinternational\"/> The first delivery of a production C-141 occurred during April 1965.<ref name= \"foreinternational\"/> Over the course of three years, a total of 284 C-141s were",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_C-141_Starlifter",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

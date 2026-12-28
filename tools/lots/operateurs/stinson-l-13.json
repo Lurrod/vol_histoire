@@ -1,0 +1,17 @@
+{
+ "avion": "Stinson L-13",
+ "article": "https://en.wikipedia.org/wiki/Stinson_L-13",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[United States Army]] received 43 ex-Air Force L-13As following the outbreak of the [[Korean War]], serving in the Continental United States to free up aircraft for active service",
+   "source": "https://en.wikipedia.org/wiki/Stinson_L-13",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

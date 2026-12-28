@@ -1,0 +1,29 @@
+{
+ "avion": "IAI Phalcon",
+ "article": "https://en.wikipedia.org/wiki/EL/M-2075_Phalcon",
+ "pays": {
+  "CHL": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2022,
+   "note": null,
+   "preuve": "in [[Chilean Air Force]], which was replaced with [[Boeing E-3 Sentry|E-3D Sentry]] aircraft in 2022.<ref name=\"2019a\"/><ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/EL/M-2075_Phalcon",
+   "appui": "ref"
+  },
+  "ISR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* {{flag|Israel}}: 2 in service with [[Israeli Air Force]]: (supplemented with the multi-band [[EL/W-2085]]).<ref name=\"2019a\">{{cite journal| author=International Institute for Strategic Studies",
+   "source": "https://en.wikipedia.org/wiki/EL/M-2075_Phalcon",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Chine": "contrat annulé",
+  "Inde": "contrat non abouti sur cette version"
+ },
+ "remarques": ""
+}

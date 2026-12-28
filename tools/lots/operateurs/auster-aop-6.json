@@ -1,0 +1,67 @@
+{
+ "avion": "Auster AOP.6",
+ "article": "https://en.wikipedia.org/wiki/Auster_AOP.6",
+ "pays": {
+  "AUS": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "Two RAF Auster AOP Mk.6s were acquired by the Australian Government in 1952 to equip a planned RAAF Antarctic Flight.",
+   "source": "https://goodall.com.au/australian-aviation/austers-mil/austmilitaryausters.html",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": null,
+   "preuve": "The museum Auster was taken on strength by the RCAF in 1948.",
+   "source": "https://bac-lac.wayback.archive-it.org/web/20061029131555/http://www.aviation.technomuses.ca/collections/artifacts/aircraft/AusterAOP6.shtml",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "**[[No. 8 Squadron RAF]] (July 1950 - February 1952){{sfn|Jefford|1988|p=26}}",
+   "source": "https://en.wikipedia.org/wiki/Auster_AOP.6",
+   "appui": "ref"
+  },
+  "JOR": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,United Kingdom,1950,?,2,?,Auster AOP,light aircraft,2,?,1950,Second hand,Second-hand; AOP-7 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PAK": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "Pakistan,United Kingdom,1953,?,2,?,Auster AOP,light aircraft,2,,1953,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ZAF": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "South Africa,United Kingdom,1953,?,5,?,Auster AOP,light aircraft,5,?,1955,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Belgique": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Birmanie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Inde": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Nouvelle-Zélande": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

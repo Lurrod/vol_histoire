@@ -1,0 +1,187 @@
+{
+ "avion": "Embraer EMB-314 Super Tucano",
+ "article": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+ "pays": {
+  "AFG": {
+   "statut": null,
+   "debut": 2016,
+   "fin": null,
+   "note": {
+    "fr": "Flotte dispersée en 2021",
+    "en": "Fleet scattered in 2021"
+   },
+   "preuve": "Afghanistan,Brazil,2013,,20,,EMB-314 Super Tucano,trainer/combat aircraft,20,?,2016,New,$427 m 'LAS' deal (financed by USA); A-29B version; ordered via USA from US production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "en_service",
+   "debut": 2013,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Brazil,2011,,6,,EMB-314 Super Tucano,trainer/combat aircraft,6,?,2013,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BFA": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "Burkina Faso,Brazil,2010,?,3,?,EMB-314 Super Tucano,trainer/combat aircraft,3,,2011,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Brazilian Air Force]] – 99 aircraft<ref>[http://www.embraer.com/en-us/imprensaeventos/press-releases/noticias/pages/embraer-realiza-primeiro-voo-do-a-1m.aspx \"Embraer Performs First Flight of the",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+   "appui": "ref"
+  },
+  "CHL": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Chile,Brazil,2008,,12,,EMB-314 Super Tucano,trainer/combat aircraft,12,,2009; 2010,New,$140 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 2006,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Brazil,2005,,25,,EMB-314 Super Tucano,trainer/combat aircraft,5,,2006,New,$235 m deal (loan from Brazilian banks); mainly for combat role (against FARC and ELN rebels)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DOM": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "Dominican Republic,Brazil,2008,,8,,EMB-314 Super Tucano,trainer/combat aircraft,8,,2009; 2010,New,Incl for combat role (anti-narcotics operations)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ECU": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Ecuador,Brazil,2008,,18,,EMB-314 Super Tucano,trainer/combat aircraft,18,,2010; 2011,New,$220 m deal; originally 24 ordered but changed to 18",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Brazil,2011,,8,,EMB-314 Super Tucano,trainer/combat aircraft,8,,2012; 2014,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBN": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Lebanon,Brazil,2015,,6,,EMB-314 Super Tucano,trainer/combat aircraft,6,,2017; 2018,New,$173 m deal; A-29B version; from US production line; for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Brazil,2015,,4,,EMB-314 Super Tucano,trainer/combat aircraft,4,,2018,New,A-29B version; for combat role; 2 more ordered but cancelled",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "en_service",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,Brazil,2011,,2,?,EMB-314 Super Tucano,trainer/combat aircraft,2,?,2012,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Brazil,2018,,12,,EMB-314 Super Tucano,trainer/combat aircraft,12,,2021,New,$345 m deal; A-29B version; ordered via USA and modified in USA before delivery",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PHL": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "Philippines,Brazil,2017,,6,,EMB-314 Super Tucano,trainer/combat aircraft,6,,2020,New,PHP5 b ($100 m) deal; A-29B version; incl for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRT": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Portugal,Brazil,2024,,12,,EMB-314 Super Tucano,trainer/combat aircraft,5,,2025,New,EUR200 m deal; A-29N version; incl for combat role; option on 4 more",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,Brazil,2024,,6,,EMB-314 Super Tucano,trainer/combat aircraft,4,,2025,New,$101 m deal; A-29B version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TKM": {
+   "statut": "en_service",
+   "debut": 2020,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkmen Air Force]] – Total order quantity not disclosed. 5 aircraft delivered in 2020–2021.<ref>{{cite web |title=Turkmenistan Air Force presented Super Tucano light attack aircraft",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+   "appui": "ref"
+  },
+  "URY": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Uruguayan Air Force]] – 6 aircraft ordered in July 2024, with the first two delivered in 2026.<ref name=\"uru\"/><ref>{{Cite",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Command's New A-29 Super Tucano Pays Tribute to World War II Air Commandos|date = 29 March 2021}}</ref><ref>{{Cite web |date=31 March 2022 |title=A-29 Super Tucano Delivered to U.S. Air Force Special",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Ghana": "cinq avions commandés en 2015, livraison non établie",
+  "Honduras": "deux avions commandés en 2014, livraison non établie",
+  "Panama": "contrat signé en 2025, livraison non établie",
+  "Pays-Bas": "aucun exemplaire cité"
+ },
+ "remarques": "Togo : commande de 4 A-29 évoquée en 2026 (hors dossier), acheteur non confirmé"
+}

@@ -1,0 +1,62 @@
+{
+ "avion": "Fokker S.11 Instructor",
+ "article": "https://en.wikipedia.org/wiki/Fokker_S-11",
+ "pays": {
+  "BOL": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "Bolivia,Brazil,1973,?,8,,S-11 Instructor,trainer aircraft,8,,1974,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Brazil,Netherlands,1955,?,100,,S-11 Instructor,trainer aircraft,100,?,1956; 1957; 1958; 1959,New,Incl production under licence in Brazil; Brazilian designation T-21",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": 1957,
+   "note": null,
+   "preuve": "Israel,Netherlands,1949,?,41,,S-11 Instructor,trainer aircraft,41,?,1951,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "retire",
+   "debut": 1951,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Italian Air Force]] operated 178 aircraft built by Macchi under licence as Macchi M.416 from 1951 to 1960s<ref>.[http://www.aeroflight.co.uk/waf/italy/af/ital-af2-all-time.htm aeroflight]</ref>",
+   "source": "https://en.wikipedia.org/wiki/Fokker_S-11",
+   "appui": "ref"
+  },
+  "NLD": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Instructor E-38 joined the KLu on July 31 and was used for basic flying training at Woensdrecht and later Gilze-Rijen air bases.",
+   "source": "https://www.key.aero/article/rare-dutch-fokker-instructor-profile",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": 1978,
+   "note": null,
+   "preuve": "Paraguay,Brazil,1970,?,8,,S-11 Instructor,trainer aircraft,8,,1971,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

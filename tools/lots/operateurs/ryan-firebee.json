@@ -1,0 +1,55 @@
+{
+ "avion": "Ryan Firebee",
+ "article": "https://en.wikipedia.org/wiki/Ryan_Firebee",
+ "pays": {
+  "CAN": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": 1961,
+   "note": {
+    "fr": "Utilisé pour des essais d'armement",
+    "en": "Used for weapons testing"
+   },
+   "preuve": "Lancaster]] Mk.10DC Drone Carriers<ref name=Leversedge18>{{harvnb|Leversedge|p=18}}</ref> from 1956 to 1961.<ref name=Leversedge12>{{harvnb|Leversedge|p=12}}</ref> These were used to test the weapons",
+   "source": "https://en.wikipedia.org/wiki/Ryan_Firebee",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": null,
+   "note": {
+    "fr": "Version de reconnaissance Model 147",
+    "en": "Model 147 reconnaissance version"
+   },
+   "preuve": "Egypt,United States,1977,?,12,,Ryan-147,reconnaissance drone,12,?,1978; 1979,New,$3 m deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1971,
+   "fin": null,
+   "note": {
+    "fr": "Version de reconnaissance Model 147",
+    "en": "Model 147 reconnaissance version"
+   },
+   "preuve": "Israel,United States,1971,?,10,?,Ryan-147,reconnaissance drone,10,?,1971; 1972,New,Ryan-147I version; Israeli designation Mabat",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1972, the BQM-34E became fully operational with the U.S. Navy. |",
+   "source": "https://www.designation-systems.net/dusrm/m-34.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Japon": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

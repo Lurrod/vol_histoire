@@ -1,0 +1,17 @@
+{
+ "avion": "Fouga CM.175 Zéphyr",
+ "article": "https://en.wikipedia.org/wiki/Fouga_CM.175_Zéphyr",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": 1994,
+   "note": null,
+   "preuve": "The [[French Navy]]'s [[Aéronavale]] adopted a derivative of the Fouga CM.170-1 Magister as a basic trainer for carrier operations.<ref name=\"Carrier\">{{cite book |last= Donald |first= David",
+   "source": "https://en.wikipedia.org/wiki/Fouga_CM.175_Zéphyr",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,20 @@
+{
+ "avion": "Su-9",
+ "article": "https://en.wikipedia.org/wiki/Sukhoi_Su-9",
+ "pays": {
+  "RUS": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": ":894th Fighter Aviation Regiment, [[Ozerne (air base)|Ozernoye]], Ukraine, 1959-1979.<ref>Michael Holm, http://www.ww2.dk/new/air%20force/regiment/iap/894iap.htm, accessed December 2012.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-9",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

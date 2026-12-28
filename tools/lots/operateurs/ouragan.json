@@ -1,0 +1,44 @@
+{
+ "avion": "Ouragan",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Ouragan",
+ "pays": {
+  "FRA": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "The first Air Force unit to be equipped with the aircraft was, in November 1952, the 12th Cambrai Wing.",
+   "source": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/md-450-ouragan/",
+   "appui": "autre"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1953, four dashing Indian Air Force pilots were involved in a similar exercise, ferrying four Dassault Toofani fighters from France to India.",
+   "source": "https://www.bharat-rakshak.com/IAF/?p=4987",
+   "appui": "autre"
+  },
+  "ISR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1973,
+   "note": null,
+   "preuve": "The Israeli Air Force formed the 113 squadron on October 4, 1955 as the first squadron to fly 24 of the MD450B Ouragan aircraft.",
+   "source": "https://www.globalsecurity.org/military/world/israel/113squadron.htm",
+   "appui": "autre"
+  },
+  "SLV": {
+   "statut": "retire",
+   "debut": 1974,
+   "fin": null,
+   "note": null,
+   "preuve": "In 1973, El Salvador ordered a batch of 18 Dassault MD.450 Ouragans from Israel. Deliveries began in 1974, and lasted until 1978.",
+   "source": "https://acig.org/artman/publish/article_158.shtml",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": "Fins laissées à null faute d'accord entre les sources : France (unités de combat jusqu'en 1961, puis entraînement), Inde (vers 1967 selon Bharat Rakshak, autres dates de 1965 à 1973), Salvador (1985 ou fin de la guerre civile, 1992)."
+}

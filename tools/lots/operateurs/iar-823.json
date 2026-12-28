@@ -1,0 +1,28 @@
+{
+ "avion": "IAR-823",
+ "article": "https://en.wikipedia.org/wiki/IAR_823",
+ "pays": {
+  "AGO": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Romania,1980,,12,,IAR-823,(armed) trainer aircraft,12,,1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "was adopted by the Romanian Air Force as a primary trainer.",
+   "source": "https://vintageaviationnews.com/warbird-articles/randys-warbird-profiles-industria-aeronautica-romana-iar-823.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Hongrie": "aéro-club et association aéronautique, usage civil"
+ },
+ "remarques": ""
+}

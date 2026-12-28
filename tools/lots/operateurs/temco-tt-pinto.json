@@ -1,0 +1,20 @@
+{
+ "avion": "Temco TT Pinto",
+ "article": "https://en.wikipedia.org/wiki/Temco_TT_Pinto",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1959,
+   "fin": null,
+   "note": {
+    "fr": "Retiré fin 1960",
+    "en": "Withdrawn by late 1960"
+   },
+   "preuve": "TT-1s began to serve in 1959 at Air Training Command at Pensacola, Florida.",
+   "source": "https://vintageaviationnews.com/warbird-articles/today-in-aviation-history-first-flight-of-the-temco-tt-pinto.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

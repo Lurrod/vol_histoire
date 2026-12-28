@@ -1,0 +1,31 @@
+{
+ "avion": "Tu-142",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-142",
+ "pays": {
+  "IND": {
+   "statut": "retire",
+   "debut": 1988,
+   "fin": 2017,
+   "note": null,
+   "preuve": "India,Soviet Union,1984,,8,,Tu-142M,anti-submarine aircraft,8,,1988,New,Tu-142MKE (Bear-F Mod-3) version.",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1972,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Naval Aviation]] – 29 Tu-142M3/MR/MK in service.<ref>{{cite web|url=https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2018/beriev-plant-hands-over-another-upgra",
+   "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-142",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Ukraine": "cellules restées à l'atelier de réparation de Mykolaïv, aucun régiment"
+ },
+ "remarques": "W60 parle d'une armée de l'air ukrainienne utilisatrice, W177 le dément"
+}

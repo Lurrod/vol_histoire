@@ -1,0 +1,46 @@
+{
+ "avion": "Percival Prentice",
+ "article": "https://en.wikipedia.org/wiki/Percival_Prentice",
+ "pays": {
+  "ARG": {
+   "statut": "retire",
+   "debut": 1948,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Argentine Air Force]] – Purchased 100 T.1s, with delivery from September 1948.<ref name=\"birtles p489\">Birtles ''Aircraft Illustrated'' December 1975, p. 489.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Percival_Prentice",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1947,
+   "fin": 1953,
+   "note": null,
+   "preuve": "1952 at the RAF College where it was replaced by the de Havilland (Canada) Chipmunk and in late 1953 at the other schools, when it was replaced by the [[Percival Provost]].<ref>Silvester 1987, pp.",
+   "source": "https://en.wikipedia.org/wiki/Percival_Prentice",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Indian Air Force]] – Received 20 Percival-built T.3s plus 42 built under licence by [[Hindustan Aeronautics Limited|Hindustan Aircraft]].<ref name=\"birtles p489\"/><ref name=\"birtles p492\">Birtles",
+   "source": "https://en.wikipedia.org/wiki/Percival_Prentice",
+   "appui": "ref"
+  },
+  "LBN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Lebanese Air Force]] – Received 3 T.1s.<ref name=\"birtles p489\"/>",
+   "source": "https://en.wikipedia.org/wiki/Percival_Prentice",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Canada": "un avion évalué en 1948"
+ },
+ "remarques": ""
+}

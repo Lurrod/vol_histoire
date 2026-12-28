@@ -1,0 +1,28 @@
+{
+ "avion": "EA-18G Growler",
+ "article": "https://en.wikipedia.org/wiki/Boeing_EA-18G_Growler",
+ "pays": {
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,United States,2013,,12,,EA-18G Growler,fighter/ground-attack/electronic warfare aircraft,12,?,2015; 2016; 2017,New,$1.5 b 'Project-5349 Phase-3' programme",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "en_service",
+   "debut": 2009,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[United States Navy]] - 153 aircraft in service<ref>{{cite web |last=Hoyle |first=Craig |year=2024 |title=World Air Forces 2025 |url=https://www.flightglobal.com/download?ac=106507 |access-date=20",
+   "source": "https://en.wikipedia.org/wiki/Boeing_EA-18G_Growler",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Japon": "simple candidat, rien de commandé"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,47 @@
+{
+ "avion": "Xian Y-7",
+ "article": "https://en.wikipedia.org/wiki/Xi'an_Y-7",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Air Force]]<ref name=\"World Air Forces 2022\">{{cite web |last = |first = |url= https://www.flightglobal.com/reports/world-air-forces-directory-2022/146695.article|title =",
+   "source": "https://en.wikipedia.org/wiki/Xi'an_Y-7",
+   "appui": "ref"
+  },
+  "IRN": {
+   "statut": "retire",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Iran,China,1994,,2,,Y-7,transport aircraft,2,?,1998,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LAO": {
+   "statut": "retire",
+   "debut": 1990,
+   "fin": null,
+   "note": null,
+   "preuve": "Laos,China,1990,?,1,?,Y-7,transport aircraft,1,?,1990,New,Y-7-100 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,China,1996,?,1,,Y-7,transport aircraft,1,,1997,New,Y-7-100C version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Cambodge": "compagnies aériennes seulement",
+  "Zimbabwe": "compagnie aérienne seulement"
+ },
+ "remarques": ""
+}

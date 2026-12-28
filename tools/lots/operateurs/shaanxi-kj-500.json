@@ -1,0 +1,20 @@
+{
+ "avion": "Shaanxi KJ-500",
+ "article": "https://en.wikipedia.org/wiki/Shaanxi_KJ-500",
+ "pays": {
+  "CHN": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[People's Liberation Army Air Force]] - 40 KJ-500<ref name=\"IISS_2025\" />",
+   "source": "https://en.wikipedia.org/wiki/Shaanxi_KJ-500",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Pakistan": "commandé, pas encore livré",
+  "Algérie": "accord en cours de finalisation"
+ },
+ "remarques": ""
+}

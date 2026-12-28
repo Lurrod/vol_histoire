@@ -1,0 +1,181 @@
+{
+ "avion": "Embraer EMB-312 Tucano",
+ "article": "https://en.wikipedia.org/wiki/Embraer_EMB_312_Tucano",
+ "pays": {
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1998,
+   "fin": null,
+   "note": null,
+   "preuve": "Aérea Nacional Angolana, [[National Air Force of Angola|FANA]]) received eight new AT-27s in 1998.<ref name=Pen2002/> Six more AT-27s were purchased four years later from the Peruvian Air Force.<ref",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_312_Tucano",
+   "appui": "ref"
+  },
+  "ARG": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Argentina,Brazil,1987,,30,,EMB-312 Tucano,(armed) trainer aircraft,30,,1987; 1988,New,$50 m deal (offsets incl Brazilian orders for high-tech products); incl 15 second-hand (but not much used)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "BRA": {
+   "statut": "en_service",
+   "debut": 1983,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Brazilian Air Force]] – 102 EMB-312<ref name=\"WAF17\"/>",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_312_Tucano",
+   "appui": "ref"
+  },
+  "CAF": {
+   "statut": null,
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Central African Republic Air Force]] – 2 EMB-312<ref name=\"WAF17\"/>",
+   "source": "https://en.wikipedia.org/wiki/Embraer_EMB_312_Tucano",
+   "appui": "ref"
+  },
+  "COL": {
+   "statut": "en_service",
+   "debut": 1992,
+   "fin": null,
+   "note": null,
+   "preuve": "Colombia,Brazil,1992,,14,,EMB-312 Tucano,(armed) trainer aircraft,14,,1992; 1993,New,Incl for combat role (against ELN; EPL and FARC rebels)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Brazil,1983,,40,,EMB-312 Tucano,(armed) trainer aircraft,40,?,1984; 1985; 1986; 1987; 1988,New,Incl 30 assembled in Egypt; part of $181 m deal incl 80 more assembled in Egypt for Iraq",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": 2009,
+   "note": null,
+   "preuve": "France,Brazil,1991,,50,,EMB-312 Tucano,(armed) trainer aircraft,50,?,1993; 1995; 1996; 1997,New,$170 m deal; EMB-312F version; option on 30 more no used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": 1987,
+   "fin": null,
+   "note": {
+    "fr": "Version Short Tucano",
+    "en": "Short Tucano version"
+   },
+   "preuve": "United Kingdom,Brazil,1985,,130,,EMB-312 Tucano,(armed) trainer aircraft,50,?,1987; 1988; 1989,New,$145-150 m deal; produced under licence in UK; UK designation Tucano T-1; option on 15 more not used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Honduras,Brazil,1984,?,12,,EMB-312 Tucano,(armed) trainer aircraft,12,,1985; 1986,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRN": {
+   "statut": "en_service",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Iran,Brazil,1988,,25,,EMB-312 Tucano,(armed) trainer aircraft,2,?,1989,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Brazil,1983,,80,,EMB-312 Tucano,(armed) trainer aircraft,80,?,1985; 1986; 1987; 1988,New,Ordered via and assembled in Egypt; option on 20-40 more not used",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KEN": {
+   "statut": "en_service",
+   "debut": 1990,
+   "fin": null,
+   "note": {
+    "fr": "Version Short Tucano",
+    "en": "Short Tucano version"
+   },
+   "preuve": "Kenya,United Kingdom,1988,,12,,EMB-312 Tucano,(armed) trainer aircraft,12,,1990; 1991,New,Tucano T-51 version; incl some for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KWT": {
+   "statut": null,
+   "debut": 1995,
+   "fin": null,
+   "note": {
+    "fr": "Version Short Tucano",
+    "en": "Short Tucano version"
+   },
+   "preuve": "Kuwait,United Kingdom,1989,,16,,EMB-312 Tucano,(armed) trainer aircraft,16,?,1995,New,Tucano T-52 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MOZ": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,Brazil,2014,,3,,EMB-312 Tucano,(armed) trainer aircraft,3,?,2014,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MRT": {
+   "statut": "en_service",
+   "debut": 2010,
+   "fin": null,
+   "note": null,
+   "preuve": "Mauritania,France,2009,,4,?,EMB-312 Tucano,(armed) trainer aircraft,4,?,2010; 2011,Second hand,Second-hand; aid; for use against AQIM rebels",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,Brazil,1984,,20,,EMB-312 Tucano,(armed) trainer aircraft,20,,1987,New,$32 m deal; incl for combat role (anti-narcotics operations)",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRY": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "Paraguay,Brazil,1987,,6,,EMB-312 Tucano,(armed) trainer aircraft,6,?,1988,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VEN": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "Venezuela,Brazil,1986,,32,,EMB-312 Tucano,(armed) trainer aircraft,32,?,1986; 1987,New,$53 m deal; incl 12 A-27 version for combat role",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "République dominicaine": "« Tucano-R » du registre, appareil différent probable"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,39 @@
+{
+ "avion": "AV-8B Harrier II",
+ "article": "https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II",
+ "pays": {
+  "ESP": {
+   "statut": "en_service",
+   "debut": 1987,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,United States,1983,,12,,AV-8B Harrier-2,fighter/ground-attack aircraft,12,?,1987; 1988,New,$378 m deal (offsets $130 m); EAV-8B version; Spanish designation VA-2 Matador-2; for use on aircraft-c",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ITA": {
+   "statut": "en_service",
+   "debut": 1991,
+   "fin": null,
+   "note": null,
+   "preuve": "Italy,United States,1989,,2,,AV-8B Harrier-2,fighter/ground-attack aircraft,2,,1991,New,$103 m deal; TAV-8B version; for use on aircraft carrier",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1983,
+   "fin": 2026,
+   "note": null,
+   "preuve": "| retired = 3 June 2026 (USMC)<ref name=\"USMC-Harrier-sundown\">{{Cite web |last=Ballard |first=Jacob |title=VMA-223 celebrates sundown as Marine Corps’ final Harrier squadron",
+   "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Royaume-Uni": "Harrier II britannique (GR.5 à GR.9), désignation distincte",
+  "Inde": "Sea Harrier, pas des AV-8B",
+  "Thaïlande": "AV-8S de première génération"
+ },
+ "remarques": ""
+}

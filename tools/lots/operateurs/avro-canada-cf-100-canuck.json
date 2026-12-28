@@ -1,0 +1,26 @@
+{
+ "avion": "Avro Canada CF-100 Canuck",
+ "article": "https://en.wikipedia.org/wiki/Avro_Canada_CF-100_Canuck",
+ "pays": {
+  "BEL": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1964,
+   "note": null,
+   "preuve": "Belgium,Canada,1956,,53,,CF-100 Canuck,fighter aircraft,53,?,1957; 1958,New,CF-100 Mk-5 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 1981,
+   "note": null,
+   "preuve": "continued flying with the Royal Canadian Air Force, and later the Canadian Armed Forces, until 1981.",
+   "source": "https://www.bombercommandmuseumarchives.ca/aircraft_cf100.html",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

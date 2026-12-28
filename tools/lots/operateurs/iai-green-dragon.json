@@ -1,0 +1,20 @@
+{
+ "avion": "IAI Green Dragon",
+ "article": "https://en.wikipedia.org/wiki/IAI_Green_Dragon",
+ "pays": {
+  "ISR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Marine, à bord des patrouilleurs Sa'ar 4.5",
+    "en": "Navy, aboard Sa'ar 4.5 missile boats"
+   },
+   "preuve": "This picture shows that the Israeli Navy Sa’ar 4.5 Fast Attack Craft have been fitted with a Green Dragon loitering munition (kamikaz drone) launcher.",
+   "source": "https://www.navalnews.com/naval-news/2019/02/israeli-navy-saar-4-5-fast-attack-craft-fitted-with-iai-green-dragon/",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

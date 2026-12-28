@@ -1,0 +1,70 @@
+{
+ "avion": "Slingsby T67 Firefly",
+ "article": "https://en.wikipedia.org/wiki/Slingsby_T67_Firefly",
+ "pays": {
+  "BHR": {
+   "statut": "en_service",
+   "debut": 2003,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bahrain Air Force]] operates three T67M-260<ref name=\"fiwaf11 p34\">Hoyle ''Flight International'' 13–19 December 2011, p. 34.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Slingsby_T67_Firefly",
+   "appui": "ref"
+  },
+  "BLZ": {
+   "statut": "retire",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Belize Defence Force Air Wing]] – 1 x T67M-260<ref name=\"fiwaf11 p34\"/> delivered in 1996. Following retirement by the Belize Defence Force, the aircraft was sold into civilian ownership. It is",
+   "source": "https://en.wikipedia.org/wiki/Slingsby_T67_Firefly",
+   "appui": "ref"
+  },
+  "CAN": {
+   "statut": "retire",
+   "debut": 1992,
+   "fin": 2006,
+   "note": {
+    "fr": "Avions détenus et exploités par Bombardier",
+    "en": "Owned and run by Bombardier"
+   },
+   "preuve": "in Canada locally designated as the CT-111 Firefly. The Canadian Fireflies entered service in 1992 replacing the [[Beechcraft Musketeer#Canadian military service|CT 134 Musketeer]]. They were, in",
+   "source": "https://en.wikipedia.org/wiki/Slingsby_T67_Firefly",
+   "appui": "ref"
+  },
+  "GBR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Exploités par un prestataire civil",
+    "en": "Operated by a civilian contractor"
+   },
+   "preuve": "About 250 T-67s are operational worldwide, and it is used by the UK Armed Forces as well as flying schools.",
+   "source": "https://www.airforce-technology.com/projects/t-67-trainer/",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "en_service",
+   "debut": 2002,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Royal Jordanian Air Force]]- 14 × T67M-260<ref name=\"fiwaf11 p34\"/>",
+   "source": "https://en.wikipedia.org/wiki/Slingsby_T67_Firefly",
+   "appui": "ref"
+  },
+  "USA": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "for the command's Enhanced Flight Screening Program, which would include aerobatic maneuvers. From 1993 to 1995, 113 aircraft were purchased and delivered to [[Hondo Municipal Airport]] in Texas, and",
+   "source": "https://en.wikipedia.org/wiki/Slingsby_T67_Firefly",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Pays-Bas": "sélection des pilotes confiée à une école civile"
+ },
+ "remarques": "La force auxiliaire de Hong Kong (W100) n'a pas de ligne propre"
+}

@@ -1,0 +1,38 @@
+{
+ "avion": "TAI Hürkuş",
+ "article": "https://en.wikipedia.org/wiki/TAI_Hürkuş",
+ "pays": {
+  "NER": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Niger,Turkiye,2021,?,2,?,Hurkus-C,trainer/combat aircraft,2,?,2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TCD": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Chad,Turkiye,2022,,3,?,Hurkus-C,trainer/combat aircraft,3,,2023,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "TUR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Turkish Air Force]] – 55 Hürkuş-2 on order. 15 Hürkuş 1B and 1Cs were transferred for export. 4 Hürkuş-2 in service <ref>{{Cite web |date=2024-04-18 |title=Hava Kuvvetleri envanterindeki HÜRKUŞ",
+   "source": "https://en.wikipedia.org/wiki/TAI_Hürkuş",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Libye": "commandé, aucune livraison signalée",
+  "Azerbaïdjan": "commandé, aucune livraison signalée"
+ },
+ "remarques": ""
+}

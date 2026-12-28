@@ -1,0 +1,222 @@
+{
+ "avion": "Aero L-29 Delfín",
+ "article": "https://en.wikipedia.org/wiki/Aero_L-29_Delfín",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1978,
+   "fin": 1999,
+   "note": null,
+   "preuve": "Afghanistan,Soviet Union,1978,?,10,?,L-29 Delfin,(armed) trainer aircraft,10,?,1978,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AGO": {
+   "statut": "en_service",
+   "debut": 1999,
+   "fin": null,
+   "note": null,
+   "preuve": "Angola,Slovakia,1999,?,6,,L-29 Delfin,(armed) trainer aircraft,6,,1999,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Azerbaijani Air and Air Defence Force]]<ref>{{cite book|url=https://hfdata.opl.uiowa.edu/docs/Delfin%20Story.pdf|title=Aviation Classics - Issue 28 - Aero L-39",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-29_Delfín",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": 2002,
+   "note": null,
+   "preuve": "Bulgaria,Czechoslovakia,1963,?,102,,L-29 Delfin,(armed) trainer aircraft,60,?,1964; 1965; 1966; 1967; 1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Czechoslovak Air Force]]<ref>Hatch ''Flight International'' 28 November 1987, p. 49</ref>",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-29_Delfín",
+   "appui": "ref"
+  },
+  "CZE": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Czech Air Force]]<ref name=\"FIWAF04 p53-4\">''Flight International'' 16–22 November 2004, pp. 53–54.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-29_Delfín",
+   "appui": "ref"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Czechoslovakia,1964,?,50,?,L-29 Delfin,(armed) trainer aircraft,50,?,1965; 1966,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Czechoslovakia,1964,?,120,?,L-29 Delfin,(armed) trainer aircraft,100,?,1965; 1966; 1967; 1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GEO": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Georgia,Ukraine,1997,?,10,?,L-29 Delfin,(armed) trainer aircraft,10,,1997,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GHA": {
+   "statut": "retire",
+   "debut": 1989,
+   "fin": null,
+   "note": null,
+   "preuve": "Ghana,Nigeria,1989,,12,,L-29 Delfin,(armed) trainer aircraft,4,,1989,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "GIN": {
+   "statut": "retire",
+   "debut": 1977,
+   "fin": null,
+   "note": null,
+   "preuve": "Guinea,Soviet Union,1977,?,3,?,L-29 Delfin,(armed) trainer aircraft,3,?,1977,Second hand,Second-hand; supplier uncertain",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Czechoslovakia,1963,?,18,,L-29 Delfin,(armed) trainer aircraft,18,,1964,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Indonesia,Czechoslovakia,1964,,18,?,L-29 Delfin,(armed) trainer aircraft,18,?,1964; 1965,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Czechoslovakia,1965,?,75,?,L-29 Delfin,(armed) trainer aircraft,75,?,1966; 1967; 1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MLI": {
+   "statut": "retire",
+   "debut": 1982,
+   "fin": null,
+   "note": null,
+   "preuve": "Mali,Soviet Union,1981,?,6,,L-29 Delfin,(armed) trainer aircraft,6,,1982,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Czechoslovakia,1965,,26,,L-29 Delfin,(armed) trainer aircraft,18,?,1967; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1966,
+   "fin": 2006,
+   "note": null,
+   "preuve": "Romania,Czechoslovakia,1965,?,52,?,L-29 Delfin,(armed) trainer aircraft,23,?,1966; 1967; 1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1963,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Soviet Union,Czechoslovakia,1961,,2500,?,L-29 Delfin,(armed) trainer aircraft,1425,?,1963; 1964; 1965; 1966; 1967; 1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SVK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": 2003,
+   "note": null,
+   "preuve": "|archive-date=15 October 2012 }}</ref> They were withdrawn from service in 2003{{citation needed|date=May",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-29_Delfín",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Czechoslovakia,1965,?,77,?,L-29 Delfin,(armed) trainer aircraft,47,?,1965; 1966; 1967; 1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UGA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "Uganda,Czechoslovakia,1965,?,14,,L-29 Delfin,(armed) trainer aircraft,14,?,1967; 1968; 1969,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "UKR": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": ": [[Ukrainian Air Force]]<ref name=\"FIWAF04 p91-2\">''Flight International'' 16–22 November 2004, pp. 91–92.</ref>",
+   "source": "https://en.wikipedia.org/wiki/Aero_L-29_Delfín",
+   "appui": "ref"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1970,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,Czechoslovakia,1969,?,12,,L-29 Delfin,(armed) trainer aircraft,12,?,1970; 1971,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "États-Unis": "exemplaires de l'US Navy servant de cibles représentant des missiles de croisière",
+  "Arménie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Chine": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

@@ -1,0 +1,19 @@
+{
+ "avion": "Tupolev Tu-134UBL",
+ "article": "https://en.wikipedia.org/wiki/Tupolev_Tu-134",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "A rare Russian Tu‑134UBL bomber‑training aircraft was spotted near NATO airspace over the Baltic Sea,",
+   "source": "https://united24media.com/latest-news/rare-russian-tu-134ubl-bomber-trainer-spotted-near-nato-airspace-over-baltic-13750",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Ukraine": "un exemplaire au musée de Kyiv, mise en service non documentée"
+ },
+ "remarques": ""
+}

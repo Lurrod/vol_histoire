@@ -1,0 +1,228 @@
+{
+ "avion": "Let L-410 Turbolet",
+ "article": "https://en.wikipedia.org/wiki/Let_L-410_Turbolet",
+ "pays": {
+  "BGD": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Bangladesh Air Force]] currently operates 3 L-410UVP-E20<ref>{{cite web|url=http://www.newstoday.com.bd/?option=details&news_id=2397130&date=2014-12-11|title=BAF to get modern planes, helicopters,",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "Bulgaria,Czechoslovakia,1985,?,6,,L-410 Turbolet,light transport aircraft,2,?,1985,New,L-410UVP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "COM": {
+   "statut": "retire",
+   "debut": 2012,
+   "fin": null,
+   "note": null,
+   "preuve": "Comoros,Brazil,2012,,1,,L-410 Turbolet,light transport aircraft,1,,2012,Second hand,Second-hand; L-410UVP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "Special Operations squadron, 3 Air Transport Regiment, Praha-Kbely, Czechoslovakia, 1990",
+   "source": "https://info.eduard.com/en/10-2024-1/markings-for-l-410uvp-turbolet-1-72",
+   "appui": "autre"
+  },
+  "CZE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Czech Air Force]]<ref name=\"fiwaf15 p38\">Hoyle ''Flight International'' 9–15 December 2014, p. 38.</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1980,
+   "fin": null,
+   "note": null,
+   "preuve": "East Germany (GDR),Czechoslovakia,1980,?,12,?,L-410 Turbolet,light transport aircraft,12,,1980; 1981; 1982; 1983,New,For VIP transport; L-410UVP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DJI": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Djibouti Air Force]]<ref name=\"fiwaf15 p38\"/>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "EST": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": null,
+   "note": {
+    "fr": "Garde-frontières",
+    "en": "Border Guard"
+   },
+   "preuve": "Estonia,Germany,1993,?,2,,L-410 Turbolet,light transport aircraft,2,,1993,Second hand,Former GDR equipment; aid; for border guard; L-410UVP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "HND": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Honduras Air Force]]<ref name=\"World Air Forces 2021\">{{cite web |url=https://www.flightglobal.com/download?ac=75345|title = World Air Forces 2021|publisher= FlightGlobal |date= 4 December 2020",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1981,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Czechoslovakia,1980,,1,,L-410 Turbolet,light transport aircraft,1,,1981,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "KAZ": {
+   "statut": "en_service",
+   "debut": 2023,
+   "fin": null,
+   "note": null,
+   "preuve": "Kazakhstan,Czechia,2022,,2,,L-410 Turbolet,light transport aircraft,2,,2023,New,L-410UVP-E20 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "LBY": {
+   "statut": "retire",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Libyan Air Force (1951-2011)|Libyan Air Force]]<ref>{{cite book |last1=Cooper |first1=Tom |last2=Grandolini |first2=Albert |last3=Delalande |first3=Arnaud |title=Libyan Air Wars, Part 2:",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "LTU": {
+   "statut": "en_service",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Lithuanian Air Force]] currently operates 2<ref name=\"fiwaf15 p44\">Hoyle ''Flight International'' 9–15 December 2014, p. 44.</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "LVA": {
+   "statut": "retire",
+   "debut": 1993,
+   "fin": null,
+   "note": null,
+   "preuve": "Latvia,Germany,1993,?,2,,L-410 Turbolet,light transport aircraft,2,,1993,Second hand,Former GDR equipment; aid; L-410UVP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MDG": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "Madagascar,Czechia,2024,?,3,?,L-410 Turbolet,light transport aircraft,1,?,2025,New,L-410UVP-E20 version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MMR": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The [[Myanmar Air Force]] uses at least [[Myanmar_Air_Force#Aircraft|3 confirmed L-410]], delivered in violation of EU sanctions against the [[Myanmar#Coup_d'état_and_civil_war|Myanmar",
+   "source": "https://en.wikipedia.org/wiki/Let_L-410_Turbolet",
+   "appui": "ref"
+  },
+  "MOZ": {
+   "statut": "en_service",
+   "debut": 2022,
+   "fin": null,
+   "note": null,
+   "preuve": "Mozambique,South Africa,2021,?,1,,L-410 Turbolet,light transport aircraft,1,,2022,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PER": {
+   "statut": "retire",
+   "debut": 2001,
+   "fin": null,
+   "note": null,
+   "preuve": "Peru,unknown supplier(s),2001,,1,,L-410 Turbolet,light transport aircraft,1,,2001,Second hand,Second-hand; L-410UVP version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": {
+    "fr": "Garde-frontières",
+    "en": "Border Guard"
+   },
+   "preuve": "*[[Polish border guard]] 2 L-410UVP-E20 with radar and optoelectronic equipment <ref>{{cite web|url=https://www.armadninoviny.cz/ceske-letouny-l-410-chrani-polske-hranice.html |title=České letouny L",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "RUS": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "* [[Russian Air Force]]<ref name=\"fiwaf15 p48\">Hoyle ''Flight International'' 9–15 December 2014, p. 48.</ref><ref>{{cite web|last1=Kominek|first1=Jiri|title=Russian MoD announces procurement of",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "SVK": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Slovak Air Force]]<ref name=\"fiwaf15 p49\">Hoyle ''Flight International'' 9–15 December 2014, p. 49.</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "SVN": {
+   "statut": "en_service",
+   "debut": 1996,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Slovenian Air Force and Air Defence]]<ref name=\"fiwaf15 p49\"/>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  },
+  "TUN": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "* [[Tunisian Air Force]]<ref name=\"fiwaf15 p52\">Hoyle ''Flight International'' 9–15 December 2014, p. 52.</ref>",
+   "source": "https://en.wikipedia.org/wiki/List_of_Let_L-410_Turbolet_operators",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Cap-Vert": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Colombie": "à confirmer : cité sans référence par l'article, aucune autre source trouvée",
+  "Allemagne": "à confirmer : cité sans référence par l'article, aucune autre source trouvée"
+ },
+ "remarques": ""
+}

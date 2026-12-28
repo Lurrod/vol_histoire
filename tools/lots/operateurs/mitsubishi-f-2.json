@@ -1,0 +1,17 @@
+{
+ "avion": "Mitsubishi F-2",
+ "article": "https://en.wikipedia.org/wiki/Mitsubishi_F-2",
+ "pays": {
+  "JPN": {
+   "statut": "en_service",
+   "debut": 2000,
+   "fin": null,
+   "note": null,
+   "preuve": "As of March 2025, the JASDF operates 91 F-2A/Bs.<ref>{{Cite web |date=31 March 2025 |title=DEFENSE OF JAPAN 2025 (REFERENCE) |url=https://www.mod.go.jp/j/press/wp/wp2025/pdf/DOJ2025_EN_Reference.pdf",
+   "source": "https://en.wikipedia.org/wiki/Mitsubishi_F-2",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

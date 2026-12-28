@@ -33,6 +33,12 @@ test('écrit fil d\'Ariane, sous-titre, ligne de faits, génération et chiffres
   expect(html).toContain('id="stat-status">En service<');
 });
 
+test('première génération : « 1re » et non « 1e »', () => {
+  const a = { ...RAFALE, generation: 1 };
+  expect(applyHeroFacts(TEMPLATE, a, 'fr')).toContain('<span id="hero-generation">1re génération</span>');
+  expect(applyHeroFacts(TEMPLATE, a, 'en')).toContain('<span id="hero-generation">1st generation</span>');
+});
+
 test('constructeur qui a une page : lien vers elle, dans la langue de la fiche', () => {
   const a = { ...RAFALE, has_manufacturer_page: true };
   expect(applyHeroFacts(TEMPLATE, a, 'fr')).toContain('<span id="hero-manufacturer"><a href="/constructeurs/dassault-aviation">Dassault &lt;Aviation&gt;</a></span>');

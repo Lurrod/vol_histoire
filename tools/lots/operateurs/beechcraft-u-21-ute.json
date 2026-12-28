@@ -1,0 +1,17 @@
+{
+ "avion": "Beechcraft U-21 Ute",
+ "article": "https://en.wikipedia.org/wiki/Beechcraft_U-21_Ute",
+ "pays": {
+  "USA": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": 2000,
+   "note": null,
+   "preuve": "The U-21A made its first flight in March 1967, and the aircraft received its [[Airworthiness certificate|airworthiness certification]] from the [[Federal Aviation Administration]] the following month",
+   "source": "https://en.wikipedia.org/wiki/Beechcraft_U-21_Ute",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

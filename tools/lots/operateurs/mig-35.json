@@ -1,0 +1,20 @@
+{
+ "avion": "MiG-35",
+ "article": "https://en.wikipedia.org/wiki/Mikoyan_MiG-35",
+ "pays": {
+  "RUS": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": null,
+   "preuve": "| status = In service<ref name=\"MiG-35 introduction\"/>",
+   "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-35",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Pérou": "acheteur potentiel",
+  "Birmanie": "acheteur potentiel"
+ },
+ "remarques": ""
+}

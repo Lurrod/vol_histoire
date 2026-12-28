@@ -1,0 +1,101 @@
+{
+ "avion": "Mirage 2000",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The UAE Air Force operates 59 Mirage 2000s, consisting of 44 Mirage 2000-9/EAD/RAD fighters and 15 Mirage 2000-9DAD trainers.<ref name = FG2024 />",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  },
+  "BRA": {
+   "statut": "retire",
+   "debut": 2006,
+   "fin": 2013,
+   "note": null,
+   "preuve": "These aircraft were retired in December 2013, and were replaced with [[Saab JAS 39 Gripen]] aircraft.",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  },
+  "EGY": {
+   "statut": "en_service",
+   "debut": null,
+   "fin": null,
+   "note": null,
+   "preuve": "The Egyptian Air Force operates 19 Mirage 2000s. These are 15 Mirage 2000EM fighters and 4 Mirage 2000BM trainers.<ref name = FG2024 />",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 1984,
+   "fin": null,
+   "note": null,
+   "preuve": "The French Air Force operates 97 Mirage 2000s.",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  },
+  "GRC": {
+   "statut": "en_service",
+   "debut": 1988,
+   "fin": null,
+   "note": null,
+   "preuve": "The Hellenic Air Force operates 29 Mirage 2000s, which consists of 5 Mirage 2000EG and 24 Mirage 2000-5/Mk II fighters.",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  },
+  "IND": {
+   "statut": "en_service",
+   "debut": 1985,
+   "fin": null,
+   "note": null,
+   "preuve": "The Indian Air Force operates 55 Mirage 2000s: 44 single seater Mirage 2000H/I fighters and 11 twin seater Mirage 2000TH/TI trainers.",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  },
+  "PER": {
+   "statut": "en_service",
+   "debut": 1986,
+   "fin": null,
+   "note": null,
+   "preuve": "The Peruvian Air Force operates 12 Mirage 2000s: 10 Mirage 2000P fighters and 2 Mirage 2000DP trainers.<ref name = FG2024 />",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  },
+  "QAT": {
+   "statut": "retire",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "Also, Qatar removed its remaining dozen Mirage 2000-5 fighters and trainers from use.",
+   "source": "https://edition.pagesuite.com/html5/reader/production/default.aspx?pubname=&edid=5215e16c-dd40-499f-ac63-d671a0b30afa",
+   "appui": "autre"
+  },
+  "TWN": {
+   "statut": "en_service",
+   "debut": 1997,
+   "fin": null,
+   "note": null,
+   "preuve": "The Republic of China Air Force operates 53 Mirage 2000s.",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  },
+  "UKR": {
+   "statut": "en_service",
+   "debut": 2025,
+   "fin": null,
+   "note": null,
+   "preuve": "On 6 February 2025, the first ex-French Mirage 2000-5s fighters have arrived in Ukraine.<ref name=\"kyiv.ind.mirage.2000-5\"/>",
+   "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {
+  "Procor (France)": "société privée, neuf avions rachetés au Brésil",
+  "Indonésie": "rachat des avions du Qatar annulé en février 2024, aucune livraison"
+ },
+ "remarques": "Statuts confirmés par World Air Forces 2027 (novembre 2026) : Égypte, France, Grèce (24 Mirage 2000-5), Inde, Pérou, Taïwan, Émirats, Ukraine. Années tirées de la section « Operational history » du même article. Qatar : l'année exacte du retrait n'est pas publiée (retrait en cours en mars 2024, flotte retirée de l'édition 2027). Taïwan : premier avion remis en France en mai 1996 (Flight International), livraisons sur place en 1997. Émirats (1989, passage sans référence) et Égypte (1985 ou 1986 selon les sources) : année laissée à null. Grèce : cession à l'Ukraine proposée en avril 2026, non décidée."
+}

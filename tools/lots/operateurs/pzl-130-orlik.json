@@ -1,0 +1,17 @@
+{
+ "avion": "PZL-130 Orlik",
+ "article": "https://en.wikipedia.org/wiki/PZL-130_Orlik",
+ "pays": {
+  "POL": {
+   "statut": "en_service",
+   "debut": 1994,
+   "fin": null,
+   "note": null,
+   "preuve": "Poland : PZL-130, 16",
+   "source": "https://archive.org/details/worldairforces2020",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

@@ -1,0 +1,224 @@
+{
+ "avion": "Il-28",
+ "article": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+ "pays": {
+  "AFG": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": ":54 aircraft acquired (including four Il-28U examples) from 1957. Only trainers were retained beyond 1994.<ref name=\"GoebelIl28\">{{cite web |last=Goebel |first=Greg |date=2006 |title=Ilyushin Il-28",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+   "appui": "ref"
+  },
+  "ALB": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": 1992,
+   "note": null,
+   "preuve": ":[[Albanian Aviation Regiment 4020|Aviation Regiment 4020]] operated one Il-28 acquired in 1957 attached to ''2 Skuadrilja'' (2nd Squadron). This aircraft was traded for an Harbin H-5, the Chinese",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+   "appui": "ref"
+  },
+  "BGR": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": 1974,
+   "note": null,
+   "preuve": "Bulgaria,Soviet Union,1958,?,15,,Il-28,bomber aircraft,15,,1958,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CHN": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": null,
+   "note": null,
+   "preuve": "China,Soviet Union,1952,?,500,?,Il-28,bomber aircraft,500,?,1952; 1953; 1954; 1955; 1956; 1957; 1958; 1959; 1960,New,Chinese designation H-5 (B-5); more produced as illegal copy after 1960 China-Sovie",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CSK": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1973,
+   "note": null,
+   "preuve": "Czechoslovakia,Soviet Union,1952,?,80,?,Il-28,bomber aircraft,80,?,1953; 1954; 1955,New,Assembled/produced in Czechoslovakia as B-228; incl some Il-28U trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DDR": {
+   "statut": "retire",
+   "debut": 1954,
+   "fin": 1982,
+   "note": null,
+   "preuve": "East Germany (GDR),Soviet Union,1956,?,60,?,Il-28,bomber aircraft,60,?,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "DZA": {
+   "statut": "retire",
+   "debut": 1964,
+   "fin": null,
+   "note": null,
+   "preuve": "Algeria,Soviet Union,1964,?,12,,Il-28,bomber aircraft,12,,1964,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "EGY": {
+   "statut": "retire",
+   "debut": 1955,
+   "fin": null,
+   "note": null,
+   "preuve": "Egypt,Soviet Union,1955,,39,,Il-28,bomber aircraft,39,?,1955; 1956,New,B-228 version from Czechoslovakian production line",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FIN": {
+   "statut": "retire",
+   "debut": 1960,
+   "fin": 1981,
+   "note": null,
+   "preuve": ":Received four aircraft (one IL-28 and three Il-28Rs), coded NH-1..4, in the 1960s. The aircraft were used as target tugs and for maritime reconnaissance and patrolling as well as aerial mapping",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+   "appui": "ref"
+  },
+  "HUN": {
+   "statut": "retire",
+   "debut": 1957,
+   "fin": null,
+   "note": null,
+   "preuve": "Hungary,Soviet Union,1957,,2,?,Il-28,bomber aircraft,2,,1957,New,",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "IDN": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": 1972,
+   "note": null,
+   "preuve": "Trikora]] in 1962 (the conquest of [[Western New Guinea]]), two Il-28 were written off. Retired by Indonesian Air Force in 1964 and later transferred to the Indonesian Navy.<ref>{{cite web",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+   "appui": "ref"
+  },
+  "IRQ": {
+   "statut": "retire",
+   "debut": 1958,
+   "fin": null,
+   "note": null,
+   "preuve": "Iraq,Soviet Union,1958,?,11,?,Il-28,bomber aircraft,11,?,1958,New,Possibly Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "MAR": {
+   "statut": "retire",
+   "debut": 1961,
+   "fin": null,
+   "note": null,
+   "preuve": "Morocco,Soviet Union,1960,?,2,,Il-28,bomber aircraft,2,,1961,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "NGA": {
+   "statut": "retire",
+   "debut": 1968,
+   "fin": null,
+   "note": null,
+   "preuve": "Nigeria,Egypt,1967,?,4,?,Il-28,bomber aircraft,4,?,1968,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "POL": {
+   "statut": "retire",
+   "debut": 1952,
+   "fin": 1977,
+   "note": null,
+   "preuve": "Poland,Soviet Union,1955,?,80,?,Il-28,bomber aircraft,80,?,1955; 1956; 1957,New,Incl some Il-28U trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "PRK": {
+   "statut": "en_service",
+   "debut": 1953,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Korean People's Army Air Force|North Korean Air Force]] - 80 Il-28 and H-5 as of 2023.<ref>{{cite book |last1=Studies (IISS) |first1=The International Institute for Strategic |title=The Military",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+   "appui": "ref"
+  },
+  "ROU": {
+   "statut": "retire",
+   "debut": 1956,
+   "fin": null,
+   "note": null,
+   "preuve": "Romania,Soviet Union,1955,,36,?,Il-28,bomber aircraft,36,?,1956,New,Incl some Il-28U trainer version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "RUS": {
+   "statut": "retire",
+   "debut": 1950,
+   "fin": null,
+   "note": {
+    "fr": "Union soviétique jusqu'en 1991",
+    "en": "Soviet Union until 1991"
+   },
+   "preuve": "Air Forces]] and the [[Soviet Navy]] ([[Soviet Naval Aviation]]), with operations beginning in 1950. Front line operations continued through the 1950s, with a few examples remaining into the 1980s. A",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+   "appui": "ref"
+  },
+  "SOM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": null,
+   "preuve": "*[[Somali Air Force]],<ref>{{harvnb|Cooper|Weinert|Hinz|Lepko|2011|p=96}}</ref> 4 units prior to 1977.",
+   "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+   "appui": "ref"
+  },
+  "SYR": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Syria,Soviet Union,1964,?,7,?,Il-28,bomber aircraft,7,,1965,Second hand,Second-hand",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "VNM": {
+   "statut": "retire",
+   "debut": 1965,
+   "fin": null,
+   "note": null,
+   "preuve": "Viet Nam,China,1965,?,12,,Il-28,bomber aircraft,12,,1965,Second hand,Second-hand; incl 2 Il-28U trainer and 2 Il-28R reconnaissance version",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YEM": {
+   "statut": "retire",
+   "debut": 1967,
+   "fin": null,
+   "note": {
+    "fr": "Yémen du Nord jusqu'en 1990",
+    "en": "North Yemen until 1990"
+   },
+   "preuve": "Yemen Arab Republic (North Yemen),Egypt,1967,,2,,Il-28,bomber aircraft,2,,1967,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "YMD": {
+   "statut": "retire",
+   "debut": 1969,
+   "fin": null,
+   "note": null,
+   "preuve": "South Yemen,Soviet Union,1969,?,10,?,Il-28,bomber aircraft,10,?,1969,Second hand,Second-hand; aid",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Cuba": "Il-28 de 1962 livrés pendant la crise et repartis vers l'URSS",
+  "Pakistan": "seulement des Harbin H-5, copie chinoise de désignation distincte"
+ },
+ "remarques": "Cuba : l'article dit « reçus par l'armée cubaine », mais sans registre SIPRI ; à trancher Pakistan : le SIPRI l'enregistre comme « Il-28 (H-5) » ; à trancher"
+}

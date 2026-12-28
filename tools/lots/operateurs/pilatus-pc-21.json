@@ -1,0 +1,112 @@
+{
+ "avion": "Pilatus PC-21",
+ "article": "https://en.wikipedia.org/wiki/Pilatus_PC-21",
+ "pays": {
+  "ARE": {
+   "statut": "en_service",
+   "debut": 2011,
+   "fin": null,
+   "note": null,
+   "preuve": "United Arab Emirates,Switzerland,2009,,25,,PC-21,trainer aircraft,25,,2011; 2012,New,Part of CHF520 m ($515 m) deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "AUS": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Australia,Switzerland,2015,,49,,PC-21,trainer aircraft,49,?,2017; 2018; 2019,New,AUD1.2 b ($900 m) 'Air-5428' programme for 7 years lease; owned and operated by civilian company for 'Pilot Training Sy",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "CAN": {
+   "statut": "en_service",
+   "debut": 2026,
+   "fin": null,
+   "note": {
+    "fr": "Exploités par SkyAlyne pour l'aviation canadienne",
+    "en": "Run by SkyAlyne for the RCAF"
+   },
+   "preuve": ": The first delivery took place in May 2026.<ref>{{Cite web |date=13 May 2026 |title=SkyAlyne réceptionne le premier PC-21 !",
+   "source": "https://en.wikipedia.org/wiki/Pilatus_PC-21",
+   "appui": "ref"
+  },
+  "CHE": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": null,
+   "preuve": "Parliament]] approved an initial purchase of the PC-21 for the [[Swiss Air Force]]. By April 2008, four PC-21 have been accepted by the Swiss Air Force following the passing of acceptance trials, and",
+   "source": "https://en.wikipedia.org/wiki/Pilatus_PC-21",
+   "appui": "ref"
+  },
+  "ESP": {
+   "statut": "en_service",
+   "debut": 2021,
+   "fin": null,
+   "note": null,
+   "preuve": "Spain,Switzerland,2020,,24,,PC-21,trainer aircraft,24,,2021; 2022,New,EUR204 m deal; Spanish designation E.27",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "FRA": {
+   "statut": "en_service",
+   "debut": 2018,
+   "fin": null,
+   "note": null,
+   "preuve": "France,Switzerland,2016,,17,,PC-21,trainer aircraft,17,,2018; 2019,New,Owned and operated by civilian company for French armed forces training",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "JOR": {
+   "statut": "en_service",
+   "debut": 2017,
+   "fin": null,
+   "note": null,
+   "preuve": "Jordan,Switzerland,2016,,8,,PC-21,trainer aircraft,8,,2017,New,Original order for 9 PC-9M changed to 8 PC-21",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "QAT": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Qatar,Switzerland,2012,,24,,PC-21,trainer aircraft,24,,2014; 2015; 2016,New,CHF600 m ($607 m) deal",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SAU": {
+   "statut": "en_service",
+   "debut": 2014,
+   "fin": null,
+   "note": null,
+   "preuve": "Saudi Arabia,Switzerland,2012,,55,,PC-21,trainer aircraft,55,,2014; 2015; 2016,New,Part of GBP1.6 b ($2.5 b) deal; ordered via UK company",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  },
+  "SGP": {
+   "statut": "en_service",
+   "debut": 2008,
+   "fin": null,
+   "note": {
+    "fr": "Basés en Australie",
+    "en": "Based in Australia"
+   },
+   "preuve": "Singapore,Switzerland,2006,,19,,PC-21,trainer aircraft,19,,2008,New,Ordered via USA; based in Australia",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {
+  "Royaume-Uni": "deux avions exploités par la société QinetiQ pour l'école d'essais",
+  "Indonésie": "commandé en 2026, non livré",
+  "Bulgarie": "acheteur potentiel",
+  "Croatie": "projet de centre de formation",
+  "Malaisie": "acheteur potentiel",
+  "Pologne": "acheteur potentiel",
+  "Suède": "acheteur potentiel"
+ },
+ "remarques": ""
+}

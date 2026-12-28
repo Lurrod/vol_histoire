@@ -5,7 +5,7 @@
   "date_start": "1990-08-01T22:00:00.000Z",
   "date_end": "1991-02-27T23:00:00.000Z",
   "description": "Conflit entre une coalition internationale dirigée par les États-Unis et l'Irak après l'invasion du Koweït.",
-  "count": 53,
+  "count": 52,
   "airplanes": [
     {
       "id": 26,
@@ -471,19 +471,6 @@
       "date_operationel": "1979-07-05T22:00:00.000Z",
       "country_code": "GBR",
       "country_name": "Royaume-Uni",
-      "type_name": "Multirôle",
-      "generation": 4,
-      "type_name_fr": "Multirôle"
-    },
-    {
-      "id": 105,
-      "name": "Panavia Tornado Italien",
-      "little_description": "Chasseur-bombardier à géométrie variable de 4e génération en service dans l'Aeronautica Militare",
-      "image_url": "/assets/airplanes/tornado-italien.jpg",
-      "date_first_fly": "1974-08-13T23:00:00.000Z",
-      "date_operationel": "1982-07-31T22:00:00.000Z",
-      "country_code": "ITA",
-      "country_name": "Italie",
       "type_name": "Multirôle",
       "generation": 4,
       "type_name_fr": "Multirôle"

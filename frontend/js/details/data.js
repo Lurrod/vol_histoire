@@ -152,13 +152,14 @@
     try {
       const response = await auth.fetchWithTimeout(`/api/airplanes/${state.aircraftId}/related`);
       if (!response.ok) throw new Error('Erreur serveur');
-      const { armament, tech, missions, wars } = await response.json();
+      const { armament, tech, missions, wars, operators } = await response.json();
       VH.details.render.renderArmament(armament);
       VH.details.render.renderTechnologies(tech);
       VH.details.render.renderMissions(missions);
       VH.details.render.finalizeCapabilities();
       VH.details.render.renderWars(wars);
       VH.details.radar.render(state, armament, tech, missions);
+      VH.details.operators.render(operators);
     } catch { /* silencieux */ }
   }
 

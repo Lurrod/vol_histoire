@@ -1,0 +1,17 @@
+{
+ "avion": "Antonov An-70",
+ "article": "https://en.wikipedia.org/wiki/Antonov_An-70",
+ "pays": {
+  "UKR": {
+   "statut": "en_service",
+   "debut": 2015,
+   "fin": null,
+   "note": null,
+   "preuve": "2010, two deliveries were expected in 2011 and 2012.<ref name=\"first next\"/> Finally, in January 2015, Ukrainian Defence Minister [[Stepan Poltorak]] signed an order for the type, allowing the An-70",
+   "source": "https://en.wikipedia.org/wiki/Antonov_An-70",
+   "appui": "ref"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}

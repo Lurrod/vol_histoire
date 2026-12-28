@@ -1,0 +1,20 @@
+{
+ "avion": "Rafale EH",
+ "article": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+ "pays": {
+  "IND": {
+   "statut": "en_service",
+   "debut": 2019,
+   "fin": null,
+   "note": {
+    "fr": "Premières remises en 2019, arrivée en Inde en 2020",
+    "en": "Handed over from 2019"
+   },
+   "preuve": "India,France,2017,,36,,Rafale,fighter/ground-attack aircraft,36,?,2019; 2020; 2021; 2022,New,EUR7.8 b deal (incl EUR5.2 b for aircraft EUR1.8 b for spare parts and EUR710 m for armament; 50% offsets i",
+   "source": "https://armstransfers.sipri.org/ArmsTransfer/TransferRegister",
+   "appui": "autre"
+  }
+ },
+ "ecartes": {},
+ "remarques": ""
+}
